@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог немецкой литературы</title>
+<style>
+  :root{
+    --bg:#f6f3ee; --paper:#fffefb; --ink:#1f1c1a; --muted:#756d65;
+    --accent:#a61c1c; --gold:#c8961e; --line:#e2d9c8; --dark:#1f1c1a;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#161412;--paper:#211e1b;--ink:#f1ebe0;--muted:#a69d91;--accent:#e5786b;--gold:#e0b04a;--line:#38322c;--dark:#0e0c0b;}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+  header{text-align:center;padding:64px 20px 40px;position:relative;
+    background:linear-gradient(180deg,var(--dark),#2a2523);color:#f3ecdf}
+  header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;
+    background:linear-gradient(90deg,#111 0 33.3%,#b01e1e 33.3% 66.6%,#d6a21f 66.6% 100%)}
+  header h1{margin:0 0 8px;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:.02em}
+  header h1 span{color:#e0b04a}
+  header p{margin:0;color:#c9bfae;font-style:italic;font-size:1.1rem}
+  .ornament{color:#e0b04a;letter-spacing:.6em;margin-top:14px}
+  nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);
+    padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+  nav a{color:var(--ink);text-decoration:none;padding:6px 14px;border:1px solid var(--line);
+    border-radius:999px;font-size:.95rem;transition:.2s;background:var(--paper)}
+  nav a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+  #search{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);
+    color:var(--ink);font:inherit;min-width:220px}
+  #search:focus{outline:2px solid var(--gold)}
+  main{max-width:1150px;margin:0 auto;padding:30px 20px 60px}
+  section{margin-top:56px;scroll-margin-top:80px}
+  section h2{font-size:2rem;margin:0 0 6px;display:flex;align-items:center;gap:14px}
+  section h2 .ico{font-size:1.6rem}
+  section h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+  .desc{color:var(--muted);margin:0 0 22px;font-style:italic}
+  .authors{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+  .author{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--accent);
+    border-radius:10px;padding:20px 22px;box-shadow:0 2px 8px rgba(0,0,0,.05);transition:.25s}
+  .author:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.14);border-left-color:var(--gold)}
+  .author h3{margin:0 0 2px;font-size:1.35rem;color:var(--accent)}
+  .years{font-size:.85rem;color:var(--muted);margin-bottom:10px;display:block}
+  .author ul{list-style:none;margin:0;padding:0}
+  .author li{border-top:1px dashed var(--line)}
+  .author li a{display:block;padding:8px 2px;color:var(--ink);text-decoration:none;transition:.2s}
+  .author li a:hover{color:var(--accent);padding-left:8px}
+  .hidden{display:none!important}
+  #empty{text-align:center;color:var(--muted);margin-top:40px;display:none}
+  footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Каталог <span>немецкой литературы</span></h1>
+  <p>Разделы · писатели · произведения</p>
+  <div class="ornament">❦ ❦ ❦</div>
+</header>
+
+<nav>
+  <a href="#romany">Романы</a>
+  <a href="#novelly">Новеллы и сказки</a>
+  <a href="#poeziya">Поэзия</a>
+  <a href="#drama">Драматургия</a>
+  <a href="#romantizm">Романтизм</a>
+  <a href="#xx">Литература XX века</a>
+  <input id="search" type="search" placeholder="🔍 Поиск писателя или книги…">
+</nav>
+
+<main>
+
+<section id="romany">
+  <h2><span class="ico">📖</span>Романы</h2>
+  <p class="desc">Роман воспитания, философская и семейная проза.</p>
+  <div class="authors">
+    <article class="author"><h3>Иоганн Вольфганг Гёте</h3><span class="years">1749 – 1832</span>
+      <ul>
+        <li><a href="stradaniya-yunogo-vertera/">Страдания юного Вертера</a></li>
+        <li><a href="gody-ucheniya-vilgelma-meystera/">Годы учения Вильгельма Мейстера</a></li>
+        <li><a href="izbiratelnoe-srodstvo/">Избирательное сродство</a></li>
+      </ul></article>
+    <article class="author"><h3>Томас Манн</h3><span class="years">1875 – 1955</span>
+      <ul>
+        <li><a href="buddenbroki/">Будденброки</a></li>
+        <li><a href="volshebnaya-gora/">Волшебная гора</a></li>
+        <li><a href="doktor-faustus/">Доктор Фаустус</a></li>
+      </ul></article>
+    <article class="author"><h3>Герман Гессе</h3><span class="years">1877 – 1962</span>
+      <ul>
+        <li><a href="stepnoy-volk/">Степной волк</a></li>
+        <li><a href="igra-v-biser/">Игра в бисер</a></li>
+        <li><a href="siddhartha/">Сиддхартха</a></li>
+        <li><a href="demian/">Демиан</a></li>
+      </ul></article>
+    <article class="author"><h3>Эрих Мария Ремарк</h3><span class="years">1898 – 1970</span>
+      <ul>
+        <li><a href="na-zapadnom-fronte-bez-peremen/">На Западном фронте без перемен</a></li>
+        <li><a href="tri-tovarishcha/">Три товарища</a></li>
+        <li><a href="triumfalnaya-arka/">Триумфальная арка</a></li>
+      </ul></article>
+    <article class="author"><h3>Теодор Фонтане</h3><span class="years">1819 – 1898</span>
+      <ul>
+        <li><a href="effi-brist/">Эффи Брист</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="novelly">
+  <h2><span class="ico">🕯️</span>Новеллы и сказки</h2>
+  <p class="desc">Малая проза: от сказок братьев Гримм до психологических новелл.</p>
+  <div class="authors">
+    <article class="author"><h3>Братья Гримм</h3><span class="years">1785 – 1863 · 1786 – 1859</span>
+      <ul>
+        <li><a href="skazki-grimm/">Сказки</a></li>
+        <li><a href="nemetskie-predaniya/">Немецкие предания</a></li>
+      </ul></article>
+    <article class="author"><h3>Э. Т. А. Гофман</h3><span class="years">1776 – 1822</span>
+      <ul>
+        <li><a href="shchelkunchik-i-myshinyy-korol/">Щелкунчик и Мышиный король</a></li>
+        <li><a href="pesochnyy-chelovek/">Песочный человек</a></li>
+        <li><a href="zolotoy-gorshok/">Золотой горшок</a></li>
+      </ul></article>
+    <article class="author"><h3>Теодор Шторм</h3><span class="years">1817 – 1888</span>
+      <ul>
+        <li><a href="vsadnik-na-belom-kone/">Всадник на белом коне</a></li>
+        <li><a href="immenzee/">Иммензее</a></li>
+      </ul></article>
+    <article class="author"><h3>Стефан Цвейг</h3><span class="years">1881 – 1942</span>
+      <ul>
+        <li><a href="shakhmatnaya-novella/">Шахматная новелла</a></li>
+        <li><a href="pismo-neznakomki/">Письмо незнакомки</a></li>
+        <li><a href="dvadtsat-chetyre-chasa-iz-zhizni-zhenshchiny/">Двадцать четыре часа из жизни женщины</a></li>
+      </ul></article>
+    <article class="author"><h3>Франц Кафка</h3><span class="years">1883 – 1924</span>
+      <ul>
+        <li><a href="prevrashchenie/">Превращение</a></li>
+        <li><a href="v-ispravitelnoy-kolonii/">В исправительной колонии</a></li>
+      </ul></article>
+    <article class="author"><h3>Томас Манн</h3><span class="years">1875 – 1955</span>
+      <ul>
+        <li><a href="smert-v-venetsii/">Смерть в Венеции</a></li>
+        <li><a href="tonio-kryoger/">Тонио Крёгер</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="poeziya">
+  <h2><span class="ico">🪶</span>Поэзия</h2>
+  <p class="desc">Лирика, баллады и философские элегии.</p>
+  <div class="authors">
+    <article class="author"><h3>Фридрих Шиллер</h3><span class="years">1759 – 1805</span>
+      <ul>
+        <li><a href="oda-k-radosti/">Ода к радости</a></li>
+        <li><a href="ballady-shillera/">Баллады</a></li>
+      </ul></article>
+    <article class="author"><h3>Иоганн Вольфганг Гёте</h3><span class="years">1749 – 1832</span>
+      <ul>
+        <li><a href="zapadno-vostochnyy-divan/">Западно-восточный диван</a></li>
+        <li><a href="rimskie-elegii/">Римские элегии</a></li>
+        <li><a href="lesnoy-tsar/">Лесной царь</a></li>
+      </ul></article>
+    <article class="author"><h3>Фридрих Гёльдерлин</h3><span class="years">1770 – 1843</span>
+      <ul>
+        <li><a href="khleb-i-vino/">Хлеб и вино</a></li>
+        <li><a href="giperion/">Гиперион</a></li>
+      </ul></article>
+    <article class="author"><h3>Генрих Гейне</h3><span class="years">1797 – 1856</span>
+      <ul>
+        <li><a href="kniga-pesen/">Книга песен</a></li>
+        <li><a href="germaniya-zimnyaya-skazka/">Германия. Зимняя сказка</a></li>
+      </ul></article>
+    <article class="author"><h3>Райнер Мария Рильке</h3><span class="years">1875 – 1926</span>
+      <ul>
+        <li><a href="duinskie-elegii/">Дуинские элегии</a></li>
+        <li><a href="sonety-k-orfeyu/">Сонеты к Орфею</a></li>
+        <li><a href="novye-stikhotvoreniya/">Новые стихотворения</a></li>
+      </ul></article>
+    <article class="author"><h3>Пауль Целан</h3><span class="years">1920 – 1970</span>
+      <ul>
+        <li><a href="fuga-smerti/">Фуга смерти</a></li>
+        <li><a href="mak-i-pamyat/">Мак и память</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="drama">
+  <h2><span class="ico">🎭</span>Драматургия</h2>
+  <p class="desc">От Просвещения и «Бури и натиска» до эпического театра.</p>
+  <div class="authors">
+    <article class="author"><h3>Готхольд Эфраим Лессинг</h3><span class="years">1729 – 1781</span>
+      <ul>
+        <li><a href="natan-mudryy/">Натан Мудрый</a></li>
+        <li><a href="emiliya-galotti/">Эмилия Галотти</a></li>
+      </ul></article>
+    <article class="author"><h3>Иоганн Вольфганг Гёте</h3><span class="years">1749 – 1832</span>
+      <ul>
+        <li><a href="faust/">Фауст</a></li>
+        <li><a href="egmont/">Эгмонт</a></li>
+        <li><a href="ifigeniya-v-tavride/">Ифигения в Тавриде</a></li>
+      </ul></article>
+    <article class="author"><h3>Фридрих Шиллер</h3><span class="years">1759 – 1805</span>
+      <ul>
+        <li><a href="razboyniki/">Разбойники</a></li>
+        <li><a href="kovarstvo-i-lyubov/">Коварство и любовь</a></li>
+        <li><a href="mariya-styuart/">Мария Стюарт</a></li>
+        <li><a href="vilgelm-tell/">Вильгельм Телль</a></li>
+      </ul></article>
+    <article class="author"><h3>Генрих фон Клейст</h3><span class="years">1777 – 1811</span>
+      <ul>
+        <li><a href="razbityy-kuvshin/">Разбитый кувшин</a></li>
+        <li><a href="prints-fridrikh-gomburgskiy/">Принц Фридрих Гомбургский</a></li>
+      </ul></article>
+    <article class="author"><h3>Георг Бюхнер</h3><span class="years">1813 – 1837</span>
+      <ul>
+        <li><a href="voytsek/">Войцек</a></li>
+        <li><a href="smert-dantona/">Смерть Дантона</a></li>
+      </ul></article>
+    <article class="author"><h3>Бертольт Брехт</h3><span class="years">1898 – 1956</span>
+      <ul>
+        <li><a href="trekhgroshovaya-opera/">Трёхгрошовая опера</a></li>
+        <li><a href="mamasha-kurazh/">Мамаша Кураж и её дети</a></li>
+        <li><a href="zhizn-galileya/">Жизнь Галилея</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="romantizm">
+  <h2><span class="ico">🌙</span>Романтизм</h2>
+  <p class="desc">Мир сказки, ночи и «голубого цветка».</p>
+  <div class="authors">
+    <article class="author"><h3>Новалис</h3><span class="years">1772 – 1801</span>
+      <ul>
+        <li><a href="genrikh-fon-ofterdingen/">Генрих фон Офтердинген</a></li>
+        <li><a href="gimny-k-nochi/">Гимны к ночи</a></li>
+      </ul></article>
+    <article class="author"><h3>Э. Т. А. Гофман</h3><span class="years">1776 – 1822</span>
+      <ul>
+        <li><a href="kroshka-tsakhes/">Крошка Цахес</a></li>
+        <li><a href="eliksiry-satany/">Эликсиры сатаны</a></li>
+        <li><a href="zhiteyskie-vozzreniya-kota-murra/">Житейские воззрения кота Мурра</a></li>
+      </ul></article>
+    <article class="author"><h3>Йозеф фон Эйхендорф</h3><span class="years">1788 – 1857</span>
+      <ul>
+        <li><a href="iz-zhizni-odnogo-bezdelnika/">Из жизни одного бездельника</a></li>
+      </ul></article>
+    <article class="author"><h3>Адельберт фон Шамиссо</h3><span class="years">1781 – 1838</span>
+      <ul>
+        <li><a href="petr-shlemil/">Удивительная история Петера Шлемиля</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<section id="xx">
+  <h2><span class="ico">⭐</span>Литература XX века</h2>
+  <p class="desc">Экспрессионизм, большой город, война и память.</p>
+  <div class="authors">
+    <article class="author"><h3>Франц Кафка</h3><span class="years">1883 – 1924</span>
+      <ul>
+        <li><a href="protsess/">Процесс</a></li>
+        <li><a href="zamok/">Замок</a></li>
+        <li><a href="amerika/">Америка</a></li>
+      </ul></article>
+    <article class="author"><h3>Альфред Дёблин</h3><span class="years">1878 – 1957</span>
+      <ul>
+        <li><a href="berlin-aleksanderplats/">Берлин, Александерплац</a></li>
+      </ul></article>
+    <article class="author"><h3>Генрих Бёлль</h3><span class="years">1917 – 1985</span>
+      <ul>
+        <li><a href="glazami-klouna/">Глазами клоуна</a></li>
+        <li><a href="bilyard-v-polovine-devyatogo/">Бильярд в половине десятого</a></li>
+      </ul></article>
+    <article class="author"><h3>Гюнтер Грасс</h3><span class="years">1927 – 2015</span>
+      <ul>
+        <li><a href="zhestyanoy-baraban/">Жестяной барабан</a></li>
+        <li><a href="koshki-myshki/">Кошки-мышки</a></li>
+      </ul></article>
+    <article class="author"><h3>Патрик Зюскинд</h3><span class="years">р. 1949</span>
+      <ul>
+        <li><a href="parfyumer/">Парфюмер</a></li>
+      </ul></article>
+  </div>
+</section>
+
+<p id="empty">Ничего не найдено 📚</p>
+</main>
+
+<footer>© Каталог немецкой литературы</footer>
+
+<script>
+  const input = document.getElementById('search');
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let total = 0;
+    document.querySelectorAll('section').forEach(sec => {
+      let shown = 0;
+      sec.querySelectorAll('.author').forEach(card => {
+        const authorMatch = card.querySelector('h3').textContent.toLowerCase().includes(q);
+        let any = false;
+        card.querySelectorAll('li').forEach(li => {
+          const ok = !q || authorMatch || li.textContent.toLowerCase().includes(q);
+          li.classList.toggle('hidden', !ok);
+          if (ok) any = true;
+        });
+        card.classList.toggle('hidden', !any);
+        if (any) shown++;
+      });
+      sec.classList.toggle('hidden', shown === 0);
+      total += shown;
+    });
+    document.getElementById('empty').style.display = total ? 'none' : 'block';
+  });
+</script>
+</body>
+</html>
