@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 1 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава первая</div>
+      <h1>Школьный класс и призыв</h1>
+      <div class="sub">Пауль Боймер, девятнадцать лет, и его одноклассники</div>
+    </header>
+
+    <article>
+      <p>Нам девятнадцать лет. Мы уже знаем жизнь, но ещё не успели ею воспользоваться. Наша жизнь пока состоит из уроков, учебников и мечтаний о будущем, которое казалось ясным и светлым. Мы сидим на школьной скамье и слушаем рассказы о славе, долге и отечестве, которые каждый день повторяет наш учитель Кантерек.</p>
+      <p>Кантерек — человек, которого мы уважаем и немного боимся. Он говорит о войне так, будто это большое приключение, в котором каждый из нас обязан занять достойное место. Его слова звучат убедительно. Мы верим ему, потому что нам так хочется верить. Один за другим мы поднимаем руки и записываемся добровольцами.</p>
+      <p>Так вместе с нами в армию уходит весь наш класс. Среди нас Мюллер, который до сих пор не выучил домашнее задание и думает только о том, чтобы его не спросили. Лер, который хочет быть врачом и видит в войне лишь временное препятствие. Кроп, Тьяден, Кеммерих и я. Нам кажется, что мы поступаем правильно, и никто ещё не понимает, что путь назад уже закрыт.</p>
+      <p>Мы чувствуем гордость и какой-то детский восторг. Нам обещают, что через несколько месяцев мы вернёмся героями. Никто из нас не думает о смерти. Мы говорим о форме, о медалях и о том, как удивятся наши родные. Наши матери тихо плачут, но мы этого почти не замечаем: в нашем возрасте всё кажется понятным и простым.</p>
+      <p>Однако первые недели показывают, что реальность совсем не похожа на рассказы учителя. Мы оказываемся в казарме, где вместо уроков начинается муштра. Здесь нас не спрашивают о знаниях. Здесь нас учат подчиняться и выполнять приказы, не задавая вопросов. И именно здесь мы впервые ощущаем, что мир, в котором мы выросли, уже не будет прежним.</p>
+      <p class="noindent">— Вы — будущее нации, — говорил нам Кантерек. Мы тогда не знали, что будущее может оказаться очень коротким.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

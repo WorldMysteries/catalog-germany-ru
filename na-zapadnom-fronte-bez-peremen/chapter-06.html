@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 6 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава шестая</div>
+      <h1>Тихий день и вши</h1>
+      <div class="sub">Короткая передышка, которая ничего не меняет</div>
+    </header>
+
+    <article>
+      <p>Бывают дни, когда фронт словно забывает о нас. Орудия молчат, и в воздухе стоит редкая тишина. В такие часы мы чувствуем себя почти людьми: моем лица в холодной воде, сидим на солнце, курим и смотрим на небо, по которому медленно плывут облака. Но это ощущение обманчиво. Тишина в окопах всегда ненадёжна.</p>
+      <p>Вши — ещё один постоянный спутник. Они гнездятся в швах одежды, в волосах, в складках кожи. Мы сидим и выбираем их пальцами, и это занятие становится почти ритуалом. Оно унизительно и смешно одновременно. Мы смеёмся над собой, но смех этот горький: мы понимаем, что даже такие мелочи напоминают о том, во что превратилась наша жизнь.</p>
+      <p>Тьяден рассказывает о своём доме, о жене, о тёплой кухне. Кроп слушает молча. Мюллер вспоминает о книгах, которые так и не дочитал. Каждый из нас старается говорить о прошлом, потому что будущее слишком пугает. Прошлое кажется далёким, почти сказочным, и поэтому его легче любить.</p>
+      <p>Когда снова начинается обстрел, все разговоры обрываются. Мы опять прячемся в землю, и тишина сменяется грохотом. Эти короткие перерывы между боями только подчёркивают, насколько хрупок наш покой. Мы знаем, что его нельзя удержать, поэтому стараемся ценить каждую минуту.</p>
+      <p class="noindent">Вечером Кат говорит, что завтра, возможно, будет лучше. Никто не верит в это, но никто и не спорит. В окопах надежда — тоже пища, и её нужно экономить.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

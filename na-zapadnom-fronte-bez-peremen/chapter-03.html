@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 3 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава третья</div>
+      <h1>Первый день на фронте</h1>
+      <div class="sub">Грохот, запах земли и товарищ по имени Кац</div>
+    </header>
+
+    <article>
+      <p>Фронт начинается не с выстрелов, а с тишины. Она тяжёлая и неестественная, словно кто-то выключил весь мир. Мы идём по разбитой дороге, мимо воронок и обломков деревьев, и каждый шаг кажется чужим. Вокруг нас нет ни славы, ни героизма — только грязь, усталость и ощущение, что за каждым поворотом может начаться ад.</p>
+      <p>Первый обстрел застаёт нас врасплох. Земля вздрагивает, воздух наполняется свистом и грохотом. Мы прижимаемся к стенкам окопа и не понимаем, что делать. Вчерашняя смелость испаряется. Остаётся только одно желание — стать как можно меньше и как можно ближе к земле.</p>
+      <p>Рядом с нами оказывается Кац — пожилой солдат с хитрыми глазами и спокойным голосом. Он видел много войн и знает, что на фронте важнее умение выжить, чем храбрость. Кац находит для нас еду, показывает, где безопаснее спать, и учит отличать опасный звук снаряда от безопасного. В его присутствии страх немного отступает.</p>
+      <p>Мы смотрим на него и понимаем, что он — единственный взрослый среди нас, хотя и сам когда-то был таким же мальчишкой, как мы. Кац не говорит о родине и долге. Он говорит о хлебе, о сапогах и о том, как важно беречь силы. Эти простые слова оказываются ценнее любых речей, которые мы слышали в школе.</p>
+      <p class="noindent">В тот день я впервые по-настоящему почувствовал, что мы больше не дети. Мы стали солдатами, и война начала писать свои правила прямо на наших телах.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

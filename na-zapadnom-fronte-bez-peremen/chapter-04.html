@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 4 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава четвёртая</div>
+      <h1>Смерть Кеммериха</h1>
+      <div class="sub">Госпиталь, ампутация и последние часы друга</div>
+    </header>
+
+    <article>
+      <p>Кеммерих ранен в ногу. Осколок разорвал плоть и кость так сильно, что врачи не видят другого выхода. Его уносят в госпиталь, и мы ещё верим, что он вернётся к нам живым. Мы говорим ему слова поддержки, хотя сами не уверены в том, что говорим. Он улыбается, и эта улыбка кажется нам самой страшной вещью на свете.</p>
+      <p>В госпитале пахнет йодом, кровью и чем-то сладковатым, что невозможно назвать. Раненые лежат рядами, и каждый стонет по-своему. Я сижу рядом с Кеммерихом и слушаю, как он говорит о доме, о матери, о том, что скоро всё закончится. Он верит в это. Я хочу верить тоже.</p>
+      <p>Ногу ему ампутируют. Потом приходит худшее: Кеммерих начинает понимать, что его жизнь уже не будет прежней. Он просит пить, просит, чтобы кто-нибудь посидел рядом. Его голос становится тише, и однажды он просто перестаёт говорить.</p>
+      <p>Я смотрю на его сапоги, аккуратно стоящие у кровати, и вдруг понимаю, что они ему больше не понадобятся. Эта мысль кажется чудовищной, но в ней есть страшная правда войны: здесь всё имеет цену, даже вещи умирающих. Мы живём по законам, которые больше не имеют ничего общего с человечностью.</p>
+      <p class="noindent">Кеммерих умирает тихо, без подвига и без речей. Он не стал героем, как обещал нам учитель. Он стал просто ещё одним именем в списке потерь, и никто из тех, кто писал речи о славе, не был рядом с ним в последние минуты.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

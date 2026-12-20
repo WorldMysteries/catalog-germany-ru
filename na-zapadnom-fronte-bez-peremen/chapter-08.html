@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 8 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава восьмая</div>
+      <h1>Дом, которого больше нет</h1>
+      <div class="sub">Визит в школу и разговор, который не получился</div>
+    </header>
+
+    <article>
+      <p>Я захожу в свою старую школу. Коридоры кажутся меньше, чем помнились, а запах мела и бумаги возвращает меня к тем временам, когда мир был простым. Тогда я верил каждому слову учителя. Теперь же мне кажется, что эти слова принадлежат какой-то другой, давно исчезнувшей жизни.</p>
+      <p>Кантерек встречает меня с радостью. Он задаёт вопросы о фронте, о подвигах, о том, как держатся мои товарищи. Его голос звучит уверенно, как и прежде. Он просит меня рассказать ученикам о войне, чтобы они тоже захотели стать героями. Я смотрю на его лицо и не могу найти в нём ни одной морщины сомнения.</p>
+      <p>Я пытаюсь говорить. Пытаюсь описать окопы, крыс, смерть Кеммериха, молчание ночей. Но слова застревают в горле. Мне кажется, что любой мой рассказ станет лишь очередной красивой историей, которую так любят слушать взрослые. Ученики смотрят на меня горящими глазами, и это пугает больше всего.</p>
+      <p>Когда я выхожу из школы, на улице идёт дождь. Я стою под навесом и понимаю, что между мной и этим миром возникла стена. Здесь ещё верят в славу, а я видел её цену. Здесь говорят о долге, а я видел, как этот долг превращается в могилы.</p>
+      <p class="noindent">Я ухожу, не попрощавшись. Мне кажется, что я больше никогда не смогу вернуться в ту жизнь, которой когда-то жил.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

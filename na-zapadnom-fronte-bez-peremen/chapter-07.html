@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 7 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава седьмая</div>
+      <h1>Тыл и первый отпуск</h1>
+      <div class="sub">Поезд, вокзал и чувство чужого мира</div>
+    </header>
+
+    <article>
+      <p>Меня отправляют в отпуск. Поезд медленно катится через страну, которая кажется мирной и довольной. За окнами зеленеют поля, в деревнях смеются дети, женщины несут корзины с продуктами. Всё это выглядит так, будто войны не существует. Я смотрю на эту картину и не понимаю, как такое возможно.</p>
+      <p>На вокзале люди смотрят на мою форму с уважением. Меня хвалят, жмут руку, спрашивают, как там, на фронте. Я отвечаю коротко и вежливо, потому что не знаю, как объяснить то, что видел. Слова кажутся маленькими и бессильными. Как рассказать о запахе смерти тем, кто никогда его не чувствовал?</p>
+      <p>В городе всё кажется странным. Магазины полны людей, в кафе звучит музыка, кто-то обсуждает политику и спорит о победах. Эти разговоры для меня пусты. Я слышу в них эхо тех речей, которые когда-то звучали в школе, и мне становится не по себе.</p>
+      <p>Я ловлю себя на том, что почти не могу говорить с людьми. Мои мысли остаются там, в окопе, среди грязи и тел. Здесь же меня окружают те, кто не знает, что такое голод в бою, и поэтому их заботы кажутся мелкими и далёкими.</p>
+      <p class="noindent">Отпуск проходит быстро. Я словно существую в двух мирах одновременно и не принадлежу ни одному из них полностью.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

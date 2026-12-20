@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 9 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава девятая</div>
+      <h1>Возвращение на передовую</h1>
+      <div class="sub">Дорога назад и новые лица</div>
+    </header>
+
+    <article>
+      <p>Дорога обратно на фронт проходит незаметно. Поезд, грузовик, пешие переходы. Чем ближе линия огня, тем яснее становится, что я ничего не потерял, а лишь вернулся туда, где мне и место. Это пугает, но и приносит странное облегчение: здесь всё понятно, здесь нет лицемерных речей.</p>
+      <p>В окопе меня встречают знакомые лица. Кто-то улыбается и хлопает по плечу, кто-то молча кивает. Новых солдат становится всё больше, и они почти не отличаются от нас прежних: те же испуганные глаза, та же готовность верить в то, что говорят старшие. Я смотрю на них и узнаю себя, каким я был в школе.</p>
+      <p>Я стараюсь не думать о будущем. Каждый день — это отдельный мир, который надо пережить. Ночью я слушаю шум фронта и пытаюсь уловить в нём хоть какой-то смысл. Но смысла нет. Есть только звуки, запахи и ожидание.</p>
+      <p>Кат говорит мне, что я изменился. Я не спорю. Мне кажется, что вместе с детством из меня ушло что-то очень важное, и я уже не смогу вернуть это ни на одном поле, ни в одном городе.</p>
+      <p class="noindent">Иногда мне кажется, что я вообще не уезжал. Время здесь течёт иначе, и каждое утро начинается с одного и того же вопроса: доживём ли мы до вечера.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

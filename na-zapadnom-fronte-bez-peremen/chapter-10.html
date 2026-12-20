@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 10 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава десятая</div>
+      <h1>Воронка</h1>
+      <div class="sub">Ночь в снарядной воронке с человеком, которого я убил</div>
+    </header>
+
+    <article>
+      <p>Ночью меня посылают в дозор. Темнота огромна, и в ней каждый звук кажется опасным. Я лежу в воронке и жду, когда что-то изменится. Внезапно в нескольких метрах от меня появляется фигура. Я действую быстрее, чем успеваю подумать. Он падает, и я чувствую, что сделал то, чего никогда не хотел.</p>
+      <p>Он ещё жив. Я слышу его тяжёлое дыхание и тихий стон. Он француз, ему, наверное, столько же лет, сколько мне. У него в кармане фотография, письма, какие-то мелочи, которые делают его живым человеком. Я понимаю, что передо мной не враг, а такой же мальчик, которого привели на эту землю чужие речи.</p>
+      <p>Я остаюсь с ним. Пытаюсь остановить кровь, даю воды, говорю что-то успокаивающее, хотя он не понимает моих слов. Часы идут медленно. Его взгляд то проясняется, то гаснет. Мне кажется, что между нами возникает странная связь, которой не может быть между врагами.</p>
+      <p>Я шепчу ему извинения. Знаю, что они ничего не изменят, но сказать их необходимо. В этой воронке впервые за долгое время я чувствую не ненависть и не страх, а сочувствие и стыд. Мы оба оказались в ловушке, которую создали не мы.</p>
+      <p class="noindent">Когда рассвет начинает пробиваться сквозь дым, его дыхание становится тише, а потом затихает совсем. Я остаюсь один в воронке и понимаю, что убил не врага, а человека, с которым мог бы говорить где-нибудь в другой жизни.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

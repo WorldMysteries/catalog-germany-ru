@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 5 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава пятая</div>
+      <h1>Окопная жизнь</h1>
+      <div class="sub">Крысы, ожидание и однообразие смерти</div>
+    </header>
+
+    <article>
+      <p>Окоп — это наш дом, хотя назвать его домом язык не поворачивается. Стены из мокрой земли, дощатый настил под ногами, вода, которая постоянно просачивается внизу. Здесь мы спим, едим и ждём. Ожидание оказывается самым тяжёлым испытанием: оно изматывает сильнее, чем бой.</p>
+      <p>Крысы — наши постоянные соседи. Они жиреют на трупах и объедках и не боятся людей. Ночью они бегают по нашим телам, забираются в еду и смотрят на нас злыми блестящими глазами. Сначала это вызывало ужас, потом — отвращение, а затем мы просто привыкли. Так устроен человек: он способен привыкнуть даже к тому, что должно сводить с ума.</p>
+      <p>Каждый день похож на предыдущий. Утром обстрел, днём затишье, вечером снова грохот. Мы считаем не дни, а порции еды и количество сигарет. Разговоры становятся короткими, а шутки — грубыми и мрачными. Мы больше не строим планов на будущее, потому что будущего как будто не существует.</p>
+      <p>Кат умеет находить пищу там, где её, казалось бы, нет. Он знает, где можно достать картошку, где спрятана банка консервов и как сделать так, чтобы повар поделился лишним. Его хитрость — это не просто способ выжить. Это форма протеста против войны, которая хочет лишить нас всего человеческого.</p>
+      <p class="noindent">Однажды Тьяден спрашивает меня, что мы будем делать, когда война закончится. Я не знаю, что ответить. Я думаю о том, как давно не видел ничего, кроме земли, железа и лиц, которые становятся одинаковыми.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

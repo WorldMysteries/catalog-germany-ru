@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 12 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава двенадцатая</div>
+      <h1>Тихий день</h1>
+      <div class="sub">Октябрь 1918 года</div>
+    </header>
+
+    <article>
+      <p>Осень приходит тихо. Листья желтеют, а в сводках командования снова появляется одна и та же фраза: на Западном фронте без перемен. Её читают в штабах, печатают в газетах, и никто не задумывается о том, что за этими словами стоят тысячи людей, которым уже ничего не нужно.</p>
+      <p>В этот день всё кажется почти мирным. Почти не стреляют. Солдаты переговариваются вполголоса, кто-то пишет письма домой. Я вижу, как в воздухе медленно кружатся сухие листья, и думаю о том, как давно не видел ничего, кроме грязи и дыма.</p>
+      <p>Я вспоминаю своих товарищей: Кеммериха, Лера, Кропа, Мюллера, Ката. Каждый из них унёс с собой частицу того мира, который мы когда-то знали. Школа, мечты, детские разговоры — всё это осталось где-то далеко, по другую сторону войны.</p>
+      <p>Тихий день продолжается, и мне кажется, что он может стать последним. Я протягиваю руку к бабочке, которая села на край окопа. Она так красива и так спокойна, что на мгновение я забываю, где нахожусь.</p>
+      <p>В этот момент раздаётся короткий звук. Больше ничего. Я падаю вперёд, и земля становится мягкой и тёплой. Лицо касается её, и кажется, будто я просто задремал. Так выглядит тихий день на Западном фронте.</p>
+      <p class="noindent">В сводке того дня было написано только одно: на Западном фронте без перемен. Этих слов оказалось достаточно, чтобы вычеркнуть из жизни ещё одного мальчика, который когда-то мечтал совсем о другом.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

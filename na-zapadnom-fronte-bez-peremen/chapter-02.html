@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 2 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава вторая</div>
+      <h1>Учебка под началом Химмельштоса</h1>
+      <div class="sub">Казарма, муштра и первый урок унижения</div>
+    </header>
+
+    <article>
+      <p>Казарма встречает нас запахом сапожного крема, мокрой шерсти и страха. Здесь командует унтер-офицер Химмельштос, ещё недавно обычный почтальон. Теперь у него появилась власть, и он наслаждается ею без меры. Всё, что нам раньше казалось смелостью, здесь превращается в повод для наказания.</p>
+      <p>Каждое утро начинается с криков. Нас заставляют бегать, ползать, маршировать до изнеможения. Химмельштос придирается к каждой мелочи: к складке на мундире, к пуговице, к неровному шагу. Он словно мстит нам за то, что мы когда-то были для него никем. Мы учимся ненавидеть его, и это чувство сплачивает нас сильнее, чем любые речи о родине.</p>
+      <p>Кеммерих, Кроп и Тьяден держатся вместе. Лер всё ещё пытается шутить, а Мюллер по привычке думает об уроках, которые остались в прошлой жизни. Я смотрю на них и понимаю, что мы больше не школьники. Нас переделывают, и каждый день вычеркивает из нас то, что мы помнили о мире до войны.</p>
+      <p>Однажды ночью, когда Химмельштос возвращается в казарму, мы подкарауливаем его в темноте. Набрасываем на него одеяло, и несколько минут в темноте слышатся глухие удары и сдавленные крики. Это не геройство и не справедливость. Это просто выплеск накопленной злости, которая не находит другого выхода.</p>
+      <p>Утром никто ничего не говорит. Химмельштос делает вид, что ничего не случилось, но в его взгляде появляется новое выражение — не злость, а скорее растерянность. Мы понимаем, что сделали что-то запретное, и впервые ощущаем странное чувство взрослости: мы больше не можем считать себя детьми, даже если нам ещё нет двадцати.</p>
+      <p class="noindent">Учебка заканчивается быстрее, чем мы ожидали. Нас отправляют на фронт, и никто не спрашивает, готовы ли мы.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>

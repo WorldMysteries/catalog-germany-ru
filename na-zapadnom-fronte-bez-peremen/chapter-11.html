@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Глава 11 — На Западном фронте без перемен</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">На Западном фронте без перемен</a>
+    <nav>
+      <a href="index.html">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="about.html">Об авторе</a>
+    </nav>
+    <div class="tools">
+      <select class="chapter-select" id="chapter-select" aria-label="Выбор главы"></select>
+      <button class="btn" id="settings-toggle" title="Настройки чтения">Aa</button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings">
+    <h4>Тема</h4>
+    <div class="row">
+      <button class="btn" data-set-theme="light">Светлая</button>
+      <button class="btn" data-set-theme="sepia">Сепия</button>
+      <button class="btn" data-set-theme="dark">Тёмная</button>
+    </div>
+    <h4>Шрифт</h4>
+    <div class="row">
+      <button class="btn" data-set-font="serif">С засечками</button>
+      <button class="btn" data-set-font="sans">Без засечек</button>
+    </div>
+    <h4>Размер текста: <span id="size-label"></span></h4>
+    <div class="row">
+      <button class="btn" id="size-down">A−</button>
+      <button class="btn" id="size-up">A+</button>
+    </div>
+    <h4>Ширина строки</h4>
+    <div class="row">
+      <button class="btn" data-set-width="600">Узкая</button>
+      <button class="btn" data-set-width="680">Средняя</button>
+      <button class="btn" data-set-width="820">Широкая</button>
+    </div>
+  </div>
+
+  <main class="reader">
+    <header class="chapter-head">
+      <div class="num">Глава одиннадцатая</div>
+      <h1>Потери</h1>
+      <div class="sub">Друзья уходят один за другим</div>
+    </header>
+
+    <article>
+      <p>Потери становятся привычным делом. Сегодня нет одного, завтра другого. Мы больше не произносим длинных прощаний. Просто в списке появляется новое имя, и кто-то молча переставляет чужую кружку на другое место. Так проходит наша жизнь: в тишине, которая наступает после очередного взрыва.</p>
+      <p>Лер, который мечтал стать врачом, погибает в один из обычных дней. Никакого подвига, никакой последней речи. Он просто оказался там, где упал снаряд. Я вспоминаю, как он когда-то спорил о будущем, и понимаю, что его будущего больше нет. Оно исчезло вместе с ним, как исчезает дым над воронкой.</p>
+      <p>Кат становится для нас последней опорой. Он знает, как сохранить хоть немного тепла и еды. Но и он уязвим. Однажды осколок задевает его, и на несколько часов мы теряем уверенность в том, что вообще что-то можем удержать. Без него мир кажется пустым и холодным.</p>
+      <p>Мюллер, Кроп и я стараемся держаться вместе. Мы говорим мало, потому что слова больше ничего не значат. Мы просто сидим рядом и слушаем, как вдалеке работают орудия. Каждый из нас понимает, что следующим может стать любой.</p>
+      <p class="noindent">Я перестаю считать потери. Числа становятся слишком большими, чтобы в них можно было поверить. Остаётся только одно чувство — усталость, которая глубже любой раны.</p>
+    </article>
+
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+
+  <footer>На Западном фронте без перемен · Эрих Мария Ремарк</footer>
+  <button class="back-top" id="back-top" aria-label="Наверх">↑</button>
+  <script src="js/reader.js"></script>
+</body>
+</html>
