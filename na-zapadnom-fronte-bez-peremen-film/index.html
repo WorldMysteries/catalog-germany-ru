@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>На Западном фронте без перемен — Хроника 1917–1918</title>
+    <meta
+      name="description"
+      content="Атмосферная хроника романа Эриха Марии Ремарка и фильма 2022 года: цитаты, сменяющиеся при прокрутке, кадры из фильма и интерактивная карта Западного фронта."
+    />
+    <meta property="og:title" content="На Западном фронте без перемен — Хроника 1917–1918" />
+    <meta
+      property="og:description"
+      content="Цитаты Эриха Марии Ремарка, кадры экранизации 2022 года и интерактивная карта линий Западного фронта."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="film-grain" aria-hidden="true"></div>
+    <canvas id="ash-canvas" class="ash-canvas" aria-hidden="true"></canvas>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Шапка: строгий трёхзонный ритм -->
+    <header class="site-header" id="site-header">
+      <a href="#top" class="brand-mark">На Западном фронте</a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#quotes">Цитаты</a>
+        <a href="#map">Карта фронта</a>
+        <a href="#frames">Кадры</a>
+        <a href="#chronicle">Хроника</a>
+      </nav>
+
+      <div class="header-action">
+        <a href="#map" class="btn-header">Открыть карту</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" hidden>
+      <a href="#quotes">Цитаты</a>
+      <a href="#map">Карта фронта</a>
+      <a href="#frames">Кадры</a>
+      <a href="#chronicle">Хроника</a>
+    </nav>
+
+    <main id="top">
+      <!-- Первый экран -->
+      <section class="hero" aria-label="Вступление">
+        <div class="hero-media">
+          <img
+            src="./images/hero-trench.jpg"
+            alt="Мокрые окопы Западного фронта в тумане на рассвете"
+            referrerpolicy="no-referrer"
+            class="hero-img"
+            id="hero-img"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="hero-kicker">
+            <span>Эрих Мария Ремарк</span>
+            <span aria-hidden="true">·</span>
+            <span>Экранизация 2022</span>
+            <span aria-hidden="true">·</span>
+            <span>Западный фронт, 1917–1918</span>
+          </p>
+
+          <h1 class="hero-title">На Западном фронте без перемен</h1>
+
+          <p class="hero-lead">
+            Хроника одного поколения, ушедшего в сырую глину Фландрии и Шампани.
+            Слово романа, визуальная тишина фильма и подлинная география окопной войны.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#quotes" class="btn-primary">Начать чтение</a>
+            <a href="#map" class="link-secondary">Перейти к карте фронта</a>
+          </div>
+        </div>
+
+        <div class="hero-meta-strip">
+          <div class="hero-credits">
+            <span>Режиссёр Эдвард Бергер</span>
+            <span aria-hidden="true">·</span>
+            <span>Пауль Боймер — Феликс Каммерер</span>
+            <span aria-hidden="true">·</span>
+            <span>Оператор Джеймс Френд</span>
+          </div>
+
+          <button
+            type="button"
+            class="sound-toggle"
+            id="sound-toggle"
+            aria-pressed="false"
+            title="Включить или выключить тихий звук дождя и ветра"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+              <path class="sound-wave" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path class="sound-wave sound-wave-2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span id="sound-label">Звук фронта: выкл</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Раздел сменяющихся при прокрутке цитат -->
+      <section class="quotes-section" id="quotes" aria-label="Цитаты, сменяющиеся при прокрутке">
+        <div class="quotes-sticky" id="quotes-sticky">
+          <div class="quotes-bg-stack" aria-hidden="true">
+            <div class="quote-bg is-active" data-bg="0">
+              <img src="./images/hero-trench.jpg" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <div class="quote-bg" data-bg="1">
+              <img src="./images/no-mans-land.jpg" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <div class="quote-bg" data-bg="2">
+              <img src="./images/gas-fog.jpg" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <div class="quote-bg" data-bg="3">
+              <img src="./images/crater-dawn.jpg" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <div class="quote-bg" data-bg="4">
+              <img src="./images/compiegne-train.jpg" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <div class="quote-bg" data-bg="5">
+              <img src="./images/crater-dawn.jpg" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <div class="quotes-scrim"></div>
+          </div>
+
+          <div class="quotes-stage">
+            <div class="quotes-stage-top">
+              <div class="quote-meta-line">
+                <span class="mono-num" id="quote-counter">01 / 06</span>
+                <span aria-hidden="true">·</span>
+                <span id="quote-date">Весна 1917</span>
+                <span aria-hidden="true">·</span>
+                <span id="quote-place">Предисловие к роману</span>
+              </div>
+              <p class="scroll-hint">Листайте вниз</p>
+            </div>
+
+            <div class="quotes-viewport" id="quotes-viewport">
+              <article class="quote-slide is-active" data-slide="0">
+                <blockquote>
+                  «Эта книга не является ни обвинением, ни исповедью. Она лишь попытка рассказать о поколении, которое погубила война, — о тех, кто стал её жертвой, даже если спасся от снарядов».
+                </blockquote>
+                <cite>Эрих Мария Ремарк · Эпиграф к роману «На Западном фронте без перемен»</cite>
+              </article>
+
+              <article class="quote-slide" data-slide="1">
+                <blockquote>
+                  «Мы не молодёжь. Мы больше не хотим завоёвывать мир. Мы беглецы. Мы бежим от самих себя. От своей жизни. Нам было восемнадцать лет, и мы только начали любить мир и жизнь; и нам пришлось стрелять по ним».
+                </blockquote>
+                <cite>Пауль Боймер · В сыром блиндаже после первого боя</cite>
+              </article>
+
+              <article class="quote-slide" data-slide="2">
+                <blockquote>
+                  «Для каждого солдата земля — самый близкий друг. Когда начинается ураганный огонь, она единственная принимает тебя без вопросов и прячет в своих шрамах от стали и газа».
+                </blockquote>
+                <cite>Линия фронта · Сектор Ла-Мальмезон</cite>
+              </article>
+
+              <article class="quote-slide" data-slide="3">
+                <blockquote>
+                  «Ты видишь, какой я человек? — сказал бы я ему. — Я не хотел убивать тебя. Если бы ты прыгнул сюда снова, я бы не стал этого делать, будь ты хоть трижды врагом».
+                </blockquote>
+                <cite>Пауль Боймер · Воронка на ничейной земле</cite>
+              </article>
+
+              <article class="quote-slide" data-slide="4">
+                <blockquote>
+                  «Пусть проходят месяцы и годы — они уже ничего не отнимут у меня. Так мы одиноки и останемся одинокими, потому что у нас нет больше ничего, кроме этого молчаливого братства».
+                </blockquote>
+                <cite>Ноябрь 1918 · Компьенский лес, вагон перемирия</cite>
+              </article>
+
+              <article class="quote-slide" data-slide="5">
+                <blockquote>
+                  «Он упал в октябре 1918 года, в один из тех дней, когда на всём фронте было так тихо и спокойно, что военные сводки ограничились одной только фразой: „На Западном фронте без перемен“».
+                </blockquote>
+                <cite>Финальная сводка · 11 ноября 1918 года</cite>
+              </article>
+            </div>
+
+            <div class="quotes-stage-bottom">
+              <div class="quote-dots" role="tablist" aria-label="Выбор цитаты">
+                <button type="button" class="quote-rail-btn is-active" data-jump="0" role="tab" aria-selected="true">
+                  <span class="mono-num">01</span>
+                  <span class="rail-title">Поколение</span>
+                </button>
+                <button type="button" class="quote-rail-btn" data-jump="1" role="tab" aria-selected="false">
+                  <span class="mono-num">02</span>
+                  <span class="rail-title">Восемнадцать лет</span>
+                </button>
+                <button type="button" class="quote-rail-btn" data-jump="2" role="tab" aria-selected="false">
+                  <span class="mono-num">03</span>
+                  <span class="rail-title">Земля</span>
+                </button>
+                <button type="button" class="quote-rail-btn" data-jump="3" role="tab" aria-selected="false">
+                  <span class="mono-num">04</span>
+                  <span class="rail-title">Воронка</span>
+                </button>
+                <button type="button" class="quote-rail-btn" data-jump="4" role="tab" aria-selected="false">
+                  <span class="mono-num">05</span>
+                  <span class="rail-title">Братство</span>
+                </button>
+                <button type="button" class="quote-rail-btn" data-jump="5" role="tab" aria-selected="false">
+                  <span class="mono-num">06</span>
+                  <span class="rail-title">Сводка</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Невидимые опорные шаги прокрутки -->
+        <div class="quote-scroll-triggers" aria-hidden="true">
+          <div class="scroll-step" data-step="0"></div>
+          <div class="scroll-step" data-step="1"></div>
+          <div class="scroll-step" data-step="2"></div>
+          <div class="scroll-step" data-step="3"></div>
+          <div class="scroll-step" data-step="4"></div>
+          <div class="scroll-step" data-step="5"></div>
+        </div>
+      </section>
+
+      <!-- Интерактивная карта Западного фронта -->
+      <section class="section map-section" id="map" aria-labelledby="map-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">01. География войны</p>
+              <h2 class="section-title" id="map-heading">Интерактивная карта Западного фронта</h2>
+              <p class="section-desc">
+                Переключайте периоды кампании, чтобы увидеть смещение позиций от весны 1917 года до подписания перемирия, и выбирайте отметки на карте для чтения архивной справки.
+              </p>
+            </div>
+          </div>
+
+          <div class="map-controls">
+            <div class="segmented" role="group" aria-label="Период войны">
+              <button type="button" class="seg-btn is-active" data-phase="1917">Весна 1917</button>
+              <button type="button" class="seg-btn" data-phase="1918-spring">Весна 1918</button>
+              <button type="button" class="seg-btn" data-phase="1918-nov">11 ноября 1918</button>
+            </div>
+
+            <div class="segmented segmented-subtle" role="group" aria-label="Фильтр точек">
+              <button type="button" class="filter-btn is-active" data-filter="all">Все секторы</button>
+              <button type="button" class="filter-btn" data-filter="battle">Линия фронта</button>
+              <button type="button" class="filter-btn" data-filter="scene">Ключевые сцены</button>
+              <button type="button" class="filter-btn" data-filter="rear">Тыл и штабы</button>
+            </div>
+          </div>
+
+          <div class="map-layout">
+            <div class="map-canvas-wrap">
+              <div class="map-frame" id="map-frame">
+                <img
+                  src="./images/front-map.jpg"
+                  alt="Топографическая карта Северной Франции и Бельгии времен Первой мировой войны"
+                  referrerpolicy="no-referrer"
+                  class="map-bg-img"
+                />
+                <svg
+                  class="map-overlay"
+                  id="map-svg"
+                  viewBox="0 0 1000 562"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  aria-label="Схема Западного фронта с интерактивными точками"
+                >
+                  <defs>
+                    <filter id="label-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0b0c0b" flood-opacity="0.92" />
+                    </filter>
+                  </defs>
+
+                  <!-- Сетка координат -->
+                  <g class="map-grid" opacity="0.22">
+                    <line x1="200" y1="0" x2="200" y2="562" />
+                    <line x1="400" y1="0" x2="400" y2="562" />
+                    <line x1="600" y1="0" x2="600" y2="562" />
+                    <line x1="800" y1="0" x2="800" y2="562" />
+                    <line x1="0" y1="140" x2="1000" y2="140" />
+                    <line x1="0" y1="280" x2="1000" y2="280" />
+                    <line x1="0" y1="420" x2="1000" y2="420" />
+                  </g>
+
+                  <!-- Региональные подписи -->
+                  <g class="map-region-labels" filter="url(#label-shadow)">
+                    <text x="215" y="210">Ла-Манш</text>
+                    <text x="160" y="78">Англия</text>
+                    <text x="530" y="138">Бельгия</text>
+                    <text x="255" y="455">Франция</text>
+                    <text x="775" y="210">Германия</text>
+                  </g>
+
+                  <!-- Линия фронта (обновляется плавно) -->
+                  <path id="frontline-glow" class="frontline-glow" d="" />
+                  <path id="frontline-path" class="frontline-path" d="" />
+
+                  <!-- Ориентир Париж -->
+                  <g class="map-ref-city" filter="url(#label-shadow)">
+                    <circle cx="354" cy="466" r="3" />
+                    <text x="364" y="470">Париж</text>
+                  </g>
+
+                  <!-- Компас -->
+                  <g class="map-compass" transform="translate(88, 474)">
+                    <circle cx="0" cy="0" r="24" fill="rgba(18, 20, 18, 0.55)" stroke="rgba(224, 212, 188, 0.45)" stroke-width="1" />
+                    <line x1="0" y1="-19" x2="0" y2="19" stroke="rgba(224, 212, 188, 0.5)" stroke-width="1" />
+                    <line x1="-19" y1="0" x2="19" y2="0" stroke="rgba(224, 212, 188, 0.5)" stroke-width="1" />
+                    <polygon points="0,-19 -4,-6 0,-9 4,-6" fill="#d49a5d" />
+                    <text x="0" y="-29" text-anchor="middle" fill="#e7e1d3" font-size="11" font-family="IBM Plex Mono, monospace">С</text>
+                  </g>
+
+                  <!-- Динамические маркеры секторов -->
+                  <g id="map-markers"></g>
+                </svg>
+
+                <div class="map-tooltip" id="map-tooltip" hidden></div>
+              </div>
+
+              <div class="map-legend">
+                <span class="legend-item">
+                  <span class="legend-line" aria-hidden="true"></span>
+                  Линия окопов: <strong id="phase-label">Весна 1917</strong>
+                </span>
+                <span aria-hidden="true">·</span>
+                <span id="phase-note" class="legend-note">Укреплённая полоса от Северного моря через Аррас, Ла-Мальмезон и Верден.</span>
+              </div>
+            </div>
+
+            <!-- Архивная карточка выбранного сектора -->
+            <aside class="map-dossier" id="map-dossier" aria-live="polite">
+              <div class="dossier-media">
+                <img
+                  id="dossier-img"
+                  src="./images/no-mans-land.jpg"
+                  alt=""
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+
+              <div class="dossier-body">
+                <p class="dossier-meta">
+                  <span id="dossier-type">Линия фронта</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="mono-num" id="dossier-coords">49.46° с.ш., 3.49° в.д.</span>
+                </p>
+
+                <h3 class="dossier-title" id="dossier-title">Ла-Мальмезон</h3>
+                <p class="dossier-date mono-num" id="dossier-date">Май — октябрь 1917</p>
+
+                <p class="dossier-text" id="dossier-text"></p>
+
+                <blockquote class="dossier-quote" id="dossier-quote"></blockquote>
+
+                <div class="dossier-nav">
+                  <button type="button" class="btn-outline" id="dossier-prev">Предыдущий</button>
+                  <span class="mono-num dossier-index" id="dossier-index">1 / 7</span>
+                  <button type="button" class="btn-outline" id="dossier-next">Следующий</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Галерея кадров -->
+      <section class="section frames-section" id="frames" aria-labelledby="frames-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">02. Визуальный архив</p>
+              <h2 class="section-title" id="frames-heading">Кадры из экранизации</h2>
+              <p class="section-desc">
+                Сдержанная палитра мокрой глины, свинцового неба и редких вспышек осветительных ракет. Нажмите на любой снимок, чтобы рассмотреть детали сцены.
+              </p>
+            </div>
+          </div>
+
+          <div class="frames-grid" id="frames-grid"></div>
+        </div>
+      </section>
+
+      <!-- Хронология -->
+      <section class="section chronicle-section" id="chronicle" aria-labelledby="chronicle-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">03. Последние месяцы</p>
+              <h2 class="section-title" id="chronicle-heading">Хроника 1917–1918 годов</h2>
+              <p class="section-desc">
+                Путь от восторженного марша новобранцев до безмолвной полосы тумана утром 11 ноября 1918 года.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-list" id="timeline-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <p class="footer-title">На Западном фронте без перемен</p>
+          <p class="footer-sub">
+            По мотивам романа Эриха Марии Ремарка (1929) и фильма Эдварда Бергера (2022)
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#quotes">Цитаты</a>
+          <a href="#map">Карта</a>
+          <a href="#frames">Кадры</a>
+          <a href="#chronicle">Хроника</a>
+          <a href="#top" class="footer-top-link">Наверх</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Просмотрщик кадров -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-dialog">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть просмотр">
+          Закрыть
+        </button>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="lightbox-caption">
+          <div>
+            <p class="lightbox-kicker" id="lightbox-kicker"></p>
+            <h3 class="lightbox-title" id="lightbox-title"></h3>
+            <p class="lightbox-desc" id="lightbox-desc"></p>
+          </div>
+          <div class="lightbox-nav">
+            <button type="button" class="btn-outline" id="lightbox-prev">Назад</button>
+            <button type="button" class="btn-outline" id="lightbox-next">Далее</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
