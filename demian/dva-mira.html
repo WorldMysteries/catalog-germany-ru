@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Глава первая. Два мира — Демиан — Герман Гессе</title>
+<meta name="description" content="Десятилетний Эмиль живёт между чистым миром родителей и миром улиц. Выдуманная хвастливая история под мостом превращается в двухмарковый долг Францу Кромеру.">
+<meta name="demian-page" content="dva-mira">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2212%22%20fill=%22%23f4eee1%22/%3E%3Cellipse%20cx=%2232%22%20cy=%2238%22%20rx=%2216%22%20ry=%2221%22%20fill=%22%234f3c2b%22/%3E%3Cpath%20d=%22M32%206%20C44%2010%2052%2018%2050%2026%20C44%2024%2038%2020%2034%2018%20C36%2026%2036%2032%2032%2040%20C28%2032%2026%2022%2022%2012%20Z%22%20fill=%22%23d99b2b%22/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("demian:theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}document.documentElement.setAttribute("data-theme",t);var f=localStorage.getItem("demian:fs");if(f)document.documentElement.setAttribute("data-fs",f);}catch(e){document.documentElement.setAttribute("data-theme","paper")}})();</script>
+<style>
+:root{--fs:19px;--bg:#f4eee1;--surface:#fcf8ee;--ink:#262019;--muted:#6b5f4b;--accent:#1f5678;--accent-ink:#f5f9fc;--line:#ddd2ba;--tw1:#e7dcc2;--tw2:#c9ba92;--glass:#b3a073;--sun:#d99b2b;--stone:#4f3c2b;--oak:#7c5935;--sky:#efe6d1;--soft-accent:rgba(31,86,120,.09)}
+[data-theme=sepia]{--bg:#e9dfc3;--surface:#f3ead2;--ink:#2e251a;--muted:#695a41;--accent:#6e3b1b;--accent-ink:#fdf7ec;--line:#d1c29d;--tw1:#dbcba1;--tw2:#bda778;--glass:#a58c5c;--sun:#c17d22;--stone:#4d3622;--oak:#74502c;--sky:#e2d5b3;--soft-accent:rgba(110,59,27,.1)}
+[data-theme=night]{--bg:#10151c;--surface:#171e28;--ink:#dce1d7;--muted:#a0a493;--accent:#84b4d8;--accent-ink:#0d151d;--line:#283240;--tw1:#1a232f;--tw2:#2a3544;--glass:#3c495c;--sun:#d6a33b;--stone:#8793a3;--oak:#6d5d4b;--sky:#141c26;--soft-accent:rgba(132,180,216,.12)}
+[data-fs="0"]{--fs:17px}[data-fs="2"]{--fs:21px}[data-fs="3"]{--fs:23px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:8.5rem;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype","Book Antiqua","PT Serif",Georgia,serif;font-size:var(--fs);line-height:1.76;-webkit-text-size-adjust:100%;transition:background-color .2s ease,color .2s ease}
+@media (prefers-reduced-motion:reduce){body{transition:none}}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+button{font-family:inherit}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:40;background:transparent;pointer-events:none}
+.progress span{display:block;height:100%;width:0;background:var(--accent)}
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1.3rem;padding:.65rem clamp(1rem,4vw,2.4rem);background:var(--bg);border-bottom:1px solid var(--line);font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.8rem;line-height:1.3}
+.brand{font-family:"Iowan Old Style","Palatino Linotype","PT Serif",Georgia,serif;font-weight:600;font-size:1.2rem;text-decoration:none;color:var(--ink);letter-spacing:.03em}
+.links{display:flex;gap:.95rem;flex:1;flex-wrap:wrap}
+.links a{color:var(--muted);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent)}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;background:transparent;color:var(--muted);border:0;padding:.34rem .68rem;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.seg button:hover:not([aria-pressed=true]){color:var(--ink);background:var(--soft-accent)}
+/* home */
+.home{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem) 2.5rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:2.4rem;align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0 1.8rem}
+.hero .author{margin:0 0 .2rem;color:var(--muted);font-style:italic;font-size:1.06rem}
+.hero .year-tag{margin:0 0 .9rem;font:.76rem "Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(3rem,8.5vw,5.4rem);line-height:1;margin:0;font-weight:500;letter-spacing:-.025em}
+.subtitle-book{margin:.65rem 0 1.35rem;font-style:italic;color:var(--muted);font-size:1.14rem}
+.lead{max-width:35rem;margin:0 0 1.45rem;font-size:1.04rem;line-height:1.68;color:var(--ink)}
+.epi{margin:0 0 1.7rem;padding:0 0 0 1.1rem;border-left:2px solid var(--accent);max-width:31rem}
+.epi p{margin:0;font-style:italic;line-height:1.6}
+.epi footer{margin-top:.45rem;color:var(--muted);font-size:.84rem;font-family:"Segoe UI",system-ui,sans-serif}
+.cta{display:flex;gap:.65rem;flex-wrap:wrap}
+.btn{display:inline-block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.88rem;padding:.6rem 1.05rem;border:1px solid var(--accent);border-radius:6px;color:var(--accent);text-decoration:none;background:transparent;cursor:pointer}
+.btn:hover{background:var(--soft-accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.main:hover{filter:brightness(1.08);background:var(--accent)}
+.resume{margin:1.3rem 0 0;padding:.8rem 1.05rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;max-width:35rem;line-height:1.5}
+.resume small{display:block;color:var(--muted);font-size:.78rem;margin-top:.15rem}
+.fig-wrap{margin:0}
+.fig-wrap svg.dehn{display:block;width:100%;height:auto;max-height:25rem}
+.fig-cap{margin:.5rem 0 0;text-align:center;font:.76rem "Segoe UI",system-ui,sans-serif;color:var(--muted);font-style:italic}
+.dehn .tw1{fill:var(--tw1)}.dehn .tw2{fill:var(--tw2)}.dehn .glass{fill:var(--glass)}.dehn .sky{fill:var(--sky)}
+.dehn .sun{fill:var(--sun)}.dehn .stone{fill:var(--stone)}.dehn .oak{fill:var(--oak)}
+.dehn .inkf{fill:var(--ink)}.dehn .ac{fill:var(--accent)}
+.dehn .nostroke{stroke:none}.dehn .l-stone{fill:none;stroke:var(--stone)}.dehn .l-bg{fill:none;stroke:var(--bg)}.dehn .l-acc{fill:none;stroke:var(--accent)}
+.mine{margin:.5rem 0 1.4rem;padding:1.1rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.mine h2{margin:0 0 .6rem;font-size:1.18rem;font-weight:600}
+.mine ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.mine li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.42rem 0;border-top:1px solid var(--line);line-height:1.45}
+.mine li:first-child{border-top:0}
+.mine a{text-decoration:none}
+.mine a:hover{text-decoration:underline}
+.mine button{font:inherit;font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline;white-space:nowrap}
+.mine button:hover{color:var(--ink)}
+.toc{margin-top:.5rem}
+.toc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;margin:1.8rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.toc-head h2{margin:0;font-size:1.55rem;font-weight:600;letter-spacing:-.01em}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{font:.8rem "Segoe UI",system-ui,sans-serif;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
+.chip:hover{color:var(--ink);border-color:var(--muted)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.toc-group h3{margin:1.6rem 0 .65rem;font-size:1.02rem;color:var(--muted);font-weight:600;font-family:"Segoe UI",system-ui,sans-serif}
+.toc-group[hidden]{display:none}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:.65rem}
+.toc li a{display:block;height:100%;padding:.8rem .95rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.toc li a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.toc .t{display:block;font-weight:600;font-size:.98rem;line-height:1.35}
+.toc .s{display:block;margin-top:.25rem;font-size:.86rem;line-height:1.46;color:var(--muted)}
+.toc .k{display:block;margin-top:.42rem;font:.72rem "Segoe UI",system-ui,sans-serif;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.toc .st{font-style:normal;text-transform:none;letter-spacing:0;margin-left:.35em;color:var(--muted)}
+.toc .st.has-bm{color:var(--accent);font-weight:600}
+.note-about{margin-top:1.8rem;color:var(--muted);font-size:.88rem;line-height:1.6;max-width:50rem}
+/* reader */
+.reader{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:0 auto;padding:2.3rem 0 1rem}
+.ch{margin-bottom:1rem}
+.ch-head{margin-bottom:1.6rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+.where{margin:0 0 .55rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.82rem;color:var(--muted)}
+.where a{color:var(--muted);text-decoration:none}
+.where a:hover{color:var(--accent);text-decoration:underline}
+.ch h1{margin:0;font-size:clamp(1.85rem,4.8vw,2.55rem);line-height:1.16;font-weight:600;letter-spacing:-.012em}
+.ch .sub{margin:.55rem 0 0;color:var(--muted);font-style:italic;font-size:.98em;line-height:1.45}
+.ch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:1rem}
+#bm{font:.8rem "Segoe UI",system-ui,sans-serif;background:var(--surface);color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.38rem .85rem;cursor:pointer}
+#bm:hover{background:var(--soft-accent)}
+#bm[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.rtime{font:.77rem "Segoe UI",system-ui,sans-serif;color:var(--muted)}
+.qblock{margin:0 0 2rem;padding:1.05rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 8px 8px 0}
+.qblock p{margin:0;text-indent:0;text-align:left;font-style:italic;line-height:1.65;font-size:.98em}
+.qblock footer{margin-top:.65rem;color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;font-size:.79rem;font-style:normal}
+.text{line-height:1.8}
+.text p{margin:0;text-align:justify;text-indent:1.45em;hyphens:auto;-webkit-hyphens:auto;orphans:3;widows:3}
+.text p.sep{text-indent:0;text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.35rem 0;font-size:.9em}
+.text h2{font-size:1.32em;margin:2.3rem 0 .85rem;line-height:1.28;font-weight:600;scroll-margin-top:9rem}
+.text h2:first-child{margin-top:0}
+.text p.plain{text-indent:0;text-align:left;margin-bottom:1rem;color:var(--ink)}
+.text ul.clean{margin:0 0 1.2rem;padding-left:1.4em;text-indent:0}
+.text ul.clean li{margin:.35rem 0}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.cards li{padding:.9rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;scroll-margin-top:9rem;transition:border-color .2s ease}
+.cards li:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--soft-accent)}
+.cards h3{margin:0 0 .3rem;font-size:1.06em;line-height:1.3;font-weight:600}
+.cards p{margin:0;text-indent:0;text-align:left;font-size:.91em;color:var(--muted);line-height:1.62}
+.cards p b{color:var(--ink);font-weight:600}
+.persons{margin:2.4rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line)}
+.persons h2{font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;margin:0 0 .75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tags a{font:.8rem/1 "Segoe UI",system-ui,sans-serif;padding:.5rem .75rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
+.tags a:hover{border-color:var(--accent);color:var(--accent)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:2.6rem 0 1.2rem}
+.pager a{display:flex;flex-direction:column;justify-content:center;padding:.85rem 1.05rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--surface);font-family:"Segoe UI",system-ui,sans-serif;transition:border-color .15s ease}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block;color:var(--muted);font-size:.75rem;margin-bottom:.2rem}
+.pager span{display:block;font-size:.92rem;font-weight:600;line-height:1.32}
+.pager .next{text-align:right;grid-column:2}
+.pager .prev{grid-column:1}
+.pager .to-toc{grid-column:1/-1;text-align:center;font-size:.84rem;padding:.6rem;color:var(--muted);background:transparent}
+.pager .to-toc span{display:inline;font-weight:400;font-size:.84rem}
+.foot{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:1.6rem auto 0;padding:1.4rem 0 2.6rem;border-top:1px solid var(--line);color:var(--muted);font:.79rem/1.65 "Segoe UI",system-ui,sans-serif}
+.foot p{margin:.3rem 0}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+.page-home .foot{width:auto;max-width:67.2rem}
+.to-top{position:fixed;right:1rem;bottom:1rem;z-index:25;font:.78rem "Segoe UI",system-ui,sans-serif;padding:.45rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.08);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{color:var(--ink);border-color:var(--accent)}
+@media (max-width:780px){
+ .hero{grid-template-columns:1fr;gap:1.2rem;padding-top:1.8rem}
+ .fig-wrap{order:-1;max-width:22rem;margin:0 auto;width:100%}
+ .fig-wrap svg.dehn{max-height:14rem}
+ .fig-cap{display:none}
+ .links{order:3;width:100%;flex-basis:100%;gap:.5rem 1rem}
+ .tools{margin-left:auto}
+ .text p{text-align:left}
+ .pager{grid-template-columns:1fr}
+ .pager .next,.pager .prev{grid-column:1}
+ .pager .next{text-align:left}
+}
+@media (max-width:460px){.tools{width:100%;margin-left:0}.tools .seg{flex:1;justify-content:space-between}.tools .seg button{flex:1}}
+@media print{
+ .top,.progress,.pager,#bm,.ch-actions,.to-top{display:none!important}
+ body,.qblock,.cards li,.toc li a{background:#fff!important;color:#000!important}
+ .reader,.foot{width:auto;max-width:100%}
+}
+
+</style>
+</head>
+<body class="page-reader" data-slug="dva-mira">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top"><a class="brand" href="index.html">Демиан</a><nav class="links" aria-label="Разделы"><a href="index.html#toc">Оглавление</a> <a href="dva-mira.html" aria-current="page">Читать с начала</a> <a href="personazhi.html">Герои и образы</a> <a href="o-knige.html">О книге</a></nav><div class="tools"><div class="seg" role="group" aria-label="Тема оформления"><button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button><button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button><button type="button" data-set-theme="night" aria-pressed="false">Ночь</button></div><div class="seg" role="group" aria-label="Размер шрифта"><button type="button" id="fs-down" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">А−</button><button type="button" id="fs-up" title="Увеличить шрифт" aria-label="Увеличить шрифт">А+</button></div></div></header>
+<main class="reader"><article class="ch"><div class="ch-head"><p class="where"><a href="index.html">Демиан</a> · Роман · глава первая</p><h1>Глава первая. Два мира</h1><p class="sub">Свет отцовского дома — и запретная стихия за его воротами</p><div class="ch-bar ch-actions"><button type="button" id="bm" aria-pressed="false">Поставить закладку</button><span class="rtime">около 14 минут чтения</span></div></div><blockquote class="qblock"><p>Я принадлежал к светлому и правильному миру — я был сыном своих родителей. Но куда ни направлял я взгляд и слух, везде было это другое, и я жил и в нём.</p><footer>Эмиль Синклер · о двух мирах</footer></blockquote><div class="text"><p>Я начну свою историю с того самого случая, когда мне было десять лет и я учился в гимназии нашего города.</p>
+<p>Оттуда на меня наплывает многое, пробирающее болью и вместе с тем сладостной дрожью: тёмные улицы и светлые фасады домов, башни и бой часов, чужие лица и комнаты, полные уюта и тёплой безопасности, комнаты, где всё-таки жили тайна и страх перед призраками. Вспоминаются запахи — тёплая теснота, кролики и прислуга, домашние снадобья и сушёные фрукты. Два мира смешивались там друг с другом; от двух разных полюсов к нам приходили день и ночь.</p>
+<p>Одним из этих миров был отцовский дом — да и то, если строго, только мои родители, отец и мать. Этот мир я знал хорошо: он назывался любовью и строгостью, образцовым поведением и школой. Здесь пели утренний хорал, здесь праздновали Рождество; здесь шли прямые, проложенные заранее пути в будущее, и существовали долг и вина, нечистая совесть и исповедь, прощение и добрые намерения, любовь и почтение, слово Библии и мудрость. Держаться этого мира значило быть чистым, честным и спокойным, жить упорядоченной и красивой жизнью.</p>
+<p>Но уже в самом нашем доме начинался другой мир, и он был совсем иным: иначе пахнул, иначе говорил, другое обещал и другое требовал. Там хозяйничали служанки и подмастерья, там рассказывали истории о нечистой силе и ходили скандальные слухи. Там жили бойни и тюрьмы, пьяные люди и скверные ругательства, мертворождённые телята и павшие на дороге лошади, рассказы о грабежах, убийствах и самоубийствах. Полиция и бродяги ходили повсюду. Пьяные били жён, по вечерам из фабричных ворот выливались толпы рабочих девушек, старухи умели наводить порчу, в лесах прятались разбойники, сыщики ловили поджигателей. Всё это было рядом — за ближайшей улицей, через одну арку двора, — и только в наших комнатах, где были мать и отец, не было этого мира.</p>
+<p>Я знал, что принадлежу светлому миру, и порой ясно понимал: моя цель — стать таким, как отец и мать, стать чистым, светлым, достойным и уверенным. Но до этой цели было так долго идти: отсиживать уроки, сдавать экзамены, идти вперёд — а путь весь шёл мимо тёмного мира, а то и через него, и вполне можно было свернуть туда и остаться навсегда. Мои сёстры принадлежали свету; со мной случалось иное. Бывало, сначала меня увлекало и манило, а потом наступали мрачные часы раскаяния и самоунижения, потом — горькая минута просьбы о прощении, и вдруг, на несколько часов или на одно мгновение, возвращался луч света — тихое, благодарное, ничем не омрачённое счастье.</p>
+<p class="sep">* * *</p>
+<p>В гимназии, где я учился, были и те, кто казался мне частицами доброго мира, хотя сами они были лихими сорванцами — скажем, сын бургомистра или сын старшего лесничего, иногда заходившие ко мне. Но гораздо живее были соседские мальчишки, ученики народной школы, которых мы, гимназисты, считали ниже себя и которых мне при этом было удивительно интересно слушать и к которым тянуло.</p>
+<p>Как-то после полудня, в свободный час, мне было чуть больше десяти лет, я слонялся без дела с двумя соседскими мальчишками. К нам подошёл третий — постарше, сильный и грубый парень лет тринадцати, ученик народной школы, сын портного, Франц Кромер. Я его хорошо знал и совсем не обрадовался, что он к нам присоединился.</p>
+<p>Под его предводительством мы спустились возле моста к самому берегу реки и забились туда, где от мира нас никто не видел — под первую арку моста. Оба моих ранних товарища с самого начала отошли от меня и примкнули к нему; я стоял среди них чужаком и чувствовал, что мой гимназический костюм и мои манеры для них вызов. Франц Кромер не мог не ненавидеть «барчонка» из латинской школы, а мальчишки, как я сразу понял, в случае чего предадут меня и бросят одного.</p>
+<p>От страха я и заговорил первым — вернее, начал рассказывать. Я сочинил огромную разбойничью историю, героем которой сделал себя самого. В саду возле Угловой мельницы, сказал я, мы с одним приятелем ночью стащили целый мешок яблок — и не простых, а отборных, одни ранеты и золотой пармен, лучшие сорта. Я излагал с воодушевлением, краски и подробности сами липли к языку: один из нас, объяснил я, всё время стоял на карауле, другой сидел на дереве и швырял яблоки вниз; мешок был так тяжёл, что нам пришлось его развязать и половину оставить под кустами, но через полчаса мы вернулись и забрали и её.</p>
+<p>Когда я закончил, я уже согрелся собственным вымыслом и ждал одобрения. Младшие молчали и ждали, что будет. Франц Кромер же прищурился, смотрел мне сквозь полузакрытые веки и спросил тихим, угрожающим голосом:</p>
+<p>— Это правда?</p>
+<p>— Правда, — сказал я.</p>
+<p>— Точно? Совсем как наяву?</p>
+<p>— Совсем, правда и честно, — упрямо подтвердил я, задыхаясь от ужаса внутри.</p>
+<p>— Клянёшься?</p>
+<p>Мне стало так страшно, что дух перехватило, но я сразу ответил:</p>
+<p>— Клянусь.</p>
+<p>— Ну тогда говори: при Боге и спасении!</p>
+<p>— При Боге и спасении, — сказал я.</p>
+<p>Он кивнул, отвернулся, вскоре поднялся и повёл нас обратно. Я решил, что самое страшное позади, и только хотел попрощаться на мосту, сказав, что мне пора домой. Но Франц захохотал и произнёс лениво:</p>
+<p>— Не торопись, мы всё равно идём одной дорогой.</p>
+<p>Он медленно плёлся рядом, а я не смел рвануть бегом — но он действительно шёл в сторону нашего дома. Когда мы очутились у моих ворот, я увидел нашу дверь с массивной латунной ручкой, солнечный свет в окнах и занавески в маминой комнате — и у меня отлегло от сердца. Боже мой, дом! Вернуться в свет и покой! Я распахнул дверь, рванулся внутрь, чтобы сразу захлопнуть её за спиной, — и Франц Кромер пролез следом за мной внутрь.</p>
+<p>Мы стояли в прохладном тёмном сенях с кафельным полом, куда дневной свет падал только со стороны двора. Он держал меня за руку, и пальцы у него были словно из железа. Он наклонился ко мне и тихо сказал:</p>
+<p>— Не торопись.</p>
+<p>Я не понимал, чего он хочет — избить меня или сделать ещё что-то страшное. Мелькнула мысль крикнуть так громко, чтобы из верхних комнат кто-нибудь спустился и спас меня; но крикнуть я так и не решился. Лишь спросил дрожащим голосом, что ему надо.</p>
+<p>— Да немногое, — ответил он почти ласково. — Остальным тебе я говорить не стану. Ты ведь помнишь, кому принадлежит сад возле Угловой мельницы?</p>
+<p>— Нет, не знаю... Может, мельнику?</p>
+<p>Он обнял меня за плечи и притянул так близко, что я разглядел каждую черту его лица. Глаза у него были злые, улыбка — жестокая, всё лицо дышало жестокостью и силой.</p>
+<p>— Я тебе скажу, кому принадлежит этот сад, маленький. И я давно знаю, что яблоки там украли. Знаю и то, что мужчина этот обещал две марки каждому, кто ему укажет вора.</p>
+<p>— Боже мой! — вырвалось у меня. — Ты ведь ему ничего не скажешь?</p>
+<p>Дальше всё пошло так, как идут во сне, от которого нельзя проснуться. Оказалось, за моё молчание и за «честность» нужно заплатить: Кромер требовал те же самые две марки. Где возьмёшь две марки мальчику, у которого нет даже собственного кармана?.. Он отпустил меня только с жёстким назначением срока и с моим словом, которое я уже знал: сдержать его я никак не могу.</p>
+<p>А потом наверху меня встретил светлый дом. Мать обернулась ко мне так же спокойно и ласково, сёстры смеялись, пахло привычным тёплым домом — и всё это обожгло меня больнее, чем его пальцы в сенях. Прежде этот дом был отчизной; теперь я знал, что у меня внутри завелась чужая тайна, и один шаг вперёд, маленькое движение руки — и весь этот чистый мир расколется надвое.</p>
+<p class="sep">* * *</p>
+<p>Ночью и на следующее утро я думал о молитве. Мне хотелось искупить вину, попросить у Бога помощи — и я всё время ощущал фальшь. Молиться, когда язык уже скрючился от вранья и сердце укрывает украденный страх, было невозможно.</p>
+<p>И тогда я пошёл к своей копилке. Это была старая картонная шкатулка-копилка с тонким проволочным решётком-замочком, и когда я достал её из ящика письменного стола, сердце колотилось так, что перехватывало горло. Стучать и разбирать проволоку я не решился — лёгким движением руки прорвал тонкую проволочную сетку. Разрыв дался больно: до этой минуты я только «грыз» сладости и съедал яблоки, а теперь я украл — хотя и собственные деньги. Я снова сделал шаг навстречу миру Кромера, и вспять отсюда уже нельзя было вернуться.</p>
+<p>Я пересчитал монеты дрожащими пальцами — а в копилке они звенели так убедительно. В ладони лежали жалкие шестьдесят пять пфеннигов.</p>
+<p>Копилку я спрятал в коридоре внизу, деньги сжимал в кулаке и вышел из дома так, как ещё никогда не выходил из этих ворот. Мне показалось, кто-то окликнул меня сверху — я пошёл скорее. Город словно изменил лицо: облака над домами были непривычные, окна смотрели на меня подозрительно, прохожие, казалось, угадывают мой проступок. По дороге я вспомнил, что мой однокашник однажды нашёл на скотном рынке талер. Мне так захотелось помолиться о том же чуде — но я уже чувствовал, что не имею права просить Бога, и даже чудо не вернуло бы ненарушенную копилку.</p>
+<p>Франц Кромер заметил меня издалека и подошёл не торопясь, почти равнодушно. Возле меня он коротко кивнул, молча приказывая следовать за ним, и шагал вперёд, ни разу не оглянувшись, по Соломенной улице, через мосток — к последним домам, к новостройке. Там уже никто не работал: стояли голые стены без окон и без дверей. Он огляделся, прошёл внутрь, завернул за стену, поманил меня рукой и протянул раскрытую ладонь.</p>
+<p>— Принёс? — спросил он сухо.</p>
+<p>Я вытащил зажатые в кулаке монеты и высыпал их ему на ладонь. Он пересчитал их быстрее, чем прозвенел последний пятипфенниковик.</p>
+<p>— Шестьдесят пять пфеннигов. — Он посмотрел мне прямо в глаза.</p>
+<p>— Да... Больше у меня нет, я знаю, что мало, но у меня ничего нет. Это всё.</p>
+<p>Он сделал почти ласковый, скорбный тон, от которого стало ещё страшнее:</p>
+<p>— Я считал тебя умнее, парень. Между честными людьми должен быть порядок. Я не возьму ничего незаконного — ты это знаешь. Забирай свои никелевые, я тебе ничего не беру... а вот тот, — и он назвал владельца сада, — не торгуется. Тот платит.</p>
+<p>— Но больше у меня нет и негде взять! Это были все мои сбережения.</p>
+<p>— Это твоё дело. Только плакать тебе от этого не заставлю: остаёшься мне должен одну марку и тридцать пять пфеннигов. Когда получу?</p>
+<p>Я бормотал, что отдам — вот скоро, завтра или послезавтра, что отцу сказать не могу, что всё верну.</p>
+<p>— Это меня не касается, — оборвал он. — Не хочу делать тебе зла. Мог бы иметь эти деньги уже сегодня до обеда — я бедный человек, а ты одет прилично и за обедом ешь кое-что получше моего. Ну ладно, подожду немного. Послезавтра свистну — знаешь мой свист?</p>
+<p>Он свистнул — короткий, отрывистый, ни с чем не спутаешь свист, который я уже слышал много раз в наших кварталах.</p>
+<p>— Знаю, — ответил я.</p>
+<p>Он ушёл, не оглянувшись, словно мы ничего друг другу не значили. Это была сделка, и только.</p>
+<p class="sep">* * *</p>
+<p>Даже сегодня я, кажется, вздрогнул бы, внезапно услышав где-нибудь этот свист. С этого дня я слышал его постоянно — мне казалось, что он раздаётся всюду и всегда. Не было места, игры, урока, мысли, куда бы он ни проникал. Он стал моей судьбой.</p>
+<p>В тихие тёплые осенние вечера я сидел в нашем маленьком цветнике, который очень любил, и меня вдруг охватывала странная жажда — снова поиграть в детские игры прошлых лет, сыграть будто того мальчика, который был младше меня, который ещё был добрым, невинным и защищённым. Но как только начиналась эта тихая игра, откуда-то из-за соседнего забора врезался в неё Кромеров свист. Он обрывал нить мгновенно, разбивал выдумку на куски. И надо было подняться, уходить за мучителем в дурные, грязные закоулки, давать отчёт, выслушивать понукания и напоминания о деньгах.</p>
+<p>Длилось это, пожалуй, несколько недель — мне же помнится, будто прошли годы, целая вечность. Денег почти не было: пять пфеннигов или грош, ухваченный со стола, пока наша кухарка Лина оставляла без присмотра рыночную корзину. А когда денег не приносил, меня попрекали и засыпали презрительными ругательствами: будто бы это я его обманываю, будто бы у меня — у мальчика из богатого дома! — отнять у Кромера его законное право. Я клал в разбитую копилку игральные жетоны вместо монет и ставил её на место, никто пока не замечал, но разоблачение могло обрушиться на меня в любой из этих дней. Ещё больше, чем перед грубым свистом Кромера, я боялся внезапной тихой приближающейся матери: вдруг она придёт прямо сейчас и спросит про копилку?</p>
+<p>Когда приходил без денег слишком часто, он стал мучить меня иначе — заставлять работать на себя и выполнять мальчишеские унизительные приказы. Я носил ему разные мелочи, передавал записки или уловки, которыми он пользовался с другими; порой заставлял совершить что-нибудь нелепое и трудное, вроде того, чтобы прыгать на одной ноге долгие минуты подряд на виду у людей или незаметно прицепить прохожему к пальто бумажку. По ночам во сне я продолжал эту пытку и просыпался мокрым от холодного пота.</p>
+<p>Вскоре я занемог. Меня тошнило, я простужался, ночью бросало в жар и в пот. Мать поняла, что со мной что-то неладно, и окружила меня лаской, которая была для меня тяжёлой пыткой, ведь я не мог ответить ей доверием. Однажды вечером, когда я уже лежал в постели, она принесла мне маленький кусочек шоколада. Это напомнило мне о тех годах, когда мне давали вечером такую сладость на сон — за послушание и за хороший день. Теперь она стояла рядом и протягивала мне шоколад, а я от боли мог лишь мотать головой из стороны в сторону. Она спрашивала, что со мной, гладила мои волосы. Я смог выдавить только:</p>
+<p>— Нет! Не надо... Я ничего не хочу.</p>
+<p>Она положила шоколад на тумбочку и вышла. Наутро, когда она снова попыталась меня расспросить, я сделал вид, будто ничего не помню и ничего не было.</p>
+<p>Потом она привела доктора. Он осмотрел меня и прописал холодные обливания по утрам. Моё состояние в ту пору было близко к помешательству. Среди упорядоченного, уютного мира нашего дома я жил, запуганный и преследуемый, как привидение; ни в чём не участвовал и редко на час забывал себя. Отцу, который разговаривал со мной раздражённо и настойчиво, я отвечал холодно, отгораживаясь от него стеной молчания. Я больше не знал, как вернуться в тот чистый мир — и боялся, что теперь уже никто не сможет меня оттуда вернуть.</p></div><section class="persons"><h2>Действующие лица и образы</h2><div class="tags"><a href="personazhi.html#sinclair">Эмиль Синклер</a><a href="personazhi.html#kromer">Франц Кромер</a><a href="personazhi.html#roditeli">Родители и сёстры</a><a href="personazhi.html#byt">Служанка Лина</a><a href="personazhi.html#dva-mira">Два мира</a><a href="personazhi.html#mesto-grad">Угловая мельница</a></div></section></article><nav class="pager" aria-label="Следующая и предыдущая страницы"><a class="prev" href="predislovie.html" rel="prev"><small>← Предисловие</small><span>Предисловие автора</span></a><a class="next" href="kain.html" rel="next"><small>Глава вторая →</small><span>Каин</span></a></nav></main>
+<footer class="foot"><p>«Демиан» Германа Гессе — история юности Эмиля Синклера. Предисловие автора и восемь глав романа, словарь героев, символов и мест, страница о судьбе книги.</p><p>Текст глав изложен от первого лица на русском языке по немецкому оригиналу 1919 года. Три темы оформления, размер шрифта, закладки и место остановки сохраняются на вашем устройстве. Листать страницы можно клавишами ← и →.</p><p>Навигация: <a href="index.html">оглавление</a> · <a href="dva-mira.html">читать с начала</a> · <a href="personazhi.html">герои и образы</a> · <a href="o-knige.html">о книге</a></p></footer>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх">↑ Наверх</button>
+<script>window.DEMIAN_META={"index": {"file": "index.html", "title": "Демиан — Герман Гессе"}, "predislovie": {"file": "predislovie.html", "title": "Предисловие автора"}, "dva-mira": {"file": "dva-mira.html", "title": "Глава первая. Два мира"}, "kain": {"file": "kain.html", "title": "Глава вторая. Каин"}, "razboynik": {"file": "razboynik.html", "title": "Глава третья. Разбойник"}, "beatrice": {"file": "beatrice.html", "title": "Глава четвёртая. Беатриче"}, "ptitsa": {"file": "ptitsa.html", "title": "Глава пятая. Птица пробивается из яйца"}, "iakov": {"file": "iakov.html", "title": "Глава шестая. Борьба Иакова"}, "eva": {"file": "eva.html", "title": "Глава седьмая. Госпожа Ева"}, "konec": {"file": "konec.html", "title": "Глава восьмая. Начало конца"}, "personazhi": {"file": "personazhi.html", "title": "Герои, символы и места"}, "o-knige": {"file": "o-knige.html", "title": "О книге: судьба «Демиана»"}};window.DEMIAN_ORDER=["predislovie", "dva-mira", "kain", "razboynik", "beatrice", "ptitsa", "iakov", "eva", "konec", "personazhi", "o-knige"];</script>
+<script>
+(function(){
+"use strict";
+var KEY="demian:";
+var root=document.documentElement;
+function get(k,d){try{var v=localStorage.getItem(KEY+k);return v===null?d:v}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(KEY+k,v)}catch(e){}}
+function readJSON(k,d){try{return JSON.parse(get(k,""))||d}catch(e){return d}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+var PAGES=window.DEMIAN_PAGES||null;
+var ORDER=(window.DEMIAN_ORDER||[]).slice();
+var META=window.DEMIAN_META||{};
+function slugToFile(s){return (META[s]&&META[s].file)||(s==="index"?"index.html":s+".html")}
+function isKnownSlug(s){return s==="index"||(META[s]!==undefined)||(PAGES&&PAGES[s]!==undefined)}
+
+/* themes */
+function applyTheme(t){
+ if(t!=="paper"&&t!=="sepia"&&t!=="night")t="paper";
+ root.setAttribute("data-theme",t);
+ paintThemeButtons();
+}
+function paintThemeButtons(){
+ var t=root.getAttribute("data-theme")||"paper";
+ var bs=document.querySelectorAll("[data-set-theme]");
+ for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-set-theme")===t?"true":"false");
+}
+applyTheme(root.getAttribute("data-theme")||"paper");
+
+function changeFs(d){
+ var c=parseInt(root.getAttribute("data-fs")||"1",10);
+ if(isNaN(c))c=1;
+ c=Math.max(0,Math.min(3,c+d));
+ root.setAttribute("data-fs",String(c));
+ set("fs",String(c));
+}
+
+/* scroll & progress */
+function pos(){
+ var h=document.documentElement;
+ var max=h.scrollHeight-h.clientHeight;
+ return max>0?Math.min(1,Math.max(0,(window.pageYOffset||h.scrollTop||0)/max)):0;
+}
+function scrollToPos(p){
+ var h=document.documentElement;
+ var max=Math.max(0,h.scrollHeight-h.clientHeight);
+ window.scrollTo(0,max*p);
+}
+function scrollToEl(id){
+ var el=document.getElementById(id);
+ if(el){
+  var y=el.getBoundingClientRect().top+(window.pageYOffset||root.scrollTop||0)-Math.max(80,document.querySelector(".top")?document.querySelector(".top").offsetHeight+22:90);
+  window.scrollTo(0,Math.max(0,y));
+ }else{
+  window.scrollTo(0,0);
+ }
+}
+function applyFragment(hashStr){
+ if(!hashStr)return false;
+ hashStr=hashStr.replace(/^#/,"");
+ var m=hashStr.match(/^(?:pos=)([0-9.]+)$/);
+ if(m){
+  restoringUntil=Date.now()+900;
+  var f=parseFloat(m[1]);
+  setTimeout(function(){scrollToPos(f)},30);
+  setTimeout(function(){scrollToPos(f)},180);
+  return true;
+ }
+ if(hashStr==="toc"){
+  setTimeout(function(){scrollToEl("toc")},30);
+  return true;
+ }
+ setTimeout(function(){scrollToEl(hashStr)},40);
+ return true;
+}
+
+var restoringUntil=Date.now()+700;
+var bar=document.getElementById("bar");
+var toTop=document.getElementById("to-top");
+var curSlug=document.body.getAttribute("data-slug")||"index";
+var curTitle=document.title;
+var tick=false;
+function currentBookmarkTitle(){
+ var h1=document.querySelector(".ch h1");
+ if(h1)return h1.textContent;
+ return curTitle.split(" — ")[0];
+}
+function onScroll(){
+ if(tick)return;
+ tick=true;
+ requestAnimationFrame(function(){
+  tick=false;
+  var p=pos();
+  if(bar){
+   var showP=(curSlug!=="index");
+   bar.style.width=showP?(p*100).toFixed(1)+"%":"0%";
+  }
+  if(toTop){
+   if((window.pageYOffset||0)>900&&curSlug!=="index")toTop.classList.add("show");
+   else toTop.classList.remove("show");
+  }
+  if(curSlug!=="index"&&Date.now()>restoringUntil){
+   set("last",JSON.stringify({slug:curSlug,file:slugToFile(curSlug),title:currentBookmarkTitle(),pos:+p.toFixed(3)}));
+   if(p>0.85){
+    var rd=readJSON("read",{});
+    if(!rd[curSlug]){rd[curSlug]=1;set("read",JSON.stringify(rd))}
+   }
+  }
+ });
+}
+window.addEventListener("scroll",onScroll,{passive:true});
+
+/* bookmark button */
+function paintBookmark(){
+ var bm=document.getElementById("bm");
+ if(!bm||curSlug==="index")return;
+ var all=readJSON("bm",{});
+ var on=!!all[curSlug];
+ bm.setAttribute("aria-pressed",on?"true":"false");
+ bm.textContent=on?"Закладка стоит (снять)":"Поставить закладку";
+}
+
+/* home widgets */
+function paintHome(){
+ if(!document.getElementById("toc"))return;
+ curSlug="index";
+ var last=readJSON("last",null),rs=document.getElementById("resume");
+ if(rs){
+  if(last&&last.slug&&last.slug!=="index"&&(META[last.slug]||!PAGES||PAGES[last.slug])){
+   var f=last.file||slugToFile(last.slug);
+   var pct=Math.round((last.pos||0)*100);
+   var label=last.title||last.slug;
+   rs.hidden=false;
+   rs.innerHTML='<div>Вы остановились: <a href="'+esc(f)+'#pos='+(last.pos||0)+'" data-pagelink="1">'+esc(label)+'</a> ('+pct+'%)</div><small>Место чтения сохраняется автоматически, пока вы листаете страницы.</small>';
+  }else rs.hidden=true;
+ }
+ listBookmarks();
+ paintTocStates();
+}
+function listBookmarks(){
+ var box=document.getElementById("mine"),ul=document.getElementById("bm-list");
+ if(!box||!ul)return;
+ var all=readJSON("bm",{}),ks=Object.keys(all);
+ box.hidden=ks.length===0;
+ var html="";
+ for(var i=0;i<ks.length;i++){
+  var k=ks[i],it=all[k]||{};
+  var f=it.file||slugToFile(k);
+  var title=it.title||k;
+  var pc=Math.round((it.pos||0)*100);
+  html+='<li><a href="'+esc(f)+'#pos='+(it.pos||0)+'" data-pagelink="1">'+esc(title)+' ('+pc+'%)</a><button type="button" data-del="'+esc(k)+'">Удалить</button></li>';
+ }
+ ul.innerHTML=html;
+}
+function paintTocStates(){
+ var bm=readJSON("bm",{}),rd=readJSON("read",{});
+ var sts=document.querySelectorAll(".toc .st[data-st]");
+ for(var i=0;i<sts.length;i++){
+  var s=sts[i].getAttribute("data-st"),txt="";
+  var cls="st";
+  if(bm[s]){txt="· закладка";cls+=" has-bm"}
+  else if(rd[s]){txt="· прочитано"}
+  sts[i].textContent=txt;
+  sts[i].className=cls;
+ }
+}
+
+/* header active links */
+function paintNav(){
+ var links=document.querySelectorAll(".top .links a");
+ for(var i=0;i<links.length;i++){
+  var href=links[i].getAttribute("href")||"";
+  var file=href.split("#")[0];
+  var on=(file==="index.html"&&curSlug==="index")||(file===slugToFile(curSlug));
+  if(on)links[i].setAttribute("aria-current","page");
+  else links[i].removeAttribute("aria-current");
+ }
+}
+
+/* in-place rendering fallback (for single-file hosting), embedded on index.html */
+function renderInPlace(slug,hashStr,pushHistory){
+ if(!PAGES||!PAGES[slug])return false;
+ var pg=PAGES[slug];
+ curSlug=slug;
+ curTitle=pg.docTitle;
+ document.title=pg.docTitle;
+ document.body.className=pg.bodyClass;
+ if(slug==="index")document.body.removeAttribute("data-slug");
+ else document.body.setAttribute("data-slug",slug);
+ var main=document.querySelector("main");
+ if(main){
+  main.className=pg.mainClass;
+  main.removeAttribute("style");
+  main.innerHTML=pg.main;
+  main.setAttribute("id",main.getAttribute("id")||"main");
+  if(slug==="index")main.removeAttribute("id");else main.setAttribute("id","main");
+ }
+ paintBookmark();
+ paintNav();
+ paintThemeButtons();
+ if(slug==="index")paintHome();
+ onScroll();
+ if(pushHistory){
+  var url=slugToFile(slug)+(hashStr?hashStr:"");
+  try{history.pushState({slug:slug}, "", url)}catch(e){
+   try{location.hash=hashStr?hashStr.replace(/^#/,"page="):"page="+slug}catch(e2){}
+  }
+ }
+ window.scrollTo(0,0);
+ if(hashStr)applyFragment(hashStr);
+ return true;
+}
+
+/* Probe once per session whether sibling .html files are really hosted */
+var realFilesChecked=null; /* null = unknown, true/false once checked */
+function checkRealFiles(testFile){
+ return new Promise(function(resolve){
+  var done=false;
+  function fin(v){if(!done){done=true;resolve(v)}}
+  setTimeout(function(){fin(false)},1500);
+  try{
+   fetch(testFile+"?probe=1",{method:"GET",cache:"no-store",credentials:"same-origin"}).then(function(r){
+    if(!r.ok){fin(false);return}
+    return r.text();
+   }).then(function(txt){
+    if(txt===undefined){fin(false);return}
+    var re=new RegExp('name="demian-page"[^>]*content="'+testFile.replace(/\.html$/,"")+'"');
+    fin(re.test(txt));
+   }).catch(function(){fin(false)});
+  }catch(e){fin(false)}
+ });
+}
+
+function navigateTo(href,opts){
+ opts=opts||{};
+ var a=document.createElement("a");
+ a.href=href;
+ var file=a.getAttribute("href").split("#")[0].split("?")[0];
+ var idx=file.lastIndexOf("/");
+ var base=idx>=0?file.slice(idx+1):file;
+ var hash=a.hash||"";
+ if(!/\.html$/i.test(base))return;
+ var targetSlug=base.replace(/\.html$/i,"");
+ if(targetSlug==="index"&&curSlug==="index"&&!opts.force){
+  if(hash)applyFragment(hash);else window.scrollTo(0,0);
+  return;
+ }
+ /* Real local .html files side by side: let browser open the real file */
+ if(location.protocol==="file:"){
+  window.location.href=href;
+  return;
+ }
+ /* Same rendered document in single-file mode -> just apply hash */
+ if(targetSlug===curSlug){
+  if(hash)applyFragment(hash);
+  return;
+ }
+ function goFallback(){
+  if(PAGES&&PAGES[targetSlug]){
+   renderInPlace(targetSlug,hash,true);
+  }else{
+   window.location.href=href;
+  }
+ }
+ if(realFilesChecked===true){window.location.href=href;return}
+ if(realFilesChecked===false){goFallback();return}
+ /* Only index carries embedded PAGES; subpages on real hosts navigate directly unless probe fails */
+ if(!PAGES||!PAGES[targetSlug]){window.location.href=href;return}
+ checkRealFiles(base).then(function(ok){
+  realFilesChecked=ok;
+  if(ok)window.location.href=href;
+  else goFallback();
+ });
+}
+
+/* Delegated click handling */
+document.addEventListener("click",function(e){
+ var t=e.target;
+ if(!t||!t.closest)return;
+ var thBtn=t.closest("[data-set-theme]");
+ if(thBtn){
+  var th=thBtn.getAttribute("data-set-theme");
+  applyTheme(th);set("theme",th);return;
+ }
+ if(t.closest("#fs-up")){changeFs(1);return}
+ if(t.closest("#fs-down")){changeFs(-1);return}
+ if(t.closest("#to-top")){window.scrollTo({top:0,behavior:"smooth"});return}
+ var chip=t.closest(".chip[data-filter]");
+ if(chip){
+  var f=chip.getAttribute("data-filter");
+  var chips=document.querySelectorAll(".chip[data-filter]");
+  for(var i=0;i<chips.length;i++)chips[i].setAttribute("aria-pressed",chips[i]===chip?"true":"false");
+  var groups=document.querySelectorAll(".toc-group");
+  for(var j=0;j<groups.length;j++)groups[j].hidden=!(f==="all"||groups[j].getAttribute("data-group")===f);
+  return;
+ }
+ var del=t.closest("[data-del]");
+ if(del){
+  var k=del.getAttribute("data-del");
+  var all=readJSON("bm",{});delete all[k];set("bm",JSON.stringify(all));
+  listBookmarks();paintTocStates();return;
+ }
+ var bmBtn=t.closest("#bm");
+ if(bmBtn&&curSlug!=="index"){
+  var map=readJSON("bm",{});
+  if(map[curSlug])delete map[curSlug];
+  else map[curSlug]={title:currentBookmarkTitle(),pos:+pos().toFixed(3),file:slugToFile(curSlug)};
+  set("bm",JSON.stringify(map));
+  paintBookmark();return;
+ }
+ var link=t.closest("a[href]");
+ if(link){
+  var href=link.getAttribute("href");
+  if(!href||href.indexOf("mailto:")===0||href.indexOf("http")===0)return;
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+  if(link.hasAttribute("data-raw"))return;
+  if(/\.html(\?[^#]*)?(#.*)?$/i.test(href)||/^#[a-zA-Z0-9_-]+$/.test(href)){
+   if(/^#/.test(href)){
+    e.preventDefault();
+    applyFragment(href);
+    return;
+   }
+   e.preventDefault();
+   navigateTo(href);
+  }
+ }
+});
+
+/* Keyboard paging with ← and → */
+document.addEventListener("keydown",function(e){
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ var t=e.target&&e.target.tagName;
+ if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT")return;
+ var rel=e.key==="ArrowRight"?"next":e.key==="ArrowLeft"?"prev":null;
+ if(!rel)return;
+ var a=document.querySelector('nav.pager a[rel="'+rel+'"]');
+ if(a){e.preventDefault();navigateTo(a.getAttribute("href"))}
+});
+
+/* history sync for in-place mode */
+window.addEventListener("popstate",function(){
+ if(PAGES){
+  var s=slugFromLocation();
+  if(s&&s!==curSlug&&PAGES[s]){
+   var h=location.hash||"";
+   renderInPlace(s,h,false);
+  }
+ }
+});
+
+function slugFromLocation(){
+ var m=location.pathname.match(/([A-Za-z0-9-]+)\.html$/i);
+ if(m){var s=m[1];if(isKnownSlug(s))return s}
+ var hm=location.hash.match(/^#(?:page=|\/)([A-Za-z0-9-]+)$/);
+ if(hm&&isKnownSlug(hm[1]))return hm[1];
+ return null;
+}
+
+/* boot */
+(function init(){
+ var fromUrl=slugFromLocation();
+ if(fromUrl&&fromUrl!==curSlug&&PAGES&&PAGES[fromUrl]){
+  renderInPlace(fromUrl,location.hash||"",false);
+ }else{
+  if(curSlug==="index"){paintHome();curSlug="index"}
+  paintBookmark();paintNav();onScroll();
+  if(location.hash)applyFragment(location.hash);
+  window.addEventListener("load",function(){
+   if(location.hash)applyFragment(location.hash);
+   onScroll();
+  });
+ }
+ window.addEventListener("hashchange",function(){
+  if(location.hash&&location.hash.indexOf("page=")!==0&&location.hash.indexOf("#/")!==0){
+   applyFragment(location.hash);
+  }
+ });
+})();
+})();
+
+</script>
+</body>
+</html>

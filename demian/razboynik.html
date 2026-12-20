@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Глава третья. Разбойник — Демиан — Герман Гессе</title>
+<meta name="description" content="Отрочество и двойная жизнь. Демиан за два года позже входит в подготовительный класс к конфирмации — и учит Эмиля сомневаться, хотеть и думать самому.">
+<meta name="demian-page" content="razboynik">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2212%22%20fill=%22%23f4eee1%22/%3E%3Cellipse%20cx=%2232%22%20cy=%2238%22%20rx=%2216%22%20ry=%2221%22%20fill=%22%234f3c2b%22/%3E%3Cpath%20d=%22M32%206%20C44%2010%2052%2018%2050%2026%20C44%2024%2038%2020%2034%2018%20C36%2026%2036%2032%2032%2040%20C28%2032%2026%2022%2022%2012%20Z%22%20fill=%22%23d99b2b%22/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("demian:theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}document.documentElement.setAttribute("data-theme",t);var f=localStorage.getItem("demian:fs");if(f)document.documentElement.setAttribute("data-fs",f);}catch(e){document.documentElement.setAttribute("data-theme","paper")}})();</script>
+<style>
+:root{--fs:19px;--bg:#f4eee1;--surface:#fcf8ee;--ink:#262019;--muted:#6b5f4b;--accent:#1f5678;--accent-ink:#f5f9fc;--line:#ddd2ba;--tw1:#e7dcc2;--tw2:#c9ba92;--glass:#b3a073;--sun:#d99b2b;--stone:#4f3c2b;--oak:#7c5935;--sky:#efe6d1;--soft-accent:rgba(31,86,120,.09)}
+[data-theme=sepia]{--bg:#e9dfc3;--surface:#f3ead2;--ink:#2e251a;--muted:#695a41;--accent:#6e3b1b;--accent-ink:#fdf7ec;--line:#d1c29d;--tw1:#dbcba1;--tw2:#bda778;--glass:#a58c5c;--sun:#c17d22;--stone:#4d3622;--oak:#74502c;--sky:#e2d5b3;--soft-accent:rgba(110,59,27,.1)}
+[data-theme=night]{--bg:#10151c;--surface:#171e28;--ink:#dce1d7;--muted:#a0a493;--accent:#84b4d8;--accent-ink:#0d151d;--line:#283240;--tw1:#1a232f;--tw2:#2a3544;--glass:#3c495c;--sun:#d6a33b;--stone:#8793a3;--oak:#6d5d4b;--sky:#141c26;--soft-accent:rgba(132,180,216,.12)}
+[data-fs="0"]{--fs:17px}[data-fs="2"]{--fs:21px}[data-fs="3"]{--fs:23px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:8.5rem;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype","Book Antiqua","PT Serif",Georgia,serif;font-size:var(--fs);line-height:1.76;-webkit-text-size-adjust:100%;transition:background-color .2s ease,color .2s ease}
+@media (prefers-reduced-motion:reduce){body{transition:none}}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+button{font-family:inherit}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:40;background:transparent;pointer-events:none}
+.progress span{display:block;height:100%;width:0;background:var(--accent)}
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1.3rem;padding:.65rem clamp(1rem,4vw,2.4rem);background:var(--bg);border-bottom:1px solid var(--line);font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.8rem;line-height:1.3}
+.brand{font-family:"Iowan Old Style","Palatino Linotype","PT Serif",Georgia,serif;font-weight:600;font-size:1.2rem;text-decoration:none;color:var(--ink);letter-spacing:.03em}
+.links{display:flex;gap:.95rem;flex:1;flex-wrap:wrap}
+.links a{color:var(--muted);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent)}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;background:transparent;color:var(--muted);border:0;padding:.34rem .68rem;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.seg button:hover:not([aria-pressed=true]){color:var(--ink);background:var(--soft-accent)}
+/* home */
+.home{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem) 2.5rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:2.4rem;align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0 1.8rem}
+.hero .author{margin:0 0 .2rem;color:var(--muted);font-style:italic;font-size:1.06rem}
+.hero .year-tag{margin:0 0 .9rem;font:.76rem "Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(3rem,8.5vw,5.4rem);line-height:1;margin:0;font-weight:500;letter-spacing:-.025em}
+.subtitle-book{margin:.65rem 0 1.35rem;font-style:italic;color:var(--muted);font-size:1.14rem}
+.lead{max-width:35rem;margin:0 0 1.45rem;font-size:1.04rem;line-height:1.68;color:var(--ink)}
+.epi{margin:0 0 1.7rem;padding:0 0 0 1.1rem;border-left:2px solid var(--accent);max-width:31rem}
+.epi p{margin:0;font-style:italic;line-height:1.6}
+.epi footer{margin-top:.45rem;color:var(--muted);font-size:.84rem;font-family:"Segoe UI",system-ui,sans-serif}
+.cta{display:flex;gap:.65rem;flex-wrap:wrap}
+.btn{display:inline-block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.88rem;padding:.6rem 1.05rem;border:1px solid var(--accent);border-radius:6px;color:var(--accent);text-decoration:none;background:transparent;cursor:pointer}
+.btn:hover{background:var(--soft-accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.main:hover{filter:brightness(1.08);background:var(--accent)}
+.resume{margin:1.3rem 0 0;padding:.8rem 1.05rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;max-width:35rem;line-height:1.5}
+.resume small{display:block;color:var(--muted);font-size:.78rem;margin-top:.15rem}
+.fig-wrap{margin:0}
+.fig-wrap svg.dehn{display:block;width:100%;height:auto;max-height:25rem}
+.fig-cap{margin:.5rem 0 0;text-align:center;font:.76rem "Segoe UI",system-ui,sans-serif;color:var(--muted);font-style:italic}
+.dehn .tw1{fill:var(--tw1)}.dehn .tw2{fill:var(--tw2)}.dehn .glass{fill:var(--glass)}.dehn .sky{fill:var(--sky)}
+.dehn .sun{fill:var(--sun)}.dehn .stone{fill:var(--stone)}.dehn .oak{fill:var(--oak)}
+.dehn .inkf{fill:var(--ink)}.dehn .ac{fill:var(--accent)}
+.dehn .nostroke{stroke:none}.dehn .l-stone{fill:none;stroke:var(--stone)}.dehn .l-bg{fill:none;stroke:var(--bg)}.dehn .l-acc{fill:none;stroke:var(--accent)}
+.mine{margin:.5rem 0 1.4rem;padding:1.1rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.mine h2{margin:0 0 .6rem;font-size:1.18rem;font-weight:600}
+.mine ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.mine li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.42rem 0;border-top:1px solid var(--line);line-height:1.45}
+.mine li:first-child{border-top:0}
+.mine a{text-decoration:none}
+.mine a:hover{text-decoration:underline}
+.mine button{font:inherit;font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline;white-space:nowrap}
+.mine button:hover{color:var(--ink)}
+.toc{margin-top:.5rem}
+.toc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;margin:1.8rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.toc-head h2{margin:0;font-size:1.55rem;font-weight:600;letter-spacing:-.01em}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{font:.8rem "Segoe UI",system-ui,sans-serif;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
+.chip:hover{color:var(--ink);border-color:var(--muted)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.toc-group h3{margin:1.6rem 0 .65rem;font-size:1.02rem;color:var(--muted);font-weight:600;font-family:"Segoe UI",system-ui,sans-serif}
+.toc-group[hidden]{display:none}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:.65rem}
+.toc li a{display:block;height:100%;padding:.8rem .95rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.toc li a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.toc .t{display:block;font-weight:600;font-size:.98rem;line-height:1.35}
+.toc .s{display:block;margin-top:.25rem;font-size:.86rem;line-height:1.46;color:var(--muted)}
+.toc .k{display:block;margin-top:.42rem;font:.72rem "Segoe UI",system-ui,sans-serif;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.toc .st{font-style:normal;text-transform:none;letter-spacing:0;margin-left:.35em;color:var(--muted)}
+.toc .st.has-bm{color:var(--accent);font-weight:600}
+.note-about{margin-top:1.8rem;color:var(--muted);font-size:.88rem;line-height:1.6;max-width:50rem}
+/* reader */
+.reader{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:0 auto;padding:2.3rem 0 1rem}
+.ch{margin-bottom:1rem}
+.ch-head{margin-bottom:1.6rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+.where{margin:0 0 .55rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.82rem;color:var(--muted)}
+.where a{color:var(--muted);text-decoration:none}
+.where a:hover{color:var(--accent);text-decoration:underline}
+.ch h1{margin:0;font-size:clamp(1.85rem,4.8vw,2.55rem);line-height:1.16;font-weight:600;letter-spacing:-.012em}
+.ch .sub{margin:.55rem 0 0;color:var(--muted);font-style:italic;font-size:.98em;line-height:1.45}
+.ch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:1rem}
+#bm{font:.8rem "Segoe UI",system-ui,sans-serif;background:var(--surface);color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.38rem .85rem;cursor:pointer}
+#bm:hover{background:var(--soft-accent)}
+#bm[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.rtime{font:.77rem "Segoe UI",system-ui,sans-serif;color:var(--muted)}
+.qblock{margin:0 0 2rem;padding:1.05rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 8px 8px 0}
+.qblock p{margin:0;text-indent:0;text-align:left;font-style:italic;line-height:1.65;font-size:.98em}
+.qblock footer{margin-top:.65rem;color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;font-size:.79rem;font-style:normal}
+.text{line-height:1.8}
+.text p{margin:0;text-align:justify;text-indent:1.45em;hyphens:auto;-webkit-hyphens:auto;orphans:3;widows:3}
+.text p.sep{text-indent:0;text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.35rem 0;font-size:.9em}
+.text h2{font-size:1.32em;margin:2.3rem 0 .85rem;line-height:1.28;font-weight:600;scroll-margin-top:9rem}
+.text h2:first-child{margin-top:0}
+.text p.plain{text-indent:0;text-align:left;margin-bottom:1rem;color:var(--ink)}
+.text ul.clean{margin:0 0 1.2rem;padding-left:1.4em;text-indent:0}
+.text ul.clean li{margin:.35rem 0}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.cards li{padding:.9rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;scroll-margin-top:9rem;transition:border-color .2s ease}
+.cards li:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--soft-accent)}
+.cards h3{margin:0 0 .3rem;font-size:1.06em;line-height:1.3;font-weight:600}
+.cards p{margin:0;text-indent:0;text-align:left;font-size:.91em;color:var(--muted);line-height:1.62}
+.cards p b{color:var(--ink);font-weight:600}
+.persons{margin:2.4rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line)}
+.persons h2{font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;margin:0 0 .75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tags a{font:.8rem/1 "Segoe UI",system-ui,sans-serif;padding:.5rem .75rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
+.tags a:hover{border-color:var(--accent);color:var(--accent)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:2.6rem 0 1.2rem}
+.pager a{display:flex;flex-direction:column;justify-content:center;padding:.85rem 1.05rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--surface);font-family:"Segoe UI",system-ui,sans-serif;transition:border-color .15s ease}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block;color:var(--muted);font-size:.75rem;margin-bottom:.2rem}
+.pager span{display:block;font-size:.92rem;font-weight:600;line-height:1.32}
+.pager .next{text-align:right;grid-column:2}
+.pager .prev{grid-column:1}
+.pager .to-toc{grid-column:1/-1;text-align:center;font-size:.84rem;padding:.6rem;color:var(--muted);background:transparent}
+.pager .to-toc span{display:inline;font-weight:400;font-size:.84rem}
+.foot{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:1.6rem auto 0;padding:1.4rem 0 2.6rem;border-top:1px solid var(--line);color:var(--muted);font:.79rem/1.65 "Segoe UI",system-ui,sans-serif}
+.foot p{margin:.3rem 0}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+.page-home .foot{width:auto;max-width:67.2rem}
+.to-top{position:fixed;right:1rem;bottom:1rem;z-index:25;font:.78rem "Segoe UI",system-ui,sans-serif;padding:.45rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.08);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{color:var(--ink);border-color:var(--accent)}
+@media (max-width:780px){
+ .hero{grid-template-columns:1fr;gap:1.2rem;padding-top:1.8rem}
+ .fig-wrap{order:-1;max-width:22rem;margin:0 auto;width:100%}
+ .fig-wrap svg.dehn{max-height:14rem}
+ .fig-cap{display:none}
+ .links{order:3;width:100%;flex-basis:100%;gap:.5rem 1rem}
+ .tools{margin-left:auto}
+ .text p{text-align:left}
+ .pager{grid-template-columns:1fr}
+ .pager .next,.pager .prev{grid-column:1}
+ .pager .next{text-align:left}
+}
+@media (max-width:460px){.tools{width:100%;margin-left:0}.tools .seg{flex:1;justify-content:space-between}.tools .seg button{flex:1}}
+@media print{
+ .top,.progress,.pager,#bm,.ch-actions,.to-top{display:none!important}
+ body,.qblock,.cards li,.toc li a{background:#fff!important;color:#000!important}
+ .reader,.foot{width:auto;max-width:100%}
+}
+
+</style>
+</head>
+<body class="page-reader" data-slug="razboynik">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top"><a class="brand" href="index.html">Демиан</a><nav class="links" aria-label="Разделы"><a href="index.html#toc">Оглавление</a> <a href="dva-mira.html">Читать с начала</a> <a href="personazhi.html">Герои и образы</a> <a href="o-knige.html">О книге</a></nav><div class="tools"><div class="seg" role="group" aria-label="Тема оформления"><button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button><button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button><button type="button" data-set-theme="night" aria-pressed="false">Ночь</button></div><div class="seg" role="group" aria-label="Размер шрифта"><button type="button" id="fs-down" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">А−</button><button type="button" id="fs-up" title="Увеличить шрифт" aria-label="Увеличить шрифт">А+</button></div></div></header>
+<main class="reader"><article class="ch"><div class="ch-head"><p class="where"><a href="index.html">Демиан</a> · Роман · глава третья</p><h1>Глава третья. Разбойник</h1><p class="sub">Уроки закона Божьего и открытие: мир не делится только на белое и чёрное</p><div class="ch-bar ch-actions"><button type="button" id="bm" aria-pressed="false">Поставить закладку</button><span class="rtime">около 30 минут чтения</span></div></div><blockquote class="qblock"><p>Человек должен уметь целиком уползти в самого себя, как черепаха. Уходить от себя — значит грешить против себя.</p><footer>Макс Демиан · перед уроком</footer></blockquote><div class="text"><p>Можно было бы рассказывать много прекрасного, нежного и достойного любви о моём детстве, о защищённости у отца с матерью, о сытом, неторопливом счастье в тёплых и светлых комнатах. Другие уже рассказали об этом достаточно. Меня же занимают только те шаги, которые я совершил в жизни, чтобы прийти к самому себе. Все красивые точки покоя, все островки счастья и маленькие раи, чьи чары мне хорошо известны, я оставляю сиять вдали и не желаю входить в них снова. Поэтому, пока я ещё говорю о моих мальчишеских годах, я говорю лишь о том, что приходило ко мне нового, толкало вперёд и срывало с места.</p>
+<p>Всегда это приходило из «другого мира», всегда приносило с собой страх, принуждение и нечистую совесть, всегда было нарушением установившегося покоя — революцией против мира, где я с такой охотой оставался бы жить.</p>
+<p>Наступили те годы, когда я должен был снова открыть, что во мне самом живёт первичный порыв, которому в разрешённом и светлом мире положено прятаться. Как и для каждого человека, для меня медленно просыпающееся чувство и силы тела явились словно врагом и разрушителем — запрещённым, соблазнительным, обещающим грех. То, чего искала моя любознательность, то, что создавало мне сны, влечения и тревогу — большая тайна взросления — никак не помещалось в огороженное счастье моего детского покоя.</p>
+<p>Я делал то же, что делают почти все: я вёл двойную жизнь ребёнка, который уже не ребёнок. Моё сознание жило в домашнем и позволенном мире, отрицало начинающий подниматься снизу новый мир. Рядом с ним я жил в снах, в тайных порывах и желаниях, над которыми сознание строило всё более тревожные и шаткие мостики — потому что детский мир во мне рушился. Как и почти все родители, мои родители не помогли мне в этих пробуждавшихся порывах, о которых в нашем доме не говорили. Они помогали лишь моим безнадёжным попыткам отрицать настоящее и продолжать жить в детском мире, ставшем уже ненастоящим и неправдивым. Я не делаю им за это упрёка — не знаю, много ли вообще здесь могут поделать родители. Разбираться с самим собой и находить свой путь было моим собственным делом — и я делал своё дело скверно, как делает большинство хорошо воспитанных мальчиков.</p>
+<p>Каждый человек проходит через эту трудность. Для обычного, среднего человека именно в этом месте жизни собственные требования жизни сильнее всего сталкиваются с миром вокруг него. Для очень многих смерть и новое рождение — наша судьба! — переживаются только один-единственный раз, когда подгнивает и медленно схлопывается детство и все нами любимое от нас отказывается, а вокруг нас вдруг открываются космическое одиночество и смертельный холод. И многие застревают навсегда на этой скале и всю жизнь прилепляются с болью к невозвратно прошедшему, ко сну об утраченном рае — а этот сон из всех снов самый страшный и губительный.</p>
+<p class="sep">* * *</p>
+<p>Франц Кромер давно исчез из моей жизни: с тех дней прошло уже несколько лет. Драматическое, полное вины время казалось мне теперь далёким, как недолгий кошмар. Сам Демиан тоже не исчез совсем — но долго оставался вдали, на краю моего поля зрения, как звезда, которую видно, но до которой не коснуться. Иногда случалось, что мы по году и дольше не перебрасывались друг с другом ни единым словом. Я сторонился его — и он вовсе не навязывался. Когда случайно сталкивались, он кивал мне дружелюбно. Мне порой казалось, будто в его приветливости есть тонкая струйка иронии или упрека, — но, быть может, это только воображение.</p>
+<p>Вспоминая его фигуру той поры, я вижу его идущим в школу — один или среди других старших мальчиков, и всё равно чужим, одиноким и тихим, словно между нами ходящим звездой. Вокруг него была какая-то своя собственная атмосфера, он жил по собственным законам. Никто из нас его по-настоящему не любил, никто не чувствовал себя с ним близко — только мать. И даже с ней, насколько я судил со стороны, он обращался не как ребёнок с матерью, а как взрослый человек с другим взрослым.</p>
+<p>О нём и его семье в школе ходили разные слухи. Сейчас вспоминается и то, что уроки конфирмации — принятия в церковь — он, как полагалось его годовым сверстникам, не прошёл. В школе тут же сложились рассказы, что он якобы на самом деле из иудеев, или нет — язычник, а кто-то рассказывал уверенно, что он вместе с матерью вовсе ни к какому вероисповеданию не принадлежит, либо причислен к выдуманной, очень страшной секте. Вероятнее всего, его до поры воспитывали без всякой церковной принадлежности — а потом матери стало тревожно за какие-то будущие практические осложнения для сына. Так и вышло, что сейчас, на два года позже всех мальчиков своего возраста, она записала его на занятия по подготовке к конфирмации.</p>
+<p>Так Демиан стал на несколько месяцев моим товарищем по классу закона Божьего.</p>
+<p>Сначала я держался от него в стороне. Не хотел иметь с ним дел — слишком много слухов и тайн его окружало, и, главное, во мне с тех давних дней с историей Кромера осталось мучительное чувство какого-то долга перед ним, непогашенного обязательства. Мне этого чувства хотелось поскорее забыть. Да и у самого меня в ту пору хватало собственных, новых и скрытых забот: уроки подготовки к конфирмации совпали для меня именно с полосой самых болезненных открытий и сомнений в вопросах тела и души.</p>
+<p>То, о чём говорил с нами духовный учитель, лежало где-то вдалеке, в тихом святом несуществовании — возможно, и прекрасном, возможно, дорогом само по себе, но совсем несовременном, невозбуждающем, в то время как то другое, немое и стыдливое, бушевало в каждом угле души и кипело каждую ночь.</p>
+<p class="sep">* * *</p>
+<p>Однако всё изменилось в один из ранних утренних уроков, когда в нашей классной комнате горели ещё лампы, потому что за окнами был совсем серый полутёмный зимний рассвет. Священнослужитель — наш учитель пастор — заговорил о Каине и Авеле. Я почти не слушал, дремал и смотрел сквозь текст. Вдруг пастор, повысив голос, начал внушительно говорить о знаке Каина.</p>
+<p>В эту самую секунду я ощутил будто касание или немой призыв — и, подняв глаза, увидел из переднего ряда лицо Демиана, обращённое прямо ко мне. Светлый, говорящий взгляд его глаз нёс в себе одновременно и насмешку, и глубокую серьёзность. Только на одно мгновение он смотрел так — и вдруг я внимательно, напряжённо стал слушать слова пастора, слова про Каина и его знак, и ощутил в самой глубине души: так, как он объясняет, — это не единственно верно; можно посмотреть на это по-другому, и критика здесь возможна!</p>
+<p>Уже с этой минуты связь между мной и Демианом снова существовала.</p>
+<p>И странно: едва это чувство внутренней принадлежности поселилось в душе, как оно перенеслось силой вещей и в комнату на скамьи — как волшебством. Не знаю, сам ли он устроил это или случилось так: в те годы я ещё твёрдо верил в случайности. Через несколько дней Демиан сменил место в классе подготовки к конфирмации и сел прямо передо мной. Помню, как я любил по утрам вонючей, тесной комнате, переполненной полусонными мальчишками, вдыхать тонкий свежий запах чистоты и мыла, идущий от его шеи и от его волос! А ещё через несколько дней он снова пересел — и оказался рядом со мной, на соседнем месте. И здесь остался на всю зиму и на всю весну.</p>
+<p>Утренние часы стали совсем другими. Они больше не были сонными и бесконечно длинными — я стал ждать их с радостью. Порой мы оба слушали пастора с наивысшим вниманием, но достаточно было мне получить один быстрый взгляд соседа, чтобы указать на какой-нибудь удивительный или смешной пассаж его речи. А другой его взгляд — особенный, чуть суженный — вызывал во мне удивление, подсказывал сомнение и тихую внутреннюю критику.</p>
+<p>Очень часто мы всё-таки были плохими учениками и почти ничего не слушали из урока. При этом Демиан был всегда приветлив и учтив с преподавателем и с товарищами — никогда не делал ни детских проказ, никогда его не слышно в громком смехе или в перебранке, никогда не заработал ни одного замечания! Но почти незаметно, больше жестами и молчаливыми взглядами, чем шёпотом, он умел впутать меня в свои собственные занятия. Они были по-своему странными.</p>
+<p>Например, он говорил мне, какие из учеников его интересуют и как именно он их изучает. Некоторых он уже изучил очень точно. Скажет мне до урока:</p>
+<p>— Смотри. Сейчас я подсмотрю его, когда он этого совсем не ожидает. Если я сделаю такой вот знак большим пальцем — видишь? — сегодня ему будет очень худо с этим рассказом, он запутается и покраснеет.</p>
+<p>И он сидел, держа скромно и хорошо выученное лицо ученика, слушая пастора с похвальным вниманием, но всей остальной своей собранной мыслью, концентрацией взгляда и воли был словно включён в чужую душу. И действительно, бывало на самом деле: вызванный мальчик запинался, терял нить простой вопроса, краснел или молчал так упорно, словно кто-то изнутри перепутал его мысли. Демиан сидел рядом с таким тихим, невозмутимым лицом, что никто из тех, кто это видел, не решился бы связать его с тем, что происходит.</p>
+<p>Это напоминало мне то, о чём он когда-то говорил мне про «чтение мыслей», — но мы никогда между собой не упоминали прямо той нашей первой истории! Ни разу за все эти годы ни он, ни я не дали даже самого лёгкого намёка на то, что он когда-то так серьёзно вмешался в мою жизнь. Было так, будто ничего того между нами никогда и не было — или что оба мы считаем само собой разумеющимся, что другой забыл. Иногда случалось, что мы шли по улице вместе и встречали навстречу самого Франца Кромера, и даже тогда мы не обменивались ни взглядом, ни единым словом о нём.</p>
+<p class="sep">* * *</p>
+<p>Он учил меня удивительным вещам — но никогда не говорил свысока и не делал из этого проповеди. Мы беседовали по улицам, иногда долго шагая через мокрый мост, иногда задерживаясь на аллеях у города. Я спрашивал его о воле — то, что он говорил про тренировку взгляда, задевало старый мой вопрос.</p>
+<p>— Ты говоришь, у человека нет такой воли, которой бы он владел совсем свободно, сам повелевая ей, куда и чего хочется, — возразил я ему. — А в то же время говоришь: нужно только направить волю и сосредоточить её достаточно крепко — и цель достигнута. Как это сходится? Если я не господин моей воли, как я могу повернуть её в одну или в другую сторону?</p>
+<p>Он похлопал меня по плечу — так делал всегда, когда мой вопрос приносил ему радость.</p>
+<p>— Хорошо, что спрашиваешь! Всегда нужно спрашивать и всегда сомневаться. А вся эта история очень проста. Представь себе маленького ночного мотылька: если он направит свою волю на какую-нибудь звезду или вообще куда-то высоко, далеко в небе, — он никогда туда не доберётся. Он просто этого не делает. Он ищет только то, что для него имеет смысл и цену, что ему необходимо, что он обязан получить любой ценой. И вот тут-то в нём и случается невероятное: у него развивается чудесное шестое чувство, которого нет ни у одного другого существа!</p>
+<p>— А с людьми не так?</p>
+<p>— У нас круг больше и места для ходьбы чуть больше, чем у бабочки, и интересов у нас больше. Но и мы всё равно связаны довольно узким кругом и не можем выскочить за его пределы по одному приказу нашего рассудка. Я вполне могу помечтать или нарисовать себе в воображении что угодно — ну, например, представить, что мне непременно хочется попасть на Северный полюс. Но действительно решительно хотеть этого, так чтобы это желание силой всего существа пело в тебе, — это может быть только если это желание родилось во мне изнутри и вся моя природа исполнена им. И вот когда это так, — когда ты пробуешь то, что приказано тебе изнутри, самим твоим существом, — тогда это и получается. Тогда можешь напрячь свою волю, как хорошего коня.</p>
+<p>Он привёл простой пример про нашего пастора: сказал, что если бы он сейчас серьёзно вздумал силой своего намерения заставить нашего господина учителя впредь не носить очков — это ничего бы не дало, потому что такая мысль снаружи и нелепа. А вот той осенью, когда у него появилось твёрдое желание пересесть с той передней скамьи подальше, сработало вмиг.</p>
+<p>— Как это вышло с нашими скамьями? — спросил я его прямо. Мне и тогда было очень странно, что с первого момента нашего нового интереса друг к другу он всё ближе и ближе оказывался возле меня. — Ведь ты сначала сел не рядом со мной — ты сел несколько раз прямо передо мной, не правда ли?</p>
+<p>Он усмехнулся и рассмеялся от души.</p>
+<p>— Так оно и было! Дело вот как: когда я уходил с первого своего места, я ещё сам толком не знал, куда иду. Я знал только одно: хочу сесть сзади, ближе к тебе. Было желание дойти до тебя — но оно ещё не осозналось во мне до конца. А вместе с ним работал и твой собственный внутренний вес — ты тоже тянулся к этому! Только когда я сел уже прямо перед тобой, я понял, что моё желание исполнилось только наполовину: я на самом деле хотел не просто сидеть позади, а сидеть рядом с тобой.</p>
+<p>— Но в тот раз в классе ведь не появлялся никто новый — на освободившееся место некому было идти.</p>
+<p>— Правильно! Зато я просто сделал то, чего сам хотел, и сел ближе к тебе. Парень, с которым я поменялся местами, только удивился немного — и сел на моё старое место. А наш господин пастор раза два замечал, что у нас на скамьях порядок немного нарушен. — Демиан весело прищурился. — Вообще всякий раз, когда дело касается меня, ему чего-то не сидится. Он прекрасно помнит, что меня зовут Демиан — и по алфавиту буква «Д» не имеет права торчать здесь так далеко внизу, среди букв вроде «С». Но это его ощущение никогда до конца не доходит до ясного сознания. Почему? Потому что моя воля настроена против этого — и я снова и снова отвлекаю его, когда он на секунду туда подходит! Он уже раза два начинал смотреть на наш список с раздражением — и каждый раз говорил себе сам: «Пожалуй, это пустяк, сейчас главное — благочестие».</p>
+<p>Я смеялся вместе с ним, но внутри чувствовал лёгкий холодок удивления.</p>
+<p class="sep">* * *</p>
+<p>Моё отношение к вере в те годы само по себе стало меняться — не то что у тех моих товарищей, которые прямо и легко заявляли о безверии. Такие были в классе, и иногда их речи становились слышны: мол, верить в Бога смешно и недостойно умного человека, истории про Троицу и непорочное зачатие годятся разве что на посмешище. Я так не думал.</p>
+<p>Даже там, где у меня возникали сомнения, я знал из всего своего детского опыта, как реальна в жизни та живая вера, которую несут, например, мои родители, — и что ни в коем случае это не смешно, не мелко и не фальшиво. Священному я продолжал питать глубочайшее почтение. Только благодаря Демиану я привык смотреть на древние рассказы и догматы более свободно — личнее, живее, сказочно-фантазийным образом, позволяя им раскрываться по-разному. По крайней мере, его собственные истолкования я слушал охотно и с удовольствием, хотя порой они казались мне чрезмерно резкими. С историей Каина это было непросто — но однажды во время занятий по подготовке к конфирмации он напугал меня ещё более дерзкой мыслью.</p>
+<p>В этот день учитель говорил о Голгофе и о страданиях Христа. Рассказ о кресте произвёл на меня впечатление с самых ранних лет. Ещё маленьким мальчиком я иногда, особенно в Страстную пятницу, после того как отец вслух читал нам историю страданий, целыми часами ощущал себя живым в этом бледном, мученически светлом и пугающем, и при этом страшно живом мире Гефсимании и Голгофы. А когда дома слушали «Матфеевы страсти» Иоганна Себастьяна Баха, меня охватывала вся необъятная музыка мрачного блеска этой мистической, мученической вселенной — до онемения и до слёз.</p>
+<p>И вот Демиан, после окончания такого урока, пошёл со мной немного рядом и сказал задумчиво:</p>
+<p>— Знаешь, Синклер, кое-что здесь мне не нравится. Перечитай-ка рассказ дома — попробуй его на вкус, прожуй слова. Здесь есть какой-то мутный привкус. А именно — эти два разбойника, которые висят рядом.</p>
+<p>— Два разбойника?</p>
+<p>— Да. Подумай: как великолепно сами три креста стоят вместе на холме — блестяще и грозно. А потом, смотри, какая сентиментальная, трогательная история рассказывается о «хорошем» разбойнике! Сначала он преступник, он всю жизнь наворотил бог знает каких бесчинств — а теперь в последнюю минуту тает, расточается словами и устраивает такой сладкий пир перемены и раскаяния! Какой здравый смысл в таком раскаянии за два шага от могилы — ну объясни мне? На мой взгляд, это просто типичный церковно-катехизический сказочный сюжет: сладенький, чуть-чуть нечестный, с приторным жирком умиления и очень утешительным финалом в конце.</p>
+<p>Я смотрел на него широко открытыми глазами, почти ошеломлённый.</p>
+<p>— Представь, — продолжал Демиан, — тебе предложили сегодня выбрать одного из двух распятых разбойников себе в друзья — или честно спросили бы тебя, кому из двоих ты скорее доверил бы свою жизнь. Ну не тому ли слёзному, раскисшему от раскаяния обращённому ты в первую очередь! Нет. Другой — он вот человек! У него характер. Он наплевательски относится к красивому «обращению» в час, когда оно уже ничего, кроме красивой фразы, значить не может, — он доходит до самого конца своего пути и не отказывается в последний страшный миг трусливо от тех тёмных сил, которые были с ним всю дорогу и до этого часа. Он человек с характером. А люди характера в библейских пересказах вечно терпят несправедливость. Может быть, он — один из потомков Каина? Как думаешь?</p>
+<p>Я был глубоко встревожен. Мне казалось, что в истории распятия я уже как дома — знаю каждую её картину наизусть; только теперь я увидел, как мало я слушал её на самом деле, как мало лично, с моим собственным воображением и чувством читал. И вместе с тем новый ход Демиана тревожил меня и звучал опасно: он грозил перевернуть внутри меня слова и понятия, на существовании которых я думал, что держится сама моя опора.</p>
+<p>— Нельзя же так со всем и вся обращаться! — горячо заговорил я. — Нельзя так с самым святым — только потому, что оно привычно нам и принято церковью...</p>
+<p>Он сразу заметил моё сопротивление, ещё до того как я вымолвил последнее слово.</p>
+<p>— Знаю, знаю, — отозвался он с лёгкой и покорной иронией. — Старая песня: главное — только не относиться серьёзно! Но хочу тебе сказать кое-что другое. Здесь одно из тех мест, где виден недостаток нашей веры в её нынешнем виде. Дело в том, что этот наш официальный Бог — как для ветхого, так и для нового завета — хороший и великий Бог света, но он изображает собой только одну, только одну половину существования! Всё другое, весь тёмный мир, весь мир ночи, сомнения, страсти и запретного просто «выключен» и отдан дьяволу. Он терпится и проклинается — но существует, живёт и действует в каждом из нас. Разве не честнее и правильнее было бы признать целый мир и поклоняться Богу, в котором умещаются обе его половины?</p>
+<p>Эти слова ударили прямо в центр моей груди — в загадку всех моих детских лет, которую я носил в себе ежечасно с самого раннего детства и о которой никому ещё не сказал ни одного слова! То, что Демиан сейчас сказал про Бога и про дьявола, про официально признанный мир и про замолчанный дьяволом мир, — ведь это был мой собственный отчаянный миф, моя собственная, нерождённая мысль о двух мирах, светлом и тёмном!</p>
+<p>Осознание того, что моя личная, почти позорная проблема — это одновременно проблема всех людей, проблема самой жизни и самой мысли, пронеслось надо мной, как тень чего-то святого. Страх и благоговение обняли меня, когда я увидел и остро почувствовал, как моя самая частная, прячущаяся жизнь участвует в вечном потоке больших мыслей. Это осознание не было весёлым. Хоть и чуть-чуть радостным в подтверждении, оно было жёстким и сухим на вкус — в нём звучала ответственность, требование больше не быть ребёнком, стоять одному.</p>
+<p>И тогда впервые в жизни я открыл чужому человеку такую тайну глубины. Я рассказал своему товарищу про мой, уходящий из самого раннего детства, взгляд на «два мира», о светлой и тёмной половинах нашего существования. И он сразу же понял — я видел по нему! — что моя самая сокровенная мысль совпадает с его сердцем и говорит за него.</p>
+<p>Но не в его натуре было пользоваться чужой открытостью, чтобы заставить меня робеть или чтобы насмехнуться. Он слушал со вниманием ещё более глубоким, чем когда-либо слушал меня прежде, смотрел мне прямо в глаза, пока я не опустил своих.</p>
+<p>— Мы поговорим об этом ещё, потом, — сказал он мягко и бережно. — Я вижу, ты думаешь намного больше, чем умеешь сказать. Но если уж так, то ты должен знать и вот что: ты никогда не проживал вполне того, что думаешь. А это нехорошо. Только то мышление имеет вес, которое мы проживаем. Ты знал с детства, что твой «разрешённый мир» — это только половина мира, и всё-таки ты пытался скрыть от себя самого вторую половину — точно так же, как это делают пасторы и учителя. У тебя это не выйдет. У человека это никогда не получается, если он однажды начал думать.</p>
+<p>Меня задело за живое — вырвалось почти криком:</p>
+<p>— Но ведь существуют действительно запретные, злые и отвратительные вещи, ты же не можешь это отрицать! Они реально запрещены — и мы обязаны от них отказываться! Я знаю, что на свете есть убийство и разные пороки — так что мне теперь делать, сразу становиться преступником?</p>
+<p>— Сегодня мы с тобой всё это не решим, — примирительно ответил Демиан. — Я вовсе не хочу, чтобы ты шёл бить людей до смерти или делать отвратительные вещи. Всё такое, про что ты сказал, — страшная мерзость. Но ты ещё не дошёл до того, чтобы понять, что вообще такое «разрешено» и «запрещено». Ты пока почувствовал лишь кусочек истины, но уже хватаешься за неё, словно он должен быть всем. Смотри, «запрещённое» — это совсем не вечная каменная величина, оно меняется от эпохи к эпохе. Посмотри на греков: они делали из великих страстей и порывов богов и поклонялись им на больших праздниках — а у нас это осуждено! И даже сегодня дозволено всё то, что разрешено перед пастором, и то же самое мгновенно становится «грехом» за стеной дома. Поэтому каждый из нас сам должен узнать для себя — что ему запрещено, а что разрешено!</p>
+<p>Он говорил неторопливо, без воодушевления пропаганды:</p>
+<p>— Нельзя просто запомнить список запретов и остаться хорошим человеком. Можно всякий день поступать по одному чужому правилу и быть отличным подлецом, и наоборот — следовать своему глубокому закону и пугать соседей. Всё дело сводится очень часто только к вопросу удобства. Кому слишком лениво думать самому и быть собственным судьёй — пусть покорно исполняет те запреты, какие уже установлены. Ему так легче жить! Другие люди чувствуют заповеди иначе, изнутри: им запрещены вещи, которые любой «честный человек» творит каждый день, а разрешены кое-какие шаги, которые многие привыкли пугаться. Каждый должен стоять за себя сам.</p>
+<p>На этом он вдруг умолк — словно почувствовал, что сказал слишком много, и немного пожалел, что заговорил так пространно. Я уже мог понимать тогда по чувству, что он в такие минуты испытывал. Как бы красиво и непринуждённо сверху вниз он ни предлагал свои внезапные мысли, он на самом деле совершенно не выносил беседы «просто ради разговора», как он сам однажды выразился. А во мне, рядом с настоящим интересом, было часто слишком много игры, слишком много ребячьего удовольствия от удачных умных слов — мне просто хотелось казаться умным и держать с ним равную беседу. Короче, в моих словах не хватало полного, всесильного серьёзного вкуса жизни.</p>
+<p class="sep">* * *</p>
+<p>Но самая незабываемая сцена тех наших полудетских дней связана с последними уроками перед самой конфирмацией, когда дело уже шло о причастии.</p>
+<p>Пастор очень старался в эти последние вечера подготовки: ему было важно вложить в нас и понятие святости таинства, и трепет чистого смирения — и я думаю, что от этих его слов в комнате порой действительно возникало какое-то смутное благоговение и настроение. Но именно на этих последних занятиях мои мысли всё чаще оказывались заняты моим соседом по скамье. Глядя на конфирмацию, которую нам объясняли как торжественное принятие нас в общину церкви, я не мог отогнать думу: ценность этих месяцев заключалась не в тех словах о догматах, которые мы заучивали, а в близости и влиянии Демиана.</p>
+<p>Я чувствовал, что готов принять сейчас не в церковь в привычном смысле, а во что-то другое — в некий орден мысли и внутреннего характера, который где-то на земле должен существовать и посланником или видимым представителем которого я воспринимал своего друга! Я старался отпихнуть от себя эту странную мысль — ведь я хотел всё-таки совершить сам обряд конфирмации со сколько-нибудь достойным благоговением, невзирая ни на что. Но мысль не уходила и всё теснее срасталась с ожиданием церковного праздника: для меня предстояло принятие в другой мир — в мир мышления, которое я познал возле Демиана.</p>
+<p>Именно в те дни перед одним из уроков я громко и многословно спорил с ним. Он стоял рядом совершенно застёгнутый, закрытый, как пальто до подбородка, и явно не находил радости в моих развязных и умничающих речах — мне в ту минуту очень хотелось казаться взрослым и уверенным.</p>
+<p>Вдруг Демиан оборвал меня со странной, ранее неслыханной серьёзностью:</p>
+<p>— Мы слишком много говорим. Это умное говорение не стоит ровно ничего, слышишь — совсем ничего. От него только делается одно: мы всё дальше уходим от самих себя. Уходить от самих себя — значит грешить. Человек должен уметь целиком зарыться в себя самого, как черепаха.</p>
+<p>Тут он повернулся, и мы вошли в классную залу. Занятие началось. Я дал себе слово прислушаться — и Демиан не мешал мне в этом. Он сидел рядом тихо, аккуратно сложив руки. Спустя некоторое время от того места слева, где он сидел, стало доходить до меня что-то странное, новое ощущение — будто пустота или холодок, словно соседнее место внезапно опустело, хотя никто не вставал!</p>
+<p>Когда этот невыносимый холодок стал сильнее, я повернул голову к нему.</p>
+<p>Он сидел передо мной прямо, с хорошей, обычной посадкой спины — как всегда. Но выглядел он так, как ещё никогда не выглядел: от него шло нечто, его будто окружало пространство, которого я совсем не знал. Сначала мне показалось, что глаза у него закрыты — но нет, они были открыты. Только они не смотрели. Они были неподвижны, остекленели и были обращены не наружу, а глубоко внутрь его — или в огромную, неизмеримую даль. Он сидел совершенно неподвижно, даже дышать, казалось, перестал. Рот у него был словно вырезан из дерева или из камня. Лицо бледное, равномерно серо-бледное — как камень, и лишь его каштановые волосы оставались живыми на этом лице.</p>
+<p>Руки его лежали перед ним на скамье безжизненно и тихо, словно вещи — словно камни или спелые тяжёлые плоды: бледные, не двигающиеся, но при этом не обмякшие, а собранные и крепкие — как плотные, хорошие оболочки вокруг спрятанной и очень сильной жизни.</p>
+<p>Этот вид заставил меня вздрогнуть.</p>
+<p>«Он умер!» — промелькнуло в моей голове со страшной силой, я едва не выговорил это шёпотом. Но вместе с тем я знал: он не умер! Я смотрел на него залепо, не мог отвести глаз, и понимал, что вот сейчас передо мной — Демиан, настоящий Демиан, а не тот его половинчатый облик, который со мной гуляет и разговаривает, иногда немного играя роль и приспосабливаясь к миру ради вежливости. Тот настоящий — каменный, древний, звериный и каменный в одно и то же время, холодный и прекрасный, мёртвый для взгляда и тайно исполненный неимоверной жизни.</p>
+<p>А вокруг него — пустота и тишина, как тончайший эфир и одинокий космос звёзд.</p>
+<p>«Он сейчас весь ушёл внутрь себя» — осознал я со сладким ужасом. Никогда мне ещё не было так одиноко, как здесь, рядом с ним на этом месте! Я не имел ни капли доступа к нему — он был недосягаем для меня, дальше и чуждее, чем находился бы на последнем острове на краю земли. Я даже не верил своим глазам, видя, что никто из других ничего не замечает! Ведь все должны были оглянуться, все должны были подскочить в изумлении! Но никто не смотрел на него. Он сидел как нарисованный — торжественный, жутковато неподвижный, словно бог на тёмном алтаре.</p>
+<p>Маленькая муха села ему прямо на бледный лоб, медленно поползла по переносице к носу и губам — и он не дрогнул ни единой мышцей лица.</p>
+<p>«Где он сейчас?» — думал я. Что видит, что чувствует? В раю он или в преисподней? Спросить об этом было невозможно — я просто не знал человека, у которого есть слова для такого вопроса.</p>
+<p>Когда уже подходил к концу час и я увидел его снова живым и дышащим — когда его взгляд впервые за долгие минуты встретился с моим взглядом, — он был прежним обычным Демианом. Только выглядел он усталым. На лице снова появился живой цвет, пальцы двигались, только волосы потемнели в свете — казались тусклее и словно уставшими, будто он прошёл через большое невидимое усилие.</p>
+<p>В ближайшие дни после этого я несколько раз в своей спальне пытался сделать то же самое. Ставил перед собой стул, сидел на нём совершенно прямо, неподвижно устремлял глаза в точку на стене и ждал — сколько я выдержу и что почувствую.</p>
+<p>Получалось у меня всегда одно и то же: мне становилось просто скучно и ужасно зудели и чесались веки.</p>
+<p class="sep">* * *</p>
+<p>Скоро наступила сама конфирмация. От неё в моей памяти почти ничего не сохранилось — ни торжества, ни светлого мира, о котором нам говорили. Вечером, после обряда, будто началось совсем новое время.</p>
+<p>Детство посыпалось вокруг меня обломками. Родители смотрели на меня с какой-то осторожной, невольно мучительной неловкостью. Сёстры стали совсем чужими мне существами. Все привычные радости и чувства померкли и поблекли, словно на них упал холодный сырой прах. Сад потерял запах, лес больше не манил — его тени уже не рисовали в моём воображении никаких лесных сказок. Мир стоял вокруг меня вроде распродажи старых вещей — мелкий, блеклый, невкусный. Книги оказались просто напечатанной бумагой, музыка — скучными звуками в воздухе.</p>
+<p>Так с осеннего дерева падает вся его листва разом, а само дерево этого почти не чувствует: дождь бежит по его коре, солнце греет или иней прилетает — а жизнь внутри него медленно стягивается в глубочайшую тайну сока и кольца. Оно не умирает. Оно ждёт.</p>
+<p>Решено было, что после каникул я отправлюсь в другую школу, в другой город, и впервые в жизни буду жить отдельно от дома. Иногда мать подходила ко мне с такой нежной лаской, будто заранее прощалась со мной — хотелось ей вложить мне в сердце любовь, верность дому и тоску по родному порогу, чтобы я не забыл наш дом и её. Я ценил её нежность — но не умел вернуть ей ту прежнюю открытую радость, которая раньше делала нас одним целым.</p>
+<p>Демиан к этому времени уехал — сказали, он уехал в путешествие вместе с матерью. Я остался совсем один — один перед новой дорогой, с дымящимся внутри молчанием и лёгким остатком печати, которую никто из взрослых вокруг не мог ни прочесть, ни смыть.</p></div><section class="persons"><h2>Действующие лица и образы</h2><div class="tags"><a href="personazhi.html#sinclair">Эмиль Синклер</a><a href="personazhi.html#demian">Макс Демиан</a><a href="personazhi.html#kromer">Франц Кромер</a><a href="personazhi.html#follen">Пастор — учитель закона Божьего</a><a href="personazhi.html#roditeli">Родители и сёстры</a><a href="personazhi.html#dva-mira">Два мира</a><a href="personazhi.html#kain-znak">Знак Каина</a></div></section></article><nav class="pager" aria-label="Следующая и предыдущая страницы"><a class="prev" href="kain.html" rel="prev"><small>← Глава вторая</small><span>Каин</span></a><a class="next" href="beatrice.html" rel="next"><small>Глава четвёртая →</small><span>Беатриче</span></a></nav></main>
+<footer class="foot"><p>«Демиан» Германа Гессе — история юности Эмиля Синклера. Предисловие автора и восемь глав романа, словарь героев, символов и мест, страница о судьбе книги.</p><p>Текст глав изложен от первого лица на русском языке по немецкому оригиналу 1919 года. Три темы оформления, размер шрифта, закладки и место остановки сохраняются на вашем устройстве. Листать страницы можно клавишами ← и →.</p><p>Навигация: <a href="index.html">оглавление</a> · <a href="dva-mira.html">читать с начала</a> · <a href="personazhi.html">герои и образы</a> · <a href="o-knige.html">о книге</a></p></footer>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх">↑ Наверх</button>
+<script>window.DEMIAN_META={"index": {"file": "index.html", "title": "Демиан — Герман Гессе"}, "predislovie": {"file": "predislovie.html", "title": "Предисловие автора"}, "dva-mira": {"file": "dva-mira.html", "title": "Глава первая. Два мира"}, "kain": {"file": "kain.html", "title": "Глава вторая. Каин"}, "razboynik": {"file": "razboynik.html", "title": "Глава третья. Разбойник"}, "beatrice": {"file": "beatrice.html", "title": "Глава четвёртая. Беатриче"}, "ptitsa": {"file": "ptitsa.html", "title": "Глава пятая. Птица пробивается из яйца"}, "iakov": {"file": "iakov.html", "title": "Глава шестая. Борьба Иакова"}, "eva": {"file": "eva.html", "title": "Глава седьмая. Госпожа Ева"}, "konec": {"file": "konec.html", "title": "Глава восьмая. Начало конца"}, "personazhi": {"file": "personazhi.html", "title": "Герои, символы и места"}, "o-knige": {"file": "o-knige.html", "title": "О книге: судьба «Демиана»"}};window.DEMIAN_ORDER=["predislovie", "dva-mira", "kain", "razboynik", "beatrice", "ptitsa", "iakov", "eva", "konec", "personazhi", "o-knige"];</script>
+<script>
+(function(){
+"use strict";
+var KEY="demian:";
+var root=document.documentElement;
+function get(k,d){try{var v=localStorage.getItem(KEY+k);return v===null?d:v}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(KEY+k,v)}catch(e){}}
+function readJSON(k,d){try{return JSON.parse(get(k,""))||d}catch(e){return d}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+var PAGES=window.DEMIAN_PAGES||null;
+var ORDER=(window.DEMIAN_ORDER||[]).slice();
+var META=window.DEMIAN_META||{};
+function slugToFile(s){return (META[s]&&META[s].file)||(s==="index"?"index.html":s+".html")}
+function isKnownSlug(s){return s==="index"||(META[s]!==undefined)||(PAGES&&PAGES[s]!==undefined)}
+
+/* themes */
+function applyTheme(t){
+ if(t!=="paper"&&t!=="sepia"&&t!=="night")t="paper";
+ root.setAttribute("data-theme",t);
+ paintThemeButtons();
+}
+function paintThemeButtons(){
+ var t=root.getAttribute("data-theme")||"paper";
+ var bs=document.querySelectorAll("[data-set-theme]");
+ for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-set-theme")===t?"true":"false");
+}
+applyTheme(root.getAttribute("data-theme")||"paper");
+
+function changeFs(d){
+ var c=parseInt(root.getAttribute("data-fs")||"1",10);
+ if(isNaN(c))c=1;
+ c=Math.max(0,Math.min(3,c+d));
+ root.setAttribute("data-fs",String(c));
+ set("fs",String(c));
+}
+
+/* scroll & progress */
+function pos(){
+ var h=document.documentElement;
+ var max=h.scrollHeight-h.clientHeight;
+ return max>0?Math.min(1,Math.max(0,(window.pageYOffset||h.scrollTop||0)/max)):0;
+}
+function scrollToPos(p){
+ var h=document.documentElement;
+ var max=Math.max(0,h.scrollHeight-h.clientHeight);
+ window.scrollTo(0,max*p);
+}
+function scrollToEl(id){
+ var el=document.getElementById(id);
+ if(el){
+  var y=el.getBoundingClientRect().top+(window.pageYOffset||root.scrollTop||0)-Math.max(80,document.querySelector(".top")?document.querySelector(".top").offsetHeight+22:90);
+  window.scrollTo(0,Math.max(0,y));
+ }else{
+  window.scrollTo(0,0);
+ }
+}
+function applyFragment(hashStr){
+ if(!hashStr)return false;
+ hashStr=hashStr.replace(/^#/,"");
+ var m=hashStr.match(/^(?:pos=)([0-9.]+)$/);
+ if(m){
+  restoringUntil=Date.now()+900;
+  var f=parseFloat(m[1]);
+  setTimeout(function(){scrollToPos(f)},30);
+  setTimeout(function(){scrollToPos(f)},180);
+  return true;
+ }
+ if(hashStr==="toc"){
+  setTimeout(function(){scrollToEl("toc")},30);
+  return true;
+ }
+ setTimeout(function(){scrollToEl(hashStr)},40);
+ return true;
+}
+
+var restoringUntil=Date.now()+700;
+var bar=document.getElementById("bar");
+var toTop=document.getElementById("to-top");
+var curSlug=document.body.getAttribute("data-slug")||"index";
+var curTitle=document.title;
+var tick=false;
+function currentBookmarkTitle(){
+ var h1=document.querySelector(".ch h1");
+ if(h1)return h1.textContent;
+ return curTitle.split(" — ")[0];
+}
+function onScroll(){
+ if(tick)return;
+ tick=true;
+ requestAnimationFrame(function(){
+  tick=false;
+  var p=pos();
+  if(bar){
+   var showP=(curSlug!=="index");
+   bar.style.width=showP?(p*100).toFixed(1)+"%":"0%";
+  }
+  if(toTop){
+   if((window.pageYOffset||0)>900&&curSlug!=="index")toTop.classList.add("show");
+   else toTop.classList.remove("show");
+  }
+  if(curSlug!=="index"&&Date.now()>restoringUntil){
+   set("last",JSON.stringify({slug:curSlug,file:slugToFile(curSlug),title:currentBookmarkTitle(),pos:+p.toFixed(3)}));
+   if(p>0.85){
+    var rd=readJSON("read",{});
+    if(!rd[curSlug]){rd[curSlug]=1;set("read",JSON.stringify(rd))}
+   }
+  }
+ });
+}
+window.addEventListener("scroll",onScroll,{passive:true});
+
+/* bookmark button */
+function paintBookmark(){
+ var bm=document.getElementById("bm");
+ if(!bm||curSlug==="index")return;
+ var all=readJSON("bm",{});
+ var on=!!all[curSlug];
+ bm.setAttribute("aria-pressed",on?"true":"false");
+ bm.textContent=on?"Закладка стоит (снять)":"Поставить закладку";
+}
+
+/* home widgets */
+function paintHome(){
+ if(!document.getElementById("toc"))return;
+ curSlug="index";
+ var last=readJSON("last",null),rs=document.getElementById("resume");
+ if(rs){
+  if(last&&last.slug&&last.slug!=="index"&&(META[last.slug]||!PAGES||PAGES[last.slug])){
+   var f=last.file||slugToFile(last.slug);
+   var pct=Math.round((last.pos||0)*100);
+   var label=last.title||last.slug;
+   rs.hidden=false;
+   rs.innerHTML='<div>Вы остановились: <a href="'+esc(f)+'#pos='+(last.pos||0)+'" data-pagelink="1">'+esc(label)+'</a> ('+pct+'%)</div><small>Место чтения сохраняется автоматически, пока вы листаете страницы.</small>';
+  }else rs.hidden=true;
+ }
+ listBookmarks();
+ paintTocStates();
+}
+function listBookmarks(){
+ var box=document.getElementById("mine"),ul=document.getElementById("bm-list");
+ if(!box||!ul)return;
+ var all=readJSON("bm",{}),ks=Object.keys(all);
+ box.hidden=ks.length===0;
+ var html="";
+ for(var i=0;i<ks.length;i++){
+  var k=ks[i],it=all[k]||{};
+  var f=it.file||slugToFile(k);
+  var title=it.title||k;
+  var pc=Math.round((it.pos||0)*100);
+  html+='<li><a href="'+esc(f)+'#pos='+(it.pos||0)+'" data-pagelink="1">'+esc(title)+' ('+pc+'%)</a><button type="button" data-del="'+esc(k)+'">Удалить</button></li>';
+ }
+ ul.innerHTML=html;
+}
+function paintTocStates(){
+ var bm=readJSON("bm",{}),rd=readJSON("read",{});
+ var sts=document.querySelectorAll(".toc .st[data-st]");
+ for(var i=0;i<sts.length;i++){
+  var s=sts[i].getAttribute("data-st"),txt="";
+  var cls="st";
+  if(bm[s]){txt="· закладка";cls+=" has-bm"}
+  else if(rd[s]){txt="· прочитано"}
+  sts[i].textContent=txt;
+  sts[i].className=cls;
+ }
+}
+
+/* header active links */
+function paintNav(){
+ var links=document.querySelectorAll(".top .links a");
+ for(var i=0;i<links.length;i++){
+  var href=links[i].getAttribute("href")||"";
+  var file=href.split("#")[0];
+  var on=(file==="index.html"&&curSlug==="index")||(file===slugToFile(curSlug));
+  if(on)links[i].setAttribute("aria-current","page");
+  else links[i].removeAttribute("aria-current");
+ }
+}
+
+/* in-place rendering fallback (for single-file hosting), embedded on index.html */
+function renderInPlace(slug,hashStr,pushHistory){
+ if(!PAGES||!PAGES[slug])return false;
+ var pg=PAGES[slug];
+ curSlug=slug;
+ curTitle=pg.docTitle;
+ document.title=pg.docTitle;
+ document.body.className=pg.bodyClass;
+ if(slug==="index")document.body.removeAttribute("data-slug");
+ else document.body.setAttribute("data-slug",slug);
+ var main=document.querySelector("main");
+ if(main){
+  main.className=pg.mainClass;
+  main.removeAttribute("style");
+  main.innerHTML=pg.main;
+  main.setAttribute("id",main.getAttribute("id")||"main");
+  if(slug==="index")main.removeAttribute("id");else main.setAttribute("id","main");
+ }
+ paintBookmark();
+ paintNav();
+ paintThemeButtons();
+ if(slug==="index")paintHome();
+ onScroll();
+ if(pushHistory){
+  var url=slugToFile(slug)+(hashStr?hashStr:"");
+  try{history.pushState({slug:slug}, "", url)}catch(e){
+   try{location.hash=hashStr?hashStr.replace(/^#/,"page="):"page="+slug}catch(e2){}
+  }
+ }
+ window.scrollTo(0,0);
+ if(hashStr)applyFragment(hashStr);
+ return true;
+}
+
+/* Probe once per session whether sibling .html files are really hosted */
+var realFilesChecked=null; /* null = unknown, true/false once checked */
+function checkRealFiles(testFile){
+ return new Promise(function(resolve){
+  var done=false;
+  function fin(v){if(!done){done=true;resolve(v)}}
+  setTimeout(function(){fin(false)},1500);
+  try{
+   fetch(testFile+"?probe=1",{method:"GET",cache:"no-store",credentials:"same-origin"}).then(function(r){
+    if(!r.ok){fin(false);return}
+    return r.text();
+   }).then(function(txt){
+    if(txt===undefined){fin(false);return}
+    var re=new RegExp('name="demian-page"[^>]*content="'+testFile.replace(/\.html$/,"")+'"');
+    fin(re.test(txt));
+   }).catch(function(){fin(false)});
+  }catch(e){fin(false)}
+ });
+}
+
+function navigateTo(href,opts){
+ opts=opts||{};
+ var a=document.createElement("a");
+ a.href=href;
+ var file=a.getAttribute("href").split("#")[0].split("?")[0];
+ var idx=file.lastIndexOf("/");
+ var base=idx>=0?file.slice(idx+1):file;
+ var hash=a.hash||"";
+ if(!/\.html$/i.test(base))return;
+ var targetSlug=base.replace(/\.html$/i,"");
+ if(targetSlug==="index"&&curSlug==="index"&&!opts.force){
+  if(hash)applyFragment(hash);else window.scrollTo(0,0);
+  return;
+ }
+ /* Real local .html files side by side: let browser open the real file */
+ if(location.protocol==="file:"){
+  window.location.href=href;
+  return;
+ }
+ /* Same rendered document in single-file mode -> just apply hash */
+ if(targetSlug===curSlug){
+  if(hash)applyFragment(hash);
+  return;
+ }
+ function goFallback(){
+  if(PAGES&&PAGES[targetSlug]){
+   renderInPlace(targetSlug,hash,true);
+  }else{
+   window.location.href=href;
+  }
+ }
+ if(realFilesChecked===true){window.location.href=href;return}
+ if(realFilesChecked===false){goFallback();return}
+ /* Only index carries embedded PAGES; subpages on real hosts navigate directly unless probe fails */
+ if(!PAGES||!PAGES[targetSlug]){window.location.href=href;return}
+ checkRealFiles(base).then(function(ok){
+  realFilesChecked=ok;
+  if(ok)window.location.href=href;
+  else goFallback();
+ });
+}
+
+/* Delegated click handling */
+document.addEventListener("click",function(e){
+ var t=e.target;
+ if(!t||!t.closest)return;
+ var thBtn=t.closest("[data-set-theme]");
+ if(thBtn){
+  var th=thBtn.getAttribute("data-set-theme");
+  applyTheme(th);set("theme",th);return;
+ }
+ if(t.closest("#fs-up")){changeFs(1);return}
+ if(t.closest("#fs-down")){changeFs(-1);return}
+ if(t.closest("#to-top")){window.scrollTo({top:0,behavior:"smooth"});return}
+ var chip=t.closest(".chip[data-filter]");
+ if(chip){
+  var f=chip.getAttribute("data-filter");
+  var chips=document.querySelectorAll(".chip[data-filter]");
+  for(var i=0;i<chips.length;i++)chips[i].setAttribute("aria-pressed",chips[i]===chip?"true":"false");
+  var groups=document.querySelectorAll(".toc-group");
+  for(var j=0;j<groups.length;j++)groups[j].hidden=!(f==="all"||groups[j].getAttribute("data-group")===f);
+  return;
+ }
+ var del=t.closest("[data-del]");
+ if(del){
+  var k=del.getAttribute("data-del");
+  var all=readJSON("bm",{});delete all[k];set("bm",JSON.stringify(all));
+  listBookmarks();paintTocStates();return;
+ }
+ var bmBtn=t.closest("#bm");
+ if(bmBtn&&curSlug!=="index"){
+  var map=readJSON("bm",{});
+  if(map[curSlug])delete map[curSlug];
+  else map[curSlug]={title:currentBookmarkTitle(),pos:+pos().toFixed(3),file:slugToFile(curSlug)};
+  set("bm",JSON.stringify(map));
+  paintBookmark();return;
+ }
+ var link=t.closest("a[href]");
+ if(link){
+  var href=link.getAttribute("href");
+  if(!href||href.indexOf("mailto:")===0||href.indexOf("http")===0)return;
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+  if(link.hasAttribute("data-raw"))return;
+  if(/\.html(\?[^#]*)?(#.*)?$/i.test(href)||/^#[a-zA-Z0-9_-]+$/.test(href)){
+   if(/^#/.test(href)){
+    e.preventDefault();
+    applyFragment(href);
+    return;
+   }
+   e.preventDefault();
+   navigateTo(href);
+  }
+ }
+});
+
+/* Keyboard paging with ← and → */
+document.addEventListener("keydown",function(e){
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ var t=e.target&&e.target.tagName;
+ if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT")return;
+ var rel=e.key==="ArrowRight"?"next":e.key==="ArrowLeft"?"prev":null;
+ if(!rel)return;
+ var a=document.querySelector('nav.pager a[rel="'+rel+'"]');
+ if(a){e.preventDefault();navigateTo(a.getAttribute("href"))}
+});
+
+/* history sync for in-place mode */
+window.addEventListener("popstate",function(){
+ if(PAGES){
+  var s=slugFromLocation();
+  if(s&&s!==curSlug&&PAGES[s]){
+   var h=location.hash||"";
+   renderInPlace(s,h,false);
+  }
+ }
+});
+
+function slugFromLocation(){
+ var m=location.pathname.match(/([A-Za-z0-9-]+)\.html$/i);
+ if(m){var s=m[1];if(isKnownSlug(s))return s}
+ var hm=location.hash.match(/^#(?:page=|\/)([A-Za-z0-9-]+)$/);
+ if(hm&&isKnownSlug(hm[1]))return hm[1];
+ return null;
+}
+
+/* boot */
+(function init(){
+ var fromUrl=slugFromLocation();
+ if(fromUrl&&fromUrl!==curSlug&&PAGES&&PAGES[fromUrl]){
+  renderInPlace(fromUrl,location.hash||"",false);
+ }else{
+  if(curSlug==="index"){paintHome();curSlug="index"}
+  paintBookmark();paintNav();onScroll();
+  if(location.hash)applyFragment(location.hash);
+  window.addEventListener("load",function(){
+   if(location.hash)applyFragment(location.hash);
+   onScroll();
+  });
+ }
+ window.addEventListener("hashchange",function(){
+  if(location.hash&&location.hash.indexOf("page=")!==0&&location.hash.indexOf("#/")!==0){
+   applyFragment(location.hash);
+  }
+ });
+})();
+})();
+
+</script>
+</body>
+</html>

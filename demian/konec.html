@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Глава восьмая. Начало конца — Демиан — Герман Гессе</title>
+<meta name="description" content="Последнее счастливое лето у Фрау Евы обрывает предчувствие войны — и фландрское небо, лазарет и последний разговор раскрывают смысл всей истории.">
+<meta name="demian-page" content="konec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2212%22%20fill=%22%23f4eee1%22/%3E%3Cellipse%20cx=%2232%22%20cy=%2238%22%20rx=%2216%22%20ry=%2221%22%20fill=%22%234f3c2b%22/%3E%3Cpath%20d=%22M32%206%20C44%2010%2052%2018%2050%2026%20C44%2024%2038%2020%2034%2018%20C36%2026%2036%2032%2032%2040%20C28%2032%2026%2022%2022%2012%20Z%22%20fill=%22%23d99b2b%22/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("demian:theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}document.documentElement.setAttribute("data-theme",t);var f=localStorage.getItem("demian:fs");if(f)document.documentElement.setAttribute("data-fs",f);}catch(e){document.documentElement.setAttribute("data-theme","paper")}})();</script>
+<style>
+:root{--fs:19px;--bg:#f4eee1;--surface:#fcf8ee;--ink:#262019;--muted:#6b5f4b;--accent:#1f5678;--accent-ink:#f5f9fc;--line:#ddd2ba;--tw1:#e7dcc2;--tw2:#c9ba92;--glass:#b3a073;--sun:#d99b2b;--stone:#4f3c2b;--oak:#7c5935;--sky:#efe6d1;--soft-accent:rgba(31,86,120,.09)}
+[data-theme=sepia]{--bg:#e9dfc3;--surface:#f3ead2;--ink:#2e251a;--muted:#695a41;--accent:#6e3b1b;--accent-ink:#fdf7ec;--line:#d1c29d;--tw1:#dbcba1;--tw2:#bda778;--glass:#a58c5c;--sun:#c17d22;--stone:#4d3622;--oak:#74502c;--sky:#e2d5b3;--soft-accent:rgba(110,59,27,.1)}
+[data-theme=night]{--bg:#10151c;--surface:#171e28;--ink:#dce1d7;--muted:#a0a493;--accent:#84b4d8;--accent-ink:#0d151d;--line:#283240;--tw1:#1a232f;--tw2:#2a3544;--glass:#3c495c;--sun:#d6a33b;--stone:#8793a3;--oak:#6d5d4b;--sky:#141c26;--soft-accent:rgba(132,180,216,.12)}
+[data-fs="0"]{--fs:17px}[data-fs="2"]{--fs:21px}[data-fs="3"]{--fs:23px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:8.5rem;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype","Book Antiqua","PT Serif",Georgia,serif;font-size:var(--fs);line-height:1.76;-webkit-text-size-adjust:100%;transition:background-color .2s ease,color .2s ease}
+@media (prefers-reduced-motion:reduce){body{transition:none}}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+button{font-family:inherit}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:40;background:transparent;pointer-events:none}
+.progress span{display:block;height:100%;width:0;background:var(--accent)}
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1.3rem;padding:.65rem clamp(1rem,4vw,2.4rem);background:var(--bg);border-bottom:1px solid var(--line);font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.8rem;line-height:1.3}
+.brand{font-family:"Iowan Old Style","Palatino Linotype","PT Serif",Georgia,serif;font-weight:600;font-size:1.2rem;text-decoration:none;color:var(--ink);letter-spacing:.03em}
+.links{display:flex;gap:.95rem;flex:1;flex-wrap:wrap}
+.links a{color:var(--muted);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent)}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;background:transparent;color:var(--muted);border:0;padding:.34rem .68rem;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.seg button:hover:not([aria-pressed=true]){color:var(--ink);background:var(--soft-accent)}
+/* home */
+.home{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem) 2.5rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:2.4rem;align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0 1.8rem}
+.hero .author{margin:0 0 .2rem;color:var(--muted);font-style:italic;font-size:1.06rem}
+.hero .year-tag{margin:0 0 .9rem;font:.76rem "Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(3rem,8.5vw,5.4rem);line-height:1;margin:0;font-weight:500;letter-spacing:-.025em}
+.subtitle-book{margin:.65rem 0 1.35rem;font-style:italic;color:var(--muted);font-size:1.14rem}
+.lead{max-width:35rem;margin:0 0 1.45rem;font-size:1.04rem;line-height:1.68;color:var(--ink)}
+.epi{margin:0 0 1.7rem;padding:0 0 0 1.1rem;border-left:2px solid var(--accent);max-width:31rem}
+.epi p{margin:0;font-style:italic;line-height:1.6}
+.epi footer{margin-top:.45rem;color:var(--muted);font-size:.84rem;font-family:"Segoe UI",system-ui,sans-serif}
+.cta{display:flex;gap:.65rem;flex-wrap:wrap}
+.btn{display:inline-block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.88rem;padding:.6rem 1.05rem;border:1px solid var(--accent);border-radius:6px;color:var(--accent);text-decoration:none;background:transparent;cursor:pointer}
+.btn:hover{background:var(--soft-accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.main:hover{filter:brightness(1.08);background:var(--accent)}
+.resume{margin:1.3rem 0 0;padding:.8rem 1.05rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;max-width:35rem;line-height:1.5}
+.resume small{display:block;color:var(--muted);font-size:.78rem;margin-top:.15rem}
+.fig-wrap{margin:0}
+.fig-wrap svg.dehn{display:block;width:100%;height:auto;max-height:25rem}
+.fig-cap{margin:.5rem 0 0;text-align:center;font:.76rem "Segoe UI",system-ui,sans-serif;color:var(--muted);font-style:italic}
+.dehn .tw1{fill:var(--tw1)}.dehn .tw2{fill:var(--tw2)}.dehn .glass{fill:var(--glass)}.dehn .sky{fill:var(--sky)}
+.dehn .sun{fill:var(--sun)}.dehn .stone{fill:var(--stone)}.dehn .oak{fill:var(--oak)}
+.dehn .inkf{fill:var(--ink)}.dehn .ac{fill:var(--accent)}
+.dehn .nostroke{stroke:none}.dehn .l-stone{fill:none;stroke:var(--stone)}.dehn .l-bg{fill:none;stroke:var(--bg)}.dehn .l-acc{fill:none;stroke:var(--accent)}
+.mine{margin:.5rem 0 1.4rem;padding:1.1rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.mine h2{margin:0 0 .6rem;font-size:1.18rem;font-weight:600}
+.mine ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.mine li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.42rem 0;border-top:1px solid var(--line);line-height:1.45}
+.mine li:first-child{border-top:0}
+.mine a{text-decoration:none}
+.mine a:hover{text-decoration:underline}
+.mine button{font:inherit;font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline;white-space:nowrap}
+.mine button:hover{color:var(--ink)}
+.toc{margin-top:.5rem}
+.toc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;margin:1.8rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.toc-head h2{margin:0;font-size:1.55rem;font-weight:600;letter-spacing:-.01em}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{font:.8rem "Segoe UI",system-ui,sans-serif;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
+.chip:hover{color:var(--ink);border-color:var(--muted)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.toc-group h3{margin:1.6rem 0 .65rem;font-size:1.02rem;color:var(--muted);font-weight:600;font-family:"Segoe UI",system-ui,sans-serif}
+.toc-group[hidden]{display:none}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:.65rem}
+.toc li a{display:block;height:100%;padding:.8rem .95rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.toc li a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.toc .t{display:block;font-weight:600;font-size:.98rem;line-height:1.35}
+.toc .s{display:block;margin-top:.25rem;font-size:.86rem;line-height:1.46;color:var(--muted)}
+.toc .k{display:block;margin-top:.42rem;font:.72rem "Segoe UI",system-ui,sans-serif;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.toc .st{font-style:normal;text-transform:none;letter-spacing:0;margin-left:.35em;color:var(--muted)}
+.toc .st.has-bm{color:var(--accent);font-weight:600}
+.note-about{margin-top:1.8rem;color:var(--muted);font-size:.88rem;line-height:1.6;max-width:50rem}
+/* reader */
+.reader{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:0 auto;padding:2.3rem 0 1rem}
+.ch{margin-bottom:1rem}
+.ch-head{margin-bottom:1.6rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+.where{margin:0 0 .55rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.82rem;color:var(--muted)}
+.where a{color:var(--muted);text-decoration:none}
+.where a:hover{color:var(--accent);text-decoration:underline}
+.ch h1{margin:0;font-size:clamp(1.85rem,4.8vw,2.55rem);line-height:1.16;font-weight:600;letter-spacing:-.012em}
+.ch .sub{margin:.55rem 0 0;color:var(--muted);font-style:italic;font-size:.98em;line-height:1.45}
+.ch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:1rem}
+#bm{font:.8rem "Segoe UI",system-ui,sans-serif;background:var(--surface);color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.38rem .85rem;cursor:pointer}
+#bm:hover{background:var(--soft-accent)}
+#bm[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.rtime{font:.77rem "Segoe UI",system-ui,sans-serif;color:var(--muted)}
+.qblock{margin:0 0 2rem;padding:1.05rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 8px 8px 0}
+.qblock p{margin:0;text-indent:0;text-align:left;font-style:italic;line-height:1.65;font-size:.98em}
+.qblock footer{margin-top:.65rem;color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;font-size:.79rem;font-style:normal}
+.text{line-height:1.8}
+.text p{margin:0;text-align:justify;text-indent:1.45em;hyphens:auto;-webkit-hyphens:auto;orphans:3;widows:3}
+.text p.sep{text-indent:0;text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.35rem 0;font-size:.9em}
+.text h2{font-size:1.32em;margin:2.3rem 0 .85rem;line-height:1.28;font-weight:600;scroll-margin-top:9rem}
+.text h2:first-child{margin-top:0}
+.text p.plain{text-indent:0;text-align:left;margin-bottom:1rem;color:var(--ink)}
+.text ul.clean{margin:0 0 1.2rem;padding-left:1.4em;text-indent:0}
+.text ul.clean li{margin:.35rem 0}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.cards li{padding:.9rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;scroll-margin-top:9rem;transition:border-color .2s ease}
+.cards li:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--soft-accent)}
+.cards h3{margin:0 0 .3rem;font-size:1.06em;line-height:1.3;font-weight:600}
+.cards p{margin:0;text-indent:0;text-align:left;font-size:.91em;color:var(--muted);line-height:1.62}
+.cards p b{color:var(--ink);font-weight:600}
+.persons{margin:2.4rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line)}
+.persons h2{font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;margin:0 0 .75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tags a{font:.8rem/1 "Segoe UI",system-ui,sans-serif;padding:.5rem .75rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
+.tags a:hover{border-color:var(--accent);color:var(--accent)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:2.6rem 0 1.2rem}
+.pager a{display:flex;flex-direction:column;justify-content:center;padding:.85rem 1.05rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--surface);font-family:"Segoe UI",system-ui,sans-serif;transition:border-color .15s ease}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block;color:var(--muted);font-size:.75rem;margin-bottom:.2rem}
+.pager span{display:block;font-size:.92rem;font-weight:600;line-height:1.32}
+.pager .next{text-align:right;grid-column:2}
+.pager .prev{grid-column:1}
+.pager .to-toc{grid-column:1/-1;text-align:center;font-size:.84rem;padding:.6rem;color:var(--muted);background:transparent}
+.pager .to-toc span{display:inline;font-weight:400;font-size:.84rem}
+.foot{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:1.6rem auto 0;padding:1.4rem 0 2.6rem;border-top:1px solid var(--line);color:var(--muted);font:.79rem/1.65 "Segoe UI",system-ui,sans-serif}
+.foot p{margin:.3rem 0}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+.page-home .foot{width:auto;max-width:67.2rem}
+.to-top{position:fixed;right:1rem;bottom:1rem;z-index:25;font:.78rem "Segoe UI",system-ui,sans-serif;padding:.45rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.08);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{color:var(--ink);border-color:var(--accent)}
+@media (max-width:780px){
+ .hero{grid-template-columns:1fr;gap:1.2rem;padding-top:1.8rem}
+ .fig-wrap{order:-1;max-width:22rem;margin:0 auto;width:100%}
+ .fig-wrap svg.dehn{max-height:14rem}
+ .fig-cap{display:none}
+ .links{order:3;width:100%;flex-basis:100%;gap:.5rem 1rem}
+ .tools{margin-left:auto}
+ .text p{text-align:left}
+ .pager{grid-template-columns:1fr}
+ .pager .next,.pager .prev{grid-column:1}
+ .pager .next{text-align:left}
+}
+@media (max-width:460px){.tools{width:100%;margin-left:0}.tools .seg{flex:1;justify-content:space-between}.tools .seg button{flex:1}}
+@media print{
+ .top,.progress,.pager,#bm,.ch-actions,.to-top{display:none!important}
+ body,.qblock,.cards li,.toc li a{background:#fff!important;color:#000!important}
+ .reader,.foot{width:auto;max-width:100%}
+}
+
+</style>
+</head>
+<body class="page-reader" data-slug="konec">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top"><a class="brand" href="index.html">Демиан</a><nav class="links" aria-label="Разделы"><a href="index.html#toc">Оглавление</a> <a href="dva-mira.html">Читать с начала</a> <a href="personazhi.html">Герои и образы</a> <a href="o-knige.html">О книге</a></nav><div class="tools"><div class="seg" role="group" aria-label="Тема оформления"><button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button><button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button><button type="button" data-set-theme="night" aria-pressed="false">Ночь</button></div><div class="seg" role="group" aria-label="Размер шрифта"><button type="button" id="fs-down" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">А−</button><button type="button" id="fs-up" title="Увеличить шрифт" aria-label="Увеличить шрифт">А+</button></div></div></header>
+<main class="reader"><article class="ch"><div class="ch-head"><p class="where"><a href="index.html">Демиан</a> · Роман · глава восьмая · финал</p><h1>Глава восьмая. Начало конца</h1><p class="sub">Лето в саду у реки, звёзды из чела богини и лицо в тёмном зеркале</p><div class="ch-bar ch-actions"><button type="button" id="bm" aria-pressed="false">Поставить закладку</button><span class="rtime">около 39 минут чтения</span></div></div><blockquote class="qblock"><p>Внутри тебя во сне живут образы судьбы... наклонись над тёмным зеркалом и увидишь лицо, которое теперь похоже на него.</p><footer>Финальная картина романа · глава восьмая</footer></blockquote><div class="text"><p>Мне удалось упросить и договориться об этом — я сумел получить позволение остаться в университетском городе H. ещё на один летний семестр. Расставаться с домом на окраине и с её садом мне было невыносимо думать — и лето в этом городе подарило нам чудесные недели.</p>
+<p>Теперь, летом, мы были уже не столько в самом доме, сколько почти всё время в саду на берегу реки. Вода текла рядом с деревьями — широкая и медленная, пахла камышами, рыбой и прохладным тиной; ветер шелестел высокими кронами тополей и ив, солнце грело тёплую землю под одеялами на траве, и время словно перестало бежать вперёд к зиме!</p>
+<p>Многие из тех, кто ещё недавно бывал в нашем кругу зимой и весной, уже разъехались. Маленький японец, о котором я рассказывал вам с первой ночной встречи с Демианом — тот самый, что однажды участвовал в их спортивном споре и поединке на борьбу, где проиграл довольно честно и оставил о себе добрую память — тоже уехал из города; не было и нашего старого толстовца, который зимой так горячо рассказывал про учение Льва Толстого. Уходили и другие внешние товарищи — лето разреживало городскую толпу.</p>
+<p>Демиан же держал для себя лошадь — купил или взял на лето коня, — и каждый день без устали ездил верхом. Он очень любил коня, любил этот ритм лошадиного шага и степного ветра по щекам. Поэтому Синклер очень часто оставался совсем один на один с матерью Демиана — с Фрау Евой.</p>
+<p>Порой я просто дивился тому, какой мирной стала моя жизнь.</p>
+<p>Я был так привык всю свою молодость жить в одиночестве, обрекать себя на отказ от радостей и от счастья, переживать тяжёлые муки и томления своими силами, — что эти летние месяцы в городе H. для меня стали просто островом чудесного сна! Островом, окружённым со всех сторон водой и зелёными листьями, где мне разрешалось без страха и без боли жить в красоте, нежности и прекрасных вещах и чувствах — не рваться, не бороться, не притворяться холодным.</p>
+<p>Я смутно догадывался, что это — первое предчувствие, первый отдалённый звук той новой высшей общности, о которой мы мечтаем и говорим! Тот тихий миг, где человеческие пути уже не рвутся на войну внутри самого себя, а звучат вместе, поддерживая друг друга.</p>
+<p>И одновременно — именно посреди этого блаженства — меня порой накрывала волна глубокой, горькой скорби, от которой хотелось закрыть лицо руками. Потому что я хорошо знал: это лето НЕ <em>может</em> продолжаться вечно!</p>
+<p>Мне не суждено дышать вечно негой и тихой безмятежностью. Мне для жизни нужны боль, внутренняя дрожь и жажда вперёд! Я чувствовал, что моя судьба не так устроена, чтобы кормиться вечным покоем безопасного сада: однажды наступит час — и я проснусь от этих прекрасных светлых картин любви — и снова окажусь стоящим совсем один, совсем один, в холодной внешней пустыне мира других людей, где мне уготовано только одиночество или борьба, без привычного сна и без согретых уютных стен.</p>
+<p>Поэтому я с ещё большей нежностью, с какой-то последней, прощающейся лаской старался наслаждаться и запоминать каждый день рядом с Фрау Евой — счастливый тому, что хотя бы сейчас, на этот летний час, моё судьбоносное лицо имеет её мягкие, зрелые и великие черты.</p>
+<p>Летние недели пролетали быстро, легко и ярко — летний семестр уже приближался к своему концу и таял на моих глазах! Разлука и разъезд должны были наступить скоро — но я не смел думать об этом, я старательно отгонял мысль о разъезде от себя и прильнул к этим прекрасным остающимся дням, как бабочка прилипает губами к последнему душистому меду цветка.</p>
+<p>Это было моё первое большое счастье в жизни — моя первая полная живая исполненность моей любви, и одновременно моё тихое принятие в братство тех, кто умеет быть один и любить! А что же будет дальше, когда это лето кончится? Я спрашивал себя об этом иногда вечером, глядя в воду реки, но не находил ответа — кроме того, что я снова буду биться сам с собой, испытывать жгучую тоску, видеть сны и жить среди чужих людей в одиночестве.</p>
+<p class="sep">* * *</p>
+<p>Однажды этот ответ от внутреннего голоса стал очень чётким — и очень скоро выяснилось, что это была не только поэтическая меланхолия одиночества, но подлинное предзнаменование судьбы!</p>
+<p>В один из последних летних дней внезапная тоска охватила меня так сильно, что любовь к Фрау Еве вспыхнула во мне острым болезненным пламенем! Все её прежние слова, все её мягкие и строгие ответы, которыми она учила меня понимать настоящую любовь — вспомнились мне сотнями тонких укоров и ласковых напоминаний.</p>
+<p>А я встал посреди своей комнаты в моём жилье за городом — стиснул зубы, собрал всё моё сосредоточенное сознание в одну сжатую горячую точку и стал мысленно замирать только о ней — думать о Еве! Я старался собрать все силы моей души вместе в один удар, чтобы заставить её почувствовать на расстоянии мою близость, почувствовать мою любовь, чтобы притянуть её к себе! Мне тогда ещё не хотелось просто «почувствовать связь» — мне хотелось привлечь её к себе силой желания!</p>
+<p>Я стоял и напрягался так долго и так исступлённо, что от пальцев рук и ступней ног в моём теле поднялся мёртвенный ледяной холод! Он медленно поднимался вверх по рукам и ногам, как ледяная вода в реке, и я чувствовал, как из меня уходит живая теплота — силы моего организма вытекали из меня в потоке этой неимоверной мысли. Но одновременно внутри этой ледяной тьмы что-то крепкое, ясное и сжатое стягивалось во мне в твёрдый орех — и у меня в один миг возникло отчётливое ощущение, будто у меня в сердце лежит твёрдый светящийся <em>кристалл</em> — и я знал в этом мгновении: это и есть моё истинное Я, то, что во мне не растворяется ни в любви, ни в разлуке, ни в страхе!</p>
+<p>Мороз дошёл до моей груди.</p>
+<p>И тогда я пришёл в себя из этого невозможного напряжения — выбитый из сил, измученный до смерти, но внутренне внимательный и готовый принять, что сейчас произойдёт что-то! Я весь обратился к двери моей комнаты и готов был видеть, как она сейчас распахнётся и в комнату войдёт Фрау Ева!</p>
+<p>Но в этот самый момент внизу по длинной мостовой перед нашим домом зазвучал удар лошадиных копыт.</p>
+<p>Копыта стучали тяжело и торопливо — приближались, нарастали и вдруг резко и жестко остановились прямо перед нашим садом! Галоп превратился в ржание и фырканье отёкшей лошади.</p>
+<p>Я рванулся к окну и распахнул рамы — и увидел, что внизу возле садового забора с дымящегося взмыленного коня спрыгивает Макс Демиан.</p>
+<p>Я бросился вниз по лестнице и выскочил к нему в сад: сердце моё сжалось от ужаса за Фрау Еву!</p>
+<p>— Демиан! Что случилось? Что стряслось — с твоей матерью всё хорошо? Она не больна?</p>
+<p>Он совершенно не слушал моих вопросов, и даже не смотрел мне в глаза сразу. Он был страшно, мёртвенно бледен — крупные капли пота бежали у него по вискам прямо вниз по щекам, и дыхание рвалось из его груди! Он торопливо привязал повод взволнованного, дышущего тяжело коня к деревянной перекладине садовой ограды, потом крепко и властно обнял мою руку выше локтя и увёл меня вместе с собой вниз по тихой улице подальше от дома, туда, где никого не было на тротуаре.</p>
+<p>Только выйдя немного по улице, он повернулся ко мне и очень тихо спросил:</p>
+<p>— Ты уже что-нибудь знаешь?</p>
+<p>— Я ничего не знаю, Демиан! Расскажи мне — что случилось? Почему ты так бледен и летишь скачет на коне посреди улиц?</p>
+<p>Он сжал мою руку своими пальцами сильнее и пристально обратил ко мне своё тёмное, очень странное лицо — в его взгляде была сосредоточенная жалость и глубокий, далёкий мрак.</p>
+<p>— Да, мой мальчик... Теперь оно уже начинается, — сказал он тихо, так тихо, словно вокруг нас стояли сотни слушателей, хотя на улице в этот полдень не было ни души. — Ты ведь слышал или знал про большую напряжённость и конфликт, который готовится с Россией?</p>
+<p>— Что?.. О чём ты? Будет война?.. Я никогда в это не верил! Я всегда думал, что ни одному человеку это не нужно — никогда бы не допустили...</p>
+<p>Он покачал головой и говорил по-прежнему очень тихо, спокойным тяжёлым тоном, без всякой паники, от которой мне становилось ещё страшнее:</p>
+<p>— Она ещё не объявлена официально. Но война уже есть. Она случится — положись на моё слово, верь мне: она случится! Я давно не приставал к тебе с этими рассказами — с самой весны я ни слова не бросил тебе лишнего про страшные сны, помнишь, я тебе весной рассказывал про пожары на равнине? Я помню, тебе тяжело было это слушать. Но с тех самых весенних дней я видел ещё три новых знака и знамения — три новых твёрдых предчувствия, и каждое из них подтверждало одно и то же: что грядёт!</p>
+<p>— Значит... конец света?</p>
+<p>— Нет. Это будет не конец света в сказочном смысле — не падение с неба огненного шара, не гигантское землетрясение, которое в один миг откроет бездну и убьёт всех разом; не какая-то одна простая революция толпы с баррикадами, которая кончится за несколько недель. Это будет <em>война</em>! Ты сам увидишь скоро, как она обрушится на нас всех! И знаешь ли ты что: людям это принесёт сейчас странную <em>радость</em> — уже сейчас весь город, вся страна, люди радуются самой этой новости, уже с нетерпением ждут начала удара и выстрела!.. Понимаешь, Синклер: до того людям стала пресной и до головокружения безвкусной их жизнь! Вот почему им хочется войны — они надеются, что война уколет их мёртвую скуку огнём!</p>
+<p>Он опустил глаза на миг, потом снова взглянул на меня.</p>
+<p>— Но поверь мне — это только <em>начало</em>. Возможно, случится большая война — очень большая, самая большая война в истории европейского мира. Но и эта огромная война будет только <em>началом</em>. Наступает <em>новое</em> — и для всех тех, кто будет цепляться за старое, за вчерашнюю землю, за мёртвые стены и старые правила, это Новое станет ужасом, погибелью и великой болью. А что будешь делать ты, когда оно придёт?</p>
+<p>Я смотрел на него растерянно — мне всё, что он говорил, звучало как холодный невозможный шум ветра, как страшный сон, который приснился мне посреди летнего полудня на обычной улице, когда пахнет травой!</p>
+<p>— Я не знаю... Что я буду делать? А ты сам — что будешь делать ты?</p>
+<p>Демиан пожал плечами и немного отвёл взгляд:</p>
+<p>— Моя привычка в жизни — иногда внешне притворяться и подстраиваться лучше, чем другие. Знаешь: я никогда наружно не любил выделяться среди толпы — даже в мальчишках, я стараюсь на один шаг больше быть похожим на хорошего аккуратного школьника и гражданина, чем обычный хороший человек, именно для того, чтобы моя наружная безупречность никого не тревожила и не привлекала лишних глаз!.. Так и теперь. Всё уже идёт по моим предчувствиям: думаю, я буду находиться на поле боя — в действующей армии — примерно уже через восемь дней от сегодняшнего дня!</p>
+<p>— Ради Бога, не говори так... За восемь дней — Демиан, это невозможно!</p>
+<p>Он посмотрел на меня почти с тихой грустью и лаской:</p>
+<p>— Нет, мальчик, не нужно принимать это так сентиментально, как обычную трогательную историю с титулом «отъезд на войну». Мне самому, между нами сказав, не доставит удовольствия стоять командиром и отдавать людям приказ открыть огонь из винтовок по других живых людей, у которых есть мать и дети! Но сейчас это всё только частный вопрос мелких подробностей. Сейчас каждый из нас должен будет встать в это большое крутящееся колесо — и мы попадём туда вместе со всеми. И тебя тоже заберут — можешь не сомневаться: тебя призовут, и ты будешь взят в это большое движение.</p>
+<p>И вдруг меня ударила другая мысль — я только сейчас опомнился и вспомнил о той, из-за которой час назад у меня стояли слёзы в глазах.</p>
+<p>— А как же твоя мать, Демиан?.. Фрау Ева! Что же будет с ней, с вашей матерью? Ты можешь оставить её там в доме одну, когда начинается такое?!</p>
+<p>Он спокойно посмотрел на меня:</p>
+<p>— За мою мать тебе не надо беспокоиться и тревожить её и тебя своими тревогами. Она в безопасности — она в большей безопасности, чем сейчас кто-либо из нас на этой земле! Понимаешь? У неё нет этого разрушенного внутреннего страха — она вне войны. — Он прищурился на мне и вдруг притянул тон его улыбки к весёлому, здоровому веселью: — Ты так её сильно любишь?</p>
+<p>Я покраснел от неожиданного вопроса:</p>
+<p>— Ты знал это, Демиан? Ты это знал — уже давно?</p>
+<p>Он весело, молодо и очень свободно, как в старые наши школьные времена, рассмеялся вслух — звонко и от души!</p>
+<p>— Маленький мальчик!.. Конечно, я знал это! Разве это могло быть секретом от меня, кто я такой? Да знай ты, что ещё никто из людей, которые приходили к моей матери, сидели в её саду и говорили с Фрау Евой, не ушёл от неё, не полюбив её! Это естественно, как дышать... — Он чуть подумал и сказал прямо: — Вообще, расскажи мне: как у тебя это сегодня вышло? Ведь это ты её сегодня позвал — или меня — мыслью? Правда?</p>
+<p>— Да... Это я позвал. Я стоял в своей комнате и звал — я звал именно Фрау Еву, хотел, чтобы она пришла.</p>
+<p>— А она это почувствовала — сразу! — сказал Демиан просто и с лёгкой улыбкой. — Она вдруг в самой середине моего разговора сказала мне: иди сейчас же к Синклеру, уходи немедленно! Она почувствовала твой сильный призыв — и послала меня к тебе. А я как раз только что до этого сидел рядом с ней и рассказывал ей все последние плохие новости про Россию и про военные слухи.</p>
+<p>Мы повернули обратно к дому и шли назад бок о бок, теперь уже почти ничего не говоря. Демиан освободил своего перегретого коня от верёвки на заборе, вставил ногу в стремя и подпрыгнул в седло. Он махнул мне коротко рукой — и поскакал по летней дороге.</p>
+<p>И только когда я поднялся к себе наверх в свою комнату, закрыл дверь и сел на стул — я впервые ощутил, как я измучен до глубины моего существа! Меня измотала не столько сама жуткая новость о войне, сколько то, что сделало с моей нервной жизнью прежде её это моё полуденное сверхчеловеческое сосредоточение мысли на Фрау Еве — мой час у кристаллической стены моего собственного внутреннего Я!</p>
+<p class="sep">* * *</p>
+<p>Перед моим отъездом был вечер — тот прощальный вечер, когда я пришёл к Фрау Еве. И я был в её доме в этот вечер единственным гостем — никого больше из нашего зимнего круга в этот вечер за столом не было.</p>
+<p>Мы говорили очень тихо и о многом — и при этом за целый длинный летний вечер, пока на улице не легли последние сумерки, ни один из нас троих в нашем разговоре ни разу не произнёс вслух страшного короткого слова «война». Было ощущение, будто мы нарочно храним какой-то священный круг чистого мира, пока хотя бы несколько минут позволено сидеть в его свете.</p>
+<p>Только поздно, почти в тот час, когда мне уже было пора уходить через тёмную улицу домой, Фрау Ева поднялась со стула и сказала мне мягко, но очень ясно, глядя прямо мне в глаза:</p>
+<p>— Дорогой Синклер. Вы знаете, вы сегодня звали меня к себе — в тот день, когда я вместо себя послала к вам Макса. Вы знаете и то, почему я сама в тот день не пришла к вам. Но я хочу, чтобы вы никогда не забыли вот что: вы теперь <em>знаете</em> этот зов. Вы умеете его поднимать. И когда бы вам в жизни ни стало очень одиноко или очень страшно — и когда бы вам ни понадобился друг или человек, который носит этот знак — вы всегда сможете позвать его снова точно так же! Он услышит и откликнется — не улицей и не письмом, если никак иначе нельзя, а внутри вас самих. Помните об этом!</p>
+<p>Она прошла вперёд меня через сад к маленьким воротам — и я шёл немного позади неё. Она шла по летним сумеркам очень медленно и величественно.</p>
+<p>Величественная, высокая и таинственная, она шла среди молчащих, стоящих в полумраке деревьев — её стройный тёмный силуэт слишком хорошо мне знакомый. И над её головой в чистом вечернем небе вспыхнули маленькие и очень нежные летние звёзды — много-много маленьких серебристых огней на лазурной тёмной высоте.</p>
+<p class="sep">* * *</p>
+<p>Мне остаётся дойти до конца моей истории — она теперь идёт быстро и идёт сама по себе, без моей привычной мальчишеской паузы между главами жизни.</p>
+<p>События внешнего мира стали разворачиваться молниеносно — всё, что Демиан мне предсказал на этой летней улице, бросившись к нему за несколько часов после его внезапной скачки на коне, исполнилось в своём основном великом потоке: мир, который вчера ещё мирно спал под летним небом, всколыхнулся ультиматумами, мобилизацией и объявлениями.</p>
+<p>Скоро уже на дворе была настоящая большая война. И Демиан отбыл на фронт — Демиан, который в военной офицерской форме с серебристо-серым плащом на плечах выглядел очень странным, чуждым и невозможным! Тот самый человек, в котором не было ни капли школьного строя и чья жизнь была свободной от всякой казармы, стоял перед нами в серой военной шинели и с офицерскими отличиями! Я проводил и помог вернуться домой его мать — Фрау Еву, которую мы провожали тогда вместе с ней — она провожала своего сына, а потом вернулась в свой опустевший сад.</p>
+<p>Вскоре после этого и сам я прощался с ней — в мой последний вечер в доме Фрау Евы перед моим собственным призывом.</p>
+<p>Она взяла меня за руки и поцеловала меня в губы — по-матерински и царственно, и в то же время с такой зрелой, полной любовью, что вся моя жизнь будто снова и одним разом вместилась в этот один поцелуй! — и она удержала меня на один миг у своей груди, прижав к себе. Её большие светлые тёмные глаза горели близко и неотступно в мои глаза, и я нёс этот огонь в себе потом на самом дне ночей.</p>
+<p>И тут наступила эта странная неожиданная минута, о которой позже вспоминаю с двойственным чувством — и горечью, и светом.</p>
+<p>В первые дни войны все люди вокруг нас словно вдруг стали родными братьями друг другу.</p>
+<p>Выходили на улицы толпы людей, которых вчера разделяли все великие ненависти и классовые границы, открывались тесные сердца, люди кричали, плакали, пели, обнимали незнакомых людей на перронах вокзалов! Все они говорили о «родине» и о «чести отечества» и «божественном долге». Но я, стоя среди них и смотря им в лица, видел правду глубже их слов: все эти люди — вместе с этими великими словами «родина» и «честь», под их великими пламенными словами — все эти миллионы людей одновременно на одно мимолётное короткое мгновение смотрели <em>прямо</em> В <em>открытое</em>, <em>снятое</em> С <em>покровов</em> <em>лицо</em> <em>судьбы</em>!</p>
+<p>Потому что вся их обыденная, привычная жизнь — жильё, кошельки, планы на осень, будни — рухнула разом перед ними в единый день! Они оказались лицом к лицу с абсолютным неизвестным, которое нельзя ни купить, ни получить в подарок, ни запланировать по календарю! Молодые парни выходили колоннами из казарм и грузились в длинные воинские эшелоны — и на многих из этих сияющих лиц я видел отметину, чётко и ясно написанную на них — знак! Правда — не только <em>наш</em> конкретный частный знак Каина, не та печать, которую мы знали с Демианом — это было другое, более широкое и общее, но очень прекрасный, благородный и великий знак, который внутри себя означал одновременно и <em>любовь</em>, и <em>смерть</em>!</p>
+<p>И меня самого тогда на перронах и на улицах крепко обнимали совершенно незнакомые люди — люди, которых я никогда в жизни раньше не видел и никогда потом не увижу — обнимали меня за плечи, целовали, желали мне счастья! И я понимал их сердце и отвечал им на эти объятия искренне и радостно! Это было настоящее упоение, экстаз — не чистый выбор свободной личной судьбы, а внешнее сильное волнение, общий пламенный порыв — и всё-таки этот порыв был в тот час священным и трогательным для меня, потому что в нём все эти люди хотя бы на одно-единственное короткое мгновение успели бросить открытый взгляд в самые страшные и сияющие глаза судьбы!</p>
+<p class="sep">* * *</p>
+<p>Уже ближе к концу осени — почти подступала зима, — я оказался в действующем войске, на фронте, в поле.</p>
+<p>Сначала, несмотря на все те грохочущие шумные события стрельбы, рёв орудий и громы взрывов, которые разрывали день и ночь и которые от них по всему телу дрожали руки, я был в моём внутреннем восприятии разочарован.</p>
+<p>Раньше — ещё там, в мирные годы за моим школьным столом — я много раз с грустным недоумением думал о странной вещи: почему так редко, как кажется из книг, живой человек бывает способен жить целиком ради великого идеала — пожертвовать ради идеала каждый час своей повседневности, свои мелочные удовольствия и свою собственную удобную лень!</p>
+<p>А теперь на войне я сразу увидел прямо обратное лицо медали — и оно мне было тяжело: я увидел, что очень многие — да что там, почти <em>все</em> люди! — способны в любой миг <em>умереть</em> ради идеала, отдать за него жизнь на проволочных заграждениях или под разрывом шрапнели без секунды сомнения! В том и заключалось странное удивление: умирать за идеал оказалось так легко и так массово — но умирать они могли только за идеал, который был дан им <em>снаружи</em>: идеал должен был быть не личным, свободным, ими самими выбранным в муке собственного сердца, а обязательно общим, внушённым им из одного общего источника, принятым на веру без проверки и выполняемым по общему приказу толпы и флага! Ради общего, которое никто не сомневается, что это не личная фантазия — люди идут на смерть с песнями; а ради своего собственного внутреннего, отдельного «я» — не идут, потому что боятся его одиночества!</p>
+<p>Но уже с течением месяцев войны я вскоре понял, что и этим суждением я сначала недооценил людей.</p>
+<p>Насколько бы сильно армейская служба, общая еда из одних котлов, одна и та же земляная серо-зелёная форма и общая ежечасная опасность быть убитым не стирала и не обезличивала всех их внешне в одно и то же серое «стадо» людей — я всё равно постепенно начал видеть среди них очень многих — и среди тех, кто живёт дальше, и среди тех, кто умирал буквально у меня на руках, — которые внутри себя шли <em>навстречу</em> <em>воле</em> <em>судьбы</em> и идут ей безупречно и прекрасно!</p>
+<p>У очень многих солдат — и очень часто, буквально ежедневно и ежечасно в окопах, а не только в минуту отчаянного штурма на проволочные заграждения — было на лицах это спокойное, отстранённое, сосредоточенное и немного будто сонное или одержимое выражение лица! Этот взгляд больше ничего не знал о картах генералов, ни о внешних политических целях, объявленных в газетах. Это был взгляд полного внутреннего согласия и отдачи самого себя Чему-то безмерному, огромному, что больше любого человека.</p>
+<p>Пусть эти люди думают про себя и верят про себя во всё что хотят, пусть они вспоминают в казармах патриотические слова или молятся по-своему и прощаются друг с другом — они были готовы, они оказались пригодными для огромной задачи истории, и из их судеб и из этой огромной ночи человечества <em>должно</em> выкристаллизоваться что-то новое для будущего!</p>
+<p>И чем тверже, жестче и громче сама внешняя общественная мирская машина настаивала на том, что на свете существует только война и героизм, только военная доблесть, честь штандарта и другие прежние священные истины старого века, — чем более немыслимой, неслышимой и слабой звучала от этого любой голос простой человечности, доброты или жалости, — тем яснее я чувствовал в душе, что всё это громкое звучание прошлого — это только <em>верхняя</em> поверхность явлений! Точно так же и все разговоры в политических трактатах и военных корреспонденциях о внешних политических целях и разделах земель — это тоже только поверхность моря! Это всё одна большая пенная оболочка сверху.</p>
+<p>А в глубине — глубоко внизу под пеной — происходит великое зарождение <em>нового</em>. Зреет нечто, что станет новым обликом <em>человека</em>!</p>
+<p>Я видел это в очень многих — и многие из них умирали буквально рядом со мной! В этих людях мучительная тёмная судьба выкристаллизовала через страдание одну простую и великую истину — истину, которую они не могли сказать учёными философскими словами, но которую они поняли своим сном и своим сердцем:</p>
+<p>Ненависть, ярость убийства и разрушение — эти огромные силы, сжигающие человека, НЕ <em>привязаны</em> к внешним предметам, которым их учат служить! Объекты убийства — «враги на той стороне поля», противник в чужом мундире, — и даже самые цели войны в газетах в конце счетов вещи <em>случайные</em>! Нам ставят против одного государства флаг, а через двадцать лет скажут другие вещи! Первичные мощные чувства человеческой души — даже самые дикие, самые чудовищно-кровавые — адресованы вовсе НЕ внешнему врагу за проволокой!</p>
+<p>Их чудовищная кровавая работа на полях боя — это лишь внешнее отражение и пожар <em>изнутри</em>: вспышка и взрыв внутри самого человека, в душе, которая внутри самой себя разорвана пополам и раздвоена!</p>
+<p>Внутри самих людей — внутри Европы, внутри старого мира, внутри каждого из нас — живёт этот великий, древний, неистовый дух, который хочет крушить, беситься, убивать, жечь и разрушать — и хочет погибнуть сам для того, чтобы потом заново <em>родиться</em> ИЗ <em>своего</em> <em>собственного</em> <em>пепла</em>!</p>
+<p>Из яйца мира в этот час выклёвывается с грохотом и огнём гигантская птица — огромная, дикая, божественная птица! А яйцо, внутри которого она растёт до поры и которое теперь трескается — это <em>весь</em> <em>наш</em> <em>старый</em> <em>мир</em>! И этот старый мир с её привычками и её храмами должен разрушиться в мелкие куски, чтобы она могла вылететь!</p>
+<p class="sep">* * *</p>
+<p>В одну предвесеннюю ночь — я стоял тогда на ночной страже перед хутором и деревянным строением фермы, которые мы уже заняли и держали нашим отрядом, — шёл холодный и влажный ночной воздух фландрских полей.</p>
+<p>Там, где мы стояли, простирались широкие плоские пространства Фландрии. Над высоким фландрским небом мчались низко и широко целые полчища тёмных и серебристых облаков — они неслись на фоне чего-то высокого и бесконечного; где-то очень далеко за этими сбитыми тучами скрывался слабый намёк на ночную луну. Не сильно дул слабый ветер, но очень странный — с порывами, которые приходили без предсказания и ударяли в лицо капризно и быстро, словно шли откуда-то из очень большого неспокойного неба!</p>
+<p>Целый день перед этим я был не по себе — в тревожном, странном внутреннем волнении. Меня всё время заботила и мучила какая-то далёкая забота, я не знал даже ясно какая — усталость боевого отряда, мысли о доме, страх за людей?</p>
+<p>Теперь на моём тёмном ночном посту, где темно вокруг и тихо в промежутках далёких артиллерийских выстрелов, я сильно и глубоко думал о картинах своей собственной короткой прошедшей жизни — о Фрау Еве, о Максе Демиане. Я вспоминал их обоих одновременно — и в моих воспоминаниях их два лица словно перетекали друг в друга!</p>
+<p>Я прислонился спиной к высокому старому тополю, росшему рядом с нашим постом, и стал смотреть вверх на движущееся штормовое небо. Там за облаками, в его внутреннем отблеске скрытой луны, внезапно внезапно начали вспыхивать и переливаться странные, мягкие световые полосы и яркие внутренние отблески! Они ширились, разливались и складывались в большие, текучие, картинно-живые образы — так, будто из движения облаков собиралось гигантское волшебное полотно!</p>
+<p>Я чувствовал в этот миг со всей полнотой, что сейчас не просто стою один на мокром посту с винтовкой: я чувствовал по странной тонкости, тишине и звонкости моего сердцебиения (пульс стучал очень мягко, но очень отчётливо и быстро), по тому, что моя кожа внезапно перестала чувствовать холод ветра и мокрую воду дождя, и по внутреннему огненному, слепящему бодрствованию внутри моего лба —</p>
+<p><em>рядом</em> СО <em>мной</em> <em>был</em> <em>мой</em> <em>поводырь</em>. Здесь был Макс Демиан — кто-то из той нашей далёкой тайны стоял в этом небе рядом со мной!</p>
+<p>И в облаках я разглядел большой огромный город — целый мировой город с башнями, домами и улицами, построенный из самых облаков и мерцающего света!</p>
+<p>Из этого облачного города с его улиц и арок вытекали и выходили наружу <em>миллионы</em> людей — толпы, неисчислимые миллионы живых человеческих фигур! Они выходили оттуда широкими потоками и рассеивались по всему небу целыми огромными полчищами и стаями, разливаясь по всем огромным пространствам земли — как уходит река в море, как уходят муравьи по всему лугу! Я смотрел, как эта необъятная река людей растекается под облаками.</p>
+<p>И тут среди этой многомиллионной человеческой толпы прямо над ними из света и облаков выступила ещё более великая <em>фигура</em>.</p>
+<p>Это была могучая, божественная Фигура — богиня высотой с целый горный хребет! На её голове, среди тёмных волос, сияли и кружились настоящие сверкающие <em>звёзды</em>! И у этой исполинской богоподобной фигуры в облаках — у этого исполинского божества — были знакомые мне до боли <em>черты</em> <em>лица</em> <em>Фрау</em> <em>Евы</em>!</p>
+<p>Она стояла среди людей — или двигалась внутри них — и люди вплывали в неё, втягивались в её лик и её тело — миллионы этих вышедших из облачного города человеческих существ уходили внутрь неё, словно в огромную живую <em>пещеру</em>, вошли туда толпами — и растворялись в ней, и пропадали, и больше их не было! Их лица сливались с её лицом.</p>
+<p>Потом богиня села на землю прямо на небе, присев и съёжившись под тяжестью чего-то на небе, и ярко и сильно светилось в темноте её <em>чело</em> — сияла печать на её лбу, тот самый знак, яркий и горячий, как звезда!</p>
+<p>Было так, будто какой-то неимоверный, колоссальный сон властвует над ней — она спит, но этот сон терзает её! Она закрыла свои огромные глаза — и её гигантское прекрасное лицо судорожно перекосилось и исказилось болью!</p>
+<p>Она будто рождает кого-то или что-то из своей груди и чела — и вдруг она не выдержала и закричала ясным звонким несокрушимым криком на всё небо!</p>
+<p>И из её лба, из этой сияющей печати-знака, взлетели вверх в ночное небо <em>звёзды</em>! Целые тысячи ослепительно сияющих огней звёзд вылетели из неё широкой огненной волной — они взлетали высоко и разлетались широкими, великолепными сияющими дугами и полукругами над всем чёрным ночным небом! Это было красивее и страшнее любой феерии, которую можно увидеть человеческому глазу!</p>
+<p>И среди всех этих тысяч звёзд одна-единственная из них — одна яркая звезда! — отделилась в сторону и с высоким звонким гудящим звуком, со свистящим огненным криком понеслась прямо В <em>мою</em> <em>сторону</em>! Она летела прямо на меня сквозь пространство — будто она <em>искала</em> <em>меня</em> и знала, где я стою под тополем!</p>
+<p>Я видел её огонь, летящий на меня — я успел осознать её близость за одну бесконечную долю секунды — и она врезалась в землю или в воздух у меня над головой и <em>разлетелась</em> с треском и ревом на тысячу сверкающих искр!</p>
+<p>Огненный удар подбросил меня вверх с земли и ударом снова швырнул меня вниз на грязную холодную землю — а вместе с этим обвалился вокруг меня и рухнул с невообразимым грохотом весь мир вокруг, гремящий и падающий надо мной как разбитые скалы!</p>
+<p>Это был осколочный снаряд или бомба взрыва тяжёлого артиллерийского снаряда — видение бога и войны в одно и то же мгновение стали одной и той же тканью!</p>
+<p class="sep">* * *</p>
+<p>Меня нашли совсем близко у подножия того самого тополя — лежащего под пластом и комьями земли, с множеством ран на мне, покрытого грязью и кровью.</p>
+<p>Я не знал потом ни дней, ни часов, в которых меня переносили от одной жизни к другой.</p>
+<p>Я лежал в глубоком подвале — в подземелье с каменными потолками — и прямо над моей головой, сквозь толщу камня и земли, беспрерывно стонали, гудели и рычали тяжёлые орудия.</p>
+<p>Потом я лежал на дне большой телеги или фургона — и меня трясло и подбрасывало вверх при каждом ударе колеса на выбоинах пустых разбитых полей.</p>
+<p>Большую часть всего этого времени я лежал во сне или совсем без сознания — мёртвая влажная сырость, туман и тяжесть покрывали мою голову. Но чем <em>глубже</em> я спал, тем живее и мощнее во мне становилось это странное чувство внутри, не оставлявшее меня ни на одну минуту: меня куда-то неудержимо тянет, я двигаюсь за какой-то высшей силой, которая стала полной хозяйкой и поводырём моего больного тела!</p>
+<p>Меня положили на солому в старом тёмном сарае — вокруг было сырое сено и дух коровника, кто-то из проходящих невидимых в темноте людей тяжело наступил ногой мне прямо на больную руку, и от боли я вздохнул сквозь сон, но моё внутреннее «Я» не останавливалось на месте — его жгло дальше, его тянуло прочь отсюда сильнее всякой физической боли, куда-то к небу или к цели впереди!</p>
+<p>Снова я оказался в телеге, позже лежал уже на носилках — меня несли в чьих-то сильных руках. И с каждым новым днём или каждым новым мигом я всё сильнее ощущал, что меня <em>куда</em>-ТО <em>приказали</em> доставить и вручить туда, что мне предписано дойти до одного определённого места — и я чувствовал теперь уже совсем близко, что должно непременно быть по ту сторону моего пути. Я не чувствовал ничего, кроме одного этого сильного, чистого толчка в сердце: попасть туда! Увидеть конец этой дороги!</p>
+<p>И вот я достиг этого места — вот оно уже пришло!</p>
+<p>Это была ночь — большой длинный зал, где лежали рядами раненые, прямо на низко стеленных на деревянных полах матрацах, с простыми военными одеялами и слабыми подвешенными лампами на стенах. Я был в эту минуту совершенно при полном ясном сознании — только что за мгновение до этого мне было особенно ощутимо сильным это внутреннее притяжение, и вот теперь оно стихло и утихло внутри меня с тихой тяжестью.</p>
+<p>«Я на месте — я прибыл туда, куда меня звали» — просто и ясно понял я внутри себя.</p>
+<p>Я медленно повернул голову вправо и огляделся вокруг себя на матрацах зала.</p>
+<p>Плотно рядом с моим матрацем на полу лежал <em>другой</em> матрац. И на этом матраце лежал раненый — и этот человек сейчас как раз наклонился вперёд надо мной со своей подушки и смотрел прямо мне в лицо!</p>
+<p>У него на лбу был <em>знак</em>.</p>
+<p>Это был Макс Демиан.</p>
+<p>Я не мог говорить — мои губы и рот были пересохшими, связанными раной и слабостью; но и он сам не говорил — либо не мог, либо не хотел нарушать эту тишину. Он просто смотрел на меня. На его бледном лице и на его лбе лежал мягкий золотой блеск маленькой масляной лампы или внутреннего фонаря, которая висела прямо над ним на длинной проволоке на стене.</p>
+<p>Он улыбнулся мне.</p>
+<p>Нескончаемо долго — целую бесконечную вечность, в которой не было ни лет, ни ожогов, ни войны — он смотрел мне прямо в мои открытые глаза. Не спеша, очень медленно и с предельной осторожностью он подвигал своё бледное лицо всё ближе и ближе к моему, пока наши лица оказались уже совсем рядом — почти касаясь носом и щекой над холодными одеялами.</p>
+<p>— Синклер, — сказал он мне шёпотом — очень тихо, бережно, чтобы не заставлять мою грудь отвечать ему звуком.</p>
+<p>Я моргнул ему и дал ему тихий знак глазами — дал понять, что я его слышу, что я понимаю каждое его слово и его здесь присутствие!</p>
+<p>Он снова мягко улыбнулся — и в этой улыбке было немного жалости — жалости не жестокой, а той святой жалости старшего брата к младшему, который так долго шёл по тёмной дороге и теперь выбит из сил и иссечён ранами.</p>
+<p>— Маленький мальчик!.. — сказал он мне с этой тёплой улыбкой — и всё так тихо шептал.</p>
+<p>Теперь его рот находился уже совсем близко к моему рту — в нескольких сантиметрах в воздухе ночной комнаты. Он говорил медленно и легко шептал каждую фразу:</p>
+<p>— Помнишь ли ты ещё... Франца Кромера?</p>
+<p>Я зажмурил и поморгал ему глазами в знак того, что помню каждого — каждого мальчика в нашем родном городе, каждую арку под мостом, каждую копейку из разбитой копилки! — и даже смог улыбнуться ему в ответ.</p>
+<p>— Слушай, маленький Синклер, слушай меня внимательно, — сказал он мягко и продолжил шёпотом. — Мне теперь придётся от тебя уйти... Возможно, я ещё понадоблюсь тебе в твоей жизни — когда-нибудь потом. Против Кромера — против какого-нибудь Кромера — или против другого, ещё более сильного, чем Кромер. Но слушай главное, новое для тебя: если ты позовёшь меня тогда — я уже приду не таким внешним и не таким грубо-телесным, как прежде. Не приеду верхом на лошади и не приду в плаще, приезжая поездом на железную дорогу... Понимаешь, как это будет? Тогда тебе нужно будет слушать <em>внутрь</em> <em>себя</em> <em>самого</em> — спускаться в самого себя — и слушать тихий голос внутри. И там, внутри себя, ты заметишь и почувствуешь: я всё это время был В <em>тебе</em> <em>самом</em>. Я сидел внутри тебя. Понимаешь ты меня, Синклер?</p>
+<p>Я снова подал ему знак глазами — и слёзы потихоньку текли по моим вискам из открытых глаз прямо в уголки рта — солёные тёплые слёзы.</p>
+<p>Он немного подождал — лампа над ним слегка качнулась в сквозняке.</p>
+<p>— И вот ещё что последнее... Есть ещё одна вещь, которую я должен передать тебе. Моя мать — Фрау Ева — сказала мне перед этим один раз: если когда-нибудь тебе будет совсем худо, больно и совсем худо на душе — если ты будешь ранен и уставший, — тогда я должен буду передать тебе от неё тот поцелуй, который она передала мне вместе с тобой, тот её поцелуй, который она мне дала для тебя... — Он помолчал секунду и сказал очень нежно: — Закрой сейчас свои глаза, Синклер! Закрой глаза.</p>
+<p>Я покорно, как покорный мальчик делает самое простое обещанное движение, закрыл свои глаза — и закрыл их навсегда в этот миг против всей войны.</p>
+<p>И я почувствовал очень лёгкий, совсем лёгкий и тёплый <em>поцелуй</em> — поцелуй на своих губах. На моих губах, на которых всё это время с фронта, через все перевозки и все матрацы, всегда оставалась стоять и сохнуть хоть одна маленькая полоска крови, которую никак не хотела смыть никакая сестринская вода и которая не уходила, пока он не коснулся её этим тёплым поцелуем.</p>
+<p>И потом я тихо и глубоко <em>заснул</em>.</p>
+<p class="sep">* * *</p>
+<p>Утром меня разбудили — пришли медсёстры или врач с санитарами, чтобы сделать мне перевязку и проверить бинты на ранах.</p>
+<p>Когда я наконец совершенно проснулся после долгого тяжёлого сна и стал вполне ясно различать свет в окнах зала, я быстро и с волнением обернулся к соседнему матрацу, стоявшему рядом с моим с той самой стороны, где ночью лежал и смотрел на меня Макс Демиан.</p>
+<p>На соседнем матраце лежал совершенно <em>другой</em>, чужой для меня человек — раненый солдат, которого я никогда в жизни прежде не видел и не знал! Он лежал со своей ватной повязкой и спал с приоткрытым ртом — просто один из незнакомых людей большого лазарета!</p>
+<p>Перевязка моих ран была болезненной — туго стягивали ткань, и раны кричали болью при каждом движении. И всё, что случалось со мной потом, каждый новый миг моего выздоровления, каждая бессонная ночь и каждая больная перемена в моём теле — всё это <em>болело</em> и стоило мне жгучей боли.</p>
+<p>Но когда я иногда нахожу внутри себя ключ — когда я умею на мгновение остановить суету и боль и полностью спуститься <em>внутрь</em> <em>самого</em> <em>себя</em>, в самую глубину внутреннего моего «Я», туда вниз, где в тёмном, бездонном гладком зеркале спят и снова и снова засыпают все мои сновидческие и судьбоносные <em>образы</em>, —</p>
+<p>тогда мне больше ничего не требуется и никого не нужно искать поездами и муками в чужих городах:</p>
+<p>мне достаточно только наклониться <em>над</em> <em>этим</em> <em>тёмным</em> <em>чёрным</em> <em>зеркалом</em> — посмотреть вглубь его тихой поверхности —</p>
+<p>и увидеть там <em>моё</em> <em>собственное</em> <em>отражение</em> — своё лицо, которое теперь наконец совершенно похоже на <em>его</em> лицо — на лицо Макса Демиана, моего друга, моего проводника и моей самой собственной души.</p></div><section class="persons"><h2>Действующие лица и образы</h2><div class="tags"><a href="personazhi.html#sinclair">Эмиль Синклер</a><a href="personazhi.html#demian">Макс Демиан</a><a href="personazhi.html#eva">Фрау Ева</a><a href="personazhi.html#kromer">Франц Кромер</a><a href="personazhi.html#ptitsa-i-yaico">Птица и яйцо мира</a><a href="personazhi.html#kain-znak">Знак Каина</a><a href="personazhi.html#mesto-front">Фландрское небо и лазарет</a></div></section></article><nav class="pager" aria-label="Следующая и предыдущая страницы"><a class="prev" href="eva.html" rel="prev"><small>← Глава седьмая</small><span>Госпожа Ева</span></a><a class="next" href="o-knige.html" rel="next"><small>После романа →</small><span>О книге и её судьбе</span></a></nav></main>
+<footer class="foot"><p>«Демиан» Германа Гессе — история юности Эмиля Синклера. Предисловие автора и восемь глав романа, словарь героев, символов и мест, страница о судьбе книги.</p><p>Текст глав изложен от первого лица на русском языке по немецкому оригиналу 1919 года. Три темы оформления, размер шрифта, закладки и место остановки сохраняются на вашем устройстве. Листать страницы можно клавишами ← и →.</p><p>Навигация: <a href="index.html">оглавление</a> · <a href="dva-mira.html">читать с начала</a> · <a href="personazhi.html">герои и образы</a> · <a href="o-knige.html">о книге</a></p></footer>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх">↑ Наверх</button>
+<script>window.DEMIAN_META={"index": {"file": "index.html", "title": "Демиан — Герман Гессе"}, "predislovie": {"file": "predislovie.html", "title": "Предисловие автора"}, "dva-mira": {"file": "dva-mira.html", "title": "Глава первая. Два мира"}, "kain": {"file": "kain.html", "title": "Глава вторая. Каин"}, "razboynik": {"file": "razboynik.html", "title": "Глава третья. Разбойник"}, "beatrice": {"file": "beatrice.html", "title": "Глава четвёртая. Беатриче"}, "ptitsa": {"file": "ptitsa.html", "title": "Глава пятая. Птица пробивается из яйца"}, "iakov": {"file": "iakov.html", "title": "Глава шестая. Борьба Иакова"}, "eva": {"file": "eva.html", "title": "Глава седьмая. Госпожа Ева"}, "konec": {"file": "konec.html", "title": "Глава восьмая. Начало конца"}, "personazhi": {"file": "personazhi.html", "title": "Герои, символы и места"}, "o-knige": {"file": "o-knige.html", "title": "О книге: судьба «Демиана»"}};window.DEMIAN_ORDER=["predislovie", "dva-mira", "kain", "razboynik", "beatrice", "ptitsa", "iakov", "eva", "konec", "personazhi", "o-knige"];</script>
+<script>
+(function(){
+"use strict";
+var KEY="demian:";
+var root=document.documentElement;
+function get(k,d){try{var v=localStorage.getItem(KEY+k);return v===null?d:v}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(KEY+k,v)}catch(e){}}
+function readJSON(k,d){try{return JSON.parse(get(k,""))||d}catch(e){return d}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+var PAGES=window.DEMIAN_PAGES||null;
+var ORDER=(window.DEMIAN_ORDER||[]).slice();
+var META=window.DEMIAN_META||{};
+function slugToFile(s){return (META[s]&&META[s].file)||(s==="index"?"index.html":s+".html")}
+function isKnownSlug(s){return s==="index"||(META[s]!==undefined)||(PAGES&&PAGES[s]!==undefined)}
+
+/* themes */
+function applyTheme(t){
+ if(t!=="paper"&&t!=="sepia"&&t!=="night")t="paper";
+ root.setAttribute("data-theme",t);
+ paintThemeButtons();
+}
+function paintThemeButtons(){
+ var t=root.getAttribute("data-theme")||"paper";
+ var bs=document.querySelectorAll("[data-set-theme]");
+ for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-set-theme")===t?"true":"false");
+}
+applyTheme(root.getAttribute("data-theme")||"paper");
+
+function changeFs(d){
+ var c=parseInt(root.getAttribute("data-fs")||"1",10);
+ if(isNaN(c))c=1;
+ c=Math.max(0,Math.min(3,c+d));
+ root.setAttribute("data-fs",String(c));
+ set("fs",String(c));
+}
+
+/* scroll & progress */
+function pos(){
+ var h=document.documentElement;
+ var max=h.scrollHeight-h.clientHeight;
+ return max>0?Math.min(1,Math.max(0,(window.pageYOffset||h.scrollTop||0)/max)):0;
+}
+function scrollToPos(p){
+ var h=document.documentElement;
+ var max=Math.max(0,h.scrollHeight-h.clientHeight);
+ window.scrollTo(0,max*p);
+}
+function scrollToEl(id){
+ var el=document.getElementById(id);
+ if(el){
+  var y=el.getBoundingClientRect().top+(window.pageYOffset||root.scrollTop||0)-Math.max(80,document.querySelector(".top")?document.querySelector(".top").offsetHeight+22:90);
+  window.scrollTo(0,Math.max(0,y));
+ }else{
+  window.scrollTo(0,0);
+ }
+}
+function applyFragment(hashStr){
+ if(!hashStr)return false;
+ hashStr=hashStr.replace(/^#/,"");
+ var m=hashStr.match(/^(?:pos=)([0-9.]+)$/);
+ if(m){
+  restoringUntil=Date.now()+900;
+  var f=parseFloat(m[1]);
+  setTimeout(function(){scrollToPos(f)},30);
+  setTimeout(function(){scrollToPos(f)},180);
+  return true;
+ }
+ if(hashStr==="toc"){
+  setTimeout(function(){scrollToEl("toc")},30);
+  return true;
+ }
+ setTimeout(function(){scrollToEl(hashStr)},40);
+ return true;
+}
+
+var restoringUntil=Date.now()+700;
+var bar=document.getElementById("bar");
+var toTop=document.getElementById("to-top");
+var curSlug=document.body.getAttribute("data-slug")||"index";
+var curTitle=document.title;
+var tick=false;
+function currentBookmarkTitle(){
+ var h1=document.querySelector(".ch h1");
+ if(h1)return h1.textContent;
+ return curTitle.split(" — ")[0];
+}
+function onScroll(){
+ if(tick)return;
+ tick=true;
+ requestAnimationFrame(function(){
+  tick=false;
+  var p=pos();
+  if(bar){
+   var showP=(curSlug!=="index");
+   bar.style.width=showP?(p*100).toFixed(1)+"%":"0%";
+  }
+  if(toTop){
+   if((window.pageYOffset||0)>900&&curSlug!=="index")toTop.classList.add("show");
+   else toTop.classList.remove("show");
+  }
+  if(curSlug!=="index"&&Date.now()>restoringUntil){
+   set("last",JSON.stringify({slug:curSlug,file:slugToFile(curSlug),title:currentBookmarkTitle(),pos:+p.toFixed(3)}));
+   if(p>0.85){
+    var rd=readJSON("read",{});
+    if(!rd[curSlug]){rd[curSlug]=1;set("read",JSON.stringify(rd))}
+   }
+  }
+ });
+}
+window.addEventListener("scroll",onScroll,{passive:true});
+
+/* bookmark button */
+function paintBookmark(){
+ var bm=document.getElementById("bm");
+ if(!bm||curSlug==="index")return;
+ var all=readJSON("bm",{});
+ var on=!!all[curSlug];
+ bm.setAttribute("aria-pressed",on?"true":"false");
+ bm.textContent=on?"Закладка стоит (снять)":"Поставить закладку";
+}
+
+/* home widgets */
+function paintHome(){
+ if(!document.getElementById("toc"))return;
+ curSlug="index";
+ var last=readJSON("last",null),rs=document.getElementById("resume");
+ if(rs){
+  if(last&&last.slug&&last.slug!=="index"&&(META[last.slug]||!PAGES||PAGES[last.slug])){
+   var f=last.file||slugToFile(last.slug);
+   var pct=Math.round((last.pos||0)*100);
+   var label=last.title||last.slug;
+   rs.hidden=false;
+   rs.innerHTML='<div>Вы остановились: <a href="'+esc(f)+'#pos='+(last.pos||0)+'" data-pagelink="1">'+esc(label)+'</a> ('+pct+'%)</div><small>Место чтения сохраняется автоматически, пока вы листаете страницы.</small>';
+  }else rs.hidden=true;
+ }
+ listBookmarks();
+ paintTocStates();
+}
+function listBookmarks(){
+ var box=document.getElementById("mine"),ul=document.getElementById("bm-list");
+ if(!box||!ul)return;
+ var all=readJSON("bm",{}),ks=Object.keys(all);
+ box.hidden=ks.length===0;
+ var html="";
+ for(var i=0;i<ks.length;i++){
+  var k=ks[i],it=all[k]||{};
+  var f=it.file||slugToFile(k);
+  var title=it.title||k;
+  var pc=Math.round((it.pos||0)*100);
+  html+='<li><a href="'+esc(f)+'#pos='+(it.pos||0)+'" data-pagelink="1">'+esc(title)+' ('+pc+'%)</a><button type="button" data-del="'+esc(k)+'">Удалить</button></li>';
+ }
+ ul.innerHTML=html;
+}
+function paintTocStates(){
+ var bm=readJSON("bm",{}),rd=readJSON("read",{});
+ var sts=document.querySelectorAll(".toc .st[data-st]");
+ for(var i=0;i<sts.length;i++){
+  var s=sts[i].getAttribute("data-st"),txt="";
+  var cls="st";
+  if(bm[s]){txt="· закладка";cls+=" has-bm"}
+  else if(rd[s]){txt="· прочитано"}
+  sts[i].textContent=txt;
+  sts[i].className=cls;
+ }
+}
+
+/* header active links */
+function paintNav(){
+ var links=document.querySelectorAll(".top .links a");
+ for(var i=0;i<links.length;i++){
+  var href=links[i].getAttribute("href")||"";
+  var file=href.split("#")[0];
+  var on=(file==="index.html"&&curSlug==="index")||(file===slugToFile(curSlug));
+  if(on)links[i].setAttribute("aria-current","page");
+  else links[i].removeAttribute("aria-current");
+ }
+}
+
+/* in-place rendering fallback (for single-file hosting), embedded on index.html */
+function renderInPlace(slug,hashStr,pushHistory){
+ if(!PAGES||!PAGES[slug])return false;
+ var pg=PAGES[slug];
+ curSlug=slug;
+ curTitle=pg.docTitle;
+ document.title=pg.docTitle;
+ document.body.className=pg.bodyClass;
+ if(slug==="index")document.body.removeAttribute("data-slug");
+ else document.body.setAttribute("data-slug",slug);
+ var main=document.querySelector("main");
+ if(main){
+  main.className=pg.mainClass;
+  main.removeAttribute("style");
+  main.innerHTML=pg.main;
+  main.setAttribute("id",main.getAttribute("id")||"main");
+  if(slug==="index")main.removeAttribute("id");else main.setAttribute("id","main");
+ }
+ paintBookmark();
+ paintNav();
+ paintThemeButtons();
+ if(slug==="index")paintHome();
+ onScroll();
+ if(pushHistory){
+  var url=slugToFile(slug)+(hashStr?hashStr:"");
+  try{history.pushState({slug:slug}, "", url)}catch(e){
+   try{location.hash=hashStr?hashStr.replace(/^#/,"page="):"page="+slug}catch(e2){}
+  }
+ }
+ window.scrollTo(0,0);
+ if(hashStr)applyFragment(hashStr);
+ return true;
+}
+
+/* Probe once per session whether sibling .html files are really hosted */
+var realFilesChecked=null; /* null = unknown, true/false once checked */
+function checkRealFiles(testFile){
+ return new Promise(function(resolve){
+  var done=false;
+  function fin(v){if(!done){done=true;resolve(v)}}
+  setTimeout(function(){fin(false)},1500);
+  try{
+   fetch(testFile+"?probe=1",{method:"GET",cache:"no-store",credentials:"same-origin"}).then(function(r){
+    if(!r.ok){fin(false);return}
+    return r.text();
+   }).then(function(txt){
+    if(txt===undefined){fin(false);return}
+    var re=new RegExp('name="demian-page"[^>]*content="'+testFile.replace(/\.html$/,"")+'"');
+    fin(re.test(txt));
+   }).catch(function(){fin(false)});
+  }catch(e){fin(false)}
+ });
+}
+
+function navigateTo(href,opts){
+ opts=opts||{};
+ var a=document.createElement("a");
+ a.href=href;
+ var file=a.getAttribute("href").split("#")[0].split("?")[0];
+ var idx=file.lastIndexOf("/");
+ var base=idx>=0?file.slice(idx+1):file;
+ var hash=a.hash||"";
+ if(!/\.html$/i.test(base))return;
+ var targetSlug=base.replace(/\.html$/i,"");
+ if(targetSlug==="index"&&curSlug==="index"&&!opts.force){
+  if(hash)applyFragment(hash);else window.scrollTo(0,0);
+  return;
+ }
+ /* Real local .html files side by side: let browser open the real file */
+ if(location.protocol==="file:"){
+  window.location.href=href;
+  return;
+ }
+ /* Same rendered document in single-file mode -> just apply hash */
+ if(targetSlug===curSlug){
+  if(hash)applyFragment(hash);
+  return;
+ }
+ function goFallback(){
+  if(PAGES&&PAGES[targetSlug]){
+   renderInPlace(targetSlug,hash,true);
+  }else{
+   window.location.href=href;
+  }
+ }
+ if(realFilesChecked===true){window.location.href=href;return}
+ if(realFilesChecked===false){goFallback();return}
+ /* Only index carries embedded PAGES; subpages on real hosts navigate directly unless probe fails */
+ if(!PAGES||!PAGES[targetSlug]){window.location.href=href;return}
+ checkRealFiles(base).then(function(ok){
+  realFilesChecked=ok;
+  if(ok)window.location.href=href;
+  else goFallback();
+ });
+}
+
+/* Delegated click handling */
+document.addEventListener("click",function(e){
+ var t=e.target;
+ if(!t||!t.closest)return;
+ var thBtn=t.closest("[data-set-theme]");
+ if(thBtn){
+  var th=thBtn.getAttribute("data-set-theme");
+  applyTheme(th);set("theme",th);return;
+ }
+ if(t.closest("#fs-up")){changeFs(1);return}
+ if(t.closest("#fs-down")){changeFs(-1);return}
+ if(t.closest("#to-top")){window.scrollTo({top:0,behavior:"smooth"});return}
+ var chip=t.closest(".chip[data-filter]");
+ if(chip){
+  var f=chip.getAttribute("data-filter");
+  var chips=document.querySelectorAll(".chip[data-filter]");
+  for(var i=0;i<chips.length;i++)chips[i].setAttribute("aria-pressed",chips[i]===chip?"true":"false");
+  var groups=document.querySelectorAll(".toc-group");
+  for(var j=0;j<groups.length;j++)groups[j].hidden=!(f==="all"||groups[j].getAttribute("data-group")===f);
+  return;
+ }
+ var del=t.closest("[data-del]");
+ if(del){
+  var k=del.getAttribute("data-del");
+  var all=readJSON("bm",{});delete all[k];set("bm",JSON.stringify(all));
+  listBookmarks();paintTocStates();return;
+ }
+ var bmBtn=t.closest("#bm");
+ if(bmBtn&&curSlug!=="index"){
+  var map=readJSON("bm",{});
+  if(map[curSlug])delete map[curSlug];
+  else map[curSlug]={title:currentBookmarkTitle(),pos:+pos().toFixed(3),file:slugToFile(curSlug)};
+  set("bm",JSON.stringify(map));
+  paintBookmark();return;
+ }
+ var link=t.closest("a[href]");
+ if(link){
+  var href=link.getAttribute("href");
+  if(!href||href.indexOf("mailto:")===0||href.indexOf("http")===0)return;
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+  if(link.hasAttribute("data-raw"))return;
+  if(/\.html(\?[^#]*)?(#.*)?$/i.test(href)||/^#[a-zA-Z0-9_-]+$/.test(href)){
+   if(/^#/.test(href)){
+    e.preventDefault();
+    applyFragment(href);
+    return;
+   }
+   e.preventDefault();
+   navigateTo(href);
+  }
+ }
+});
+
+/* Keyboard paging with ← and → */
+document.addEventListener("keydown",function(e){
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ var t=e.target&&e.target.tagName;
+ if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT")return;
+ var rel=e.key==="ArrowRight"?"next":e.key==="ArrowLeft"?"prev":null;
+ if(!rel)return;
+ var a=document.querySelector('nav.pager a[rel="'+rel+'"]');
+ if(a){e.preventDefault();navigateTo(a.getAttribute("href"))}
+});
+
+/* history sync for in-place mode */
+window.addEventListener("popstate",function(){
+ if(PAGES){
+  var s=slugFromLocation();
+  if(s&&s!==curSlug&&PAGES[s]){
+   var h=location.hash||"";
+   renderInPlace(s,h,false);
+  }
+ }
+});
+
+function slugFromLocation(){
+ var m=location.pathname.match(/([A-Za-z0-9-]+)\.html$/i);
+ if(m){var s=m[1];if(isKnownSlug(s))return s}
+ var hm=location.hash.match(/^#(?:page=|\/)([A-Za-z0-9-]+)$/);
+ if(hm&&isKnownSlug(hm[1]))return hm[1];
+ return null;
+}
+
+/* boot */
+(function init(){
+ var fromUrl=slugFromLocation();
+ if(fromUrl&&fromUrl!==curSlug&&PAGES&&PAGES[fromUrl]){
+  renderInPlace(fromUrl,location.hash||"",false);
+ }else{
+  if(curSlug==="index"){paintHome();curSlug="index"}
+  paintBookmark();paintNav();onScroll();
+  if(location.hash)applyFragment(location.hash);
+  window.addEventListener("load",function(){
+   if(location.hash)applyFragment(location.hash);
+   onScroll();
+  });
+ }
+ window.addEventListener("hashchange",function(){
+  if(location.hash&&location.hash.indexOf("page=")!==0&&location.hash.indexOf("#/")!==0){
+   applyFragment(location.hash);
+  }
+ });
+})();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Глава седьмая. Госпожа Ева — Демиан — Герман Гессе</title>
+<meta name="description" content="В старом кожаном альбоме Эмиль узнаёт женщину из своего самого сокровенного сна — мать Макса Демиана. В её доме он находит общину мечты, но и предчувствие бури.">
+<meta name="demian-page" content="eva">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2212%22%20fill=%22%23f4eee1%22/%3E%3Cellipse%20cx=%2232%22%20cy=%2238%22%20rx=%2216%22%20ry=%2221%22%20fill=%22%234f3c2b%22/%3E%3Cpath%20d=%22M32%206%20C44%2010%2052%2018%2050%2026%20C44%2024%2038%2020%2034%2018%20C36%2026%2036%2032%2032%2040%20C28%2032%2026%2022%2022%2012%20Z%22%20fill=%22%23d99b2b%22/%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("demian:theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"night":"paper";}document.documentElement.setAttribute("data-theme",t);var f=localStorage.getItem("demian:fs");if(f)document.documentElement.setAttribute("data-fs",f);}catch(e){document.documentElement.setAttribute("data-theme","paper")}})();</script>
+<style>
+:root{--fs:19px;--bg:#f4eee1;--surface:#fcf8ee;--ink:#262019;--muted:#6b5f4b;--accent:#1f5678;--accent-ink:#f5f9fc;--line:#ddd2ba;--tw1:#e7dcc2;--tw2:#c9ba92;--glass:#b3a073;--sun:#d99b2b;--stone:#4f3c2b;--oak:#7c5935;--sky:#efe6d1;--soft-accent:rgba(31,86,120,.09)}
+[data-theme=sepia]{--bg:#e9dfc3;--surface:#f3ead2;--ink:#2e251a;--muted:#695a41;--accent:#6e3b1b;--accent-ink:#fdf7ec;--line:#d1c29d;--tw1:#dbcba1;--tw2:#bda778;--glass:#a58c5c;--sun:#c17d22;--stone:#4d3622;--oak:#74502c;--sky:#e2d5b3;--soft-accent:rgba(110,59,27,.1)}
+[data-theme=night]{--bg:#10151c;--surface:#171e28;--ink:#dce1d7;--muted:#a0a493;--accent:#84b4d8;--accent-ink:#0d151d;--line:#283240;--tw1:#1a232f;--tw2:#2a3544;--glass:#3c495c;--sun:#d6a33b;--stone:#8793a3;--oak:#6d5d4b;--sky:#141c26;--soft-accent:rgba(132,180,216,.12)}
+[data-fs="0"]{--fs:17px}[data-fs="2"]{--fs:21px}[data-fs="3"]{--fs:23px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:8.5rem;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype","Book Antiqua","PT Serif",Georgia,serif;font-size:var(--fs);line-height:1.76;-webkit-text-size-adjust:100%;transition:background-color .2s ease,color .2s ease}
+@media (prefers-reduced-motion:reduce){body{transition:none}}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+button{font-family:inherit}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:40;background:transparent;pointer-events:none}
+.progress span{display:block;height:100%;width:0;background:var(--accent)}
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem 1.3rem;padding:.65rem clamp(1rem,4vw,2.4rem);background:var(--bg);border-bottom:1px solid var(--line);font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.8rem;line-height:1.3}
+.brand{font-family:"Iowan Old Style","Palatino Linotype","PT Serif",Georgia,serif;font-weight:600;font-size:1.2rem;text-decoration:none;color:var(--ink);letter-spacing:.03em}
+.links{display:flex;gap:.95rem;flex:1;flex-wrap:wrap}
+.links a{color:var(--muted);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent)}
+.tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;background:transparent;color:var(--muted);border:0;padding:.34rem .68rem;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.seg button:hover:not([aria-pressed=true]){color:var(--ink);background:var(--soft-accent)}
+/* home */
+.home{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem) 2.5rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:2.4rem;align-items:center;padding:clamp(2.2rem,6vw,4.6rem) 0 1.8rem}
+.hero .author{margin:0 0 .2rem;color:var(--muted);font-style:italic;font-size:1.06rem}
+.hero .year-tag{margin:0 0 .9rem;font:.76rem "Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(3rem,8.5vw,5.4rem);line-height:1;margin:0;font-weight:500;letter-spacing:-.025em}
+.subtitle-book{margin:.65rem 0 1.35rem;font-style:italic;color:var(--muted);font-size:1.14rem}
+.lead{max-width:35rem;margin:0 0 1.45rem;font-size:1.04rem;line-height:1.68;color:var(--ink)}
+.epi{margin:0 0 1.7rem;padding:0 0 0 1.1rem;border-left:2px solid var(--accent);max-width:31rem}
+.epi p{margin:0;font-style:italic;line-height:1.6}
+.epi footer{margin-top:.45rem;color:var(--muted);font-size:.84rem;font-family:"Segoe UI",system-ui,sans-serif}
+.cta{display:flex;gap:.65rem;flex-wrap:wrap}
+.btn{display:inline-block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.88rem;padding:.6rem 1.05rem;border:1px solid var(--accent);border-radius:6px;color:var(--accent);text-decoration:none;background:transparent;cursor:pointer}
+.btn:hover{background:var(--soft-accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.main:hover{filter:brightness(1.08);background:var(--accent)}
+.resume{margin:1.3rem 0 0;padding:.8rem 1.05rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;max-width:35rem;line-height:1.5}
+.resume small{display:block;color:var(--muted);font-size:.78rem;margin-top:.15rem}
+.fig-wrap{margin:0}
+.fig-wrap svg.dehn{display:block;width:100%;height:auto;max-height:25rem}
+.fig-cap{margin:.5rem 0 0;text-align:center;font:.76rem "Segoe UI",system-ui,sans-serif;color:var(--muted);font-style:italic}
+.dehn .tw1{fill:var(--tw1)}.dehn .tw2{fill:var(--tw2)}.dehn .glass{fill:var(--glass)}.dehn .sky{fill:var(--sky)}
+.dehn .sun{fill:var(--sun)}.dehn .stone{fill:var(--stone)}.dehn .oak{fill:var(--oak)}
+.dehn .inkf{fill:var(--ink)}.dehn .ac{fill:var(--accent)}
+.dehn .nostroke{stroke:none}.dehn .l-stone{fill:none;stroke:var(--stone)}.dehn .l-bg{fill:none;stroke:var(--bg)}.dehn .l-acc{fill:none;stroke:var(--accent)}
+.mine{margin:.5rem 0 1.4rem;padding:1.1rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.mine h2{margin:0 0 .6rem;font-size:1.18rem;font-weight:600}
+.mine ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.mine li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.42rem 0;border-top:1px solid var(--line);line-height:1.45}
+.mine li:first-child{border-top:0}
+.mine a{text-decoration:none}
+.mine a:hover{text-decoration:underline}
+.mine button{font:inherit;font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline;white-space:nowrap}
+.mine button:hover{color:var(--ink)}
+.toc{margin-top:.5rem}
+.toc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;margin:1.8rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.toc-head h2{margin:0;font-size:1.55rem;font-weight:600;letter-spacing:-.01em}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{font:.8rem "Segoe UI",system-ui,sans-serif;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
+.chip:hover{color:var(--ink);border-color:var(--muted)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.toc-group h3{margin:1.6rem 0 .65rem;font-size:1.02rem;color:var(--muted);font-weight:600;font-family:"Segoe UI",system-ui,sans-serif}
+.toc-group[hidden]{display:none}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));gap:.65rem}
+.toc li a{display:block;height:100%;padding:.8rem .95rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,transform .15s ease}
+.toc li a:hover{border-color:var(--accent);transform:translateY(-1px)}
+.toc .t{display:block;font-weight:600;font-size:.98rem;line-height:1.35}
+.toc .s{display:block;margin-top:.25rem;font-size:.86rem;line-height:1.46;color:var(--muted)}
+.toc .k{display:block;margin-top:.42rem;font:.72rem "Segoe UI",system-ui,sans-serif;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.toc .st{font-style:normal;text-transform:none;letter-spacing:0;margin-left:.35em;color:var(--muted)}
+.toc .st.has-bm{color:var(--accent);font-weight:600}
+.note-about{margin-top:1.8rem;color:var(--muted);font-size:.88rem;line-height:1.6;max-width:50rem}
+/* reader */
+.reader{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:0 auto;padding:2.3rem 0 1rem}
+.ch{margin-bottom:1rem}
+.ch-head{margin-bottom:1.6rem;padding-bottom:1.25rem;border-bottom:1px solid var(--line)}
+.where{margin:0 0 .55rem;font-family:"Segoe UI",system-ui,sans-serif;font-size:.82rem;color:var(--muted)}
+.where a{color:var(--muted);text-decoration:none}
+.where a:hover{color:var(--accent);text-decoration:underline}
+.ch h1{margin:0;font-size:clamp(1.85rem,4.8vw,2.55rem);line-height:1.16;font-weight:600;letter-spacing:-.012em}
+.ch .sub{margin:.55rem 0 0;color:var(--muted);font-style:italic;font-size:.98em;line-height:1.45}
+.ch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:1rem}
+#bm{font:.8rem "Segoe UI",system-ui,sans-serif;background:var(--surface);color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.38rem .85rem;cursor:pointer}
+#bm:hover{background:var(--soft-accent)}
+#bm[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.rtime{font:.77rem "Segoe UI",system-ui,sans-serif;color:var(--muted)}
+.qblock{margin:0 0 2rem;padding:1.05rem 1.3rem;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 8px 8px 0}
+.qblock p{margin:0;text-indent:0;text-align:left;font-style:italic;line-height:1.65;font-size:.98em}
+.qblock footer{margin-top:.65rem;color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;font-size:.79rem;font-style:normal}
+.text{line-height:1.8}
+.text p{margin:0;text-align:justify;text-indent:1.45em;hyphens:auto;-webkit-hyphens:auto;orphans:3;widows:3}
+.text p.sep{text-indent:0;text-align:center;color:var(--muted);letter-spacing:.4em;margin:1.35rem 0;font-size:.9em}
+.text h2{font-size:1.32em;margin:2.3rem 0 .85rem;line-height:1.28;font-weight:600;scroll-margin-top:9rem}
+.text h2:first-child{margin-top:0}
+.text p.plain{text-indent:0;text-align:left;margin-bottom:1rem;color:var(--ink)}
+.text ul.clean{margin:0 0 1.2rem;padding-left:1.4em;text-indent:0}
+.text ul.clean li{margin:.35rem 0}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.cards li{padding:.9rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;scroll-margin-top:9rem;transition:border-color .2s ease}
+.cards li:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--soft-accent)}
+.cards h3{margin:0 0 .3rem;font-size:1.06em;line-height:1.3;font-weight:600}
+.cards p{margin:0;text-indent:0;text-align:left;font-size:.91em;color:var(--muted);line-height:1.62}
+.cards p b{color:var(--ink);font-weight:600}
+.persons{margin:2.4rem 0 0;padding-top:1.1rem;border-top:1px solid var(--line)}
+.persons h2{font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;margin:0 0 .75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tags a{font:.8rem/1 "Segoe UI",system-ui,sans-serif;padding:.5rem .75rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
+.tags a:hover{border-color:var(--accent);color:var(--accent)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:2.6rem 0 1.2rem}
+.pager a{display:flex;flex-direction:column;justify-content:center;padding:.85rem 1.05rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--surface);font-family:"Segoe UI",system-ui,sans-serif;transition:border-color .15s ease}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block;color:var(--muted);font-size:.75rem;margin-bottom:.2rem}
+.pager span{display:block;font-size:.92rem;font-weight:600;line-height:1.32}
+.pager .next{text-align:right;grid-column:2}
+.pager .prev{grid-column:1}
+.pager .to-toc{grid-column:1/-1;text-align:center;font-size:.84rem;padding:.6rem;color:var(--muted);background:transparent}
+.pager .to-toc span{display:inline;font-weight:400;font-size:.84rem}
+.foot{width:calc(var(--fs)*34);max-width:calc(100% - 2rem);margin:1.6rem auto 0;padding:1.4rem 0 2.6rem;border-top:1px solid var(--line);color:var(--muted);font:.79rem/1.65 "Segoe UI",system-ui,sans-serif}
+.foot p{margin:.3rem 0}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+.page-home .foot{width:auto;max-width:67.2rem}
+.to-top{position:fixed;right:1rem;bottom:1rem;z-index:25;font:.78rem "Segoe UI",system-ui,sans-serif;padding:.45rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.08);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{color:var(--ink);border-color:var(--accent)}
+@media (max-width:780px){
+ .hero{grid-template-columns:1fr;gap:1.2rem;padding-top:1.8rem}
+ .fig-wrap{order:-1;max-width:22rem;margin:0 auto;width:100%}
+ .fig-wrap svg.dehn{max-height:14rem}
+ .fig-cap{display:none}
+ .links{order:3;width:100%;flex-basis:100%;gap:.5rem 1rem}
+ .tools{margin-left:auto}
+ .text p{text-align:left}
+ .pager{grid-template-columns:1fr}
+ .pager .next,.pager .prev{grid-column:1}
+ .pager .next{text-align:left}
+}
+@media (max-width:460px){.tools{width:100%;margin-left:0}.tools .seg{flex:1;justify-content:space-between}.tools .seg button{flex:1}}
+@media print{
+ .top,.progress,.pager,#bm,.ch-actions,.to-top{display:none!important}
+ body,.qblock,.cards li,.toc li a{background:#fff!important;color:#000!important}
+ .reader,.foot{width:auto;max-width:100%}
+}
+
+</style>
+</head>
+<body class="page-reader" data-slug="eva">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top"><a class="brand" href="index.html">Демиан</a><nav class="links" aria-label="Разделы"><a href="index.html#toc">Оглавление</a> <a href="dva-mira.html">Читать с начала</a> <a href="personazhi.html">Герои и образы</a> <a href="o-knige.html">О книге</a></nav><div class="tools"><div class="seg" role="group" aria-label="Тема оформления"><button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button><button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button><button type="button" data-set-theme="night" aria-pressed="false">Ночь</button></div><div class="seg" role="group" aria-label="Размер шрифта"><button type="button" id="fs-down" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">А−</button><button type="button" id="fs-up" title="Увеличить шрифт" aria-label="Увеличить шрифт">А+</button></div></div></header>
+<main class="reader"><article class="ch"><div class="ch-head"><p class="where"><a href="index.html">Демиан</a> · Роман · глава седьмая</p><h1>Глава седьмая. Госпожа Ева</h1><p class="sub">Лицо со старой фотографии, сад у реки и люди, которые носят знак</p><div class="ch-bar ch-actions"><button type="button" id="bm" aria-pressed="false">Поставить закладку</button><span class="rtime">около 45 минут чтения</span></div></div><blockquote class="qblock"><p>Домой возвращаются никогда. Но там, где сходятся дружественные пути, весь мир на один час становится похож на дом.</p><footer>Фрау Ева · при первой встрече с Эмилем</footer></blockquote><div class="text"><p>В одни каникулы я пошёл взглянуть на дом, в котором много лет назад жили Макс Демиан и его мать.</p>
+<p>В небольшом саду вокруг дома гуляла и смотрела на цветы пожилая женщина. Я подошёл к ней, заговорил и узнал от неё, что она и есть владелица этого дома. Когда я спросил её про семью Демианов, она сразу их вспомнила — вспомнила очень хорошо и подробно, но сейчас, к сожалению, никто из бывших жильцов не знал и она не знала, где они теперь обитают.</p>
+<p>Она заметила, насколько сильно и искренне меня это занимает — и тронутая моим интересом пригласила меня с собой в дом, открыла старый кожаный фотоальбом, перелистала его несколько раз и нашла фотографию матери Макса Демиана. Она показала мне этот снимок.</p>
+<p>Я почти совсем плохо помнил её лицо — я ведь видел Фрау Демиан очень издалека, ещё в мальчиках, и лишь проходя мимо на улице.</p>
+<p>Но когда сейчас я опустил глаза на это маленькое карточное изображение — у меня перехватило дыхание и замерло биение сердца!</p>
+<p>Это была <em>она</em> — женщина из моего сна!</p>
+<p>Это было <em>тот</em> <em>самый</em> <em>образ</em>, который приходил ко мне в ту великую сновидческую ночь и которого я столько ночей рисовал в мыслях своей души! Высокая женщина, с фигурой сильной и почти немного мужественной в ширине и статности — очень похожая чертами лица и характером своего собственного сына Макса Демиана! Но на её лице читались одновременно черты материнской ласки, черты глубокой сдержанной строгости и знаки сильной, глубокой страсти, которую она не выпускает наружу. Она была прекрасной и неотразимо притягательной — и в то же время чуждой власти — недоступной без внутреннего посвящения! Женщина-Демон и Мать, Судьба и возлюбленная — в одном живом лице, напечатанном теперь на старой картонной фотографии!</p>
+<p>Дикая волна чуда прошла сквозь моё тело, когда я осознал с наглядной, осязаемой невозможностью-возможностью: женщина, которую я считал рождением собственных ночей, существует НА <em>земле</em> <em>настоящим</em> <em>телом</em>!</p>
+<p>Она на самом деле существует на земле — живая женщина, которая выглядит именно <em>так</em>! У неё на лице такие черты, которые несёт моя судьба! Она стоит где-то в этом мире и ходит по нему ногами, и смотрит глазами! И эта женщина — <em>мать</em> <em>Макса</em> <em>Демиана</em>!</p>
+<p class="sep">* * *</p>
+<p>Вскоре после этого открытия я отправился в путешествие — странное, неспокойное, никому кроме самого себя не объяснимое путешествие по пустым адресам и вокзалам.</p>
+<p>Я ездил беспорядочно из одного города в другой, от одной станции к следующей, следуя любой мимолётной догадке, мимолётному «а вдруг она там» — я искал эту женщину поездами и пешими шагами, останавливаясь то в маленьком городе, то на большом перроне!</p>
+<p>Были дни, когда мне на каждом шагу попадались фигуры женщин, которые как будто напоминали её — чем-то отзывались на неё, её перекликались со мной. Мне мерещился её силуэт на перекрёстке чужого города, её причёска у окна вагона в отходящем экспрессе. Она словно смеялась надо мной и манила меня за собой дальше по улицам, на железнодорожные вокзалы, в поезда, в далёкие кварталы — как в запутанном ночном сне, где все двери похожи на искомую дверь, но никогда не та.</p>
+<p>Были и другие дни — тяжёлые, пустые дни, когда я вдруг остро сознавал абсолютную нелепость и бессмысленность моего бегства по поездам! Тогда я бросал любой маршрут, садился надолго на скамейку в чужом парке, в гостиничном садике или в тесной душной зале ожидания вокзала — и поворачивался всем своим существом внутрь самого себя, пытаясь там, внутри, заново оживить и зажечь мыслью её образ.</p>
+<p>Но образ мой стал внутри меня стыдливым, пугливым и очень скользким. В отличие от тех лет, когда я с полной ясностью видел его ночью, теперь стоило мне ухватиться за него мыслью — он как будто исчезал из-под мысли и оставлял только пустоту и усталость!</p>
+<p>Почти ночами я совсем не мог заснуть. Спал я только урывками по четверть часа — лишь когда поезд, несущийся сквозь незнакомые луга и леса, укачивал меня мерным вздрагиванием вагона.</p>
+<p>Один раз в Цюрихе ко мне буквально прицепилась и заговорила какая-то невысокая молодая женщина — хорошенькая, очень смелая и лёгкая, с дерзким блеском в глазах. Я едва посмотрел на неё — пошёл мимо неё мимоходом, будто она была просто струёй ветра на улице. Мне казалось тогда, я скорее умру прямо на этом месте на мостовой, чем уделю хотя бы один час внимания какой-нибудь другой женщине! Я ясно ощущал, что судьба двигает меня к одному-единственному лицу, я чувствовал, что исполнение близко — и внутри был в лихорадке от нетерпения и бессилия, потому что ничего нельзя было сделать своими руками.</p>
+<p>Однажды на одном из больших вокзалов — кажется, это было в Инсбруке, где высокие горы стоят вокруг города, — в окне вагона совершенно уходящего поезда я мельком увидел женский силуэт, который так напомнил мне её, что поезд тут же ушёл в туннель, а я остался на перроне беспомощный — и несколько дней ходил после этого полным отчаяния и несчастья.</p>
+<p>Но незадолго после этого эта мнимая фигура пришла ко мне ночью во сне — уже совсем в неумелом и жалком движении моих собственных надежд — и я проснулся с таким постыдным, тяжёлым и опустошённым ощущением полной бессмыслицы моей охоты, словно погнался по лесу за сиянием паутины! Встал утром и поехал прямой обратный билет — домой, к родному отчему дому.</p>
+<p class="sep">* * *</p>
+<p>Через несколько недель после этого возвращения я записался студентом в университет одного большого старинного города, обозначенного в моих записях только начальной буквой — город H.</p>
+<p>Сначала меня разочаровало всё вокруг студенчества. Лекции, на которые я пошёл — например, курс истории философии — показались мне такими же мёртвыми, неполными и сделанными в серийном порядке, как конвейер на фабрике. Всё шло по готовым шаблонам и общим штампам: лектор произносит длинный изложенный текст, и сотня однородных юношей сидит в рядах и переписывает один и тот же текст слово в слово! А в перерывах в университетских залах смеются привычные молодые голоса — смотришь на их красные, разгорячённые от общего шума лица, видишь на этих мальчишеских лицах такое пустое, дежурно-сделанное веселье — будто радость тоже куплена на складском счету по штукам!</p>
+<p>И всё же студенчество принесло мне то, что я хотел больше всех вещей на свете: я был <em>свободен</em>.</p>
+<p>У меня не было больше отца и матери в коридоре дома, не было пастора с утренним классом, не было пансионского смотрителя с фонарём! Весь мой день принадлежал мне целиком! Я жил в маленькой тихой и красивой комнате в старом здании за городом, в тёмно-жёлтых ветхих стенах старого мира; на моём письменном столе лежали несколько томов Ницше.</p>
+<p>С Ницше я жил эти недели — читал его, перечитывал и чувствовал всеми волокнами своей молодой души одиночество его беспримерной души! В его фразах мне слышалась та буря, которая неудержимо несла его судьбу в одиночестве сквозь чужие скалы и кристаллы мыслей; я страдал вместе с ним — и радовался с какой-то пьяной ясной радостью, что когда-то в этом мире существовал человек, который до конца своего пути шёл настолько неуклонно и неумолимо по своей собственной мысли, не поддаваясь ни на один уступный шаг к толпе!</p>
+<p class="sep">* * *</p>
+<p>И вот однажды поздно вечером я шёл прогуливаясь по университетскому городу в тихом, но настойчивом ветру осени — ветер гнал мимо уличных фонарей листья и срывал их в тёмные круги.</p>
+<p>Из кабацких залов студенческих клубов, из открытых настежь окон домов, где шумно пели студенческие ассоциации, слышалось песнопение. Вместе с клубами дымного табачного воздуха из распахнутых настежь окон на улицу валили волны плотного, плотного мужского пения — громкие, стройные, ровные песни, исполняемые с выученной чёткостью.</p>
+<p>Я остановился на углу тёмной улицы и слушал. Из двух соседних трактиров по одной и той же минуте, будто по одной проверке часов, слышалась старательная весёлая музыка молодости — молодые певучие голоса выводили солдатские и корпоративные куплеты с размеренной, твёрдой ритмикой. Мне слушать это было интересно и немного тоскливо: здесь было столько шума общности, столько выстроенной дружбы — но где за этими правильными взмахами дыхания жила свободная живая душа?</p>
+<p>Они приглашали друг друга в братское плечо плечом — но мне казалось, в этом многолюдстве и у плеча каждого поётся спасение от одиночества: тёплое согретое соседство, тепло стада, прячущегося в свете общей лампы от холодных вопросов собственной судьбы!</p>
+<p>И вдруг за моей спиной по тротуару медленно пошли двое мужчин — и я услышал кусочек их разговора.</p>
+<p>Один из них — незнакомый низкий тихий голос — спросил у своего спутника:</p>
+<p>— Разве это не точь-в-точь напоминает обычный мужской дом дружины у первобытных племён? Всё то же самое — общий ночлег, общие песни и обряд — только не хватает разве что татуировок на коже, да и те сейчас в моде! Смотрите на них: вот вам молодая Европа сегодняшнего дня — современная община молодых мужчин, неотличимая по духу от тех древних домов!</p>
+<p>И тут раздался голос другого мужчины — голос второго спутника, отвечавшего ему.</p>
+<p>Этот голос показался мне странно знакомым, как сигнал колокола — моё сердце дёрнулось и повернуло всё моё внимание назад по улице.</p>
+<p>Второй мужчина ответил первому спокойно, чуть с насмешкой и с мягкой ясностью:</p>
+<p>— Да, впрочем, и в нашей стране с этим не лучше, чем здесь — не скажете, что у нас люди сильнее бегут прочь от общей стаи. Те, кто способен жить не за овечьим хвостом общего стада, встречаются редко везде — но и здесь, между нами, такие люди всё-таки есть.</p>
+<p>Каждое из этих слов вонзилось мне в грудь с радостным, острым испугом!</p>
+<p>Я узнал говорящего! Это был Демиан.</p>
+<p>Я пошёл за ними — следом за этими двумя мужчинами — по тёмным ветреным улочкам университетского города, держась немного в тени фонарей, чтобы они меня пока не видели. Я старался идти тихо — и ловил слухом каждый отзвук его слов и его голоса! Голос Демиана звучал не изменившись: в нём оставалась прежняя его глубокая нота, его старая красивая уверенность и сосредоточенная тихая власть надо мной. И мне стало сразу и необъяснимо легко, хорошо и спокойно, словно страшная ночь моей охоты кончилась: я нашёл его — я снова нашёл своего Демиана!</p>
+<p>У самого края предместья, возле одной из высоких садовых дверей, тот, второй мужчина — маленький, очень изящный и аккуратный мужчина, под одним из ярких уличных фонарей я видел его сияющее светлое лицо и вспомнил после, что это был маленький японец, студент — тот самый японец, что жил здесь и учился в университете, — попрощался с ним и открыл свою дверь. Дверь закрылась — а Демиан развернулся и пошёл обратно по пустой улице, назад мимо меня, не зная, что я здесь стою!</p>
+<p>Я уже не шёл за ним — я встал посреди пустой улицы, прямо на её широком камне в ветру, и ждал его приближения с сердцем, бьющимся на весь грудной клетке.</p>
+<p>Он шёл мне навстречу ровной упругой походкой, в коричневом дождевом плаще, с тонкой прогулочной тростью, заброшенной на согнутую руку. Он шёл быстро и целеустремлённо, не меняя своего ритма, — дошёл почти вплотную до того места, где я стоял перед ним, и остановился, снял свой шляпу рукой!</p>
+<p>И вот мне открылось его старое светлое лицо — решительный, прямой и спокойный рот, тот особенный светлый луч чистоты и ясности на высоком широком лбе! Он вырос немного по годам или стал просто выше от того, что я сам стал выше — но внутри его было то же самое лицо, которое я знал во сне!</p>
+<p>— Демиан! — выкрикнул я срывающимся голосом.</p>
+<p>Он протянул мне свою руку — и улыбнулся в темноте тихим светом узнавания:</p>
+<p>— А, вот ты и здесь, Синклер. Я уже тебя ждал.</p>
+<p class="sep">* * *</p>
+<p>Мы говорили той ночью много и долго — и шли с ним по ночному городу, пока ветер сметал осенние сухие листья с каштанов.</p>
+<p>Оказалось, он знал уже давно, что я здесь учусь — и жил недалеко вместе с матерью. Мне не нужно было рассказывать ему длинную связную историю моих последних лет — с ним никогда не требовалось подробно доказывать себя, потому что он понимал не столько по датам в моих рассказах, сколько по живому существу моих глаз и моего молчания.</p>
+<p>Он пригласил меня прийти в их дом — теперь их маленький дом на окраине города, немного в стороне от шумного студенческого центра.</p>
+<p>Когда потом в один из дней я пошёл к ним, я ощущал то, что наверное чувствует путник, снова находящий сад, о котором он мечтал всю зиму. Мне было уже не важно, что за стенами этого дома идут лекции по шаблону и смеются покупной смех. За стенами оставалась вся та «обычная действительность» — улицы и рыночные площади, учебные корпуса, планшеты законов, библиотеки с каталогами и лекторы! А внутри этого маленького пространства дома жили любовь и душа, жила непосредственная сказка и мечта — но не такая мечта, которая бежит от мира, а мечта, которая смотрит на мир другими глазами!</p>
+<p>И ещё я учился тогда у них общению людей, избранных судьбой, — что значит настоящая община людей, которые пережили уже опыт полного и мучительного одиночества с самим собой!</p>
+<p>Дом стоял спрятанный за высокими деревьями, серыми от непрестанного дождя и влажного осеннего воздуха — маленький уютный дом, светлый внутри. Перед окнами зала и кабинетов росли высокие цветы; за большой стеклянной стеной сада виднелись высокие растения. За чистыми стёклами окон изнутри мерцали тёмные стены, на которых висели картины и багетом и листами — ряды книжных полок и всякие странные прекрасные мелочи, далёкие от буржуазного порядка нашего родительского павильона.</p>
+<p>Входная дверь сразу вела в маленький тёплый предбанник-зал. Молчаливая седая старая служанка — в чёрном платье с белым чистым фартуком — впустила меня, сняла с меня плащ и пальто и провела несколько шагов. Потом она оставила меня одного стоять в этой маленькой прихожей — тихо скрылась в сторону внутренних комнат.</p>
+<p>Я огляделся вокруг — и сразу оказался прямо внутри моего собственного <em>сна</em>!</p>
+<p>Потому что наверху на тёмной деревянной панели стены, прямо над дверью во внутренние комнаты, висело в стекле под чёрной простой рамкой — моё собственное рисованное когда-то изображение! Моя птица с золотисто-жёлтой головой ястреба-перепелятника, поднимающаяся из тёмной круглой чаши мировой скорлупы!</p>
+<p>Она висела здесь — в её доме! В доме Фрау Евы и Макса Демиана! Впечатление застыло в моей груди, сердце было и радостно и больно одновременно — как будто в этот один миг всё, что я когда-либо пережил и делал, вся моя боль и все мои ночи, вернулось ко мне на этот лист как ответ, подтверждение и исполнение всей судьбы!</p>
+<p>В одну сверкающую секунду передо мной пронеслась целая цепочка картин моей жизни: мой дом детства с тяжёлым старым каменным гербом над входом в ворота; мальчик Макс Демиан, который рисует этот ветхий камень карандашом; я сам ещё маленький мальчик, перепутавшийся в путы своего страха и своего мучителя Франца Кромера; потом я, ставший уже юношей, в моей маленькой ученической комнате за тихим столом — я, рисующий с неумением и с болью эту птицу моей тоски! И вся запутанная душа моя, сама себя оплетавшая вечно собственными нитками — и вот всё, всё вместе до этого самого часа снова прозвучало во мне — и получило ответ, всё было подтверждено и оказалось не напрасным, и всё было благословлено!</p>
+<p>Я смотрел на свою птицу сквозь слёзы, которые сами наполнили глаза, и читал эти ответы внутри себя.</p>
+<p>И тогда, когда я ещё стоял с этими слезами и мой взгляд опустился немного пониже — в открытом дверном проходе под моей картиной с птицей стояла высокая женщина в тёмном простом платье.</p>
+<p>Это была <em>она</em>.</p>
+<p>Она сама стояла здесь в этой двери — я не мог выговорить ни одного звука.</p>
+<p>Из лица, которое, как и лицо её сына Макса, не знало обычного времени и лет и было исполнено собранной тихой воли, улыбалась мне очень приветливо и светло красивая, достойная, великая женщина. В её взгляде для меня было исполнение всех моих скитаний — а её приветствие значило возвращение домой!</p>
+<p>Молча я протянул к ней обе свои руки. Она взяла их обеими руками — и пожала мне очень крепко и тепло.</p>
+<p>— Вы — Синклер. Я узнала вас сразу с порога, — сказала она тихим, тёплым голосом. — Будьте мне здесь очень желанным гостем и другом. Добро пожаловать.</p>
+<p>Её голос был низким, тёплым и глубоким — я слушал его и пил его, как чистое старое вино, от которого душа становится тёплой и умиротворённой!</p>
+<p>Теперь я посмотрел смелее в её спокойное светлое лицо, на её большие тёмные глаза, которые были бездонно-глубоки и чисты; на её свежие, плотные и зрелые губы; на её открытый, царственный лоб — который мне казалось, светился тем самым тихим сиянием печати, знака, что и у её сына!</p>
+<p>— Как я счастлив, — сказал я ей и поцеловал её руки. — Мне кажется, вся моя жизнь с самого раннего детства я ходил и искал вас. Я всю жизнь шёл в пути — и сейчас только сейчас я пришёл домой!</p>
+<p>Она тихо и по-матерински тепло улыбнулась мне — но в её словах не было ничего детского, всё было зрелое и глубокое:</p>
+<p>— Совсем домой, конечно, возвращаются никогда, — сказала она ласково. — Мы никогда не входим в ту старую первую комнату на прежних условиях. Но там, где сходятся дружеские пути людей, на которые судьба вывела их отдельно, — вот там весь этот огромный мир на один час становится похожим на дом!</p>
+<p>Она сказала мне ровно то, что я пережил на всех своих дорогах к ней, — сказала лучше и яснее, чем мог бы сформулировать я сам! В её голосе и в словах её было что-то очень близкое к словам Макса Демиана — а в то же время совершенно иное, своё собственное! В ней всё было зрелее, теплее, естественнее и безо всякого усилия!</p>
+<p>И смотрелась она при этом вовсе не так, как выглядит обычная мать взрослого сына! Над её лицом и над её волосами лежал свежий цвет молодости, свежий и сладкий; золотистая тёплая кожа была упругой и гладкой, без морщин старости, рот цвёл как летний цветок. Царственнее, чем в моём сновидении, стояла она сейчас передо мной — и её близость была близостью любви и счастья, а её взгляд на меня был завершением ожидания.</p>
+<p>Я ни о чём не давал себе обетов, никаких решений я для себя тогда не принимал — я просто достиг высокой станции на моей дороге, с которой вперёд открывалась широкая и прекрасная страна! И было мне блаженно и радостно знать эту женщину живущей в этом мире, пить в себя её голос и дышать рядом с ней воздухом. Будет ли она для меня матерью, возлюбленной или богиней моего сна — мне казалось тогда, что это уже не главный вопрос. Главное было только одно: она есть! Она стоит на этой земле — и мой путь привёл меня к её порогу.</p>
+<p class="sep">* * *</p>
+<p>Потом в доме этой женщины стали сходиться другие люди — я научился знать этот круг.</p>
+<p>К нам, к Фрау Еве, Максу Демиану и мне, более близкими или более далёкими товарищами по этому кругу присоединялось много очень разных ищущих людей. Порой в доме бывали гости на несколько дней, порой приходили на вечера; я видел много людей со странными необычными судьбами — и многие из них шли по очень собственным узким тропам и имели свои горячо любимые цели и убеждения.</p>
+<p>Там были люди, занимавшиеся движением планет и звёздных судеб — астрологи; были ученики древней тайной науки букв и чисел — каббалисты; был один горячий верующий последователь графа Льва Толстого с его учением о ненасилии и простоте; встречались приверженцы новых духовных течений — последователи разных индийских духовных систем и философий духовного дыхания, были вегетарианцы и просто нежные, очень тонкие, пугливые и раненые люди, ищущие убежища от жестокости большого мира.</p>
+<p>Все эти люди часто верили в очень разные вещи, иногда прямо противоположные моим! С ними у нашего близкого круга не было одного общего вероисповедания или общего устава — была между нами великая общая черта: взаимное уважение и тихое почтение к тому внутреннему жизненному сну, который ведёт каждого из нас! Ни Фрау Ева, ни Демиан никогда не смеялись над тем, что человек внутри себя нашёл смысл и опору. Каждому разрешалось идти своим собственным цветком и петь свою песню.</p>
+<p>А были ещё и такие люди, которые были нам ближе всех и которых я любил больше всего: те, чьё внимание и изыскания стояли ближе к нашим разговорам у огня — изучение того, как человечество во все века искало новых богов и новые образы желаний в прошлом, и находило их! Они приносили в наш сад старые редкие книги, переводили для нас вслух тексты древних языков и эпох, разворачивали перед нами картинки старинных символов и ритуалов — и показывали мне, как всё то наследство великих идеалов, которое сберегала себе человеческая история в веках, на самом деле сложилось из снов <em>бессознательной</em> <em>души</em> человека — из снов, в которых человечество на ощупь, в темноте и с предчувствием шло за намёками о своих собственных будущих возможностях!</p>
+<p>Меня это увлекло до глубины души — эти занятия напоминали мне мои вечера с Писториусом у камина, но смотрели они уже шире, свободнее и без одной только печали по ушедшим векам.</p>
+<p>Многие люди приносили в этот круг свои привычные миссионерские надежды — вокруг нашей улицы и нашего города жили люди, считающие себя строго верующими в определённые догматы и спасительные теории мира: кто хотел перебраться на восточное учение буддизма и посвятить в него всю Европу силой убеждения; кто молился за основание «общества братьев» по принципу самого Льва Толстого, отвергая всякую борьбу и власть государства. Но наш маленький внутренний круг слушал эти учения внимательно и сочувственно — и принимал каждое из них по большей части только как живой символ, как знак иной души, как образ!</p>
+<p>Для нас, носящих «знак», не было тяжёлым долгом заранее составить чертёж новой государственной и общественной будущности — мы не намеревались писать Конституции нового мира и не спорили о партиях будущего. Нам казалось, любая уже сформулированная заранее чёткая догма спасения человечества — любая «единственно верная система» — мертва ещё до своего рождения и бесполезна, потому что она опять хочет сунуть живую душу в новый зажатый древний пресс!</p>
+<p>Мы ощущали лишь одну-единственную обязанность, которую и можно назвать священным словом «долг» — и эта обязанность была внутренней судьбой каждого из нас:</p>
+<p>Чтобы каждый из нас из своего круга так полно стал <em>самим</em> <em>собой</em> — так совершенно и в точности исполнил ту заложенную в него самим зерно природы духовную задаток и сделал её своей живой волей — чтобы мы с тобой выросли из своего собственного зерна в своё собственное дерево, — и тогда, какую бы непредвиденную будущность ни пришла нам потом на смену, она застала бы нас готовыми принять её без паники, устойчивыми и живыми — способными понять всё и принять всё, что придёт!</p>
+<p>Потому что для всех нас — сказанное прямо или просто ощутимое во взглядах — было совершенно ясно одно ощущение: весь нынешний мир, вся эта нынешняя вещная и общественная оболочка, уже старая и иссякает, и неминуемо должно произойти либо великий разлом, либо крушение и новое рождение. Мы чувствовали, что старое дерево уже трухлявое внутри!</p>
+<p>Фрау Ева принимала всех — и никого не подчиняла себе. Иногда мне удивительно было, как она умеет принимать людей целиком без того, чтобы ставить им оценки и делить на лучших и худших! В её присутствии каждый человек чувствовал себя понятым. В этом доме жили песни и старые пластинки музыки, живые песнопения в саду, вечера с чтением стихов и длинными разговорами за ночь; здесь царила свобода от старой мелочной боязни чужого суждения.</p>
+<p>Бывало, среди нашей общины происходили тихие и удивительно чистые проявления нежности — человек человеку здесь не должен был лгать про любовь и про близость, которых он ищет; между друзьями кружка порой передавались поцелуи на прощание и при встрече, объятия и признания — без того меркантильного приобретения друг друга, которое требует взаимной собственности! Но моей самой глубокой связью здесь оставалась связь с самой Фрау Евой — связь души и молчания.</p>
+<p>И я понял тут одну очень важную вещь, к которой шёл с самой первой зимы моего детства:</p>
+<p>Я учился тому, что можно, даже перестав быть беспечным ребёнком и отказавшись от простодушного «счастья маленького мальчика дома», всё ещё снова и снова смотреть на мир как на сияющую, поющую поляну — и вкушать чистую бесконечную радость детского видения мира. Можно было вернуть не само детство (детство вернуть нельзя!), а детскую способность видеть мир прямо, глубоко и без корысти.</p>
+<p>Бывало, когда я приходил к их дому, меня переполняло ощущение богатства. Ещё издалека, когда я просто видел из-за угла в высокие, серые от дождя верхушки деревьев их сада, у меня становилось внутри тепло и радостно; когда я закрывал за собой калитку сада, я оставлял снаружи все мелкие беды и страхи. Мы жили здесь не в трусливом отшельничестве от мира — в наших мыслях и наших беседах мы жили в самой середине внешнего мира, просто стоя на другом его поле зрения. Нас отделяло от большинства людей не каменный забор и не анафема — нас отделяло лишь <em>другой</em> <em>способ</em> <em>видения</em> мира.</p>
+<p class="sep">* * *</p>
+<p>Я научился понимать тех, кого в романе называют «те, кто носит знак» — тех, кто пробуждается, или уже проснулся.</p>
+<p>Во взгляде внешней толпы мы, с нашими необычными снами и неумением жить вполне по норме «приличного порядка», могли законно казаться странными — даже сумасшедшими, чудаками и опасными! Но сами мы знали про себя, что мы — пробудившиеся или пробуждающиеся люди, и наше стремление направлено к тому, чтобы пробуждаться всё полнее и яснее, будить в себе свет и не давать ему опять задремать!</p>
+<p>Стремление других людей — добрых, честных, старательных людей большинства — состояло, по-видимому, в том, чтобы всё крепче и крепче привязывать свои мнения, свои идеалы, свои обязанности, свою жизнь и своё счастье к большому общему стаду — к общепринятому укладу вещей, к готовому шаблону жизни!</p>
+<p>И у них тоже есть стремление, и тоже мощь, и своя собственная большая сила — в этом я снова и снова учился не презирать, но видеть и уважать. Потому что и там была энергия жизни — просто направленная совсем в другую сторону! С той одной разницей, которую Фрау Ева однажды объяснила мне на кухне во время простой тихой беседы, и суть её была такова:</p>
+<p>Для других людей человечество — это как уже построенное здание: оно в целом уже построено и готово, и задача человека — охранять это здание, беречь его, чинить его стены и не дать ему развалиться! А для нас человечество — это ещё далёкая, пока невидимая цель в будущем, к которой мы все идём — образ этого будущего человека, его лик, которого никто ещё не знает до конца и чьи законы ещё нигде не написаны ни в одной книге законов!</p>
+<p>Это различие двух волевых устремлений — воля к сохранению существующего или воля к новому рождению — навсегда разделило для меня два больших пространства души. Я больше не хотел вернуться за столы «счастливых, весёлых людей», где празднуют простое счастье по календарю, и никогда больше не нападала на меня ни зависть к ним, ни тоска по чужим праздникам, когда я видел их мир в окнах или на улицах.</p>
+<p class="sep">* * *</p>
+<p>Любовь к Фрау Еве в те недели становилась во мне зрелее и прозрачнее — и потому сильнее.</p>
+<p>Бывало, открывая очередную страницу книги, я находил в ней новую неожиданную мысль — и приходил от неё в такое же состояние восторга и света, как от поцелуя Фрау Евы, как когда она ласково проводила ладонью по моим волосам! Я понял вдруг, что духовная близость с ней не зависит от физического присутствия рядом — что поцелуй не обязательно происходит только на губах, но происходит в самом движении мысли и понимания!</p>
+<p>Всё, что было для меня важно и значимо как судьба, могло принять в моей душе её светлые тихие очертания — она могла войти в каждую мою мысль, а каждая моя новая мысль приходила к ней и возвращалась от неё наполненной смыслом. И в этом было начало настоящей верности, которую я искал всю свою жизнь — верности, которая не мешает быть свободным!</p>
+<p>Я уезжал на рождественские праздники к своим родителям в наш старый родной дом. Заранее я очень боялся этих рождественских дней — мне казалось, что провести две недели вдали от Фрау Евы и от её сада будет невыносимой пыткой, что без её физической близости я буду страдать и задыхаться от разлуки.</p>
+<p>Но вышло совсем иначе! Это не было мукой — это было прекрасное, тихое, светлое счастье!</p>
+<p>Я находился в родном доме у отца и у матери — и был очень рад быть дома и думать о ней, о Фрау Еве, любуясь ею издалека без малейшей тоски и ревности! Мне было хорошо и мирно в моей старой спальне — а отсутствие её присутствия ничего не убавляло, но наоборот обогащало мою любовь и давало ей простор в моей душе.</p>
+<p>Когда я после рождественских дней вернулся назад в город H. — я даже специально ещё два целых дня проходил мимо её дома и не заходил внутрь, просто потому, что мне хотелось вкусить этой новой уверенности и внутренней независимости от необходимости видеть её тело, любя её дух больше прежнего! Это чувство — знать, что ты обладаешь любовью, не сидя у неё на коленях — оказалось вершиной моей новой свободы.</p>
+<p>И мне снились сны, в которых наша с ней встреча совершалась уже в новых символических формах, совсем ином свете.</p>
+<p>В одном таком сне она становилась целым большим морем — синим, величественным, бесконечным, — и я стекался в него рекой, мощным потоком, сливаясь с ним целиком и не теряя себя в нём. В другом сне она была яркой далёкой звездой на небе — а я сам становился звездой и летел к ней через космический простор. И мы встречались в этой звёздной пустоте — и ощущали сильное влечение друг к другу — и оставались рядом навечно, счастливо вращаясь в тесных и поющих окружностях орбит вокруг друг друга! Два небесных тела, связанных своей близостью, но каждое несущее свой собственный свет и собственный путь!</p>
+<p>Этот сон про звёзды я рассказал ей — когда в первый раз зашёл к ней после тех двух дней моего счастливого одиночества.</p>
+<p>Она долго слушала мой рассказ с тихой улыбкой — потом сказала тихо и очень просто:</p>
+<p>— Красивый сон, Синклер... Сделайте его действительным — в вашей настоящей жизни!</p>
+<p class="sep">* * *</p>
+<p>А потом в начале весны случился день, который я запомнил в своей памяти особо — он не похож ни на один солнечный день весны.</p>
+<p>Вечер и утро того дня слились в моём чувстве в одну тревожную полосу. Я вошёл в их дом в полдень или ближе к полудню — в просторном входном зале открыто стояло окно, и струя тёплого весеннего воздуха снаружи несла в дом сильный, до головокружения сладкий запах цветущих гиацинтов, которые стояли большими букетами в комнате.</p>
+<p>Поскольку в нижних комнатах никого не было видно — тишина стояла необычная, а не та живая тихая музыка, которая обычно заполняла этот дом, — я поднялся по лестнице наверх в рабочую учебную комнату Макса Демиана.</p>
+<p>Я легонько постучал в дверь — и сразу же вошёл внутрь, не дожидаясь ответа, потому что в этом доме мы привыкли заходить друг к другу без церемоний и длинных ожиданий.</p>
+<p>Внутри комната стояла тёмная — все тяжёлые шторы и портьеры были задёрнуты. А дверь в маленький боковой вспомогательный кабинет, где у Макса было оборудовано небольшое домашнее химическое лабораторное отделение с простыми приборами и стеклянными сосудами, — эта боковая дверь была открыта! И оттуда через щель падал в тёмную комнату яркий, белый, чистый свет весеннего солнца, которое сейчас просвечивало сквозь разрывы дождевых серых туч.</p>
+<p>Сначала мне показалось, что в комнате вообще никого нет — мне хотелось тихо выйти. Но я уже отдёрнул одну из штор у окна, чтобы впустить больше света.</p>
+<p>И тогда я увидел, как на маленьком табурете рядом с завешенным окном сидит съёжившийся Макс Демиан — съёжившийся и внешне совсем другой, изменившийся до неузнаваемости!</p>
+<p>И молнией по всей моей душе прошло чувство узнавания того, что я уже однажды пережил:</p>
+<p>То самое! То же самое было много лет назад, когда мы сидели с ним вместе на школьной скамье подготовки к конфирмации и Демиан ушёл целиком внутрь самого себя! Та же внутренняя смерть внешних движений, тот же ушедший в глубину человек, оставивший наружу одну только каменную оболочку!</p>
+<p>Руки у него безвольно и неподвижно свисали вниз, кисти лежали неподвижно на коленях. Его чуть склонённое вперёд бледное лицо с открытыми широко глазами было полностью слепым, пустым и не видело ничего из этого мира — в одном его зрачке только слабо мертвенно блестел маленький отблеск жесткого света от лампы, как блестит маленький отблеск на обломке стекла! Бледное лицо было целиком погружено в себя — без единого человеческого выражения, без мысли или чувства на вид, только одна чудовищная каменная неподвижность. Оно выглядело как древняя звериная маска — страшная маска божества, высеченная на камне портала древнего храма!</p>
+<p>Казалось, он и не дышит.</p>
+<p>Я стоял рядом с ним и не осмеливался ни подойти ближе, ни окликнуть — я знал, что нельзя его звать силой в этот самый миг! Меня трясло от дрожи памяти и ужаса, и я вышел вниз в холл, шатаясь и смотря в боковые комнаты. Не знаю, где была в этот миг Фрау Ева — её не было видно в зале. Потом она пришла — или вскоре я вернулся и увидел её наверху, — но никакого уютного разговора не вышло: она была очень напряжена и смотрела с тревогой в сторону закрытых дверей сына.</p>
+<p>Я стоял потом внизу в холле в растерянности, ходил из угла в угол, нюхал запах гиацинтов, который теперь казался почти удушающим и тяжёлым, смотрел на свою птицу с золотой головой над дверью — и с сжатым сердцем вдыхал тот странный тёмный след тревоги, которым весь этот дом сегодня утром был наполнен от подвала до крыши!</p>
+<p>«Что это?.. Что здесь случилось? Что происходит?»</p>
+<p>Фрау Ева вскоре вернулась в дом через дверь из сада — на её тёмных волосах ещё висели сверкающие капли дождя, она пошла из сада, несмотря на начавшийся дождь, она прохаживалась там и вернулась. Она медленно подошла к своему большому креслу у окна и села в него — по её фигуре разлеглась глубокая усталость!</p>
+<p>Я подошёл к ней вплотную, наклонился над ней и осторожно, нежно снял губами эти холодные капли дождя с её чёрных волос.</p>
+<p>Глаза у неё были светлыми и спокойными — но капли дождя на моих губах почему-то имели горький солёный вкус слёз.</p>
+<p>— Мне пойти к нему посмотреть, как он? — спросил я шёпотом, озираясь на лестницу.</p>
+<p>Она слабо улыбнулась мне — и сказала чуть громче, почти со строгостью, словно хотела этим звуком собственного голоса разбить тёмные чары, которые сковали всё вокруг:</p>
+<p>— Не делайте из себя маленького напуганного мальчика, Синклер! Идите сейчас от нас — и зайдите сюда в другой раз, попозже. Я сейчас совсем не могу с вами разговаривать, не могу объяснять вам словами.</p>
+<p>Я понял, что мне сейчас не место в этом доме — и вышел в сад. Она стояла, провожая меня тихо взглядом или ушла обратно к себе — и я пошёл прочь от дома и даже прочь из города, направляясь прямо к горам, которые виднелись вдали за городскими зданиями.</p>
+<p>Мне навстречу бил косой мелкий весенний дождь — холодный, вязкий, не сильный ливень, но льющийся беспрестанно. Над моими головой неслись громоздкие тяжёлые облака очень низко к земле — они казались тёмными и торопливыми, будто сами бежали в ужасе от чего-то! Внизу у земли почти совсем не было ветра — воздух стоял на месте, тяжёлый и молчащий. А в верхних слоях неба, высоко над деревьями, ясно чувствовался и слышался настоящий сильный шторм! И несколько раз сквозь стальную стену тяжёлых свинцовых туч на мгновение врывался резкий, бледный, холодный свет солнца — будто молния без грома!</p>
+<p>И вот в одну из таких секунд в небе сквозь этот разрыв облаков неслась свободная тёмная жёлтая туча.</p>
+<p>Я стоял на лесной дороге у подножия горы и смотрел вверх на эту жёлтую тучу — ветер наверху погнал её быстро вперёд! Она налетела и втиснулась боком на стену большого серого дождевого облака — и силой ветра за несколько коротких секунд прямо у меня на глазах ветер сложил из этого жёлтого пятна тучи и синего разрыва неба великий образ:</p>
+<p>Это была исполинская птица — великолепная, живая картина в небе, с распахнутыми могучими крыльями!</p>
+<p>Она вырывалась из этого синего хаоса облаков и мгновенно отрывалась от них — с широкими сильными взмахами крыльев летела всё выше в чистое тёмное пространство небес и исчезала в выси!</p>
+<p>А за тем мгновенно — в следующую секунду — поднялся слышимый грохот настоящего шторма! Где-то внизу за горами прогремел ветер, дождь посыпался вниз ледяными штырями и смешался с крупным градом! Краткий, какой-то по-своему звенящий и страшно громкий разрыв грома пророкотал над раскачиваемой бурей землёй и лесом — и тут же снова из разрыва туч прорвался луч солнца, и вдали на ближайших горах, над бурым влажным хвойным лесом, тускло и неестественно, но по-чарующему ясно блестел белый снег на вершинах!</p>
+<p class="sep">* * *</p>
+<p>Когда через несколько часов блуждания в буре я вернулся обратно в город H., к дому Фрау Евы — я был мокрый до последней нитки и продутый до костей ветром, но внутри моей груди горел новый холодный огонь.</p>
+<p>Дверь дома мне открыл сам Макс Демиан.</p>
+<p>Он уже уже стоял в своём зале — он был совершенно живой, бодрый и владеющий собой, ни намёка на ту каменную статую, которую я видел утром на табурете! Он молча или с одним только приветливым взглядом взял меня с собой к себе наверх, в свою комнату — там, в маленькой боковой комнате его лаборатории, тихо горел синеватое пламя газовой горелки, на столе и вокруг в беспорядке лежали исписанные листы бумаги с формулами или записями — он явно только что усердно и напряжённо работал.</p>
+<p>— Присаживайся, — приветливо позвал он меня к стулу. — Ты, наверно, с ног валишься от усталости — погода на улице просто ужасная, сразу видно, что ты здорово набродился под ливнем и градом. Сейчас нам принесут горячего чая.</p>
+<p>Я сел в тёплое кресло и начал осторожно и волнуясь:</p>
+<p>— Демиан... Сегодня здесь что-то есть, что-то не обычное — и дело тут совсем не в маленькой одной только грозе с дождём! Ты понимаешь, я утром заходил к тебе в комнату и видел тебя сидящим на табурете...</p>
+<p>Он посмотрел на меня внимательно, быстро изучая моё лицо:</p>
+<p>— А сам ты сегодня что-нибудь видел? На улице? В горах? Под грозой?</p>
+<p>— Да. Я видел в облаках мгновение очень ясную, живую картину! — сказал я с тихой дрожью.</p>
+<p>Он подался чуть вперёд:</p>
+<p>— Какую картину?</p>
+<p>— Это была птица... — выговорил я, и мне самому стало тепло от этих слов, потому что сказать её вслух было легче, чем держать в себе.</p>
+<p>— Перепелятник? Это был он — твой ястреб? Твоя сновидческая птица? — спросил он сразу быстро, перехватив суть.</p>
+<p>— Да, это был он — мой перепелятник! Он был золотисто-жёлтый и огромный — такой большой, как само небо! Он выбирался из синего беспорядка туч и улетел в сине-чёрное небо на огромных крыльях!</p>
+<p>Демиан глубоко, медленно вдохнул в себя воздух — он вздохнул с удовлетворением и страхом, как человек, который слышит о том, чего уже ожидал.</p>
+<p>И тут постучали в дверь — в комнату вошла старая седая служанка с тёмным подносом и принесла нам горячий дымящийся чай в кружках.</p>
+<p>— Пей, Синклер, пожалуйста, тебе это сейчас сильно нужно, согреешься, — сказал он мне тихо, подавая мне кружку. Потом, когда служанка вышла и мы остались одни с чаем над слабой синей лампой горелки, он добавил: — Думаю, ты увидел эту птицу сегодня совсем не случайно.</p>
+<p>— Случайно? А разве такие вещи видят по случайности?!</p>
+<p>— Хорошо, согласен с тобой — нет, — сказал он тихо и серьёзно. — Она что-то означает, эта твоя птица в небе. Ты знаешь, что именно?</p>
+<p>— Нет... Я пока не знаю слов, как это назвать точно. Я чувствую только одно: это означает какое-то большое внутреннее сотрясение — какой-то очень большой шаг внутри судьбы. И мне кажется, что касается оно не только меня одного, а нас всех!</p>
+<p>Макс встал со своего стула и начал быстро ходить взад и вперёд по комнате — гибко, напряжённо, его глаза блестели ярко и влажно.</p>
+<p>— «Шаг в судьбе!» — повторил он вслух мою фразу и остановился. — Знаешь, а мне ведь сегодня <em>ночью</em> снилось ровно то же самое — и вчера вечером у моей матери было предчувствие, сказала она мне — и это предчувствие говорило о том же самом!</p>
+<p>— Тебе снилось? Расскажи, что тебе снилось? — попросил я его дрогнувшим голосом.</p>
+<p>Он подошёл к окну и снова заговорил — быстро, волнуясь и едва сдерживая тот внутренний порыв:</p>
+<p>— Мне снилось, будто я поднимаюсь высоко вверх по лестнице или по высеченным ступеням — вокруг одного большого ствола дерева или высокой старой башни. Я карабкаюсь всё выше и выше. Наконец я оказался наверху — и оглянулся и посмотрел на всю нашу землю вокруг: и это была огромная широкая равнина, на которой везде вдалеке и близко пылают пожарами целые города и маленькие деревни, всё горит и дымится над землёй!.. Слушай, Синклер, я не могу сегодня рассказать тебе из этого сна всё до конца — мне ещё и самому не всё в нём ясно и многое из него ещё нельзя выносить на язык!</p>
+<p>— Ты толкуешь этот сон только про себя самого — про тебя? — спросил я.</p>
+<p>— Про меня? Естественно, про себя — в каком-то смысле! Никто ведь не видит сон о том, что его не касается. Каждый сон всегда начинается в сердце спящего человека. Но этот мой сон касается не меня одного — в этом ты прав и чувствуешь верно! Я умею довольно чётко различать два совершенно разных сорта снов: одни сны показывают нам движения, бури и переселения, которые происходят внутри моей собственной маленькой души, моей личной судьбы. А бывают другие — очень редкие! — в которых обозначается и звучит судьба не одного меня, а судьба человечества целиком, общая судьба людей на земле!</p>
+<p>Он вернулся ко мне от окна и смотрел на меня очень прямо и очень ясно.</p>
+<p>— Я редко в жизни видел подобные вторые сны — и я ни одного такого сна ещё не видел, про который мог бы со всей смелостью и совестью сказать: «Это было буквальное предсказание будущего, и вот он сбылось во всех подробностях». Потому что толкования таких снов ведь всегда очень ненадёжны и легко путаются. Но вот одну вещь я сегодня знаю твёрдо и без сомнения: мне сегодня снилось что-то, что принадлежит не только мне и моей личной грусти — этот сон стоит в одной родне с другими, ранее виденными мной и предчувствованными снами, которые он продолжает и завершает. И именно из этих больших редких снов я в последние годы получаю те самые предчувствия, о которых мы с тобой раньше уже говорили!</p>
+<p>Он остановился, глубоко вздохнул и произнёс тихо, почти мрачно:</p>
+<p>— То, что наш нынешний мир трухлявый и уже слаб — мы оба это знаем с детства, это понятно, и само по себе это ещё не повод вещать о том, что завтра разверзнется ад! Но за последние несколько лет я видел серию снов — и внутри этих снов я уже начинаю делать вывод и ощущать: внутри старого мира закипела та трещина, крах старого мира приближается к нам всё ближе. Вначале это были совсем слабые, далёкие, едва ощутимые сны — но с каждым годом они становятся всё яснее, сильнее и тревожнее. Пока я могу сказать тебе точно лишь одно: над нашей землёй приближается нечто большое и ужасное — и оно не обойдёт и меня с тобой. Слушай, Синклер: мы с тобой переживём то, о чём мы с тобой иногда говорили по ночам и чему верили!</p>
+<p>— Что мы переживём?</p>
+<p>— Мир хочет обновиться! — тихо сказал Демиан, и в его глазах не было ни праздничного огня, а только глубокая человеческая тревога. — Вокруг него уже пахнет смертью и старой скорлупой. А понимаешь ли ты главное: ничто новое в этом мире НЕ <em>приходит</em> без того, чтобы сначала что-то не умерло!.. Это ужасно — Синклер, это выходит страшнее и суровее, чем я себе представлял в наших мечтах!</p>
+<p>Я перепуганно посмотрел на него — передо мной сидел не герой победы, не гордый волшебник, а человек, которого одна и та же ночная мысль тревожит и мучает, — человек, который открыто боялся своего собственного сна.</p>
+<p>Я набрался смелости и тихо попросил его:</p>
+<p>— Можешь ли ты рассказать мне ещё остаток твоего сна — ту часть, которую ты только что не договорил?</p>
+<p>Он медленно и решительно покачал головой из стороны в сторону:</p>
+<p>— Нет.</p>
+<p>Больше он мне ничего не сказал об этом сне.</p>
+<p>В этот самый миг открылась дверь — и вошла Фрау Ева.</p>
+<p>Она уже успела сменить сухое платье и причесаться — она выглядела совершенно свежей, живой и вообще больше никакой усталости на её лице не было видно! Она подошла к нам к окну, посмотрела на нас обоих с теплой блестящей улыбкой и воскликнула ласково и весело:</p>
+<p>— Вот вы и сидите вдвоём в темноте над чаем! Милые мои мальчики, ну вы не грустите здесь так друг о друге?</p>
+<p>Она подошла к нам ближе и обняла нас обоих одним мягким материнским движением — как любящая мать подходит к двум своим напуганным маленьким детям, вернувшимся с дождя и грозы!</p>
+<p>Демиан расслабленно, легко улыбнулся ей в лицо — и его лицо наконец стало просто молодым и живым!</p>
+<p>— Мы совсем не грустим, мама, — сказал он ей с улыбкой. — Мы только немножко гадали и разгадывали эти наши новые сны и знамения. А там всё не так страшно, как кажется из темноты! Внезапно случится то, что должно случиться, — оно уже стоит за дверью, и когда оно войдёт — тогда мы и узнаем ровно то, что нам нужно будет знать.</p>
+<p>Но мне — Синклеру — всё равно было неспокойно и тяжело на душе. Когда я прощался с ними и выходил один из их дома через маленький тёплый зал, тот запах цветущих гиацинтов, который утром пах для меня сладостью весны и вечной жизни, казался мне теперь скорбно поникшим, холодным и пахнущим погребальной полынью. Над ними над всеми, над нашей маленькой тёплой общиной и нашим прекрасным солнечным островом любви садом лёг большой тёмный облачный оттенок — приближение мировой тени, чьё имя мы ещё не знали.</p></div><section class="persons"><h2>Действующие лица и образы</h2><div class="tags"><a href="personazhi.html#sinclair">Эмиль Синклер</a><a href="personazhi.html#eva">Фрау Ева</a><a href="personazhi.html#demian">Макс Демиан</a><a href="personazhi.html#mesto-eva">Город H. и сад у реки</a><a href="personazhi.html#ptitsa-i-yaico">Птица и яйцо мира</a><a href="personazhi.html#kain-znak">Печать Каина и «люди со знаком»</a><a href="personazhi.html#sny">Сны и видения</a></div></section></article><nav class="pager" aria-label="Следующая и предыдущая страницы"><a class="prev" href="iakov.html" rel="prev"><small>← Глава шестая</small><span>Борьба Иакова</span></a><a class="next" href="konec.html" rel="next"><small>Глава восьмая →</small><span>Начало конца</span></a></nav></main>
+<footer class="foot"><p>«Демиан» Германа Гессе — история юности Эмиля Синклера. Предисловие автора и восемь глав романа, словарь героев, символов и мест, страница о судьбе книги.</p><p>Текст глав изложен от первого лица на русском языке по немецкому оригиналу 1919 года. Три темы оформления, размер шрифта, закладки и место остановки сохраняются на вашем устройстве. Листать страницы можно клавишами ← и →.</p><p>Навигация: <a href="index.html">оглавление</a> · <a href="dva-mira.html">читать с начала</a> · <a href="personazhi.html">герои и образы</a> · <a href="o-knige.html">о книге</a></p></footer>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх">↑ Наверх</button>
+<script>window.DEMIAN_META={"index": {"file": "index.html", "title": "Демиан — Герман Гессе"}, "predislovie": {"file": "predislovie.html", "title": "Предисловие автора"}, "dva-mira": {"file": "dva-mira.html", "title": "Глава первая. Два мира"}, "kain": {"file": "kain.html", "title": "Глава вторая. Каин"}, "razboynik": {"file": "razboynik.html", "title": "Глава третья. Разбойник"}, "beatrice": {"file": "beatrice.html", "title": "Глава четвёртая. Беатриче"}, "ptitsa": {"file": "ptitsa.html", "title": "Глава пятая. Птица пробивается из яйца"}, "iakov": {"file": "iakov.html", "title": "Глава шестая. Борьба Иакова"}, "eva": {"file": "eva.html", "title": "Глава седьмая. Госпожа Ева"}, "konec": {"file": "konec.html", "title": "Глава восьмая. Начало конца"}, "personazhi": {"file": "personazhi.html", "title": "Герои, символы и места"}, "o-knige": {"file": "o-knige.html", "title": "О книге: судьба «Демиана»"}};window.DEMIAN_ORDER=["predislovie", "dva-mira", "kain", "razboynik", "beatrice", "ptitsa", "iakov", "eva", "konec", "personazhi", "o-knige"];</script>
+<script>
+(function(){
+"use strict";
+var KEY="demian:";
+var root=document.documentElement;
+function get(k,d){try{var v=localStorage.getItem(KEY+k);return v===null?d:v}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(KEY+k,v)}catch(e){}}
+function readJSON(k,d){try{return JSON.parse(get(k,""))||d}catch(e){return d}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+var PAGES=window.DEMIAN_PAGES||null;
+var ORDER=(window.DEMIAN_ORDER||[]).slice();
+var META=window.DEMIAN_META||{};
+function slugToFile(s){return (META[s]&&META[s].file)||(s==="index"?"index.html":s+".html")}
+function isKnownSlug(s){return s==="index"||(META[s]!==undefined)||(PAGES&&PAGES[s]!==undefined)}
+
+/* themes */
+function applyTheme(t){
+ if(t!=="paper"&&t!=="sepia"&&t!=="night")t="paper";
+ root.setAttribute("data-theme",t);
+ paintThemeButtons();
+}
+function paintThemeButtons(){
+ var t=root.getAttribute("data-theme")||"paper";
+ var bs=document.querySelectorAll("[data-set-theme]");
+ for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-set-theme")===t?"true":"false");
+}
+applyTheme(root.getAttribute("data-theme")||"paper");
+
+function changeFs(d){
+ var c=parseInt(root.getAttribute("data-fs")||"1",10);
+ if(isNaN(c))c=1;
+ c=Math.max(0,Math.min(3,c+d));
+ root.setAttribute("data-fs",String(c));
+ set("fs",String(c));
+}
+
+/* scroll & progress */
+function pos(){
+ var h=document.documentElement;
+ var max=h.scrollHeight-h.clientHeight;
+ return max>0?Math.min(1,Math.max(0,(window.pageYOffset||h.scrollTop||0)/max)):0;
+}
+function scrollToPos(p){
+ var h=document.documentElement;
+ var max=Math.max(0,h.scrollHeight-h.clientHeight);
+ window.scrollTo(0,max*p);
+}
+function scrollToEl(id){
+ var el=document.getElementById(id);
+ if(el){
+  var y=el.getBoundingClientRect().top+(window.pageYOffset||root.scrollTop||0)-Math.max(80,document.querySelector(".top")?document.querySelector(".top").offsetHeight+22:90);
+  window.scrollTo(0,Math.max(0,y));
+ }else{
+  window.scrollTo(0,0);
+ }
+}
+function applyFragment(hashStr){
+ if(!hashStr)return false;
+ hashStr=hashStr.replace(/^#/,"");
+ var m=hashStr.match(/^(?:pos=)([0-9.]+)$/);
+ if(m){
+  restoringUntil=Date.now()+900;
+  var f=parseFloat(m[1]);
+  setTimeout(function(){scrollToPos(f)},30);
+  setTimeout(function(){scrollToPos(f)},180);
+  return true;
+ }
+ if(hashStr==="toc"){
+  setTimeout(function(){scrollToEl("toc")},30);
+  return true;
+ }
+ setTimeout(function(){scrollToEl(hashStr)},40);
+ return true;
+}
+
+var restoringUntil=Date.now()+700;
+var bar=document.getElementById("bar");
+var toTop=document.getElementById("to-top");
+var curSlug=document.body.getAttribute("data-slug")||"index";
+var curTitle=document.title;
+var tick=false;
+function currentBookmarkTitle(){
+ var h1=document.querySelector(".ch h1");
+ if(h1)return h1.textContent;
+ return curTitle.split(" — ")[0];
+}
+function onScroll(){
+ if(tick)return;
+ tick=true;
+ requestAnimationFrame(function(){
+  tick=false;
+  var p=pos();
+  if(bar){
+   var showP=(curSlug!=="index");
+   bar.style.width=showP?(p*100).toFixed(1)+"%":"0%";
+  }
+  if(toTop){
+   if((window.pageYOffset||0)>900&&curSlug!=="index")toTop.classList.add("show");
+   else toTop.classList.remove("show");
+  }
+  if(curSlug!=="index"&&Date.now()>restoringUntil){
+   set("last",JSON.stringify({slug:curSlug,file:slugToFile(curSlug),title:currentBookmarkTitle(),pos:+p.toFixed(3)}));
+   if(p>0.85){
+    var rd=readJSON("read",{});
+    if(!rd[curSlug]){rd[curSlug]=1;set("read",JSON.stringify(rd))}
+   }
+  }
+ });
+}
+window.addEventListener("scroll",onScroll,{passive:true});
+
+/* bookmark button */
+function paintBookmark(){
+ var bm=document.getElementById("bm");
+ if(!bm||curSlug==="index")return;
+ var all=readJSON("bm",{});
+ var on=!!all[curSlug];
+ bm.setAttribute("aria-pressed",on?"true":"false");
+ bm.textContent=on?"Закладка стоит (снять)":"Поставить закладку";
+}
+
+/* home widgets */
+function paintHome(){
+ if(!document.getElementById("toc"))return;
+ curSlug="index";
+ var last=readJSON("last",null),rs=document.getElementById("resume");
+ if(rs){
+  if(last&&last.slug&&last.slug!=="index"&&(META[last.slug]||!PAGES||PAGES[last.slug])){
+   var f=last.file||slugToFile(last.slug);
+   var pct=Math.round((last.pos||0)*100);
+   var label=last.title||last.slug;
+   rs.hidden=false;
+   rs.innerHTML='<div>Вы остановились: <a href="'+esc(f)+'#pos='+(last.pos||0)+'" data-pagelink="1">'+esc(label)+'</a> ('+pct+'%)</div><small>Место чтения сохраняется автоматически, пока вы листаете страницы.</small>';
+  }else rs.hidden=true;
+ }
+ listBookmarks();
+ paintTocStates();
+}
+function listBookmarks(){
+ var box=document.getElementById("mine"),ul=document.getElementById("bm-list");
+ if(!box||!ul)return;
+ var all=readJSON("bm",{}),ks=Object.keys(all);
+ box.hidden=ks.length===0;
+ var html="";
+ for(var i=0;i<ks.length;i++){
+  var k=ks[i],it=all[k]||{};
+  var f=it.file||slugToFile(k);
+  var title=it.title||k;
+  var pc=Math.round((it.pos||0)*100);
+  html+='<li><a href="'+esc(f)+'#pos='+(it.pos||0)+'" data-pagelink="1">'+esc(title)+' ('+pc+'%)</a><button type="button" data-del="'+esc(k)+'">Удалить</button></li>';
+ }
+ ul.innerHTML=html;
+}
+function paintTocStates(){
+ var bm=readJSON("bm",{}),rd=readJSON("read",{});
+ var sts=document.querySelectorAll(".toc .st[data-st]");
+ for(var i=0;i<sts.length;i++){
+  var s=sts[i].getAttribute("data-st"),txt="";
+  var cls="st";
+  if(bm[s]){txt="· закладка";cls+=" has-bm"}
+  else if(rd[s]){txt="· прочитано"}
+  sts[i].textContent=txt;
+  sts[i].className=cls;
+ }
+}
+
+/* header active links */
+function paintNav(){
+ var links=document.querySelectorAll(".top .links a");
+ for(var i=0;i<links.length;i++){
+  var href=links[i].getAttribute("href")||"";
+  var file=href.split("#")[0];
+  var on=(file==="index.html"&&curSlug==="index")||(file===slugToFile(curSlug));
+  if(on)links[i].setAttribute("aria-current","page");
+  else links[i].removeAttribute("aria-current");
+ }
+}
+
+/* in-place rendering fallback (for single-file hosting), embedded on index.html */
+function renderInPlace(slug,hashStr,pushHistory){
+ if(!PAGES||!PAGES[slug])return false;
+ var pg=PAGES[slug];
+ curSlug=slug;
+ curTitle=pg.docTitle;
+ document.title=pg.docTitle;
+ document.body.className=pg.bodyClass;
+ if(slug==="index")document.body.removeAttribute("data-slug");
+ else document.body.setAttribute("data-slug",slug);
+ var main=document.querySelector("main");
+ if(main){
+  main.className=pg.mainClass;
+  main.removeAttribute("style");
+  main.innerHTML=pg.main;
+  main.setAttribute("id",main.getAttribute("id")||"main");
+  if(slug==="index")main.removeAttribute("id");else main.setAttribute("id","main");
+ }
+ paintBookmark();
+ paintNav();
+ paintThemeButtons();
+ if(slug==="index")paintHome();
+ onScroll();
+ if(pushHistory){
+  var url=slugToFile(slug)+(hashStr?hashStr:"");
+  try{history.pushState({slug:slug}, "", url)}catch(e){
+   try{location.hash=hashStr?hashStr.replace(/^#/,"page="):"page="+slug}catch(e2){}
+  }
+ }
+ window.scrollTo(0,0);
+ if(hashStr)applyFragment(hashStr);
+ return true;
+}
+
+/* Probe once per session whether sibling .html files are really hosted */
+var realFilesChecked=null; /* null = unknown, true/false once checked */
+function checkRealFiles(testFile){
+ return new Promise(function(resolve){
+  var done=false;
+  function fin(v){if(!done){done=true;resolve(v)}}
+  setTimeout(function(){fin(false)},1500);
+  try{
+   fetch(testFile+"?probe=1",{method:"GET",cache:"no-store",credentials:"same-origin"}).then(function(r){
+    if(!r.ok){fin(false);return}
+    return r.text();
+   }).then(function(txt){
+    if(txt===undefined){fin(false);return}
+    var re=new RegExp('name="demian-page"[^>]*content="'+testFile.replace(/\.html$/,"")+'"');
+    fin(re.test(txt));
+   }).catch(function(){fin(false)});
+  }catch(e){fin(false)}
+ });
+}
+
+function navigateTo(href,opts){
+ opts=opts||{};
+ var a=document.createElement("a");
+ a.href=href;
+ var file=a.getAttribute("href").split("#")[0].split("?")[0];
+ var idx=file.lastIndexOf("/");
+ var base=idx>=0?file.slice(idx+1):file;
+ var hash=a.hash||"";
+ if(!/\.html$/i.test(base))return;
+ var targetSlug=base.replace(/\.html$/i,"");
+ if(targetSlug==="index"&&curSlug==="index"&&!opts.force){
+  if(hash)applyFragment(hash);else window.scrollTo(0,0);
+  return;
+ }
+ /* Real local .html files side by side: let browser open the real file */
+ if(location.protocol==="file:"){
+  window.location.href=href;
+  return;
+ }
+ /* Same rendered document in single-file mode -> just apply hash */
+ if(targetSlug===curSlug){
+  if(hash)applyFragment(hash);
+  return;
+ }
+ function goFallback(){
+  if(PAGES&&PAGES[targetSlug]){
+   renderInPlace(targetSlug,hash,true);
+  }else{
+   window.location.href=href;
+  }
+ }
+ if(realFilesChecked===true){window.location.href=href;return}
+ if(realFilesChecked===false){goFallback();return}
+ /* Only index carries embedded PAGES; subpages on real hosts navigate directly unless probe fails */
+ if(!PAGES||!PAGES[targetSlug]){window.location.href=href;return}
+ checkRealFiles(base).then(function(ok){
+  realFilesChecked=ok;
+  if(ok)window.location.href=href;
+  else goFallback();
+ });
+}
+
+/* Delegated click handling */
+document.addEventListener("click",function(e){
+ var t=e.target;
+ if(!t||!t.closest)return;
+ var thBtn=t.closest("[data-set-theme]");
+ if(thBtn){
+  var th=thBtn.getAttribute("data-set-theme");
+  applyTheme(th);set("theme",th);return;
+ }
+ if(t.closest("#fs-up")){changeFs(1);return}
+ if(t.closest("#fs-down")){changeFs(-1);return}
+ if(t.closest("#to-top")){window.scrollTo({top:0,behavior:"smooth"});return}
+ var chip=t.closest(".chip[data-filter]");
+ if(chip){
+  var f=chip.getAttribute("data-filter");
+  var chips=document.querySelectorAll(".chip[data-filter]");
+  for(var i=0;i<chips.length;i++)chips[i].setAttribute("aria-pressed",chips[i]===chip?"true":"false");
+  var groups=document.querySelectorAll(".toc-group");
+  for(var j=0;j<groups.length;j++)groups[j].hidden=!(f==="all"||groups[j].getAttribute("data-group")===f);
+  return;
+ }
+ var del=t.closest("[data-del]");
+ if(del){
+  var k=del.getAttribute("data-del");
+  var all=readJSON("bm",{});delete all[k];set("bm",JSON.stringify(all));
+  listBookmarks();paintTocStates();return;
+ }
+ var bmBtn=t.closest("#bm");
+ if(bmBtn&&curSlug!=="index"){
+  var map=readJSON("bm",{});
+  if(map[curSlug])delete map[curSlug];
+  else map[curSlug]={title:currentBookmarkTitle(),pos:+pos().toFixed(3),file:slugToFile(curSlug)};
+  set("bm",JSON.stringify(map));
+  paintBookmark();return;
+ }
+ var link=t.closest("a[href]");
+ if(link){
+  var href=link.getAttribute("href");
+  if(!href||href.indexOf("mailto:")===0||href.indexOf("http")===0)return;
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+  if(link.hasAttribute("data-raw"))return;
+  if(/\.html(\?[^#]*)?(#.*)?$/i.test(href)||/^#[a-zA-Z0-9_-]+$/.test(href)){
+   if(/^#/.test(href)){
+    e.preventDefault();
+    applyFragment(href);
+    return;
+   }
+   e.preventDefault();
+   navigateTo(href);
+  }
+ }
+});
+
+/* Keyboard paging with ← and → */
+document.addEventListener("keydown",function(e){
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ var t=e.target&&e.target.tagName;
+ if(t==="INPUT"||t==="TEXTAREA"||t==="SELECT")return;
+ var rel=e.key==="ArrowRight"?"next":e.key==="ArrowLeft"?"prev":null;
+ if(!rel)return;
+ var a=document.querySelector('nav.pager a[rel="'+rel+'"]');
+ if(a){e.preventDefault();navigateTo(a.getAttribute("href"))}
+});
+
+/* history sync for in-place mode */
+window.addEventListener("popstate",function(){
+ if(PAGES){
+  var s=slugFromLocation();
+  if(s&&s!==curSlug&&PAGES[s]){
+   var h=location.hash||"";
+   renderInPlace(s,h,false);
+  }
+ }
+});
+
+function slugFromLocation(){
+ var m=location.pathname.match(/([A-Za-z0-9-]+)\.html$/i);
+ if(m){var s=m[1];if(isKnownSlug(s))return s}
+ var hm=location.hash.match(/^#(?:page=|\/)([A-Za-z0-9-]+)$/);
+ if(hm&&isKnownSlug(hm[1]))return hm[1];
+ return null;
+}
+
+/* boot */
+(function init(){
+ var fromUrl=slugFromLocation();
+ if(fromUrl&&fromUrl!==curSlug&&PAGES&&PAGES[fromUrl]){
+  renderInPlace(fromUrl,location.hash||"",false);
+ }else{
+  if(curSlug==="index"){paintHome();curSlug="index"}
+  paintBookmark();paintNav();onScroll();
+  if(location.hash)applyFragment(location.hash);
+  window.addEventListener("load",function(){
+   if(location.hash)applyFragment(location.hash);
+   onScroll();
+  });
+ }
+ window.addEventListener("hashchange",function(){
+  if(location.hash&&location.hash.indexOf("page=")!==0&&location.hash.indexOf("#/")!==0){
+   applyFragment(location.hash);
+  }
+ });
+})();
+})();
+
+</script>
+</body>
+</html>
