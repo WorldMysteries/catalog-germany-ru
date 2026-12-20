@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>На Западном фронте без перемен — Эрих Мария Ремарк</title>
+  <meta name="description" content="Многостраничное издание знаменитого романа Эриха Марии Ремарка (1929): двенадцать глав — от тыловой передышки у полевой кухни до тихого октябрьского дня 1918 года — и послесловие о судьбе книги. Тринадцать страниц чтения, словарь героев и фронтовых реалий, лента прогресса, закладки и три темы оформления." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet" />
+  <script>
+(function(){try{var s=JSON.parse(localStorage.getItem('remarque_im_westen_reader_v1')||'{}');if(s.theme==='sepia'||s.theme==='dark'||s.theme==='paper'){document.documentElement.setAttribute('data-theme',s.theme);}if(typeof s.fontSize==='number'&&s.fontSize>=15&&s.fontSize<=24){document.documentElement.style.setProperty('--reader-font-size',s.fontSize+'px');}}catch(e){}})();
+</script>
+  <link rel="stylesheet" href="./src/reader.css" />
+</head>
+<body data-page="index" data-page-title="На Западном фронте без перемен" data-page-href="index.html">
+  <a class="skip-link" href="#main-content">Перейти к чтению</a>
+  
+  <div class="progress-track" aria-hidden="true"><div id="reading-progress" class="progress-bar"></div></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button type="button" class="icon-btn" data-open-drawer aria-label="Открыть оглавление" title="Оглавление">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          <span class="btn-label">Оглавление</span>
+        </button>
+        <a class="brand-link" href="index.html">
+          <span class="brand-title">На Западном фронте без перемен</span>
+          <span class="brand-sub">Эрих Мария Ремарк · 1929</span>
+        </a>
+      </div>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="index.html" class="is-current">Оглавление</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="font-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" data-font-step="-1" title="Уменьшить шрифт" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" data-font-step="1" title="Увеличить шрифт" aria-label="Увеличить шрифт">А+</button>
+        </div>
+
+        <div class="theme-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper" title="Светлая бумага" aria-label="Светлая тема"><span class="theme-dot theme-dot--paper"></span></button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia" title="Тёплая сепия" aria-label="Тема Сепия"><span class="theme-dot theme-dot--sepia"></span></button>
+          <button type="button" class="ctrl-btn" data-set-theme="dark" title="Ночная тема" aria-label="Ночная тема"><span class="theme-dot theme-dot--dark"></span></button>
+        </div>
+
+        
+      </div>
+    </div>
+  </header>
+  
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="toc-drawer" class="toc-drawer" aria-label="Оглавление книги" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 class="drawer-title">Оглавление</h2>
+      <button type="button" class="icon-btn" data-close-drawer aria-label="Закрыть оглавление">✕</button>
+    </div>
+    <div class="drawer-progress">
+      <div id="drawer-progress-text">Прочитано 0 из 13 страниц (0%)</div>
+      <div class="drawer-progress-bar"><div id="drawer-progress-fill" class="drawer-progress-fill"></div></div>
+    </div>
+    <div class="drawer-body">
+      <ul class="drawer-list">
+        <li><a class="drawer-link is-current" href="index.html"><span>Титульная страница</span></a></li>
+      </ul>
+      
+    <div class="drawer-group-label">Часть I. Фронт и товарищество</div>
+    <ul class="drawer-list">
+      <li>
+        <a class="drawer-link" href="glava-01.html" data-page-id="glava-01">
+          <span>Глава 1. Двойной паёк и Кеммерих</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-02.html" data-page-id="glava-02">
+          <span>Глава 2. Химмельштос и сапоги</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-03.html" data-page-id="glava-03">
+          <span>Глава 3. Катчинский и возмездие</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-04.html" data-page-id="glava-04">
+          <span>Глава 4. Газовая атака и кладбище</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-05.html" data-page-id="glava-05">
+          <span>Глава 5. Мечты о мире и жареный гусь</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-06.html" data-page-id="glava-06">
+          <span>Глава 6. Огненный вал и гробы</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li>
+    </ul>
+      
+    <div class="drawer-group-label">Часть II. Разрыв с миром и гибель поколения</div>
+    <ul class="drawer-list">
+      <li>
+        <a class="drawer-link" href="glava-07.html" data-page-id="glava-07">
+          <span>Глава 7. Отпуск домой</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-08.html" data-page-id="glava-08">
+          <span>Глава 8. Русские пленные в лагере</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-09.html" data-page-id="glava-09">
+          <span>Глава 9. В воронке с Жераром Дювалем</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-10.html" data-page-id="glava-10">
+          <span>Глава 10. Брошенная деревня и госпиталь</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-11.html" data-page-id="glava-11">
+          <span>Глава 11. Лето 1918 года и смерть Ката</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li><li>
+        <a class="drawer-link" href="glava-12.html" data-page-id="glava-12">
+          <span>Глава 12. На Западном фронте без перемен</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li>
+    </ul>
+      
+    <div class="drawer-group-label">Послесловие</div>
+    <ul class="drawer-list">
+      <li>
+        <a class="drawer-link" href="posleslovie.html" data-page-id="posleslovie">
+          <span>Послесловие. Судьба романа</span>
+          <span class="drawer-link-meta"></span>
+        </a>
+      </li>
+    </ul>
+      <div class="drawer-group-label">Справочные разделы</div>
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="personazhi.html"><span>Герои, часть и места</span></a></li>
+        <li><a class="drawer-link" href="o-knige.html"><span>О романе</span></a></li>
+      </ul>
+    </div>
+  </aside>
+  <main id="main-content" class="page-main">
+    
+  <div class="container-wide">
+    <section class="hero-cover">
+      <div>
+        <p class="hero-author">Эрих Мария Ремарк</p>
+        <h1 class="hero-title">На Западном фронте без перемен</h1>
+        <p class="hero-desc">Многостраничное издание знаменитого романа Эриха Марии Ремарка (1929): двенадцать глав — от тыловой передышки у полевой кухни до тихого октябрьского дня 1918 года — и послесловие о судьбе книги. Тринадцать страниц чтения, словарь героев и фронтовых реалий, лента прогресса, закладки и три темы оформления.</p>
+        <blockquote class="hero-epigraph">
+          <p>«Эта книга не является ни обвинением, ни исповедью. Это только попытка рассказать о поколении, которое погубила война, — о тех, кто стал её жертвой, даже если спасся от снарядов.»</p>
+        </blockquote>
+        <div class="hero-actions">
+          <a class="btn-primary" href="glava-01.html">Начать чтение</a>
+          <a class="btn-secondary" id="continue-reading-btn" href="glava-01.html" hidden>Продолжить чтение</a>
+          <a class="btn-secondary" href="personazhi.html">Герои и места</a>
+        </div>
+      </div>
+
+      <figure class="hero-art-card" style="margin:0;">
+        <svg viewBox="0 0 420 270" role="img" aria-label="Западный фронт на закате: линия окопов, колючая проволока, стальная каска и полевые маки">
+  <defs>
+    <linearGradient id="frontSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--art-sky-top)" />
+      <stop offset="100%" stop-color="var(--art-sky-bot)" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="270" fill="url(#frontSky)" />
+  <circle cx="318" cy="64" r="28" fill="var(--art-sun)" opacity="0.88" />
+  <path d="M0 144 C70 128, 160 132, 240 140 C315 148, 370 136, 420 132 V270 H0 Z" fill="var(--art-hill-far)" />
+  <path d="M0 172 C85 160, 175 174, 270 162 C335 154, 385 164, 420 160 V270 H0 Z" fill="var(--art-hill-mid)" />
+  <g stroke="var(--art-wire)" stroke-width="1.4" fill="none" opacity="0.72">
+    <line x1="66" y1="142" x2="62" y2="196" stroke-width="2.4" />
+    <line x1="168" y1="148" x2="171" y2="202" stroke-width="2.4" />
+    <line x1="274" y1="144" x2="270" y2="198" stroke-width="2.4" />
+    <path d="M0 156 Q34 162 65 152 Q118 164 169 156 Q220 165 273 153 Q348 164 420 154" />
+    <path d="M0 172 Q35 166 64 169 Q116 178 170 171 Q224 179 272 168 Q346 177 420 169" />
+    <path d="M98 156 l5 5 m0 -5 l-5 5 M138 160 l5 5 m0 -5 l-5 5 M218 158 l5 5 m0 -5 l-5 5 M330 158 l5 5 m0 -5 l-5 5" stroke-width="1.2" />
+  </g>
+  <path d="M0 198 C90 186, 200 192, 310 196 C360 198, 392 192, 420 190 V270 H0 Z" fill="var(--art-hill-near)" />
+  <path d="M0 222 C110 212, 230 218, 420 224 V270 H0 Z" fill="var(--art-ground)" />
+  <g transform="translate(226, 178)">
+    <path d="M12 36 C10 15, 24 2, 48 2 C72 2, 86 15, 84 36 L94 42 C96 44, 94 48, 88 48 L6 48 C1 48, 0 44, 3 41 Z" fill="var(--art-helm)" />
+    <path d="M22 28 C23 14, 34 8, 52 8 C64 8, 72 13, 75 21 C64 15, 42 15, 22 28 Z" fill="var(--art-helm-hi)" opacity="0.55" />
+  </g>
+  <g stroke="var(--art-hill-mid)" stroke-width="1.6" fill="none">
+    <path d="M92 246 Q95 224 90 202" />
+    <path d="M112 248 Q115 230 120 214" />
+    <path d="M74 249 Q71 234 66 220" />
+  </g>
+  <g fill="var(--art-poppy)">
+    <circle cx="90" cy="200" r="6.5" />
+    <circle cx="120" cy="212" r="5" />
+    <circle cx="66" cy="219" r="4.5" />
+  </g>
+  <g fill="var(--art-ground)">
+    <circle cx="90" cy="200" r="2" />
+    <circle cx="120" cy="212" r="1.5" />
+    <circle cx="66" cy="219" r="1.4" />
+  </g>
+</svg>
+        <figcaption class="hero-art-caption">
+          <span>Западный фронт · 1914–1918</span>
+          <span>12 глав и послесловие</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="reading-status" class="reading-status" hidden aria-label="Прогресс чтения">
+      <div class="status-info">
+        <span class="status-label">Ваш прогресс чтения</span>
+        <span id="reading-status-text" class="status-text">Прочитано 0 из 13 страниц</span>
+      </div>
+      <div class="status-meter" aria-hidden="true">
+        <div id="reading-status-fill" class="status-meter-fill"></div>
+      </div>
+    </section>
+
+    <section id="toc" class="toc-section" aria-label="Оглавление романа">
+      <div class="toc-group">
+        <div class="toc-group-head">
+          <h2 class="toc-group-title">Часть I. Фронт и товарищество</h2>
+          <span class="toc-group-sub">Главы 1–6 · От тылового отдыха до позиционного ада</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+        <a class="toc-card" href="glava-01.html" data-page-id="glava-01">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 1</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Позади линии фронта: двойной паёк и Кеммерих</h4>
+          <p class="toc-card-desc">Девять километров за передовой: из ста пятидесяти человек второй роты вернулось восемьдесят. Двойные порции у полевой кухни, письмо учителя Канторека и сапоги умирающего Франца Кеммериха.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~5 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-02.html" data-page-id="glava-02">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 2</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Химмельштос и сапоги Кеммериха</h4>
+          <p class="toc-card-desc">Размышление о поколении без корней, десять недель унизительной муштры у бывшего почтальона Химмельштоса и мучительный уход Франца Кеммериха в лазарете.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~5 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-03.html" data-page-id="glava-03">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 3</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Катчинский, пополнение и ночное возмездие</h4>
+          <p class="toc-card-desc">Прибывает молодое пополнение. Таланты Станислава Катчинского, солдатский спор о том, как начинаются войны, и тёмный переулок, в котором Химмельштос получает расплату.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~5 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-04.html" data-page-id="glava-04">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 4</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">На передовой: газовая атака и кладбище</h4>
+          <p class="toc-card-desc">Ночная вылазка на укрепление позиций, невыносимый крик раненых лошадей, артобстрел среди развороченных могил старого кладбища и зелёное облако газа.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~6 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-05.html" data-page-id="glava-05">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 5</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Мечты о мире, жареный гусь и экзамен</h4>
+          <p class="toc-card-desc">Охота на вшей и разговоры о жизни после войны, провал Химмельштоса на передовой, мягкий приговор Тьядену и тихий ночной пир Пауля с Катом в заброшенном сарае.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~5 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-06.html" data-page-id="glava-06">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 6</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Огненный вал: крысы, новобранцы и гробы</h4>
+          <p class="toc-card-desc">Штабели новых гробов перед боем, многодневный ураганный огонь в тесном блиндаже, нашествие жирных крыс, припадок новобранца, рукопашная атака и тридцать два выживших из ста пятидесяти.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~6 мин</span>
+          </div>
+        </a>
+      </li>
+        </ol>
+      </div>
+
+      <div class="toc-group">
+        <div class="toc-group-head">
+          <h2 class="toc-group-title">Часть II. Разрыв с миром и гибель поколения</h2>
+          <span class="toc-group-sub">Главы 7–12 · От отпуска домой до октября 1918 года</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+        <a class="toc-card" href="glava-07.html" data-page-id="glava-07">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 7</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Отпуск домой: чужой среди своих</h4>
+          <p class="toc-card-desc">Ночное плавание к трём француженкам за каналом и семнадцать дней отпуска в родном городе: больная мать, самодовольные «стратеги» в пивной, мать Кеммериха и горькое прощание со старыми книгами.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~6 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-08.html" data-page-id="glava-08">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 8</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Лагерь в вересковой пустоши и русские пленные</h4>
+          <p class="toc-card-desc">Четыре недели в учебном лагере среди берёз и вереска, караул у проволочного ограждения лагеря русских военнопленных и тихое прозрение о том, кто на самом деле враг.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~4 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-09.html" data-page-id="glava-09">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 9</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">В воронке: Жерар Дюваль и слово прощения</h4>
+          <p class="toc-card-desc">Возвращение к товарищам, парадный смотр перед кайзером, ночная разведка на ничейной полосе и невыносимая ночь в воронке рядом с убитым французским типографом Жераром Дювалем.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~6 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-10.html" data-page-id="glava-10">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 10</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Брошенная деревня и католический госпиталь</h4>
+          <p class="toc-card-desc">Сказка об охране продовольственного склада с жареным поросёнком и вином, осколочное ранение Пауля и Альберта, битва за место в одном вагоне и страшные палаты католического госпиталя.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~6 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-11.html" data-page-id="glava-11">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 11</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Лето 1918 года: сломанный строй и смерть Ката</h4>
+          <p class="toc-card-desc">Последнее лето войны: танки, голод, дизентерия, побег крестьянина Детеринга к цветущей вишне, гибель Мюллера, Бертинка и Леера — и дорога Пауля с раненым Катом на спине.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~6 мин</span>
+          </div>
+        </a>
+      </li><li>
+        <a class="toc-card" href="glava-12.html" data-page-id="glava-12">
+          <div class="toc-card-top">
+            <span class="toc-badge">Глава 12</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Осень 1918 года: «На Западном фронте без перемен»</h4>
+          <p class="toc-card-desc">Последний из семерых одноклассников под осенними деревьями, тихое ожидание перемирия — и холодная строка октябрьской сводки, завершающая роман.</p>
+          <div class="toc-card-foot">
+            <span>глава романа</span>
+            <span>~4 мин</span>
+          </div>
+        </a>
+      </li>
+        </ol>
+      </div>
+
+      <div class="toc-group">
+        <div class="toc-group-head">
+          <h2 class="toc-group-title">Послесловие</h2>
+          <span class="toc-group-sub">История книги после 1929 года</span>
+        </div>
+        <ol class="toc-list toc-list--single">
+          <li>
+        <a class="toc-card" href="posleslovie.html" data-page-id="posleslovie">
+          <div class="toc-card-top">
+            <span class="toc-badge toc-badge--olive">Послесловие</span>
+            <span class="toc-flags"></span>
+          </div>
+          <h4 class="toc-card-title">Судьба романа: триумф, костры 1933 года и живая память</h4>
+          <p class="toc-card-desc">Как рукопись спортивного журналиста за один год покорила мир, почему на берлинской премьере фильма выпускали белых мышей, как роман горел на площади Опернплац и почему его голос не умолкает спустя век.</p>
+          <div class="toc-card-foot">
+            <span>послесловие издания</span>
+            <span>~5 мин</span>
+          </div>
+        </a>
+      </li>
+        </ol>
+      </div>
+
+      <div class="companion-grid">
+        <a class="companion-card" href="personazhi.html">
+          <h3>Герои, часть и места →</h3>
+          <p>Словарь действующих лиц второй роты, тыла и встреч на войне, а также ключевые реалии Западного фронта с быстрым поиском.</p>
+        </a>
+        <a class="companion-card" href="o-knige.html">
+          <h3>О романе и авторе →</h3>
+          <p>Биография Эриха Марии Ремарка, история выхода книги в 1929 году, полемика, костры 1933 года, поэтика и хронология событий.</p>
+        </a>
+      </div>
+
+      <p class="editorial-note">
+        Разделение на две тематические части в оглавлении — редакционное для удобства ориентирования; нумерация двенадцати глав точно соответствует авторской структуре романа «На Западном фронте без перемен» (1929). На каждой странице доступны настройка шрифта, три темы оформления, закладки и быстрый переход по оглавлению.
+      </p>
+    </section>
+  </div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>«На Западном фронте без перемен»</strong> (<em>Im Westen nichts Neues</em>) — Эрих Мария Ремарк, 1929. Многостраничное издание-путеводитель по роману: двенадцать глав, послесловие, словарь героев и очерк о книге.</div>
+      <div>Страницы этого издания содержат подробный редакционный пересказ по главам, ключевые сцены и комментарии, а не полный авторский текст перевода. Темы оформления, размер шрифта, прогресс чтения и закладки сохраняются локально в вашем браузере и работают автономно.</div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="glava-01.html">Начать чтение</a>
+        <a href="personazhi.html">Герои и места</a>
+        <a href="o-knige.html">О романе</a>
+        <a href="posleslovie.html">Послесловие</a>
+		<a href="https://untoldarchive.com/catalog-germany-ru/na-zapadnom-fronte-bez-peremen-film/">Сайт про фильм: На Западном фронте без перемен (2022)</a>
+      </nav>
+    </div>
+  </footer>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Наверх" title="Наверх">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <div id="reader-toast" class="reader-toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/reader.js"></script>
+</body>
+</html>
