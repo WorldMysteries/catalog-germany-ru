@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кошки-мышки — Гюнтер Грасс</title>
+<style>
+  :root {
+    --bg: #fafaf9;
+    --text: #111827;
+    --muted: #6b7280;
+    --accent: #4f46e5;
+    --border: #e5e7eb;
+    --surface: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+  header.site-header {
+    text-align: center;
+    padding: 5rem 0 3rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 3rem;
+  }
+  .cover {
+    width: 210px;
+    height: 280px;
+    margin: 0 auto 1.75rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.2rem;
+    color: var(--muted);
+    border-radius: 4px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  }
+  h1 {
+    font-size: 2.6rem;
+    margin: 0 0 0.6rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .subtitle {
+    font-size: 1.3rem;
+    color: var(--muted);
+    margin-bottom: 1.25rem;
+    font-weight: 400;
+  }
+  .meta {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-bottom: 2.25rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .meta span { border-right: 1px solid var(--border); padding-right: 1rem; }
+  .meta span:last-child { border: none; padding-right: 0; }
+  .description {
+    font-size: 1.05rem;
+    max-width: 60ch;
+    margin: 0 auto 3rem;
+    text-align: justify;
+    color: var(--text);
+  }
+  .chapters h2 {
+    font-size: 1.15rem;
+    margin-bottom: 1.25rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+  .chapter-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 0.85rem;
+  }
+  .chapter-list li {
+    padding: 1rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .chapter-list li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px -2px rgba(0, 0, 0, 0.06);
+  }
+  .chapter-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text);
+    font-size: 1.08rem;
+    font-weight: 500;
+  }
+  .chapter-list span {
+    color: var(--muted);
+    font-weight: 400;
+    font-size: 0.95rem;
+  }
+  .read-hint {
+    text-align: center;
+    margin-top: 3.5rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  footer {
+    margin-top: 5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  @media (max-width: 600px) {
+    .container { padding: 1.25rem 1rem; }
+    header.site-header { padding: 3.5rem 0 2rem; }
+    h1 { font-size: 1.9rem; }
+    .subtitle { font-size: 1.1rem; }
+    .cover { width: 150px; height: 200px; font-size: 2.2rem; }
+    .chapter-list a { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="site-header">
+    <div class="cover">📖</div>
+    <h1>Кошки-мышки</h1>
+    <div class="subtitle">Гюнтер Грасс</div>
+    <div class="meta">
+      <span>Повесть</span>
+      <span>Дацигская трилогия</span>
+      <span>Перевод с немецкого</span>
+    </div>
+    <p class="description">
+      История дружбы и соперничества двух мальчиков в довоенном и военном Дациге. Пиленц наблюдает за своим другом Мальке — необычным, храбрым и загадочным юношей, чья жизнь превращается в цепочку игр, где границы между охотником и добычей стерты. Это повесть о взрослении, памяти, вине и о городе, который исчез.
+    </p>
+    <div class="chapters">
+      <h2>Оглавление</h2>
+      <ul class="chapter-list">
+        <li><a href="chapter-1.html">Глава 1 <span>Пиленц и Мальке</span></a></li>
+        <li><a href="chapter-2.html">Глава 2 <span>Кот и мышка</span></a></li>
+        <li><a href="chapter-3.html">Глава 3 <span>Школа и собор</span></a></li>
+        <li><a href="chapter-4.html">Глава 4 <span>Маленький солдат</span></a></li>
+        <li><a href="chapter-5.html">Глава 5 <span>Подводная лодка</span></a></li>
+        <li><a href="chapter-6.html">Глава 6 <span>Железный крест</span></a></li>
+        <li><a href="chapter-7.html">Глава 7 <span>Потопление</span></a></li>
+        <li><a href="chapter-8.html">Глава 8 <span>Затонувшее</span></a></li>
+        <li><a href="chapter-9.html">Глава 9 <span>Память о Дациге</span></a></li>
+        <li><a href="chapter-10.html">Глава 10 <span>Эпилог</span></a></li>
+      </ul>
+    </div>
+    <p class="read-hint">Читайте по порядку или выберите любую главу из списка выше.</p>
+  </header>
+  <footer>
+    &copy; Гюнтер Грасс. Читательская версия.
+  </footer>
+</div>
+</body>
+</html>
