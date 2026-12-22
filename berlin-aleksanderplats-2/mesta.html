@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Топография Берлина 1927–1928 — Берлин, Александерплац — Альфред Дёблин</title>
+  <meta name="edition-page" content="mesta">
+  <script>(function(){try{var t=localStorage.getItem('ba_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('ba_font_size');if(s)document.documentElement.style.setProperty('--reader-size',s+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="reader.js" defer></script>
+</head>
+<body data-page-file="mesta.html" data-page-title="Топография Берлина 1927–1928">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="brand-link" href="index.html">← Оглавление</a>
+        <span class="topbar-sep">/</span>
+        <span class="topbar-crumb">Топография романа</span>
+      </div>
+      <div class="topbar-controls">
+        <button type="button" class="tool-btn" id="bookmark-toggle" aria-pressed="false" title="Добавить в закладки (клавиша B)">☆ Закладка</button>
+        <button type="button" class="tool-btn" id="drawer-open" title="Оглавление и закладки">☰ Разделы</button>
+        <div class="font-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="tool-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+          <button type="button" class="tool-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+        </div>
+        <div class="theme-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="tool-btn" data-set-theme="paper" aria-pressed="true">Бумага</button>
+          <button type="button" class="tool-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" class="tool-btn" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="reading-progress-fill"></div></div>
+  </header>
+
+  <main class="page-wrap page-wrap--wide">
+    <header class="chapter-header">
+      <div class="chapter-kicker">
+        <span>Карта и места действия</span>
+        <span class="dot">•</span>
+        <span>Веймарский Берлин, 1927–1929</span>
+      </div>
+      <h1 class="chapter-title">Топография Берлина Франца Биберкопфа</h1>
+      <p class="chapter-subtitle">От ворот Тегеля через проходные дворы Шойненфиртеля, котлован Алекса и Центральную скотобойню к лесам Фриенвальде и больнице в Бухе</p>
+    </header>
+
+    <section class="berlin-map-box" aria-label="Схема ключевых мест романа">
+      <svg class="berlin-map-svg" viewBox="0 0 760 360" role="img" aria-label="Интерактивная схема маршрутов Франца Биберкопфа по Берлину и окрестностям">
+        <rect x="0" y="0" width="760" height="360" rx="8" fill="none" />
+        <!-- Схематическая река Шпрее -->
+        <path d="M20 270 C150 245, 250 285, 390 250 C520 218, 630 255, 740 240" fill="none" stroke="var(--border-strong)" stroke-width="6" opacity="0.45" />
+        <text x="580" y="266" fill="var(--muted)" font-family="var(--font-mono)" font-size="11">р. Шпрее</text>
+
+        <!-- Линия трамвая № 41 и магистрали -->
+        <path d="M95 85 L220 155 L345 190" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 4" opacity="0.7" />
+        <path d="M345 190 L525 182" fill="none" stroke="var(--border-strong)" stroke-width="1.8" stroke-dasharray="3 3" />
+        <path d="M345 190 L445 72" fill="none" stroke="var(--border-strong)" stroke-width="1.8" stroke-dasharray="3 3" />
+        <path d="M445 72 L670 62" fill="none" stroke="var(--border-strong)" stroke-width="1.5" stroke-dasharray="3 4" />
+        <path d="M345 190 L330 305" fill="none" stroke="var(--border-strong)" stroke-width="1.5" stroke-dasharray="3 3" />
+
+        <!-- Тегель -->
+        <g class="map-node" tabindex="0" role="button" data-place-id="tegel" data-place-name="Тюрьма Тегель (северо-запад)" data-place-desc="Исходная точка романа: отсюда в октябре 1927 года Франц садится на трамвай № 41." data-place-link="kniga-1.html" data-place-book="Читать Книгу 1 →">
+          <circle cx="95" cy="85" r="9" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <text x="95" y="65" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="12" font-weight="700">1. Тегель</text>
+        </g>
+
+        <!-- Розенталер-плац и Драгонерштрассе -->
+        <g class="map-node" tabindex="0" role="button" data-place-id="rosenthaler" data-place-name="Розенталер-плац и Драгонерштрассе" data-place-desc="Кварталы первых страхов свободы, пивной Геншке и проходных дворов еврейской общины." data-place-link="kniga-1.html" data-place-book="Читать Книгу 1–2 →">
+          <circle cx="220" cy="155" r="9" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <text x="208" y="136" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="12" font-weight="700">2. Розенталер / Драгонер</text>
+        </g>
+
+        <!-- Александерплац -->
+        <g class="map-node is-selected" tabindex="0" role="button" data-place-id="alexanderplatz" data-place-name="Александерплац и Полицейпрезидиум" data-place-desc="Сердце романа: котлован метро, уличная торговля, встречи с Мекком и Рейнхольдом, облава и красный кирпич полиции." data-place-link="kniga-5.html" data-place-book="Книга 5 и 8 →">
+          <circle cx="345" cy="190" r="13" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.2" />
+          <text x="345" y="168" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="13" font-weight="700">3. АЛЕКСАНДЕРПЛАЦ</text>
+        </g>
+
+        <!-- Скотобойня и Фридрихсхайн -->
+        <g class="map-node" tabindex="0" role="button" data-place-id="slaughterhouse" data-place-name="Центральная скотобойня и Фридрихсхайн" data-place-desc="Окраина Ландсбергер-аллее: миллионы туш и параллель с участью человека; рядом — больница, где скончалась Ида." data-place-link="kniga-4.html" data-place-book="Читать Книгу 4 →">
+          <circle cx="525" cy="182" r="9" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <text x="530" y="162" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="12" font-weight="700">4. Скотобойня</text>
+        </g>
+
+        <!-- Хазенхейде / юг -->
+        <g class="map-node" tabindex="0" role="button" data-place-id="hasenheide" data-place-name="Парк Хазенхейде и южные склады" data-place-desc="Сад увеселений «Новый мир» из Книги 2 и ночной грабёж в Книге 5, где Франц попадает под колёса." data-place-link="kniga-5.html" data-place-book="Читать Книгу 5 →">
+          <circle cx="330" cy="305" r="8" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <text x="330" y="330" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="12" font-weight="700">5. Хазенхейде / юг</text>
+        </g>
+
+        <!-- Больница в Бухе -->
+        <g class="map-node" tabindex="0" role="button" data-place-id="buch" data-place-name="Психиатрическая больница в Бухе (север)" data-place-desc="Закрытый арестантский барак, где кататония Франца разрешается песнью Смерти и духовным пробуждением." data-place-link="kniga-9.html" data-place-book="Читать Книгу 9 →">
+          <circle cx="445" cy="72" r="9" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <text x="445" y="52" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="12" font-weight="700">6. Лечебница Бух</text>
+        </g>
+
+        <!-- Фриенвальде -->
+        <g class="map-node" tabindex="0" role="button" data-place-id="freienwalde" data-place-name="Фриенвальде (леса к северо-востоку)" data-place-desc="Место третьего удара: 1 сентября 1928 года Рейнхольд заманивает сюда Мице и душит её в лесной чаще." data-place-link="kniga-7.html" data-place-book="Читать Книгу 7 →">
+          <circle cx="670" cy="62" r="9" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <text x="665" y="42" text-anchor="middle" fill="var(--ink)" font-family="var(--font-sans)" font-size="12" font-weight="700">7. Фриенвальде</text>
+        </g>
+      </svg>
+
+      <div class="map-inspector">
+        <div>
+          <strong id="map-selected-name">Александерплац и Полицейпрезидиум</strong> —
+          <span id="map-selected-desc">Сердце романа: котлован метро, уличная торговля, встречи с Мекком и Рейнхольдом, облава и красный кирпич полиции.</span>
+        </div>
+        <a id="map-selected-link" class="btn-secondary" href="kniga-5.html">Книга 5 и 8 →</a>
+      </div>
+    </section>
+
+    <ul class="entry-grid">
+      <li class="entry-card is-highlighted" id="alexanderplatz">
+        <div class="entry-head">
+          <h3>Александерплац («Алекс») и Полицейпрезидиум</h3>
+          <span class="entry-tag">Все книги</span>
+        </div>
+        <p>Центральный транспортный узел восточного рабочего Берлина, переживающий в 1927–1929 годах грандиозную перестройку: грохочут копры, роют котлован подземки, трамваи скрежещут на поворотах, возводятся модернистские «Беролинахаус» и «Александерхаус». Прямо над площадью высится колоссальное краснокирпичное здание <strong>Полицейпрезидиума</strong> — сюда в Книге 8 привозят обезумевшего Биберкопфа, и сюда же на площадь он возвращается в самом конце романа уже новым человеком.</p>
+      </li>
+
+      <li class="entry-card" id="tegel">
+        <div class="entry-head">
+          <h3>Тюрьма в Тегеле (Strafgefängnis Tegel)</h3>
+          <span class="entry-tag">Книга 1</span>
+        </div>
+        <p>Образцовая прусская исправительная тюрьма на северо-западной окраине Берлина. Отсюда, из красных ворот, в жёлтом макинтоше выходит Франц в самом первом предложении книги, чтобы на трамвае № 41 въехать в оглушающий мегаполис.</p>
+      </li>
+
+      <li class="entry-card" id="rosenthaler">
+        <div class="entry-head">
+          <h3>Розенталер-плац и Эльзассер-штрассе</h3>
+          <span class="entry-tag">Книги 1–3</span>
+        </div>
+        <p>Оживлённый перекрёсток к северу от Алекса, граница рабочих кварталов и уличной торговли. Здесь на Франца нападает первый приступ паники перед «шатающимися домами»; здесь же в пивной Геншке на Эльзассер-штрассе он спорит с ветеранами войны и продаёт националистические газеты.</p>
+      </li>
+
+      <li class="entry-card" id="dragoner">
+        <div class="entry-head">
+          <h3>Драгонерштрассе и Шойненфиртель</h3>
+          <span class="entry-tag">Книги 1, 4</span>
+        </div>
+        <p>Старый густонаселённый квартал бедноты и восточноевропейских (галицийских) евреев у Линиенштрассе. Тёмные проходные дворы, где Франц спасается от открытого неба в первый день воли и где двое евреев рассказывают ему притчу о Цанновиче.</p>
+      </li>
+
+      <li class="entry-card" id="munzstrasse">
+        <div class="entry-head">
+          <h3>Мюнцштрассе и Грунерштрассе, дом 1</h3>
+          <span class="entry-tag">Книги 2, 5–6</span>
+        </div>
+        <p>Улицы вокруг Александерплац, задающие повседневную механику города: на Грунерштрассе, 1, помещается бюро по надзору за освободившимися арестантами, а Мюнцштрассе славится кинотеатрами, дешевыми закусочными, ночными барами и проститутками.</p>
+      </li>
+
+      <li class="entry-card" id="slaughterhouse">
+        <div class="entry-head">
+          <h3>Центральная берлинская скотобойня (Ландсбергер-аллее)</h3>
+          <span class="entry-tag">Книга 4</span>
+        </div>
+        <p>Огромный индустриальный комплекс по забою скота на востоке Берлина. В Книге 4 она становится главным контрапунктом к пьяному отчаянию Франца: конвейер туш, пара и крови иллюстрирует стих Экклезиаста о единой смертной участи человека и скота.</p>
+      </li>
+
+      <li class="entry-card" id="friedrichshain">
+        <div class="entry-head">
+          <h3>Больница Фридрихсхайн</h3>
+          <span class="entry-tag">Книга 2</span>
+        </div>
+        <p>Старая городская клиника у парка Фридрихсхайн к востоку от Александерплац. Здесь после пяти недель страданий от множественного перелома рёбер, повреждения плевры и гнойного плеврита скончалась возлюбленная Франца — Ида.</p>
+      </li>
+
+      <li class="entry-card" id="landsberger">
+        <div class="entry-head">
+          <h3>Ландсбергер-штрассе</h3>
+          <span class="entry-tag">Книги 6–7</span>
+        </div>
+        <p>Большая магистраль, уходящая прямо на восток от Александерплац. В одной из квартир этого района однорукий Франц Биберкопф недолго, но счастливо живёт с юной и преданной Мице — до тех пор, пока не ввязывается снова в дела шайки Пумса.</p>
+      </li>
+
+      <li class="entry-card" id="hasenheide">
+        <div class="entry-head">
+          <h3>Парк Хазенхейде и «Новый мир»</h3>
+          <span class="entry-tag">Книга 2</span>
+        </div>
+        <p>Популярный южный парк в Нойкёльне с гигантским увеселительным садом «Neue Welt» — оркестры, карусели, пиво рекой и потасовки рабочего Берлина конца 1920-х годов.</p>
+      </li>
+
+      <li class="entry-card" id="freienwalde">
+        <div class="entry-head">
+          <h3>Леса под Фриенвальде (Bad Freienwalde)</h3>
+          <span class="entry-tag">Книги 7–8</span>
+        </div>
+        <p>Лесистый курортный городок к северо-востоку от столицы, излюбленное место воскресных прогулок берлинцев. Здесь 1 сентября 1928 года совершается самое страшное преступление романа — убийство и тайное погребение Мице.</p>
+      </li>
+
+      <li class="entry-card" id="buch">
+        <div class="entry-head">
+          <h3>Психиатрическая больница в Бухе</h3>
+          <span class="entry-tag">Книга 9</span>
+        </div>
+        <p>Больничный городок на крайнем севере Берлина. В закрытом арестантском бараке Буха угасающий от кататонии Франц проходит через видения Вавилонской блудницы и Смерти и рождается заново.</p>
+      </li>
+    </ul>
+
+    <nav class="chapter-nav" aria-label="Навигация">
+      <a class="nav-card" href="personazhi.html" data-nav="prev">
+        <span class="nav-card-dir">← Справочник</span>
+        <span class="nav-card-title">Герои, тени и голоса</span>
+        <span class="nav-card-sub">Все действующие лица романа</span>
+      </a>
+      <a class="nav-card nav-card--next" href="montazh.html" data-nav="next">
+        <span class="nav-card-dir">Далее →</span>
+        <span class="nav-card-title">Поэтика монтажа</span>
+        <span class="nav-card-sub">Как устроены коллажи Берлина</span>
+      </a>
+    </nav>
+  </main>
+
+  <button type="button" class="top-fab" id="back-to-top" aria-label="Наверх">↑</button>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="Навигация по изданию">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html">Герои и голоса</a>
+        <a href="mesta.html">Топография Берлина</a>
+        <a href="montazh.html">Поэтика монтажа</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+      <div>Альфред Дёблин — «Берлин, Александерплац» (1929). Редакционное издание-путеводитель: темы, размер шрифта и закладки сохраняются локально и работают автономно.</div>
+    </div>
+  </footer>
+</body>
+</html>

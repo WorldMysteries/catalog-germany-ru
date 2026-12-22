@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Берлин, Александерплац — Альфред Дёблин</title>
+  <meta name="description" content="Альфред Дёблин — «Берлин, Александерплац. Повесть о Франце Биберкопфе» (1929). Многостраничное издание-путеводитель: девять книг, словарь героев, карта Берлина и закладки.">
+  <meta name="edition-page" content="index">
+  <script>(function(){try{var t=localStorage.getItem('ba_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('ba_font_size');if(s)document.documentElement.style.setProperty('--reader-size',s+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="reader.js" defer></script>
+</head>
+<body data-page-file="index.html" data-page-title="Берлин, Александерплац — Оглавление">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span class="brand-link">Берлин, Александерплац</span>
+        <span class="topbar-sep">/</span>
+        <span class="topbar-crumb">Альфред Дёблин · 1929</span>
+      </div>
+      <div class="topbar-controls">
+        <button type="button" class="tool-btn" id="drawer-open" title="Оглавление и закладки">☰ Разделы и закладки</button>
+        <div class="font-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="tool-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+          <button type="button" class="tool-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+        </div>
+        <div class="theme-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="tool-btn" data-set-theme="paper" aria-pressed="true">Бумага</button>
+          <button type="button" class="tool-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" class="tool-btn" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="reading-progress-fill"></div></div>
+  </header>
+
+  <main class="page-wrap page-wrap--wide">
+    <section class="hero">
+      <div>
+        <p class="hero-author">Альфред Дёблин</p>
+        <h1 class="hero-title">Берлин, Александерплац</h1>
+        <p class="hero-subtitle">Повесть о Франце Биберкопфе (1929)</p>
+        <p class="hero-desc">
+          Многостраничное издание-путеводитель по главному немецкому модернистскому роману XX века: авторский пролог, девять книг пути Франца Биберкопфа — от ворот Тегеля до лечебницы в Бухе и возвращения на площадь — и послесловие о судьбе текста. В комплекте словарь героев и голосов, интерактивная карта Берлина 1927–1928 годов, гид по монтажу, закладки, прогресс чтения и три темы оформления.
+        </p>
+        <blockquote class="hero-quote">
+          <p>Он стоял за воротами тюрьмы в Тегеле, на свободе. Назад пути нет! Далеко завез его сорок первый трамвай. И вот он здесь…</p>
+        </blockquote>
+        <div class="hero-actions">
+          <a class="btn-primary" href="prolog.html">Начать чтение →</a>
+          <a class="btn-secondary" id="resume-reading-btn" href="kniga-1.html" hidden>Продолжить чтение</a>
+          <a class="btn-secondary" href="personazhi.html">Герои и голоса</a>
+          <a class="btn-secondary" href="mesta.html">Карта Берлина</a>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <svg viewBox="0 0 360 280" role="img" aria-label="Гравюра Александерплац: башня с часами, виадук городской железной дороги, трамвай № 41 и фигура одинокого человека">
+          <rect x="0" y="0" width="360" height="280" rx="6" fill="var(--surface)" />
+          <!-- Луна / дымное солнце Веймара -->
+          <circle cx="288" cy="54" r="24" fill="var(--accent)" opacity="0.22" />
+          <circle cx="288" cy="54" r="14" fill="var(--accent)" opacity="0.55" />
+
+          <!-- Городские крыши и Полицейпрезидиум -->
+          <path d="M0 175 L0 112 L38 112 L38 88 L72 88 L72 128 L108 128 L108 74 L152 74 L152 135 L205 135 L205 60 L254 60 L254 118 L302 118 L302 95 L360 95 L360 175 Z" fill="var(--border-strong)" opacity="0.45" />
+
+          <!-- Модернистский фасад Беролинахаус / часы -->
+          <rect x="212" y="68" width="36" height="92" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.5" />
+          <line x1="217" y1="84" x2="243" y2="84" stroke="var(--ink)" stroke-width="1.2" />
+          <line x1="217" y1="98" x2="243" y2="98" stroke="var(--ink)" stroke-width="1.2" />
+          <line x1="217" y1="112" x2="243" y2="112" stroke="var(--ink)" stroke-width="1.2" />
+          <circle cx="230" cy="48" r="14" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.6" />
+          <path d="M230 48 L230 39 M230 48 L237 51" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" />
+
+          <!-- Виадук городской железной дороги (S-Bahn) -->
+          <path d="M0 144 H360 V158 H0 Z" fill="var(--ink)" opacity="0.82" />
+          <path d="M18 190 V168 a22 20 0 0 1 44 0 V190 Z" fill="var(--surface)" />
+          <path d="M84 190 V168 a22 20 0 0 1 44 0 V190 Z" fill="var(--surface)" />
+          <path d="M150 190 V168 a22 20 0 0 1 44 0 V190 Z" fill="var(--surface)" />
+
+          <!-- Контактный провод трамвая -->
+          <line x1="0" y1="184" x2="360" y2="178" stroke="var(--ink-soft)" stroke-width="1" stroke-dasharray="4 3" />
+
+          <!-- Мостовая площади -->
+          <path d="M0 190 H360 V280 H0 Z" fill="var(--bg-elevated)" />
+          <line x1="0" y1="190" x2="360" y2="190" stroke="var(--ink)" stroke-width="1.5" />
+          <line x1="15" y1="262" x2="345" y2="218" stroke="var(--border-strong)" stroke-width="1.8" />
+          <line x1="45" y1="274" x2="355" y2="228" stroke="var(--border-strong)" stroke-width="1.8" />
+
+          <!-- Трамвай № 41 -->
+          <g transform="translate(178, 193)">
+            <path d="M26 -10 L36 0 L24 0 Z" fill="none" stroke="var(--ink)" stroke-width="1.3" />
+            <rect x="6" y="0" width="76" height="36" rx="4" fill="var(--accent)" stroke="var(--ink)" stroke-width="1.5" />
+            <rect x="13" y="7" width="13" height="12" rx="1.5" fill="var(--bg-elevated)" />
+            <rect x="30" y="7" width="13" height="12" rx="1.5" fill="var(--bg-elevated)" />
+            <rect x="47" y="7" width="13" height="12" rx="1.5" fill="var(--bg-elevated)" />
+            <rect x="64" y="7" width="12" height="12" rx="1.5" fill="var(--bg-elevated)" />
+            <text x="44" y="31" text-anchor="middle" fill="#fff" font-family="var(--font-mono)" font-size="9.5" font-weight="700">№ 41</text>
+            <circle cx="22" cy="38" r="4" fill="var(--ink)" />
+            <circle cx="64" cy="38" r="4" fill="var(--ink)" />
+          </g>
+
+          <!-- Силуэт Франца на площади -->
+          <g transform="translate(66, 200)">
+            <circle cx="14" cy="10" r="7" fill="var(--ink)" />
+            <path d="M4 16 L24 16 L27 42 L20 42 L19 64 L14 64 L13 43 L9 64 L4 64 L6 42 Z" fill="var(--ink)" />
+            <rect x="7" y="2" width="14" height="4" rx="1" fill="var(--ink)" />
+          </g>
+        </svg>
+        <figcaption class="hero-art-caption">АЛЕКСАНДЕРПЛАЦ · ТРАМВАЙ № 41 · БЕРЛИН 1927–1929</figcaption>
+      </figure>
+    </section>
+
+    <div class="edition-status" id="edition-status" hidden>
+      <div class="edition-status-bar">
+        <strong>Прогресс чтения:</strong>
+        <span id="read-count">0 из 11</span>
+        <div class="mini-meter" aria-hidden="true"><span id="read-meter-fill"></span></div>
+      </div>
+      <div class="edition-status-bar">
+        <button type="button" class="tool-btn" onclick="document.getElementById('drawer-open').click()">Открыть закладки и разделы</button>
+      </div>
+    </div>
+
+    <section class="toc-section" id="toc" aria-label="Оглавление романа">
+      <div class="toc-group">
+        <h2 class="toc-group-title">Зачин автора</h2>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="prolog.html" data-toc-file="prolog.html">
+              <span class="toc-card-title">Пролог. Введение: повесть о Франце Биберкопфе <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">~ 4 мин</span>
+              <span class="toc-card-desc">Голос рассказчика заранее раскрывает три удара судьбы, слепоту «порядочного» одиночки и грядущее жестокое врачевание.</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+
+      <div class="toc-group">
+        <h2 class="toc-group-title">Девять книг романа — от ворот Тегеля до больницы в Бухе</h2>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="kniga-1.html" data-toc-file="kniga-1.html">
+              <span class="toc-card-title">Книга 1. На сорок первом — в город <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Октябрь 1927</span>
+              <span class="toc-card-desc">Освобождение из Тегельской тюрьмы, паника свободной улицы на Розенталер-плац, двое евреев с Драгонерштрассе, притча о Цанновиче, Минна и клятва быть порядочным.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-2.html" data-toc-file="kniga-2.html">
+              <span class="toc-card-title">Книга 2. Франц Биберкопф вступает в Берлин <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Зима 1927</span>
+              <span class="toc-card-desc">Пиктограммы четырёхмиллионного города, Грунерштрассе 1, Мекк и «добрая толстуха» Лина, торговля националистическими газетами и медицинская правда о гибели Иды.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-3.html" data-toc-file="kniga-3.html">
+              <span class="toc-card-title">Книга 3. Первый удар: предательство Людерса <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Начало 1928</span>
+              <span class="toc-card-desc">Старая солдатская песня, разнос шнурков для ботинок, гостеприимная тощая вдова с десятью марками и подлая подстава Отто Людерса.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-4.html" data-toc-file="kniga-4.html">
+              <span class="toc-card-title">Книга 4. Нора, скотобойня и беседа с Иовом <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Зима 1928</span>
+              <span class="toc-card-desc">Биберкопф в алкогольном затворе, прощальный марш евреям, грандиозный монтаж Центральной скотобойни под стихи Экклезиаста и спор с библейским Иовом.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-5.html" data-toc-file="kniga-5.html">
+              <span class="toc-card-title">Книга 5. Встреча на Алексе, Рейнхольд и второй удар <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Весна — 8 апр. 1928</span>
+              <span class="toc-card-desc">Собачий холод 1928–1929 годов, бледный заика Рейнхольд и «торговля живым товаром», шайка Пумса и роковое падение из несущегося грузовика.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-6.html" data-toc-file="kniga-6.html">
+              <span class="toc-card-title">Книга 6. Однорукий Франц: третье завоевание Берлина <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Апрель — лето 1928</span>
+              <span class="toc-card-desc">Ампутация правой руки, забота Герберта и Евы, отказ от честного труда, встреча с нежной и преданной Мице — и грозно занесённый над головой кулак.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-7.html" data-toc-file="kniga-7.html">
+              <span class="toc-card-title">Книга 7. Мице, банда Пумса и третий удар <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Август — 1 сент. 1928</span>
+              <span class="toc-card-desc">Пусси Уль, дождливый август, «Франц-громила» снова в банде взломщиков, зависть Рейнхольда и трагическая развязка в лесах под Фриенвальде.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-8.html" data-toc-file="kniga-8.html">
+              <span class="toc-card-title">Книга 8. Полицейпрезидиум на Алексе <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Осень 1928</span>
+              <span class="toc-card-desc">Раскол в шайке Пумса, арест и признание Карла-жестянщика, газетная сенсация о Фриенвальде, перестрелка в пивной и красный кирпич полиции.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="kniga-9.html" data-toc-file="kniga-9.html">
+              <span class="toc-card-title">Книга 9. Больница в Бухе, Смерть и пробуждение <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">Зима 1928–1929</span>
+              <span class="toc-card-desc">Чёрный день Рейнхольда, кататония и уколы камфары, отступление Вавилонской блудницы, протяжная песнь Смерти и возвращение вахтёра Франца Карла Биберкопфа.</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+
+      <div class="toc-group">
+        <h2 class="toc-group-title">Послесловие и справочник</h2>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="epilog.html" data-toc-file="epilog.html">
+              <span class="toc-card-title">Послесловие. Судьба романа, Беньямин и экран <span class="read-badge">✓ Прочитано</span></span>
+              <span class="toc-card-meta">~ 6 мин</span>
+              <span class="toc-card-desc">Октябрь 1929 года накануне кризиса, костры 1933-го, радиоверсия и экранизации — от Фила Ютци до пятнадцатичасовой эпопеи Фассбиндера.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="personazhi.html">
+              <span class="toc-card-title">Словарь героев, теней и голосов</span>
+              <span class="toc-card-meta">Справочник</span>
+              <span class="toc-card-desc">Фильтруемый каталог действующих лиц — от Франца, Рейнхольда и Мице до Иова, Смерти и Вавилонской блудницы.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="mesta.html">
+              <span class="toc-card-title">Топография Берлина 1927–1928 годов</span>
+              <span class="toc-card-meta">Интерактивная схема</span>
+              <span class="toc-card-desc">Улицы, трамвайные маршруты, дворы Шойненфиртеля, Скотобойня, Фриенвальде и Бух на наглядной карте.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="montazh.html">
+              <span class="toc-card-title">Поэтика монтажа: как читать коллажи Берлина</span>
+              <span class="toc-card-meta">Разбор стиля</span>
+              <span class="toc-card-desc">Шесть пластов текста Дёблина: статистика, пресса, солдатские песни, медицина, библейские притчи и уличный сор.</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="o-knige.html">
+              <span class="toc-card-title">Об авторе и об этом издании</span>
+              <span class="toc-card-meta">Справка</span>
+              <span class="toc-card-desc">Врачебная практика Дёблина у Александерплац, история создания романа, русские переводы и подсказки по клавишам.</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+
+      <p class="toc-note">
+        Каждая книга в этом издании оформлена как отдельная глава чтения с авторским предуведомлением, подробным изложением событий, монтажными вклейками, ключевой сценой, комментарием и перекрёстными ссылками на героев и улицы. Все закладки, прочитанные страницы, шрифт и тема сохраняются локально в вашем браузере.
+      </p>
+    </section>
+  </main>
+
+  <button type="button" class="top-fab" id="back-to-top" aria-label="Наверх">↑</button>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="Навигация по изданию">
+        <a href="index.html">Оглавление</a>
+        <a href="prolog.html">Начать чтение</a>
+        <a href="personazhi.html">Герои и голоса</a>
+        <a href="mesta.html">Топография Берлина</a>
+        <a href="montazh.html">Поэтика монтажа</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+      <div>«Берлин, Александерплац» (Berlin Alexanderplatz. Die Geschichte vom Franz Biberkopf) — Альфред Дёблин, 1929. Многостраничное издание-путеводитель работает автономно и сохраняет настройки локально.</div>
+    </div>
+  </footer>
+</body>
+</html>

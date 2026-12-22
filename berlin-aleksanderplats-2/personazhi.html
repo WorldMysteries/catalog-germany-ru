@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои, тени и голоса — Берлин, Александерплац — Альфред Дёблин</title>
+  <meta name="edition-page" content="personazhi">
+  <script>(function(){try{var t=localStorage.getItem('ba_theme');if(t)document.documentElement.setAttribute('data-theme',t);var s=localStorage.getItem('ba_font_size');if(s)document.documentElement.style.setProperty('--reader-size',s+'px');}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="reader.js" defer></script>
+</head>
+<body data-page-file="personazhi.html" data-page-title="Герои, тени и голоса">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="brand-link" href="index.html">← Оглавление</a>
+        <span class="topbar-sep">/</span>
+        <span class="topbar-crumb">Словарь действующих лиц</span>
+      </div>
+      <div class="topbar-controls">
+        <button type="button" class="tool-btn" id="bookmark-toggle" aria-pressed="false" title="Добавить в закладки (клавиша B)">☆ Закладка</button>
+        <button type="button" class="tool-btn" id="drawer-open" title="Оглавление и закладки">☰ Разделы</button>
+        <div class="font-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="tool-btn" id="font-dec" aria-label="Уменьшить шрифт">A−</button>
+          <button type="button" class="tool-btn" id="font-inc" aria-label="Увеличить шрифт">A+</button>
+        </div>
+        <div class="theme-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="tool-btn" data-set-theme="paper" aria-pressed="true">Бумага</button>
+          <button type="button" class="tool-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+          <button type="button" class="tool-btn" data-set-theme="night" aria-pressed="false">Ночь</button>
+        </div>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="reading-progress-fill"></div></div>
+  </header>
+
+  <main class="page-wrap page-wrap--wide">
+    <header class="chapter-header">
+      <div class="chapter-kicker">
+        <span>Справочник романа</span>
+        <span class="dot">•</span>
+        <span>Персонажи и аллегории</span>
+      </div>
+      <h1 class="chapter-title">Герои, тени и голоса Берлина</h1>
+      <p class="chapter-subtitle">От главного героя до библейских прообразов, проходящих через сознание Франца Биберкопфа</p>
+
+      <div class="filter-bar" role="group" aria-label="Фильтр персонажей">
+        <button type="button" class="filter-btn is-active" data-char-filter="all">Все лица</button>
+        <button type="button" class="filter-btn" data-char-filter="main">Ключевые</button>
+        <button type="button" class="filter-btn" data-char-filter="women">Женщины и близкие</button>
+        <button type="button" class="filter-btn" data-char-filter="underworld">Улица и банда Пумса</button>
+        <button type="button" class="filter-btn" data-char-filter="myth">Голоса и миф</button>
+      </div>
+    </header>
+
+    <ul class="entry-grid">
+      <li class="entry-card" id="franz" data-char-group="main">
+        <div class="entry-head">
+          <h3>Франц Биберкопф (Franz Biberkopf)</h3>
+          <span class="entry-tag">Книги 1–9</span>
+        </div>
+        <p>Бывший цементщик, грузчик на мебельной фабрике, участник Первой мировой войны (воевал под Аррасом). Выходит из Тегельской тюрьмы после четырёх лет заключения за смертельное избиение возлюбленной Иды. Весит почти центнер, силён физически, шумлив, незлобив на словах, но упрямо слеп и эгоцентричен. Переживает три удара судьбы, теряет правую руку и любимую Мице, проходит через кататонию в Бухе и возвращается на Александерплац под именем <strong>Франц Карл Биберкопф</strong> — сменным вахтёром, научившимся видеть других людей.</p>
+      </li>
+
+      <li class="entry-card" id="reinhold" data-char-group="main underworld">
+        <div class="entry-head">
+          <h3>Рейнхольд</h3>
+          <span class="entry-tag">Книги 5–9</span>
+        </div>
+        <p>Бледный, тощий, слегка заикающийся член шайки Пумса; носит длинное пальто и не пьёт спиртного. Холодный социопат с болезненной манией соблазнять женщин, пресыщаться ими за пару недель и сбывать их приятелям («торговля живым товаром»). Когда Франц срывает его карусель, Рейнхольд вышвыривает его из машины под колёса, а позже из ревнивой злобы душит Мице в лесах Фриенвальде. В финале осуждён на десять лет каторги.</p>
+      </li>
+
+      <li class="entry-card" id="mieze" data-char-group="main women">
+        <div class="entry-head">
+          <h3>Мице (Соня / Эмилия)</h3>
+          <span class="entry-tag">Книги 6–8</span>
+        </div>
+        <p>Несовершеннолетняя уличная девчонка из провинции, которую Ева приводит к однорукому Францу. Несмотря на ремесло и богатого «патрона» из Магдебурга, она обладает редкой, бескорыстной чистотой сердца и любит Франца без остатка. Пытаясь выяснить, что за люди втягивают её любимого в преступление, сближается с Карлом и Рейнхольдом и погибает от рук последнего 1 сентября 1928 года, отказавшись предать Франца.</p>
+      </li>
+
+      <li class="entry-card" id="eva" data-char-group="women">
+        <div class="entry-head">
+          <h3>Ева</h3>
+          <span class="entry-tag">Книги 6–9</span>
+        </div>
+        <p>Давняя подруга Франца (связанная с прежним дотюремным кругом Иды), опытная, рассудительная женщина берлинского полусвета. Вместе с Гербертом спасает искалеченного Франца, оплачивает клинику, наряжает его и знакомит с Мице. Она первой чует смертельную беду после исчезновения Мице и остаётся рядом с Францем вплоть до его помешательства в Бухе.</p>
+      </li>
+
+      <li class="entry-card" id="herbert" data-char-group="women underworld">
+        <div class="entry-head">
+          <h3>Герберт Вакер</h3>
+          <span class="entry-tag">Книги 6, 8</span>
+        </div>
+        <p>Сожитель Евы, именующий себя «маклером» — ловкий делец и сутенёр, живущий с комфортом и не знающий нужды. Помогает Биберкопфу выправиться после ампутации и раздобыть поддельные бумаги, а после облавы напрасно уговаривает друга бежать за границу.</p>
+      </li>
+
+      <li class="entry-card" id="lina" data-char-group="women">
+        <div class="entry-head">
+          <h3>Лина Пржибалла (Lina Przyballa)</h3>
+          <span class="entry-tag">Книги 2–3</span>
+        </div>
+        <p>Бойкая, пышнотелая, добродушная полька из Черновиц (единственная законная дочь крестьянина Станислава Пржибаллы). Первая подруга Франца после выхода из тюрьмы: помогает ему торговать газетами и ходит с ним в парк Хазенхейде. После первого удара — предательства её знакомого Людерса — Франц рвёт с ней в приступе мрачного запоя.</p>
+      </li>
+
+      <li class="entry-card" id="ida" data-char-group="women">
+        <div class="entry-head">
+          <h3>Ида</h3>
+          <span class="entry-tag">Книги 1–2, 9</span>
+        </div>
+        <p>Покойная возлюбленная Франца из семьи рабочего-слесаря. Франц вовлёк её в проституцию, а затем во время ссоры нанёс смертельные удары деревянной взбивалкой. Она умерла через пять недель в Фридрихсхайнской больнице от разрыва лёгкого и гнойного плеврита. Именно отбыв четыре года за её смерть, Биберкопф начинает свой путь, но по-настоящему осознаёт вину перед ней лишь в предсмертном бреду в Бухе.</p>
+      </li>
+
+      <li class="entry-card" id="minna" data-char-group="women">
+        <div class="entry-head">
+          <h3>Минна</h3>
+          <span class="entry-tag">Книга 1</span>
+        </div>
+        <p>Замужняя сестра Иды, в квартире которой и разыгралась прежняя смертельная ссора. Выйдя из Тегеля, Франц вламывается к ней, силой берёт её в отсутствие мужа Карла и ощущает после этого не раскаяние, а животный триумф возвращённой свободы — пока Минна не прогоняет его окончательно.</p>
+      </li>
+
+      <li class="entry-card" id="meck" data-char-group="underworld">
+        <div class="entry-head">
+          <h3>Готлиб Мекк</h3>
+          <span class="entry-tag">Книги 2, 5, 7</span>
+        </div>
+        <p>Старый приятель Франца по пивным и полукриминальному миру Берлина. Сначала советует Францу идти в уличные торговцы, а позже сводит его на Алексе с людьми Пумса и Рейнхольдом. Типичный берлинский «нейтральный» приспособленец, никогда не несущий ответственности за последствия своих знакомств.</p>
+      </li>
+
+      <li class="entry-card" id="luders" data-char-group="underworld">
+        <div class="entry-head">
+          <h3>Отто Людерс</h3>
+          <span class="entry-tag">Книга 3</span>
+        </div>
+        <p>Безработный пролетарий из окружения Лины. Выведав у хвастливого Франца адрес доброй тощей вдовы, давшей ему десять марок, Людерс обманом является к ней на следующий день, запугивает и обирает доверчивую женщину. Его мелкая подлость становится «первым ударом» судьбы по чертежам Биберкопфа.</p>
+      </li>
+
+      <li class="entry-card" id="pums" data-char-group="underworld">
+        <div class="entry-head">
+          <h3>Пумс</h3>
+          <span class="entry-tag">Книги 5, 7–8</span>
+        </div>
+        <p>Главарь берлинской шайки взломщиков, прикрывающийся солидной вывеской оптовой торговли фруктами. Его банда грабит склады с мехами и тканями на грузовике, и именно в её дела втягивается Франц — сначала как обманутый наблюдатель, затем как гордый собой соучастник.</p>
+      </li>
+
+      <li class="entry-card" id="karl" data-char-group="underworld">
+        <div class="entry-head">
+          <h3>Карл-жестянщик</h3>
+          <span class="entry-tag">Книги 7–8</span>
+        </div>
+        <p>Нервный, трусоватый подельник Рейнхольда из банды Пумса. Знакомит Мице с Рейнхольдом, участвует в выезде под Фриенвальде и помогает закопать тело убитой девушки. Не выдержав ужаса, засыпается на мелком деле и на допросе в полиции выдаёт убийцу.</p>
+      </li>
+
+      <li class="entry-card" id="cilly" data-char-group="women">
+        <div class="entry-head">
+          <h3>Цилли и Френце</h3>
+          <span class="entry-tag">Книга 5</span>
+        </div>
+        <p>Девушки, переданные Рейнхольдом «по эстафете» Францу во время странной дружбы на Алексе. Попытка Франца совместно с Цилли вывести Рейнхольда на чистую воду становится спусковым крючком мести и второго удара.</p>
+      </li>
+
+      <li class="entry-card" id="jews" data-char-group="myth">
+        <div class="entry-head">
+          <h3>Двое евреев с Драгонерштрассе (Нахум и Элизер)</h3>
+          <span class="entry-tag">Книги 1, 4</span>
+        </div>
+        <p>Галицийские евреи в чёрных кафтанах из бедного квартала Шойненфиртель. Приютив растерянного Франца сразу после Тегеля, они рассказывают ему историю авантюриста <strong>Стефана Цанновича</strong> — первую притчу романа о падении и стойкости. Позже, в Книге 4, Франц мысленно играет им «прощальный марш».</p>
+      </li>
+
+      <li class="entry-card" id="job" data-char-group="myth">
+        <div class="entry-head">
+          <h3>Иов (библейский голос)</h3>
+          <span class="entry-tag">Книга 4</span>
+        </div>
+        <p>Ветхозаветный страдалец из земли Уц, с которым голос повествователя сводит Биберкопфа в дни его пьяного затворничества. Голос спрашивает: что ты, Франц, потерял по сравнению с Иовом? Пока человек не готов отречься от самооправдания, исцеление не начинается.</p>
+      </li>
+
+      <li class="entry-card" id="death" data-char-group="myth">
+        <div class="entry-head">
+          <h3>Смерть и два Ангела</h3>
+          <span class="entry-tag">Книга 9</span>
+        </div>
+        <p>Апокалиптические фигуры в бреду закрытого барака лечебницы в Бухе. Смерть поёт Францу протяжную песнь о смысле страдания и топором сокрушает его старую гордую душу, пока два молчаливых Ангела наблюдают за судом над человеческим упрямством.</p>
+      </li>
+
+      <li class="entry-card" id="babylon" data-char-group="myth">
+        <div class="entry-head">
+          <h3>Вавилонская блудница</h3>
+          <span class="entry-tag">Книги 6, 9</span>
+        </div>
+        <p>Величественный библейский образ из Откровения Иоанна — «мать блудницам и мерзостям земным» с золотой чашей на семиглавом звере. Для Дёблина она олицетворяет опьяняющий, хищный соблазн большого Берлина, обещающего лёгкую добычу и безнаказанность — пока в финале Книги 9 она не отступает побеждённой перед лицом Смерти.</p>
+      </li>
+    </ul>
+
+    <nav class="chapter-nav" aria-label="Навигация">
+      <a class="nav-card" href="epilog.html" data-nav="prev">
+        <span class="nav-card-dir">← К тексту</span>
+        <span class="nav-card-title">Послесловие издания</span>
+        <span class="nav-card-sub">Судьба романа и экранизации</span>
+      </a>
+      <a class="nav-card nav-card--next" href="mesta.html" data-nav="next">
+        <span class="nav-card-dir">Далее →</span>
+        <span class="nav-card-title">Топография Берлина 1927–1928</span>
+        <span class="nav-card-sub">Интерактивная схема и маршруты романа</span>
+      </a>
+    </nav>
+  </main>
+
+  <button type="button" class="top-fab" id="back-to-top" aria-label="Наверх">↑</button>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="Навигация по изданию">
+        <a href="index.html">Оглавление</a>
+        <a href="personazhi.html">Герои и голоса</a>
+        <a href="mesta.html">Топография Берлина</a>
+        <a href="montazh.html">Поэтика монтажа</a>
+        <a href="o-knige.html">О романе</a>
+      </nav>
+      <div>Альфред Дёблин — «Берлин, Александерплац» (1929). Редакционное издание-путеводитель: темы, размер шрифта и закладки сохраняются локально и работают автономно.</div>
+    </div>
+  </footer>
+</body>
+</html>
