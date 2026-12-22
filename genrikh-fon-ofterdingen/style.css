@@ -1,0 +1,271 @@
+/* Новалис — Генрих фон Офтердинген: стили читалки */
+
+:root {
+  --bg: #f6f1e6;
+  --paper: #fbf8f1;
+  --text: #2b2620;
+  --muted: #7d7263;
+  --accent: #7a4a2b;
+  --line: rgba(60, 45, 30, 0.12);
+  --max: 680px;
+  --fs: 19px;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Georgia", "Noto Serif", "PT Serif", "Times New Roman", serif;
+}
+
+body.dark {
+  --bg: #1b1915;
+  --paper: #1b1915;
+  --text: #e6dccb;
+  --muted: #958a78;
+  --accent: #d9a077;
+  --line: rgba(255, 240, 220, 0.1);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: var(--fs);
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+  transition: background .3s, color .3s;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- Верхняя панель ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .6rem 1.1rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--sans);
+  font-size: 14px;
+}
+.topbar .brand {
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.topbar .brand:hover { text-decoration: none; color: var(--accent); }
+.tools { display: flex; gap: .35rem; flex-shrink: 0; }
+.tools button {
+  font-family: var(--sans);
+  font-size: 14px;
+  min-width: 36px;
+  height: 32px;
+  padding: 0 .6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--text);
+  cursor: pointer;
+}
+.tools button:hover { border-color: var(--accent); color: var(--accent); }
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2px;
+  width: 0;
+  background: var(--accent);
+  transition: width .15s linear;
+}
+
+/* ---------- Текст ---------- */
+main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 3.5rem 1.4rem 2rem;
+}
+
+.cover { text-align: center; padding: 2rem 0 1rem; }
+.cover .author {
+  font-family: var(--sans);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  font-size: .8rem;
+  color: var(--muted);
+}
+.cover h1 {
+  font-size: 2.6rem;
+  font-weight: normal;
+  line-height: 1.2;
+  margin: .6rem 0 .4rem;
+}
+.cover .subtitle { color: var(--muted); font-style: italic; margin: 0; }
+
+.ornament {
+  text-align: center;
+  color: var(--muted);
+  letter-spacing: .6em;
+  margin: 2.2rem 0;
+  font-size: 1rem;
+}
+
+.annotation {
+  font-style: italic;
+  color: var(--muted);
+  border-left: 2px solid var(--accent);
+  padding: .2rem 0 .2rem 1.2rem;
+  margin: 2rem 0;
+}
+
+.chapter-head { text-align: center; margin: 1rem 0 3rem; }
+.part-label {
+  font-family: var(--sans);
+  font-size: .75rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.chapter-head h1 {
+  font-size: 2rem;
+  font-weight: normal;
+  margin: .5rem 0 0;
+  line-height: 1.25;
+}
+.chapter-head .num {
+  display: block;
+  font-size: 3.2rem;
+  line-height: 1;
+  color: var(--accent);
+  opacity: .8;
+  margin-bottom: .4rem;
+}
+
+article p {
+  margin: 0 0 1em;
+  text-indent: 1.6em;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+article h2 {
+  font-weight: normal;
+  font-size: 1.35rem;
+  text-align: center;
+  margin: 2.6rem 0 1.2rem;
+}
+article h2::before,
+article h2::after { content: ""; }
+article h2 + p,
+article p.noindent,
+.chapter-head + p,
+.dropcap + p { text-indent: 0; }
+.dropcap::first-letter {
+  float: left;
+  font-size: 3.6em;
+  line-height: .9;
+  padding: .08em .1em 0 0;
+  color: var(--accent);
+}
+article .verse {
+  font-style: italic;
+  text-align: center;
+  color: var(--muted);
+  margin: 1.6rem auto;
+  line-height: 1.7;
+  max-width: 85%;
+  text-indent: 0;
+}
+article blockquote {
+  margin: 1.6rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 2px solid var(--line);
+  color: var(--muted);
+  font-style: italic;
+}
+article .scene-break {
+  text-align: center;
+  color: var(--muted);
+  margin: 2rem 0;
+  text-indent: 0;
+}
+
+/* ---------- Оглавление ---------- */
+.toc { list-style: none; padding: 0; margin: 2rem 0; }
+.toc li { border-bottom: 1px solid var(--line); }
+.toc li:last-child { border-bottom: 0; }
+.toc a {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  padding: .9rem .3rem;
+  color: var(--text);
+  transition: background .2s, color .2s;
+}
+.toc a:hover { text-decoration: none; color: var(--accent); }
+.toc .n {
+  font-family: var(--sans);
+  font-size: .8rem;
+  color: var(--muted);
+  min-width: 2.2rem;
+}
+.toc .t { flex: 1; font-size: 1.1rem; }
+.toc .d { font-family: var(--sans); font-size: .78rem; color: var(--muted); }
+.toc .part-row {
+  font-family: var(--sans);
+  font-size: .72rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 1.6rem .3rem .4rem;
+  border-bottom: 0;
+}
+
+/* ---------- Навигация внизу ---------- */
+.pager {
+  max-width: var(--max);
+  margin: 3rem auto 0;
+  padding: 1.4rem 1.4rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--sans);
+  font-size: 15px;
+}
+.pager a { max-width: 48%; line-height: 1.4; }
+.pager a.next { text-align: right; margin-left: auto; }
+.pager .hint {
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .2rem;
+}
+.pager .spacer { flex: 1; }
+
+footer.colophon {
+  text-align: center;
+  font-family: var(--sans);
+  font-size: .8rem;
+  color: var(--muted);
+  padding: 0 1rem 2.5rem;
+}
+
+/* ---------- Адаптивность ---------- */
+@media (max-width: 600px) {
+  :root { --fs: 17px; }
+  main { padding: 2.2rem 1.1rem 1.5rem; }
+  article p { text-align: left; hyphens: auto; }
+  .cover h1 { font-size: 2rem; }
+  .chapter-head h1 { font-size: 1.6rem; }
+  .topbar .brand { font-size: 13px; }
+}
