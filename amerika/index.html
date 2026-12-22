@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Франц Кафка. Америка</title>
+<meta name="description" content="Роман Франца Кафки «Америка» о шестнадцатилетнем Карле Россмане, которого родители отправили за океан. Перевод с немецкого, оглавление, закладки, настройка шрифта и темы.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2b632'/%3E%3Cpath d='M14.5 3h3L17 20h5v3h-4v6h-4v-6h-4v-3h5z' fill='%2311181b'/%3E%3C/svg%3E">
+<script>
+  // Тема ставится до отрисовки, чтобы страница не мигала при загрузке
+  (() => {
+    let prefs = {};
+    try { prefs = JSON.parse(localStorage.getItem('amerika:prefs')) || {}; } catch (e) {}
+    document.documentElement.dataset.theme = prefs.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+    const fonts = document.createElement('link');
+    fonts.rel = 'stylesheet';
+    fonts.href = 'https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Literata:opsz,wght@7..72,400&display=swap';
+    document.head.append(fonts);
+  })();
+</script>
+<style>
+  :root {
+    --bg: #f7f9f8; --text: #1a2326; --muted: #56656a; --rule: #cfd9d8; --link: #0b5563;
+    --sun: #f2b632; --red: #c23b22; --blue: #1d5a96;
+    --sky: #f2b632; --on-sky: #11181b; --btn: #11181b; --on-btn: #ffffff;
+    --far: #db951b; --win: #f4c65e; --statue: #0f4c5c; --deck: #fbfcfb; --lit: #0f4c5c;
+    --hull: #11181b; --port: #f2b632; --funnel: #c23b22; --sea: #0f4c5c; --foam: #3b8090;
+    --ui: Jost, "Century Gothic", Futura, "Segoe UI", system-ui, sans-serif;
+    --serif: Literata, "PT Serif", Georgia, "Noto Serif", serif;
+    --pad: clamp(1rem, 4vw, 3.5rem);
+    color-scheme: light;
+  }
+  :root[data-theme="paper"] {
+    --bg: #f1e7d0; --text: #33291b; --muted: #6b5c43; --rule: #d8c8a6; --link: #74430f;
+    --sun: #dda032; --red: #a8432a; --blue: #3c5a74;
+    --sky: #ddbe7c; --on-sky: #2a2118; --btn: #2a2118; --on-btn: #f8f1e0;
+    --far: #c6a158; --win: #e8cf98; --statue: #5b5030; --deck: #f8f1e0; --lit: #5b5030;
+    --hull: #2a2118; --port: #ddbe7c; --funnel: #9c4a2a; --sea: #5b5030; --foam: #85774a;
+  }
+  :root[data-theme="night"] {
+    --bg: #10181b; --text: #c9d3d2; --muted: #8b9a9c; --rule: #2a393f; --link: #f2b632;
+    --red: #d4573d; --blue: #4b8ac4;
+    --sky: #0d2028; --on-sky: #e9f0ee; --btn: #f2b632; --on-btn: #11181b;
+    --far: #163440; --win: #e0a93a; --statue: #3f8a94; --deck: #8fa3a5; --lit: #f2b632;
+    --hull: #04090b; --port: #f2b632; --funnel: #8f3323; --sea: #0a2b35; --foam: #1a4b58;
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.0625rem/1.5 var(--ui); }
+  a { color: var(--link); text-underline-offset: .18em; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  ::selection { background: var(--sun); color: #11181b; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  /* Обложка */
+  .cover { min-height: 100svh; display: flex; flex-direction: column; background: var(--sky); color: var(--on-sky); overflow: hidden; }
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 0 clamp(1rem, 3vw, 2rem); padding: .75rem var(--pad); font-weight: 500; }
+  .top a { color: inherit; text-decoration: none; padding: .6rem 0; }
+  .top a:hover { text-decoration: underline; }
+  .top button { margin-left: auto; min-height: 2.75rem; display: inline-flex; align-items: center; gap: .5rem; }
+  .top button:hover span { text-decoration: underline; text-underline-offset: .18em; }
+  .top svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 2; }
+  .top svg path { fill: currentColor; }
+  .cover-text { width: 100%; max-width: calc(1240px + 2 * var(--pad)); margin: 0 auto; padding: clamp(1.25rem, 4vh, 3rem) var(--pad) 0; }
+  .author { margin: 0 0 .5em; font-size: clamp(1.35rem, 2.8vw, 2.25rem); font-weight: 500; line-height: 1.1; }
+  .title { margin: 0; line-height: 0; }
+  .title svg { display: block; width: 100%; height: auto; max-height: 24vh; fill: currentColor; }
+  .cover-low { display: grid; grid-template-columns: auto minmax(0, 36rem); justify-content: space-between; align-items: start; gap: 1.25rem 3rem; margin-top: clamp(1.4rem, 3.5vh, 2.25rem); }
+  .go { margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; }
+  .btn { display: inline-flex; align-items: center; min-height: 3.25rem; padding: .5rem 1.6rem; background: var(--btn); color: var(--on-btn); font-size: 1.2rem; font-weight: 500; text-decoration: none; border-radius: .3rem; }
+  .btn:hover { text-decoration: underline; }
+  .btn:focus-visible { outline-color: var(--on-sky); }
+  .cover blockquote { margin: 0; font: 400 clamp(1.02rem, 1.35vw, 1.2rem)/1.5 var(--serif); }
+  .harbor { flex: 1 1 auto; display: block; width: 100%; height: 0; min-height: clamp(15rem, 44vw, max(15rem, min(24rem, 40svh))); overflow: visible; }
+  .harbor .far { fill: var(--far); }
+  .harbor .w { fill: var(--win); }
+  .harbor .st { fill: var(--statue); }
+  .harbor .deck { fill: var(--deck); }
+  .harbor .hull { fill: var(--hull); }
+  .harbor .red { fill: var(--funnel); }
+  .harbor .sea { fill: var(--sea); }
+  .harbor .foam { fill: var(--foam); }
+  .harbor .ln { fill: none; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+    .ship { animation: arrive 3.4s cubic-bezier(.12, .75, .25, 1) both; }
+    @keyframes arrive { from { transform: translateX(170px); } }
+  }
+
+  /* Оглавление: вымпелы глав подняты на одном фале */
+  .wrap { max-width: calc(1240px + 2 * var(--pad)); margin: 0 auto; padding: clamp(3rem, 7vw, 5.5rem) var(--pad) 0; }
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 2rem; margin-bottom: 1.6rem; }
+  h2 { margin: 0; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 600; line-height: 1.1; letter-spacing: -.01em; }
+  .head p { margin: 0; color: var(--muted); }
+  .list { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--text); }
+  .list > li { display: grid; grid-template-columns: clamp(5rem, 13vw, 9rem) minmax(0, 36rem) 1fr; gap: .25rem clamp(1rem, 3vw, 2.5rem); padding: clamp(1rem, 2.2vw, 1.6rem) 0; }
+  .pennant { display: block; width: 100%; height: auto; clip-path: polygon(0 0, 100% 23%, 100% 77%, 0 100%); }
+  .list h3 { margin: 0; font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 600; line-height: 1.15; text-wrap: balance; }
+  .list h3 a { color: inherit; text-decoration: none; }
+  .list h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+  .list p { margin: .4rem 0 0; font: 400 1.08rem/1.55 var(--serif); color: var(--muted); text-wrap: pretty; }
+  .pp { display: flex; flex-wrap: wrap; align-content: start; justify-content: flex-end; gap: .4rem; color: var(--muted); }
+  .pp a { min-width: 2.6rem; height: 2.6rem; display: grid; place-items: center; border: 1px solid var(--rule); border-radius: .3rem; color: var(--text); font-weight: 500; text-decoration: none; }
+  .pp a:hover { border-color: var(--text); }
+  .pp a.done { background: var(--text); border-color: var(--text); color: var(--bg); }
+
+  .marks { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .marks li { display: flex; align-items: center; gap: 1rem; border-bottom: 1px solid var(--rule); }
+  .marks a { flex: 1; padding: .9rem 0; color: inherit; text-decoration: none; font: 400 1.08rem/1.5 var(--serif); }
+  .marks a:hover span { text-decoration: underline; }
+  .marks small { display: block; font: 400 1rem/1.4 var(--ui); color: var(--muted); }
+  .marks button { min-width: 2.75rem; min-height: 2.75rem; font-size: 1.5rem; color: var(--muted); }
+  .marks button:hover { color: var(--text); }
+
+  footer { max-width: calc(1240px + 2 * var(--pad)); margin: 0 auto; padding: clamp(3rem, 7vw, 5rem) var(--pad) 3rem; color: var(--muted); }
+  footer p { max-width: 44rem; margin: 0; }
+
+  @media (max-width: 1180px) {
+    .list > li { grid-template-columns: clamp(4.4rem, 13vw, 9rem) minmax(0, 40rem); }
+    .pp { grid-column: 2; justify-content: flex-start; margin-top: .6rem; }
+  }
+  @media (max-width: 760px) {
+    .top button span { display: none; }
+    .cover-low { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <nav class="top" aria-label="Разделы">
+    <a href="#toc">Главы</a>
+    <a href="geroi.html">Герои и места</a>
+    <a href="o-romane.html">О романе</a>
+    <button type="button" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg><span></span></button>
+  </nav>
+
+  <div class="cover-text">
+    <p class="author">Франц Кафка</p>
+    <h1 class="title"><span class="sr">Америка</span>
+      <svg viewBox="0 0 607 100" preserveAspectRatio="xMinYMid meet" fill-rule="evenodd" aria-hidden="true">
+        <path d="M0 100L31 0H53L84 100H64L57.5 79H26.5L20 100ZM31.8 62H52.2L42 28Z"/>
+        <path transform="translate(92)" d="M0 0H20L50 56L80 0H100V100H81V36L54 87H46L19 36V100H0Z"/>
+        <path transform="translate(207)" d="M0 0H56V18H19V41H50V58H19V82H56V100H0Z"/>
+        <path transform="translate(276)" d="M0 0H33A29 29 0 0 1 33 58H19V100H0ZM19 18V40H32A11 11 0 0 0 32 18Z"/>
+        <path transform="translate(348)" d="M0 0H19V66L59 0H78V100H59V34L19 100H0Z"/>
+        <path transform="translate(441)" d="M0 0H19V42L50 0H73L38 47L75 100H52L25 61L19 69V100H0Z"/>
+        <path transform="translate(523)" d="M0 100L31 0H53L84 100H64L57.5 79H26.5L20 100ZM31.8 62H52.2L42 28Z"/>
+      </svg>
+    </h1>
+    <div class="cover-low">
+      <p class="go"><a class="btn" id="go" href="glava-1-1.html">Начать чтение</a><span id="place"></span></p>
+      <blockquote>«Статуя богини Свободы, которую он давно уже разглядывал, предстала перед ним словно в солнечном свете, вдруг ставшем ярче. Её рука с мечом взметнулась будто только что, и вокруг её фигуры веяли вольные ветры».</blockquote>
+    </div>
+  </div>
+
+  <svg class="harbor" viewBox="330 0 780 520" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Гавань Нью-Йорка: статуя Свободы с поднятым мечом и чёрный нос океанского парохода">
+    <defs>
+      <pattern id="win" width="36" height="42" patternUnits="userSpaceOnUse">
+        <path class="w" d="M4 3h5v8H4zM16 3h5v8h-5zM28 17h5v8h-5zM4 17h5v8H4zM16 31h5v8h-5zM28 31h5v8h-5z"/>
+      </pattern>
+      <path id="city" d="M-1008 430V350H-960V322H-912V364H-876V294H-828V336H-792V378H-756V308H-720V280H-696V308H-660V350H-612V322H-576V378H-528V308H-492V266H-468V308H-432V350H-396V322H-348V364H-312V294H-276V336H-240V308H-192V364H-156V280H-132V252H-108V280H-84V350H-48V308H0V336H36V294H84V350H108V266H120V224H130V188H134V224H144V266H156V350H192V308H228V364H252V336H288V378H324V406H348V430ZM516 430V406H540V392H564V406H588V378H636V430Z"/>
+    </defs>
+
+    <use href="#city" class="far"/>
+    <use href="#city" fill="url(#win)"/>
+
+    <g class="st">
+      <path d="M346 432L368 413H492L514 432Z"/>
+      <path d="M394 414L399 336H461L466 414ZM392 326H468V337H392Z"/>
+      <path d="M407 327C409 290 411 262 413 240C414 228 420 220 430 220C441 220 447 228 449 242C451 268 453 296 455 327Z"/>
+      <path d="M446 240L466 247L457 281L440 274Z"/>
+      <path d="M426 212H434V224H426ZM420 198H440V203H420Z"/>
+      <ellipse cx="430" cy="207" rx="8.5" ry="11.5"/>
+      <path d="M428.2 195L430 179L431.8 195ZM432.6 195.1L440.1 181.5L435.8 196.7ZM427.4 195.1L419.9 181.5L424.2 196.7ZM436.5 197.2L449.5 188.6L438.8 200ZM423.5 197.2L410.5 188.6L421.2 200ZM439.2 200.7L454.5 198.4L440.1 204.1ZM420.8 200.7L405.5 198.4L419.9 204.1Z"/>
+      <path d="M411 246L426 223L411 152L400 154Z"/>
+      <circle cx="405.6" cy="150" r="6.5"/>
+      <path d="M403 130H408.5V158H403ZM389 128.5H422V134.5H389ZM401.4 130L402.6 54L405.7 40L408.8 54L410 130Z"/>
+      <circle cx="405.7" cy="160" r="3.8"/>
+    </g>
+
+    <path class="sea" d="M-2400 430H3600V560H-2400Z"/>
+
+    <g class="ship">
+      <path class="ln" d="M1034 56C1090 22 1130 62 1190 44C1250 26 1290 60 1350 42C1420 22 1480 58 1560 40C1700 14 1900 50 2800 24" stroke="var(--far)" stroke-width="24" stroke-linecap="round"/>
+      <g class="red">
+        <path d="M976 222L1000 78H1060L1036 222Z"/>
+        <path d="M1176 222L1200 78H1260L1236 222Z"/>
+        <path d="M1376 222L1400 78H1460L1436 222Z"/>
+      </g>
+      <g class="hull">
+        <path d="M1000 78H1060L1055 108H995Z"/>
+        <path d="M1200 78H1260L1255 108H1195Z"/>
+        <path d="M1400 78H1460L1455 108H1395Z"/>
+      </g>
+      <path class="ln" d="M736 280L746 66M1540 220L1556 60" stroke="var(--hull)" stroke-width="5"/>
+      <path class="ln" d="M745 78L609 250M746 78L872 190" stroke="var(--hull)" stroke-width="1.6"/>
+      <path class="red" d="M746 64C776 56 800 76 832 66C850 60 862 65 878 69C862 73 848 74 834 77C804 87 778 71 746 80Z"/>
+      <path class="deck" d="M800 320V250H846V216H872V186H950V216H985V198H2800V320Z"/>
+      <path class="ln" d="M1010 190H2800" stroke="var(--deck)" stroke-width="9" stroke-linecap="round" stroke-dasharray="30 26"/>
+      <path class="ln" d="M881 200H942" stroke="var(--lit)" stroke-width="8" stroke-dasharray="9 6"/>
+      <path class="ln" d="M860 233H2800M816 268H2800" stroke="var(--lit)" stroke-width="8" stroke-dasharray="9 11"/>
+      <path class="hull" d="M606 248C720 282 880 296 1100 298L2800 300V456H616Z"/>
+      <path class="ln" d="M607.5 268C722 302 882 315 1100 317L2800 319" stroke="var(--deck)" stroke-width="3"/>
+      <path class="ln" d="M700 352H2800M716 384H2800" stroke="var(--port)" stroke-width="9" stroke-linecap="round" stroke-dasharray="0 30"/>
+      <path class="ln" d="M650 324V354M636 342Q650 364 664 342M643 330H657" stroke="var(--deck)" stroke-width="4"/>
+      <path class="red" d="M615 437H2800V457H616Z"/>
+      <path class="foam" d="M616 455L556 464H770L704 455Z"/>
+    </g>
+    <path class="ln" d="M-2400 480H3600" stroke="var(--foam)" stroke-width="4" stroke-dasharray="120 70 40 110"/>
+    <path class="ln" d="M-2320 502H3600" stroke="var(--foam)" stroke-width="4" stroke-dasharray="60 150 180 60"/>
+  </svg>
+</header>
+
+<main>
+  <section class="wrap" id="toc">
+    <div class="head"><h2>Оглавление</h2><p id="progress"></p></div>
+    <ol class="list">
+      <li data-ch="1" data-pages="4">
+        <span class="flag"></span>
+        <div><h3><a href="glava-1-1.html">Кочегар</a></h3>
+        <p>Карл приплывает в Нью-Йорк, возвращается вниз за забытым зонтом и вступается за корабельного кочегара перед капитаном. Там же, в судовой конторе, его неожиданно находит американский дядя.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="2" data-pages="2">
+        <span class="flag"></span>
+        <div><h3><a href="glava-2-1.html">Дядя</a></h3>
+        <p>Балкон над грохочущей улицей, письменный стол с сотней отделений, пианино, уроки английского и верховой езды. Жизнь у богатого дяди держится на его правилах, и одной поездки за город хватает, чтобы их нарушить.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="3" data-pages="5">
+        <span class="flag"></span>
+        <div><h3><a href="glava-3-1.html">Загородный дом под Нью-Йорком</a></h3>
+        <p>Вечер в гостях у господина Поллундера: стычка с его дочерью Кларой, тёмные коридоры недостроенного особняка и письмо, которое вручают ровно в полночь.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="4" data-pages="4">
+        <span class="flag"></span>
+        <div><h3><a href="glava-4-1.html">Дорога в Рамзес</a></h3>
+        <p>Карл остаётся один и отправляется искать работу с двумя бродячими слесарями, Робинсоном и Деламаршем. Попутчики распоряжаются его деньгами, едой и чемоданом как своими.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="5" data-pages="4">
+        <span class="flag"></span>
+        <div><h3><a href="glava-5-1.html">В отеле «Оксиденталь»</a></h3>
+        <p>Главная кухарка устраивает Карла лифтёром. Двенадцатичасовые смены, спальня на сорок мальчиков и рассказ Терезы о том, как погибла её мать.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="6" data-pages="6">
+        <span class="flag"></span>
+        <div><h3><a href="glava-6-1.html">Дело Робинсона</a></h3>
+        <p>К лифту приходит пьяный Робинсон. Карл отлучается с поста на несколько минут, и начинается разбирательство, в котором любое оправдание звучит как улика.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="7" data-pages="8">
+        <span class="flag"></span>
+        <div><h3><a href="glava-7-1.html">Убежище</a></h3>
+        <p>Квартира певицы Брунельды, где из Карла хотят сделать слугу. Ночь на балконе: предвыборное шествие внизу и студент за книгами на балконе по соседству.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="8" data-pages="3">
+        <span class="flag"></span>
+        <div><h3><a href="glava-8-1.html">Открытый театр Оклахомы</a></h3>
+        <p>Плакат обещает место каждому. На ипподроме трубят ангелы на высоких постаментах, Карла принимают, и поезд увозит его через огромную страну.</p></div>
+        <div class="pp"></div>
+      </li>
+      <li data-ch="9" data-pages="3">
+        <span class="flag"></span>
+        <div><h3><a href="otryvki-1.html">Отрывки</a></h3>
+        <p>Две сцены из рукописи, которые не вошли в главы: первое утро Карла на службе у Брунельды и её переезд через город в ручной тележке, под серым платком.</p></div>
+        <div class="pp"></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap" id="marks" hidden>
+    <div class="head"><h2>Закладки</h2></div>
+    <ul class="marks"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>Кафка не закончил этот роман. Перевод с немецкого сделан для этого издания по тексту в редакции Макса Брода, который впервые вышел в 1927 году. <a href="o-romane.html">Подробнее о романе</a></p>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+  const KEY = 'amerika:';
+  const load = (name, fallback) => {
+    try { const raw = localStorage.getItem(KEY + name); return raw === null ? fallback : JSON.parse(raw); }
+    catch (e) { return fallback; }
+  };
+  const save = (name, value) => { try { localStorage.setItem(KEY + name, JSON.stringify(value)); } catch (e) {} };
+  const $ = (sel, from = document) => from.querySelector(sel);
+
+  // Темы переключаются по кругу
+  const THEMES = { day: 'день', paper: 'бумага', night: 'ночь' };
+  const root = document.documentElement;
+  const themeBtn = $('#theme');
+  const showTheme = () => {
+    const label = 'Тема: ' + THEMES[root.dataset.theme];
+    $('span', themeBtn).textContent = label;
+    themeBtn.setAttribute('aria-label', label + '. Переключить');
+  };
+  themeBtn.addEventListener('click', () => {
+    const names = Object.keys(THEMES);
+    root.dataset.theme = names[(names.indexOf(root.dataset.theme) + 1) % names.length];
+    save('prefs', { ...load('prefs', {}), theme: root.dataset.theme });
+    showTheme();
+  });
+  showTheme();
+
+  // Цифровые вымпелы морского свода сигналов: номер главы
+  const box = (x, y, w, h, fill) => `<path d="M${x} ${y}h${w}v${h}h${-w}z" style="fill:${fill}"/>`;
+  const dot = (fill) => `<circle cx="30" cy="22" r="11" style="fill:${fill}"/>`;
+  const cross = (fill) => box(24, 0, 11, 44, fill) + box(0, 17, 90, 10, fill);
+  const R = 'var(--red)', B = 'var(--blue)', Y = 'var(--sun)', W = '#fff', K = '#11181b';
+  const FLAGS = [
+    box(0, 0, 90, 44, W) + dot(R),
+    box(0, 0, 90, 44, B) + dot(W),
+    box(0, 0, 30, 44, R) + box(30, 0, 30, 44, W) + box(60, 0, 30, 44, B),
+    box(0, 0, 90, 44, R) + cross(W),
+    box(0, 0, 45, 44, Y) + box(45, 0, 45, 44, B),
+    box(0, 0, 90, 22, K) + box(0, 22, 90, 22, W),
+    box(0, 0, 90, 22, Y) + box(0, 22, 90, 22, R),
+    box(0, 0, 90, 44, W) + cross(R),
+    box(0, 0, 45, 22, W) + box(45, 0, 45, 22, K) + box(0, 22, 45, 22, R) + box(45, 22, 45, 22, Y)
+  ];
+  const pennant = (n) => `<svg class="pennant" viewBox="0 0 90 44" aria-hidden="true">${FLAGS[n - 1]}<path d="M0 0L90 10V34L0 44Z" fill="none" stroke="var(--text)" stroke-width="1.6"/></svg>`;
+
+  // Оглавление: ссылки на страницы глав и отметки о прочитанном
+  const read = load('read', {});
+  let total = 0, done = 0;
+  document.querySelectorAll('.list > li').forEach((li) => {
+    const ch = Number(li.dataset.ch), count = Number(li.dataset.pages);
+    $('.flag', li).outerHTML = pennant(ch);
+    const pp = $('.pp', li), link = $('h3 a', li);
+    for (let p = 1; p <= count; p++) {
+      const a = document.createElement('a');
+      a.href = link.getAttribute('href').replace('-1.html', `-${p}.html`);
+      a.textContent = p;
+      a.setAttribute('aria-label', `${link.textContent}, страница ${p}`);
+      total++;
+      if (read[a.getAttribute('href')] >= 97) { a.className = 'done'; a.title = 'Прочитано'; done++; }
+      pp.append(a);
+    }
+  });
+  if (done) $('#progress').textContent = `Прочитано страниц: ${done} из ${total}`;
+
+  // Продолжить с того места, где остановились
+  const last = load('last', null);
+  if (last && last.f) {
+    $('#go').href = `${last.f}#p${last.p}`;
+    $('#go').textContent = 'Продолжить чтение';
+    $('#place').textContent = last.place || '';
+  }
+
+  // Закладки
+  const marks = load('marks', []);
+  const section = $('#marks'), list = $('.marks', section);
+  const drawMarks = () => {
+    section.hidden = !marks.length;
+    list.replaceChildren(...marks.map((m, i) => {
+      const li = document.createElement('li');
+      li.innerHTML = '<a><span></span><small></small></a><button type="button" aria-label="Удалить закладку">×</button>';
+      $('a', li).href = m.id;
+      $('span', li).textContent = m.text;
+      $('small', li).textContent = m.place;
+      $('button', li).addEventListener('click', () => { marks.splice(i, 1); save('marks', marks); drawMarks(); });
+      return li;
+    }));
+  };
+  drawMarks();
+})();
+</script>
+</body>
+</html>
