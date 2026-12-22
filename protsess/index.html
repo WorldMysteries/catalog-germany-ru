@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Процесс — Франц Кафка: читательское издание в десяти главах</title>
+  <meta name="description" content="Многостраничное издание «Процесса» Франца Кафки: десять глав, ключевые сцены, герои, символы, история романа и удобные настройки чтения.">
+  <meta name="theme-color" content="#f4efe5">
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('kafka-process-reader-v1') || '{}');
+      if (saved.theme) document.documentElement.dataset.theme = saved.theme;
+      if (saved.font) document.documentElement.dataset.font = saved.font;
+      if (saved.size) document.documentElement.style.setProperty('--reader-size', saved.size + 'px');
+    } catch (e) {}
+  </script>
+  <style>
+    html { background: #f4efe5; }
+    html[data-theme="sepia"] { background: #e8d9bd; }
+    html[data-theme="dark"] { background: #11100e; }
+    body { margin: 0; }
+    img, svg { max-width: 100%; display: block; }
+  </style>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/cover.svg" type="image/svg+xml">
+</head>
+<body data-root="." data-file="index.html">
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Процесс — на главную">
+        <span class="brand-mark">П</span>
+        <span class="brand-copy">
+          <strong>ПРОЦЕСС</strong>
+          <small>Франц Кафка · читательское издание</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Чтение</a>
+        <a href="#chapters">Главы</a>
+        <a href="heroes.html">Герои</a>
+        <a href="context.html">Контекст</a>
+        <a href="about.html">Об издании</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-drawer="toc" aria-label="Открыть содержание" title="Содержание">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path><circle cx="19" cy="18" r="2.2"></circle></svg>
+        </button>
+        <button class="icon-btn" type="button" data-drawer="settings" aria-label="Открыть настройки чтения" title="Настройки чтения">
+          <span style="font-family:var(--font-display);font-weight:800;font-size:16px">Aa</span>
+        </button>
+      </div>
+    </div>
+    <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Франц Кафка · Прага · роман-фрагмент</span>
+          <h1>Про<span class="outline">цесс</span></h1>
+          <p class="hero-lead">История Йозефа К., который однажды утром узнаёт об аресте — но так и не получает ни чёткого обвинения, ни понятного суда. Десять отдельных страниц проводят через комнаты, чердачные канцелярии, собор и последнюю окраину.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="chapter-01.html">Начать первую главу
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#chapters">Все главы</a>
+            <a class="btn btn-ghost" href="context.html">Ключи к роману</a>
+          </div>
+          <div class="hero-facts" aria-label="Сведения об издании">
+            <span>10 глав</span>
+            <span>Притча «У врат закона»</span>
+            <span>Герои, символы и контекст</span>
+            <span>Закладки и ночная тема</span>
+          </div>
+        </div>
+
+        <div class="cover-stack">
+          <img class="cover" src="assets/cover.svg" width="600" height="900" alt="Обложка издания: тёмная дверь с узкой полосой света и названием «Процесс»">
+          <div class="cover-badge">
+            <strong>Не детектив</strong>
+            В этой истории почти нет ответов, зато есть точная карта страха, вины и бюрократического языка.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chapters">
+      <div class="shell">
+        <div class="continue-card" data-continue-card>
+          <div class="continue-icon" aria-hidden="true">▶</div>
+          <div>
+            <h2 data-continue-title>Продолжить чтение</h2>
+            <p data-continue-meta>Закладки и прогресс сохраняются в вашем браузере.</p>
+            <div class="progress-track" aria-label="Прогресс по десяти главам"><span data-progress-width></span></div>
+          </div>
+          <a class="btn btn-primary" data-continue href="chapter-01.html">Открыть</a>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Десять дверей лабиринта</h2>
+            <p class="section-intro">Каждая глава — отдельная страница с переложением событий, ключевой сценой, деталями и вопросами, которые помогают следить за превращением внешнего процесса во внутренний.</p>
+          </div>
+          <a class="section-link" href="about.html">Как устроено издание →</a>
+        </div>
+
+        <div class="catalog">
+          <a class="chapter-card" data-chapter-card data-file="chapter-01.html" href="chapter-01.html">
+            <span class="chapter-num">01</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава первая · арест</span>
+              <h3>Арест. Фрау Грубах и фройляйн Бюрстнер</h3>
+              <p>Утро тридцатилетия: вместо завтрака в комнату К. входят чужие люди. Арест не означает заключения, но прежняя жизнь уже не может продолжаться.</p>
+              <span class="chapter-tags"><span>Квартира</span><span>Стражи</span><span>Первый допрос</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-02.html" href="chapter-02.html">
+            <span class="chapter-num">02</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава вторая · следствие</span>
+              <h3>Первое следствие начинается</h3>
+              <p>К. получает повестку и отправляется по адресу, которого почти невозможно найти. В душном чердачном зале он произносит речь против тайного суда.</p>
+              <span class="chapter-tags"><span>Повестка</span><span>Чердак</span><span>Обвинение суду</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-03.html" href="chapter-03.html">
+            <span class="chapter-num">03</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава третья · пространство суда</span>
+              <h3>Пустой зал. Студент. Канцелярии</h3>
+              <p>К. снова поднимается на чердак и видит судебную машину без торжественных масок: канцелярии, толпы ожидающих, чиновников и странную семью служителя.</p>
+              <span class="chapter-tags"><span>Канцелярии</span><span>Служитель</span><span>Титорелли впереди</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-04.html" href="chapter-04.html">
+            <span class="chapter-num">04</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава четвёртая · соседка</span>
+              <h3>Подруга фройляйн Бюрстнер</h3>
+              <p>Дело вторгается в дом через разговор за столом. К. пытается сохранить светскую поверхность, но даже дружба с соседкой превращается в неоднозначный допрос.</p>
+              <span class="chapter-tags"><span>Пансион</span><span>Фройляйн Монтаг</span><span>Отчуждение</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-05.html" href="chapter-05.html">
+            <span class="chapter-num">05</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава пятая · насилие</span>
+              <h3>Экзекутор</h3>
+              <p>В банковской кладовке К. обнаруживает стражей, которых он когда-то выдал. Наказание оказывается телесным, унизительным и почти театрально безвыходным.</p>
+              <span class="chapter-tags"><span>Кладовка</span><span>Франц и Виллем</span><span>Розги</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-06.html" href="chapter-06.html">
+            <span class="chapter-num">06</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава шестая · семья и защита</span>
+              <h3>Дядя. Лени</h3>
+              <p>Родственник К. пугается позора и ведёт племянника к адвокату Хульду. В тёмной квартире появляется Лени — помощница, любовница и ещё одна загадка процесса.</p>
+              <span class="chapter-tags"><span>Дядя Карл</span><span>Адвокат Хульд</span><span>Лени</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-07.html" href="chapter-07.html">
+            <span class="chapter-num">07</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава седьмая · стратегии</span>
+              <h3>Адвокат. Фабрикант. Художник</h3>
+              <p>Адвокат ведёт дело слишком медленно, фабрикант даёт рекомендацию, а художник Титорелли объясняет три возможных исхода. Вина всё меньше похожа на юридическую категорию.</p>
+              <span class="chapter-tags"><span>Ходатайства</span><span>Титорелли</span><span>Виды оправдания</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-08.html" href="chapter-08.html">
+            <span class="chapter-num">08</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава восьмая · унижение</span>
+              <h3>Коммерсант Блок. Отказ адвокату</h3>
+              <p>К. встречает торговца Блока, годами живущего внутри процесса, и решает освободиться от Хульда. Но отказ от защиты не становится освобождением.</p>
+              <span class="chapter-tags"><span>Блок</span><span>Лени</span><span>Разрыв с адвокатом</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-09.html" href="chapter-09.html">
+            <span class="chapter-num">09</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава девятая · притча</span>
+              <h3>В соборе. «У врат закона»</h3>
+              <p>В пустом соборе тюремный священник рассказывает К. притчу о человеке из деревни и привратнике. Толкования притчи оказываются частью того же лабиринта.</p>
+              <span class="chapter-tags"><span>Собор</span><span>Священник</span><span>Перед законом</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+
+          <a class="chapter-card" data-chapter-card data-file="chapter-10.html" href="chapter-10.html">
+            <span class="chapter-num">10</span>
+            <span class="chapter-main">
+              <span class="chapter-kicker-line">Глава десятая · финал</span>
+              <h3>Конец</h3>
+              <p>Накануне тридцати первого дня рождения К. вновь встречает двух молчаливых спутников. На каменоломне процесс завершается — но последнее слово остаётся стыду и вопросу.</p>
+              <span class="chapter-tags"><span>Каменоломня</span><span>Двое</span><span>«Как собака!»</span></span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
+            <span class="read-dot">✓ Прочитано</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="shell">
+        <blockquote class="german-quote">
+          „Vor dem Gesetz steht ein Türhüter. Zu diesem Türhüter kommt ein Mann vom Lande und bittet um Eintritt in das Gesetz.“
+          <br><br>Перед законом стоит привратник. К нему приходит деревенский человек и просит впустить его к Закону.
+        </blockquote>
+        <cite>Франц Кафка · Der Prozess · глава девятая</cite>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Как читать этот лабиринт</h2>
+            <p class="section-intro">Издание собрано как маршрут для первого и повторного чтения: художественное переложение сцен соседствует с точными ориентирами.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="info-card">
+            <div class="ico" aria-hidden="true">01</div>
+            <h3>Не ищите обычное преступление</h3>
+            <p>К. так и не узнаёт конкретный пункт обвинения. Напряжение романа рождается не разгадкой тайны, а тем, как невидимый суд меняет речь, тело, время и отношения героя.</p>
+            <a class="text-link" href="chapter-01.html">Войти в первую сцену →</a>
+          </article>
+          <article class="info-card">
+            <div class="ico" aria-hidden="true">02</div>
+            <h3>Следите за пространством</h3>
+            <p>Комнаты, двери, чердаки, коридоры, кафедральный собор и каменоломня образуют карту. По мере движения К. суд становится одновременно дальше и интимнее.</p>
+            <a class="text-link" href="context.html#space">Открыть карту символов →</a>
+          </article>
+          <article class="info-card">
+            <div class="ico" aria-hidden="true">03</div>
+            <h3>Возвращайтесь к притче</h3>
+            <p>История о привратнике — не ключ-разгадка, а зеркало всего романа. Споры толкователей показывают, как даже закон может превратиться в бесконечную процедуру чтения.</p>
+            <a class="text-link" href="chapter-09.html">Перечитать главу →</a>
+          </article>
+        </div>
+
+        <div class="grid-3" style="margin-top:20px">
+          <article class="info-card">
+            <h3>Герои и отношения</h3>
+            <p>К., Лени, Хульд, Титорелли, Блок, священник и стражи: кто помогает, кто наблюдает, кто наказывает — и почему каждая помощь имеет свою цену.</p>
+            <a class="text-link" href="heroes.html">Открыть словарь героев →</a>
+          </article>
+          <article class="info-card">
+            <h3>Контекст и история текста</h3>
+            <p>Прага, право, бюрократия, война, помолвка Кафки, Макс Брод и посмертная публикация романа из рукописных глав-конвертов.</p>
+            <a class="text-link" href="context.html">Понять эпоху →</a>
+          </article>
+          <article class="info-card">
+            <h3>О формате издания</h3>
+            <p>Это самостоятельное русское переложение и читательский путеводитель, а не воспроизведение защищённых переводов. Все настройки работают без сбора данных.</p>
+            <a class="text-link" href="about.html">Подробнее →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark">П</span>
+            <span class="brand-copy"><strong>ПРОЦЕСС</strong><small>Франц Кафка · 1925</small></span>
+          </a>
+          <p class="footer-note">Многостраничное читательское издание: десять глав, герои, символы и контекст романа, который научил XX век говорить об абсурде как о повседневности.</p>
+        </div>
+        <div>
+          <h4>Чтение</h4>
+          <a href="chapter-01.html">Глава 1 · Арест</a>
+          <a href="chapter-05.html">Глава 5 · Экзекутор</a>
+          <a href="chapter-09.html">Глава 9 · В соборе</a>
+          <a href="chapter-10.html">Глава 10 · Конец</a>
+        </div>
+        <div>
+          <h4>Навигация</h4>
+          <a href="heroes.html">Герои</a>
+          <a href="context.html">Контекст и символы</a>
+          <a href="about.html">Об издании</a>
+          <a href="#chapters">Все главы</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Литературное переложение и читательский путеводитель по роману Франца Кафки.</span>
+        <span>Прогресс, тема и закладки сохраняются локально.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/reader.js" defer></script>
+</body>
+</html>

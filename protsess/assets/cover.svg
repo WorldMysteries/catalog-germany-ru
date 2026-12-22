@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="coverTitle coverDesc">
+  <title id="coverTitle">Обложка издания «Процесс»</title>
+  <desc id="coverDesc">Тёмная обложка с контуром высокой двери, узкой полосой света и названием романа Франца Кафки.</desc>
+  <defs>
+    <linearGradient id="coverBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b211a"/>
+      <stop offset="0.55" stop-color="#171411"/>
+      <stop offset="1" stop-color="#0d0b09"/>
+    </linearGradient>
+    <radialGradient id="doorGlow" cx="50%" cy="54%" r="52%">
+      <stop offset="0" stop-color="#c79a5b" stop-opacity="0.24"/>
+      <stop offset="0.58" stop-color="#7b241f" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lightWedge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2bd7b" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#e2bd7b" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="fineLines" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8L8 0" stroke="#f1dfbf" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#coverBg)"/>
+  <rect width="600" height="900" fill="url(#fineLines)"/>
+  <circle cx="300" cy="510" r="290" fill="url(#doorGlow)"/>
+
+  <rect x="44" y="44" width="512" height="812" rx="2" fill="none" stroke="#8c6a3a" stroke-width="2"/>
+  <rect x="61" y="61" width="478" height="778" rx="1" fill="none" stroke="#5c472c" stroke-width="1"/>
+
+  <text x="300" y="137" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="70" letter-spacing="13" fill="#f0e5d1">ПРОЦЕСС</text>
+  <text x="300" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="5.5" fill="#bd9254">FRANZ KAFKA · DER PROZESS · 1925</text>
+
+  <path d="M205 733V352a95 95 0 0 1 190 0v381Z" fill="#0e0c0a" stroke="#a57a3f" stroke-width="3"/>
+  <path d="M226 733V354a74 74 0 0 1 148 0v379" fill="none" stroke="#4c3b25" stroke-width="1.5"/>
+  <path d="M300 258V733" stroke="#6b512e" stroke-width="2"/>
+  <path d="M300 425L468 759H132Z" fill="url(#lightWedge)"/>
+  <circle cx="357" cy="512" r="6.5" fill="#c49a5d"/>
+  <circle cx="357" cy="512" r="13" fill="none" stroke="#c49a5d" stroke-opacity="0.28"/>
+
+  <path d="M118 760H482" stroke="#8c6a3a" stroke-width="1.5"/>
+  <text x="300" y="797" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="4.2" fill="#d8c5a4">ДЕСЯТЬ ГЛАВ И ПУТЕВОДИТЕЛЬ</text>
+  <text x="300" y="827" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="1.2" fill="#8f806b">арест · следствие · закон · финал</text>
+</svg>
