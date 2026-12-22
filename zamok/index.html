@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Франц Кафка. Замок</title>
+<meta name="description" content="Роман Франца Кафки «Замок» в новом переводе с немецкого. Двадцать пять глав с закладками и настройкой вида текста.">
+<style>
+:root{--bg:#edf1f2;--panel:#f8fafa;--ink:#1b262e;--soft:#53626c;--line:#c2cdd2;--red:#a32c45;--wood:#e3b84e;--serif:'Literata',Georgia,serif;--display:'Old Standard TT',Georgia,serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.08rem/1.55 var(--serif)}
+.sheet{display:grid;overflow:hidden}
+.title{padding:5rem 1.25rem 1.5rem}
+.author{font:1.6rem/1.2 var(--display);margin:0}
+h1{font:400 clamp(5.5rem,28vw,9rem)/.92 var(--display);letter-spacing:-.02em;margin:.08em 0 .24em -.03em}
+.lead{max-width:27rem;margin:0 0 2rem}
+.start{display:inline-block;padding:.9rem 1.5rem;background:var(--ink);color:var(--bg);border-radius:3px;text-decoration:none}
+.start:hover{background:var(--red);color:var(--bg)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;list-style:none;margin:1.75rem 0 0;padding:0}
+.links a{display:inline-block;padding:.3rem 0}
+
+.plan{margin:0;min-width:0}
+.plan svg{display:block;width:100%;height:auto}
+.plan figcaption{padding:0 1.25rem;font-size:.95rem;line-height:1.45;color:var(--soft);max-width:34rem}
+.plan path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#relief{stroke:var(--ink);stroke-width:1;opacity:.42}
+.water{stroke:var(--soft);stroke-width:1.2;opacity:.7}
+.road{stroke:var(--soft);stroke-width:14;opacity:.45}
+.road-in{stroke:var(--bg);stroke-width:11.5}
+.lane{stroke-width:9}
+.lane.road-in{stroke-width:6.8}
+#houses rect,#houses circle{fill:var(--wood);stroke:var(--ink);stroke-width:1}
+#castle rect,#castle circle{fill:var(--red);stroke:var(--bg);stroke-width:1.2}
+#route path{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:1 5}
+#route .walked{stroke:var(--red);stroke-width:2.4;stroke-dasharray:none}
+.leader{stroke:var(--red);stroke-width:1}
+.plan text{font:italic 30px var(--display);fill:var(--ink);stroke:var(--bg);stroke-width:6px;paint-order:stroke;stroke-linejoin:round}
+.plan .st text{font:500 12px var(--serif);text-anchor:middle;stroke:none}
+.st circle{fill:var(--bg);stroke:var(--ink);stroke-width:1.2}
+.st[href]:hover circle{fill:var(--wood)}
+.st:not([href]){opacity:.5}
+.st.read circle{fill:var(--red);stroke:var(--red)}
+.st.read text{fill:var(--bg)}
+.fine{display:none}
+@media(prefers-reduced-motion:no-preference){
+.fog ellipse{animation:drift 26s ease-in-out infinite alternate}
+.fog ellipse+ellipse{animation-duration:34s;animation-direction:alternate-reverse}
+}
+@keyframes drift{from{transform:translateX(-80px)}to{transform:translateX(80px)}}
+@media(min-width:38rem){.plan text{font-size:21px}.plan text.fine{font-size:16px;fill:var(--soft)}.fine{display:initial}}
+@media(min-width:58rem){
+.sheet{grid-template-columns:5fr 7fr;min-height:100svh}
+.title{align-self:center;padding:4rem 0 4rem clamp(1.5rem,5vw,5rem)}
+h1{font-size:clamp(6rem,11vw,11rem)}
+.plan{display:flex;flex-direction:column;justify-content:center;padding-bottom:1.5rem}
+.plan svg{height:calc(100svh - 6rem);min-height:32rem}
+.plan figcaption{padding:0 2rem 0 3rem}
+}
+
+.contents{max-width:76rem;margin:0 auto;padding:clamp(4rem,10vh,7rem) 1.25rem 4rem}
+.contents h2{font:400 clamp(2.4rem,6vw,3.5rem)/1.1 var(--display);margin:0 0 1.75rem}
+.contents ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);counter-reset:ch}
+.contents li{counter-increment:ch;border-bottom:1px solid var(--line)}
+.contents li a{display:grid;grid-template-columns:2.5rem 1fr;column-gap:1rem;padding:1.15rem 0;text-decoration:none}
+.contents li a::before{content:counter(ch);grid-row:1/4;display:grid;place-items:center;width:2.5rem;height:2.5rem;border:1.2px solid currentColor;border-radius:50%;font:1.1rem/1 var(--display)}
+.contents b{font:400 1.5rem/1.25 var(--display)}
+.contents span{color:var(--soft)}
+.contents small{font-size:.92rem;color:var(--soft);font-variant-numeric:tabular-nums}
+.contents a[href]:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.contents a:not([href]){color:var(--soft)}
+@media(min-width:58rem){
+.contents{padding-inline:clamp(1.5rem,5vw,5rem)}
+.contents li a{grid-template-columns:2.5rem 21rem 1fr 9.5rem;column-gap:1.5rem;align-items:center}
+.contents li a::before{grid-row:auto}
+.contents small{text-align:right}
+}
+.imprint{max-width:76rem;margin:0 auto;padding:0 1.25rem 5rem;color:var(--soft)}
+.imprint p{max-width:40rem;margin:0}
+@media(min-width:58rem){.imprint{padding-inline:clamp(1.5rem,5vw,5rem)}}
+</style>
+<script src="kniga.js"></script>
+</head>
+<body data-page="cover">
+
+<header class="sheet">
+  <div class="title">
+    <p class="author">Франц Кафка</p>
+    <h1>Замок</h1>
+    <p class="lead">Зимним вечером в деревню под Замком приходит землемер К. То ли его вызвали, то ли произошла ошибка, а дорога наверх всё время сворачивает в сторону.</p>
+    <a class="start" id="start" href="glava-01.html">Читать с первой главы</a>
+    <ul class="links">
+      <li><a href="#glavy">Содержание</a></li>
+      <li><a href="lica.html">Действующие лица</a></li>
+      <li><a href="o-knige.html">О романе</a></li>
+    </ul>
+  </div>
+
+  <figure class="plan">
+    <svg viewBox="0 0 900 860" aria-hidden="true">
+      <defs>
+        <radialGradient id="fog">
+          <stop offset="0" style="stop-color:var(--bg);stop-opacity:.82"/>
+          <stop offset=".5" style="stop-color:var(--bg);stop-opacity:.5"/>
+          <stop offset="1" style="stop-color:var(--bg);stop-opacity:0"/>
+        </radialGradient>
+        <path id="street" d="M-10 845L78 788C130 752 150 740 175 722C240 690 320 640 372 575C410 525 425 480 452 456C500 425 560 436 610 444C680 455 740 480 910 505"/>
+        <g id="lanes">
+          <path d="M452 456C420 440 380 445 340 444"/>
+          <path d="M372 575C400 575 430 584 452 590"/>
+          <path d="M372 575C430 640 520 690 620 704"/>
+          <path d="M175 722C250 760 320 785 395 780C470 775 540 740 605 712"/>
+          <path d="M650 452C660 530 720 590 828 600"/>
+          <path d="M622 704C700 700 790 670 836 608"/>
+        </g>
+      </defs>
+      <path id="relief"/>
+      <g id="castle"></g>
+      <g class="fog">
+        <ellipse cx="500" cy="225" rx="330" ry="110" fill="url(#fog)"/>
+        <ellipse cx="740" cy="110" rx="270" ry="90" fill="url(#fog)"/>
+      </g>
+      <path class="water" d="M-10 716C40 732 46 764 74 792S84 846 74 872"/>
+      <path class="water" d="M-10 728C32 742 38 772 64 798S72 848 62 872"/>
+      <use href="#lanes" class="road lane"/><use href="#street" class="road"/>
+      <use href="#lanes" class="road-in lane"/><use href="#street" class="road-in"/>
+      <g id="houses"></g>
+      <g id="route">
+        <path data-ch="1" d="M-10 848C40 815 100 772 172 726C240 692 322 640 374 577C410 528 428 482 450 460C420 444 385 449 345 448C382 462 408 500 372 562C330 636 240 700 180 730"/>
+        <path data-ch="2" d="M180 730C250 694 330 640 380 574C415 522 430 480 458 460C500 430 580 440 648 454C660 532 724 592 826 602C780 664 700 702 626 708"/>
+        <path data-ch="4" d="M626 708C540 742 470 778 395 784C320 790 250 764 178 726"/>
+        <path data-ch="5" d="M178 726C250 757 320 781 392 776"/>
+        <path data-ch="6" d="M392 776C320 772 255 750 184 718"/>
+        <path data-ch="8" d="M184 718C250 688 320 640 368 578C430 642 520 692 618 704"/>
+        <path data-ch="10" d="M618 704C580 700 540 690 505 674"/>
+        <path data-ch="11" d="M505 674C440 646 400 606 378 578C400 578 430 586 462 594"/>
+        <path data-ch="15" d="M462 594C430 582 400 572 376 570C412 520 430 478 462 464C510 436 590 446 644 458C656 536 720 596 822 606"/>
+        <path data-ch="21" d="M822 606C800 634 776 652 746 666"/>
+        <path data-ch="22" d="M746 666C710 684 670 698 630 702"/>
+        <path data-ch="25" d="M630 702C700 712 790 716 872 728"/>
+      </g>
+      <path class="leader" d="M212 112L508 160"/>
+      <text x="124" y="118">Замок</text>
+      <text class="fine" x="124" y="142">дороги к нему на плане нет</text>
+      <text x="36" y="638">«Мостовой двор»</text>
+      <text x="318" y="546" text-anchor="end">Церковь</text>
+      <text x="512" y="588">Школа</text>
+      <text x="235" y="412" text-anchor="middle">Кожевник Лаземан</text>
+      <text x="892" y="546" text-anchor="end">Дом Барнабаса</text>
+      <text x="640" y="760" text-anchor="middle">«Господский двор»</text>
+      <text x="398" y="820" text-anchor="middle">Дом старосты</text>
+      <text x="108" y="828">Мост</text>
+      <text class="fine" x="108" y="850">отсюда К. смотрел вверх</text>
+      <g id="stations" class="fine"></g>
+    </svg>
+    <figcaption>Линия показывает путь К., кружки обозначают главы. План условный: до съёмки местности дело так и не дошло.</figcaption>
+  </figure>
+</header>
+
+<main class="contents" id="glavy">
+  <h2>Содержание</h2>
+  <ol>
+    <li><a href="glava-01.html"><b>Прибытие</b><span>Ночь на соломенном тюфяке, звонок в Замок и первая попытка дойти до него пешком.</span><small></small></a></li>
+    <li><a href="glava-02.html"><b>Барнабас</b><span>Помощники, которых К. не узнаёт, письмо от Кламма и посыльный, который ведёт не туда.</span><small></small></a></li>
+    <li><a href="glava-03.html"><b>Фрида</b><span>Буфетчица «Господского двора» показывает К. начальника через глазок в двери.</span><small></small></a></li>
+    <li><a href="glava-04.html"><b>Первый разговор с трактирщицей</b><span>Хозяйка объясняет К., что он здесь никто: не из Замка и не из деревни.</span><small></small></a></li>
+    <li><a href="glava-05.html"><b>У старосты</b><span>Дело о землемере ищут в шкафу с бумагами. Землемер, оказывается, не нужен.</span><small></small></a></li>
+    <li><a href="glava-06.html"><b>Второй разговор с трактирщицей</b><span>Три встречи с Кламмом, платок и чепчик: чем хозяйка живёт двадцать лет.</span><small></small></a></li>
+    <li><a href="glava-07.html"><b>Учитель</b><span>К. предлагают место школьного сторожа, и Фрида уговаривает его согласиться.</span><small></small></a></li>
+    <li><a href="glava-08.html"><b>Ожидание Кламма</b><span>Снежный двор, пустые сани, коньяк и свобода, от которой нет никакого толку.</span><small></small></a></li>
+    <li><a href="glava-09.html"><b>Борьба против допроса</b><span>Секретарю Момусу нужен протокол. К. отказывается отвечать.</span><small></small></a></li>
+    <li><a href="glava-10.html"><b>На улице</b><span>Второе письмо: Кламм доволен землемерными работами, которых никто не вёл.</span><small></small></a></li>
+    <li><a href="glava-11.html"><b>В школе</b><span>Первая ночь в классной комнате и дрова из запертого сарая.</span><small></small></a></li>
+    <li><a href="glava-12.html"><b>Помощники</b><span>Утренний скандал при детях, увольнение и ещё одно увольнение.</span><small></small></a></li>
+    <li><a href="glava-13.html"><b>Ганс</b><span>Мальчик из четвёртого класса хочет помочь, а К. расспрашивает его о матери.</span><small></small></a></li>
+    <li><a href="glava-14.html"><b>Упрёк Фриды</b><span>Фрида пересказывает К., что думает о нём хозяйка трактира.</span><small></small></a></li>
+    <li><a href="glava-15.html"><b>У Амалии</b><span>К. ждёт Барнабаса в доме, который вся деревня обходит стороной.</span><small></small></a></li>
+    <li><a href="glava-16.html"><b>[Ольга]</b><span>Как Барнабас ходит в канцелярии и почему там ни в чём нельзя быть уверенным.</span><small></small></a></li>
+    <li><a href="glava-17.html"><b>Тайна Амалии</b><span>Праздник пожарных, гранатовое ожерелье и письмо чиновника Сортини.</span><small></small></a></li>
+    <li><a href="glava-18.html"><b>Кара Амалии</b><span>Никто никого не наказывал: от семьи просто отошли.</span><small></small></a></li>
+    <li><a href="glava-19.html"><b>Хождение с просьбами</b><span>Отец просит простить его и не может узнать, за что.</span><small></small></a></li>
+    <li><a href="glava-20.html"><b>Планы Ольги</b><span>Как Барнабас стал посыльным и чего это стоило сестре.</span><small></small></a></li>
+    <li><a href="glava-21.html"><b>[Иеремия]</b><span>Один из помощников приносит новости о Фриде.</span><small></small></a></li>
+    <li><a href="glava-22.html"><b>[Ночной вызов]</b><span>К. ждёт секретарь Эрлангер, но сначала придётся поговорить с Фридой.</span><small></small></a></li>
+    <li><a href="glava-23.html"><b>[Бюргель]</b><span>К. ошибается дверью и засыпает в ту минуту, когда ему открывают всё.</span><small></small></a></li>
+    <li><a href="glava-24.html"><b>[Утро в коридоре]</b><span>Слуги разносят бумаги по комнатам господ. К. смотрит на то, на что смотреть нельзя.</span><small></small></a></li>
+    <li><a href="glava-25.html"><b>[Пепи]</b><span>Горничная рассказывает, как четыре дня была буфетчицей.</span><small></small></a></li>
+  </ol>
+</main>
+
+<footer class="imprint">
+  <p>Перевод с немецкого сделан заново для этого издания. Названия в квадратных скобках даны по содержанию: сам Кафка эти главы не озаглавил.</p>
+</footer>
+
+<script>
+(() => {
+  const { CHAPTERS, state, file } = window.Kniga || { CHAPTERS: [], state: { pos: {}, done: {}, last: 0 }, file: String };
+  const $ = s => document.querySelector(s);
+  const draw = (tag, attrs, parent) => {
+    const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    parent.append(e);
+    return e;
+  };
+  const house = (parent, [x, y, w, h, turn]) =>
+    draw('rect', { x: x - w / 2, y: y - h / 2, width: w, height: h, transform: `rotate(${turn} ${x} ${y})` }, parent);
+
+  // Замковая гора: штрихи по склону, как на старых съёмочных планах
+  const slope = (a, r) => {
+    const k = r * (1 + .09 * Math.sin(2 * a + .6) + .06 * Math.sin(3 * a + 2) + .035 * Math.sin(5 * a));
+    return (600 + k * 1.32 * Math.cos(a)).toFixed(1) + ' ' + (172 + k * .98 * Math.sin(a)).toFixed(1);
+  };
+  let d = '';
+  for (let ring = 0; ring < 6; ring++) {
+    const r = 94 + ring * 25, count = Math.round(r * .75);
+    for (let i = 0; i < count; i++) {
+      const a = (i + .35 * Math.sin(i * 7.3 + ring)) / count * 2 * Math.PI;
+      d += 'M' + slope(a, r) + 'L' + slope(a, r + 13 + 8 * Math.abs(Math.sin(i * 3.1 + ring)));
+    }
+  }
+  $('#relief').setAttribute('d', d);
+
+  // Камень красный, дерево жёлтое: так красили постройки на австрийских кадастровых картах
+  [[-66, -8, 20, 10, -12], [-48, -20, 16, 9, -6], [-44, 2, 22, 11, 4], [-28, -28, 18, 9, -4], [-22, -12, 16, 10, 8], [-18, 8, 20, 10, -6], [-6, -34, 14, 8, 2], [0, -20, 20, 11, 5], [4, -2, 26, 14, -3], [-8, 22, 18, 9, 6], [14, 16, 16, 9, -4], [22, -32, 16, 9, 8], [28, -14, 18, 10, -5], [36, 4, 20, 11, 7], [32, 22, 18, 9, 10], [48, -24, 15, 9, 12], [54, -6, 18, 10, 3], [56, 12, 16, 9, 14], [70, -14, 13, 8, 16], [72, 4, 14, 9, 10], [-62, 10, 14, 9, 10], [-36, 20, 15, 9, 12]]
+    .forEach(([x, y, ...rest]) => house($('#castle'), [600 + x, 172 + y, ...rest]));
+  draw('circle', { cx: 610, cy: 160, r: 9 }, $('#castle'));
+
+  [[150, 700, 46, 24, -27], [122, 706, 18, 30, -27], [626, 684, 58, 20, 6], [604, 700, 18, 26, 6], [482, 600, 60, 15, 10], [338, 556, 28, 15, -40], [398, 764, 30, 18, -4], [846, 610, 24, 15, 20], [320, 442, 32, 19, 4],
+   [226, 668, 18, 12, -27], [262, 650, 15, 11, -30], [300, 624, 18, 12, -38], [398, 505, 16, 11, -58], [388, 532, 14, 10, -56], [268, 706, 20, 12, -28], [312, 678, 16, 11, -34], [352, 640, 18, 12, -44], [424, 524, 18, 12, -58], [446, 496, 14, 10, -55],
+   [500, 468, 20, 12, 0], [532, 464, 15, 11, 0], [566, 470, 20, 13, 3], [600, 474, 14, 10, 5], [692, 490, 18, 12, 14], [722, 500, 15, 11, 16], [778, 510, 18, 12, 10], [850, 474, 18, 12, 6], [880, 480, 13, 10, 6], [705, 440, 16, 11, 14], [745, 452, 18, 12, 15],
+   [560, 668, 16, 11, 20], [535, 650, 14, 10, 20], [692, 676, 18, 12, -12], [335, 752, 16, 11, 10], [462, 748, 18, 12, -16], [494, 760, 14, 10, -18], [290, 466, 16, 11, 10], [372, 472, 14, 10, 30],
+   [110, 520, 20, 12, -8], [150, 505, 14, 10, 10], [830, 676, 18, 12, 8], [862, 650, 14, 10, -6], [800, 790, 20, 12, 12]]
+    .forEach(h => house($('#houses'), h));
+
+  // Кружки глав у тех мест, где глава происходит
+  [[48, 662, [1, 2, 4, 6, 7]], [398, 843, [5]], [562, 786, [3, 8, 9, 22, 23, 24, 25]], [522, 610, [11, 12, 13, 14]], [754, 570, [15, 16, 17, 18, 19, 20]], [500, 672, [10]], [748, 664, [21]]]
+    .forEach(([x, y, list]) => list.forEach((n, i) => {
+      const ch = CHAPTERS[n - 1];
+      const a = draw('a', { class: state.done[n] ? 'st read' : 'st', tabindex: -1 }, $('#stations'));
+      if (ch && ch[2]) a.setAttribute('href', file(n));
+      draw('circle', { cx: x + i * 26, cy: y, r: 11 }, a);
+      draw('text', { x: x + i * 26, y: y + 4 }, a).textContent = n;
+      if (ch) draw('title', {}, a).textContent = n + '. ' + ch[1];
+    }));
+  document.querySelectorAll('#route path').forEach(p => p.classList.toggle('walked', !!state.done[p.dataset.ch]));
+
+  document.querySelectorAll('.contents li').forEach((li, i) => {
+    const ch = CHAPTERS[i];
+    if (!ch) return;
+    const note = li.querySelector('small'), part = state.pos[i + 1] ? state.pos[i + 1][1] : 0;
+    if (!ch[2]) {
+      li.firstElementChild.removeAttribute('href');
+      note.textContent = 'перевод готовится';
+    } else {
+      note.textContent = state.done[i + 1] ? 'прочитано' : part > .01 ? 'прочитано ' + Math.round(part * 100) + ' %' : ch[2] + ' мин';
+    }
+  });
+
+  let n = state.last;
+  if (n && CHAPTERS[n - 1]) {
+    if (state.done[n] && CHAPTERS[n] && CHAPTERS[n][2]) n++;
+    $('#start').href = file(n);
+    $('#start').textContent = `Продолжить с главы ${n}`;
+  }
+})();
+</script>
+</body>
+</html>
