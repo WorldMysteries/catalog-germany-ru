@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и места — Парфюмер</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page-id="heroes" data-page-title="Герои и места">
+<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">П</span>
+      <span class="brand-text">Парфюмер</span>
+    </a>
+    <nav class="top-nav" id="top-nav" aria-label="Основная навигация">
+      <a href="index.html">Оглавление</a>
+      <a href="epizod-01.html">Читать с начала</a>
+      <a href="heroes.html" class="active">Герои и места</a>
+      <a href="about.html">О книге</a>
+    </nav>
+    <div class="controls">
+      <div class="control-group" role="group" aria-label="Тема оформления">
+        <button type="button" class="ctrl-btn" data-set-theme="paper" title="Светлая тема">Бумага</button>
+        <button type="button" class="ctrl-btn" data-set-theme="sepia" title="Тёплая тема">Сепия</button>
+        <button type="button" class="ctrl-btn" data-set-theme="night" title="Тёмная тема">Ночь</button>
+      </div>
+      <div class="control-group" role="group" aria-label="Размер шрифта">
+        <button type="button" class="ctrl-btn" id="font-dec" title="Уменьшить шрифт">А−</button>
+        <button type="button" class="ctrl-btn" id="font-inc" title="Увеличить шрифт">А+</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="top-nav">Меню</button>
+    </div>
+  </div>
+</header>
+<main class="page-container">
+<section class="hero" style="margin-bottom: 24px;">
+  <p class="hero-author">Справочник</p>
+  <h1 class="hero-title" style="font-size: clamp(2rem, 4vw, 2.8rem);">Герои, места и ремесло</h1>
+  <p class="hero-desc" style="margin-bottom: 0;">Быстрый указатель всех основных персонажей романа, городов Франции XVIII века и парфюмерных понятий, встречающихся по ходу чтения.</p>
+</section>
+
+<div class="search-bar-wrap">
+  <input type="search" class="search-input" id="glossary-search" placeholder="Поиск по имени, городу или термину…">
+  <div class="filter-tabs" role="tablist" aria-label="Фильтр справочника">
+    <button type="button" class="filter-tab is-active" data-glossary-filter="all">Все</button>
+    <button type="button" class="filter-tab" data-glossary-filter="person">Персонажи</button>
+    <button type="button" class="filter-tab" data-glossary-filter="place">Места</button>
+    <button type="button" class="filter-tab" data-glossary-filter="craft">Ремесло</button>
+  </div>
+</div>
+
+<div class="glossary-grid">
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Жан-Батист Гренуй</h3>
+    <p>Главный герой (антигерой) романа. Обладает сверхъестественным обонянием и абсолютной памятью на запахи, но сам полностью лишён собственного запаха.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Мать Гренуя</h3>
+    <p>Молодая парижская торговка рыбой. Родила Жана-Батиста под прилавком в июле 1738 года, была обвинена в детоубийстве и казнена.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Жанна Бюсси</h3>
+    <p>Одна из кормилиц младенца. Первой догадалась, что у ребёнка нет естественного запаха, и отказалась оставлять его у себя.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Отец Террье</h3>
+    <p>Приходской священник монастыря Сен-Мерри, распределявший церковную милостыню. Испугался того, как проснувшийся Гренуй обнюхивал его, и отдал мальчика в приют.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Мадам Гайяр</h3>
+    <p>Хозяйка сиротского пансиона. В детстве потеряла обоняние из-за травмы и оставалась равнодушной к отсутствию запаха у Гренуя.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Грималь</h3>
+    <p>Жестокий парижский кожевник, купивший восьмилетнего Гренуя для самой тяжёлой и ядовитой работы. Позже продал его Бальдини.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Девушка с улицы Марэ</h3>
+    <p>Первая жертва Гренуя, рыжеволосая девушка с ароматом жёлтых слив мирабель, чьё исчезновение подтолкнуло героя к ремеслу парфюмера.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Джузеппе Бальдини</h3>
+    <p>Стареющий парижский парфюмер с моста Менял. Не владел творческим даром, но обучил Гренуя дистилляции и записи формул.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Шенье</h3>
+    <p>Многолетний подмастерье Бальдини, покорно работавший в надежде однажды унаследовать лавку хозяина.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Пелисье</h3>
+    <p>Главный конкурент Бальдини и самый модный парфюмер Парижа, автор духов «Амур и Психея». Лично в кадре не появляется, но определяет завязку у Бальдини.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Маркиз де ла Тайяд-Эспинас</h3>
+    <p>Эксцентричный аристократ из Монпелье, создатель теории «летального флюида», использовавший Гренуя для публичного эксперимента.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Мадам Арнульфи</h3>
+    <p>Вдова мастера-парфюмера из Грасса, владелица небольшой мастерской, где Гренуй изучал анфлераж.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Доминик Дрюо</h3>
+    <p>Мастер-парфюмер и любовник мадам Арнульфи, позже ставший её мужем и фактическим прикрытием для тайной работы Гренуя.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Антуан Риши</h3>
+    <p>Второй консул Грасса, богатый и расчётливый отец Лауры. Единственный человек, сумевший разгадать систему преступлений.</p>
+  </article>
+  <article class="glossary-card" data-type="person">
+    <span class="glossary-card-type">Персонаж</span>
+    <h3>Лаура Риши</h3>
+    <p>Рыжеволосая красавица, дочь консула Антуана Риши. Её аромат становится последней и главной целью Гренуя в Грассе.</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Париж</h3>
+    <p>Город рождения и гибели Гренуя, центр зловония и одновременно место первых открытий в ремесле парфюмерии.</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Кладбище Невинных</h3>
+    <p>Переполненное средневековое кладбище в центре Парижа — символ самого густого городского смрада, точка начала и финала романа.</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Мост Менял</h3>
+    <p>Знаменитый парижский мост через Сену, застроенный домами и лавками, где располагалась мастерская Джузеппе Бальдини.</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Плон-дю-Канталь</h3>
+    <p>Потухший вулкан в провинции Овернь, в пещере которого Гренуй провёл семь лет в полном одиночестве.</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Монпелье</h3>
+    <p>Южнофранцузский город, где маркиз де ла Тайяд-Эспинас представил обществу «исцелённого» отшельника и где Гренуй создал свой первый «запах человека».</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Грасс</h3>
+    <p>Столица французской парфюмерии в Провансе, место цветочных плантаций, мастерской вдовы Арнульфи и несостоявшейся казни.</p>
+  </article>
+  <article class="glossary-card" data-type="place">
+    <span class="glossary-card-type">Место</span>
+    <h3>Ла-Напуль</h3>
+    <p>Приморский городок неподалёку от Грасса, куда Антуан Риши безуспешно попытался увезти Лауру от убийцы.</p>
+  </article>
+  <article class="glossary-card" data-type="craft">
+    <span class="glossary-card-type">Ремесло</span>
+    <h3>Дистилляция</h3>
+    <p>Перегонка ароматических растений с помощью пара и воды. Освоена Гренуем у Бальдини; подходит для трав и цветов, но не удерживает живой телесный запах.</p>
+  </article>
+  <article class="glossary-card" data-type="craft">
+    <span class="glossary-card-type">Ремесло</span>
+    <h3>Анфлераж</h3>
+    <p>Тонкая техника извлечения летучих ароматов с помощью очищенного жира (холодного или подогретого), который затем промывают спиртом.</p>
+  </article>
+  <article class="glossary-card" data-type="craft">
+    <span class="glossary-card-type">Ремесло</span>
+    <h3>Абсолют</h3>
+    <p>Концентрированная парфюмерная эссенция, получаемая из пропитанного запахом жира после удаления спирта.</p>
+  </article>
+</div>
+<p id="glossary-empty" style="display:none; text-align:center; color:var(--ink-muted); margin-top:28px;">По вашему запросу ничего не найдено.</p>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>«Парфюмер. История одного убийцы» — Патрик Зюскинд (1985). Многостраничное издание-путеводитель: тринадцать эпизодов, послесловие, указатель героев, мест и парфюмерных терминов.</p>
+    <p>Страницы содержат оригинальный редакционный пересказ и разбор ключевых сцен, а не полный текст романа или его перевода. Тема оформления, размер шрифта и закладки сохраняются локально в вашем браузере и работают без сети.</p>
+    <div class="footer-links">
+      <a href="index.html">Оглавление</a>
+      <a href="epizod-01.html">Начало чтения</a>
+      <a href="heroes.html">Герои и места</a>
+      <a href="afterword.html">Послесловие</a>
+      <a href="about.html">О книге</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/reader.js"></script>
+</body>
+</html>
