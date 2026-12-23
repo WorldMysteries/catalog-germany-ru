@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Образы и имена — Ода к радости</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">♪</span>
+      <span>Ода к радости</span>
+    </a>
+    <nav class="header-nav" aria-label="Основная навигация">
+      <a href="index.html" class="">Оглавление</a>
+<a href="stanzas/strofa-01.html" class="">Читать с начала</a>
+<a href="glossary.html" class="active">Образы и имена</a>
+<a href="about.html" class="">Об оде</a>
+    </nav>
+    <div class="reader-controls" aria-label="Настройки чтения">
+      <div class="control-group" role="group" aria-label="Тема оформления">
+        <button type="button" class="control-btn" data-set-theme="paper">Бумага</button>
+        <button type="button" class="control-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="control-btn" data-set-theme="night">Ночь</button>
+      </div>
+      <div class="control-group" role="group" aria-label="Размер шрифта">
+        <button type="button" class="control-btn" id="font-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="control-btn" id="font-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+  </div>
+  
+</header>
+<main class="container">
+  <nav class="breadcrumb" aria-label="Хлебные крошки">
+    <a href="index.html">Оглавление</a>
+    <span>›</span>
+    <span>Образы и имена</span>
+  </nav>
+
+  <section class="section-block">
+    <h1 class="hero-title" style="font-size: clamp(1.75rem, 4vw, 2.35rem);">Образы, символы и имена</h1>
+    <p class="hero-subtitle">Справочник по ключевым мотивам оды, её историческим адресатам и изданиям.</p>
+    <div class="catalog-toolbar">
+      <div class="filter-tabs" role="tablist" aria-label="Категории справочника">
+        <button type="button" class="filter-tab active" data-glossary-filter="all">Всё</button>
+        <button type="button" class="filter-tab" data-glossary-filter="symbol">Образы и символы</button>
+        <button type="button" class="filter-tab" data-glossary-filter="person">Личности</button>
+        <button type="button" class="filter-tab" data-glossary-filter="place">Издания</button>
+      </div>
+      <input type="search" id="glossary-search" class="search-input" placeholder="Найти образ или имя…" aria-label="Поиск по справочнику">
+    </div>
+    <div id="glossary-grid" class="glossary-grid">
+  <article class="glossary-card" data-kind="symbol">
+    <div class="glossary-kind">Мифология</div>
+    <h3 class="glossary-name">Элизиум (Elysium)</h3>
+    <p class="glossary-desc">В античной традиции — светлая обитель блаженных, царство мира и гармонии. В оде Радость названа «дочерью Элизиума».</p>
+    <div class="glossary-links"><a href="stanzas/strofa-01.html">Строфа I</a></div>
+  </article>
+  <article class="glossary-card" data-kind="symbol">
+    <div class="glossary-kind">Ключевой образ</div>
+    <h3 class="glossary-name">Звёздный шатёр (Sternenzelt)</h3>
+    <p class="glossary-desc">Сквозной небесный образ хоров: незримая граница между земным миром людей и обителью Творца.</p>
+    <div class="glossary-links"><a href="stanzas/strofa-01.html">Строфа I</a> <a href="stanzas/strofa-03.html">Строфа III</a> <a href="stanzas/strofa-05.html">Строфа V</a> <a href="stanzas/strofa-06.html">Строфа VI</a></div>
+  </article>
+  <article class="glossary-card" data-kind="symbol">
+    <div class="glossary-kind">Идея</div>
+    <h3 class="glossary-name">Симпатия (Sympathie)</h3>
+    <p class="glossary-desc">Не только сочувствие, но и всеобщая гармония притяжения, объединяющая всё живое и ведущая душу к звёздам.</p>
+    <div class="glossary-links"><a href="stanzas/strofa-02.html">Строфа II</a></div>
+  </article>
+  <article class="glossary-card" data-kind="symbol">
+    <div class="glossary-kind">Метафора</div>
+    <h3 class="glossary-name">Великие часы мироздания</h3>
+    <p class="glossary-desc">Классический образ эпохи Просвещения: Вселенная как стройный механизм, пружиной которого служит Радость.</p>
+    <div class="glossary-links"><a href="stanzas/strofa-04.html">Строфа IV</a></div>
+  </article>
+  <article class="glossary-card" data-kind="symbol">
+    <div class="glossary-kind">Образ</div>
+    <h3 class="glossary-name">Херувим и Серафим</h3>
+    <p class="glossary-desc">Высшие небесные существа, славящие Создателя. В оде они подчёркивают единство всего сущего — от малого червя до ангелов.</p>
+    <div class="glossary-links"><a href="stanzas/strofa-03.html">Строфа III</a> <a href="stanzas/strofa-07.html">Строфа VII</a></div>
+  </article>
+  <article class="glossary-card" data-kind="symbol">
+    <div class="glossary-kind">Этика</div>
+    <h3 class="glossary-name">Долговая книга (Schuldbuch)</h3>
+    <p class="glossary-desc">Символ взаимных обид и вражды, которую хор призывает уничтожить ради примирения всего мира.</p>
+    <div class="glossary-links"><a href="stanzas/strofa-06.html">Строфа VI</a></div>
+  </article>
+  <article class="glossary-card" data-kind="person">
+    <div class="glossary-kind">Личность</div>
+    <h3 class="glossary-name">Фридрих Шиллер (1759–1805)</h3>
+    <p class="glossary-desc">Немецкий поэт, философ и драматург, автор «Оды к радости» (1785), один из символов веймарского классицизма.</p>
+    <div class="glossary-links"><a href="about.html">О произведении</a> <a href="stanzas/istoriya-teksta.html">Судьба текста</a></div>
+  </article>
+  <article class="glossary-card" data-kind="person">
+    <div class="glossary-kind">Личность</div>
+    <h3 class="glossary-name">Христиан Готфрид Кёрнер</h3>
+    <p class="glossary-desc">Ближайший друг и покровитель Шиллера в Лейпциге и Дрездене; в его кружке родилась и впервые прозвучала ода.</p>
+    <div class="glossary-links"><a href="stanzas/strofa-02.html">Строфа II</a> <a href="stanzas/istoriya-teksta.html">Судьба текста</a></div>
+  </article>
+  <article class="glossary-card" data-kind="person">
+    <div class="glossary-kind">Личность</div>
+    <h3 class="glossary-name">Людвиг ван Бетховен (1770–1827)</h3>
+    <p class="glossary-desc">Композитор, соединивший строфы Шиллера с оркестром, солистами и хором в финале Девятой симфонии (1824).</p>
+    <div class="glossary-links"><a href="stanzas/final-bethovena.html">Финал Бетховена</a></div>
+  </article>
+  <article class="glossary-card" data-kind="place">
+    <div class="glossary-kind">Издание</div>
+    <h3 class="glossary-name">Журнал «Thalia»</h3>
+    <p class="glossary-desc">Литературный журнал Шиллера, где в 1786 году впервые была напечатана полная девятистрофная версия оды.</p>
+    <div class="glossary-links"><a href="stanzas/istoriya-teksta.html">Судьба текста</a> <a href="stanzas/strofa-09.html">Строфа IX</a></div>
+  </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>Фридрих Шиллер — «Ода к радости»</strong> (<em>An die Freude</em>, 1785 / 1786).
+      Немецкий оригинал дан по первой публикации в журнале «Thalia»; русский текст — редакционное переложение для этого издания.
+      Настройки и закладки сохраняются в вашем браузере и работают без интернета.
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Оглавление</a>
+      <a href="stanzas/strofa-01.html">Начать чтение</a>
+      <a href="glossary.html">Образы и имена</a>
+      <a href="about.html">Об оде</a>
+    </div>
+  </div>
+</footer>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Вернуться наверх">↑</button>
+<script src="assets/reader.js"></script>
+</body>
+</html>
