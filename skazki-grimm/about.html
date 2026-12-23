@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О сборнике — Братья Гримм</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">❧</span>
+      <span>Братья Гримм · Сказки</span>
+    </a>
+    <nav class="header-nav" aria-label="Основная навигация">
+      <a href="index.html" class="">Оглавление</a>
+<a href="tales/bremenskie-muzykanty.html" class="">Читать с начала</a>
+<a href="characters.html" class="">Герои и места</a>
+<a href="about.html" class="active">О сборнике</a>
+    </nav>
+    <div class="reader-controls" aria-label="Настройки чтения">
+      <div class="control-group" role="group" aria-label="Тема оформления">
+        <button type="button" class="control-btn" data-set-theme="paper">Бумага</button>
+        <button type="button" class="control-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="control-btn" data-set-theme="night">Ночь</button>
+      </div>
+      <div class="control-group" role="group" aria-label="Размер шрифта">
+        <button type="button" class="control-btn" id="font-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="control-btn" id="font-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+  </div>
+  
+</header>
+<main class="reading-container" style="max-width: 78ch;">
+  <nav class="breadcrumb" aria-label="Хлебные крошки">
+    <a href="index.html">Оглавление</a>
+    <span>›</span>
+    <span>О сборнике</span>
+  </nav>
+
+  <article class="prose-card">
+    <h1>О сборнике и братьях Гримм</h1>
+    <p>
+      Якоб Гримм (1785–1863) и Вильгельм Гримм (1786–1859) — немецкие филологи, исследователи языка и собиратели народной словесности.
+      Их главная книга — «Детские и семейные сказки» (<em>Kinder- und Hausmärchen</em>) — стала одним из самых читаемых и переводимых
+      произведений мировой литературы.
+    </p>
+    <p>
+      Собирая истории от сказителей и друзей, братья стремились сохранить живую интонацию устной речи, причудливую поэтику
+      старых преданий и простую народную мудрость. В этом издании собраны двенадцать наиболее известных сказок, пронумерованных
+      по общепринятому каталогу KHM (<em>Kinder- und Hausmärchen</em>).
+    </p>
+
+    <h2>Основные вехи издания</h2>
+    <ul class="timeline">
+      <li><strong>1812 год</strong> — выходит первый том «Детских и семейных сказок» в Берлине у издателя Георга Андреаса Раймера.</li>
+      <li><strong>1815 год</strong> — публикация второго тома, значительно расширившего собрание.</li>
+      <li><strong>1819 год</strong> — второе переработанное издание, в которое впервые вошли «Бременские музыканты» и «Мальчик-с-пальчик».</li>
+      <li><strong>1857 год</strong> — седьмое, окончательное прижизненное издание, объединившее 200 сказок и 10 детских легенд.</li>
+      <li><strong>2005 год</strong> — авторские экземпляры братьев Гримм с рукописными пометами из Касселя внесены в реестр «Память мира» ЮНЕСКО.</li>
+    </ul>
+
+    <h2>Об удобстве чтения</h2>
+    <p>
+      В верхней панели каждой страницы можно выбрать одну из трёх тем оформления — «Бумага», «Сепия» или «Ночь», а также
+      отрегулировать размер шрифта кнопками «А−» и «А+». На страницах сказок сверху проходит тонкая лента прогресса прокрутки.
+    </p>
+    <p>
+      Понравившуюся сказку можно сохранить в раздел «Ваши закладки» на главной странице или отметить как прочитанную.
+      Все настройки и отметки хранятся прямо в памяти вашего браузера и не требуют подключения к сети.
+    </p>
+
+    <div class="hero-actions" style="margin-top: 1.6rem;">
+      <a class="btn btn-primary" href="tales/bremenskie-muzykanty.html">Начать чтение</a>
+      <a class="btn" href="index.html">Вернуться к оглавлению</a>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>Якоб и Вильгельм Гримм</strong> — Избранные сказки из сборника «Детские и семейные сказки» (1812–1857).
+      Темы, размер шрифта и закладки сохраняются в вашем браузере и работают без интернета.
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Оглавление</a>
+      <a href="tales/bremenskie-muzykanty.html">Начать чтение</a>
+      <a href="characters.html">Герои и места</a>
+      <a href="about.html">О сборнике</a>
+    </div>
+  </div>
+</footer>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Вернуться наверх">↑</button>
+<script src="assets/reader.js"></script>
+</body>
+</html>

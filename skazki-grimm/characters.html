@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и места — Братья Гримм</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">❧</span>
+      <span>Братья Гримм · Сказки</span>
+    </a>
+    <nav class="header-nav" aria-label="Основная навигация">
+      <a href="index.html" class="">Оглавление</a>
+<a href="tales/bremenskie-muzykanty.html" class="">Читать с начала</a>
+<a href="characters.html" class="active">Герои и места</a>
+<a href="about.html" class="">О сборнике</a>
+    </nav>
+    <div class="reader-controls" aria-label="Настройки чтения">
+      <div class="control-group" role="group" aria-label="Тема оформления">
+        <button type="button" class="control-btn" data-set-theme="paper">Бумага</button>
+        <button type="button" class="control-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="control-btn" data-set-theme="night">Ночь</button>
+      </div>
+      <div class="control-group" role="group" aria-label="Размер шрифта">
+        <button type="button" class="control-btn" id="font-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="control-btn" id="font-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+  </div>
+  
+</header>
+<main class="container">
+  <nav class="breadcrumb" aria-label="Хлебные крошки">
+    <a href="index.html">Оглавление</a>
+    <span>›</span>
+    <span>Герои и места</span>
+  </nav>
+
+  <section class="section-block">
+    <h1 class="hero-title" style="font-size: clamp(1.75rem, 4vw, 2.35rem);">Герои, существа и места</h1>
+    <p class="hero-subtitle">Краткий указатель по двенадцати сказкам сборника с прямыми переходами к нужному чтению.</p>
+    <div class="catalog-toolbar">
+      <div class="filter-tabs" role="tablist" aria-label="Категории указателя">
+        <button type="button" class="filter-tab active" data-glossary-filter="all">Всё</button>
+        <button type="button" class="filter-tab" data-glossary-filter="character">Герои</button>
+        <button type="button" class="filter-tab" data-glossary-filter="creature">Существа</button>
+        <button type="button" class="filter-tab" data-glossary-filter="place">Места и предметы</button>
+      </div>
+      <input type="search" id="glossary-search" class="search-input" placeholder="Найти персонажа или место…" aria-label="Поиск по указателю">
+    </div>
+    <div id="glossary-grid" class="glossary-grid">
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Осёл, Пёс, Кот и Петух</h3>
+    <p class="glossary-desc">Четыре неразлучных товарища, которых выгнали старые хозяева. Вместе они перехитрили лесных разбойников и обрели новый дом.</p>
+    <div class="glossary-links"><a href="tales/bremenskie-muzykanty.html">Бременские музыканты</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Красная Шапочка</h3>
+    <p class="glossary-desc">Добрая девочка в алой бархатной шапочке, подарке бабушки. Встретив в лесу волка, учится осторожности и послушанию.</p>
+    <div class="glossary-links"><a href="tales/krasnaya-shapochka.html">Красная Шапочка</a></div>
+  </article>
+  <article class="glossary-card" data-kind="creature">
+    <div class="glossary-kind">Антагонист</div>
+    <h3 class="glossary-name">Серый Волк</h3>
+    <p class="glossary-desc">Коварный лесной хищник, мастер обмана и переодевания. Появляется в нескольких сказках сборника.</p>
+    <div class="glossary-links"><a href="tales/krasnaya-shapochka.html">Красная Шапочка</a> <a href="tales/volk-i-semero-kozlyat.html">Волк и семеро козлят</a> <a href="tales/malchik-s-palchik.html">Мальчик-с-пальчик</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Гензель и Гретель</h3>
+    <p class="glossary-desc">Брат и сестра, нашедшие дорогу из тёмного леса с помощью белых камешков и смело одолевшие ведьму.</p>
+    <div class="glossary-links"><a href="tales/genzel-i-gretel.html">Гензель и Гретель</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Белоснежка</h3>
+    <p class="glossary-desc">Царевна, белая как снег и румяная как кровь, нашедшая приют у семи горных гномов.</p>
+    <div class="glossary-links"><a href="tales/belosnezhka.html">Белоснежка</a></div>
+  </article>
+  <article class="glossary-card" data-kind="creature">
+    <div class="glossary-kind">Волшебные существа</div>
+    <h3 class="glossary-name">Семь гномов</h3>
+    <p class="glossary-desc">Добродушные рудокопы, живущие за семью горами. Они приютили Белоснежку и бережно оберегали её.</p>
+    <div class="glossary-links"><a href="tales/belosnezhka.html">Белоснежка</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Золушка</h3>
+    <p class="glossary-desc">Трудолюбивая девушка, которой белые голуби и волшебное ореховое дерево помогают попасть на королевский бал.</p>
+    <div class="glossary-links"><a href="tales/zolushka.html">Золушка</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Рапунцель</h3>
+    <p class="glossary-desc">Девушка с длинной золотой косой, заточённая колдуньей в высокой башне без дверей и лестниц.</p>
+    <div class="glossary-links"><a href="tales/rapuncel.html">Рапунцель</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Шиповничек</h3>
+    <p class="glossary-desc">Принцесса, уснувшая на сто лет после укола веретеном в заколдованном замке за стеной цветущего шиповника.</p>
+    <div class="glossary-links"><a href="tales/shipovnichek.html">Шиповничек</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Храбрый портняжка</h3>
+    <p class="glossary-desc">Маленький находчивый мастер, победивший великанов, единорога и дикого вепря смекалкой и выдумкой.</p>
+    <div class="glossary-links"><a href="tales/hrabryy-portnyazhka.html">Храбрый портняжка</a></div>
+  </article>
+  <article class="glossary-card" data-kind="creature">
+    <div class="glossary-kind">Волшебные существа</div>
+    <h3 class="glossary-name">Румпельштильцхен</h3>
+    <p class="glossary-desc">Странный лесной человечек, прядущий золото из соломы. Его власть разрушается, когда звучит его подлинное имя.</p>
+    <div class="glossary-links"><a href="tales/rumpelshtilchen.html">Румпельштильцхен</a></div>
+  </article>
+  <article class="glossary-card" data-kind="character">
+    <div class="glossary-kind">Герой</div>
+    <h3 class="glossary-name">Мальчик-с-пальчик</h3>
+    <p class="glossary-desc">Смелый и сообразительный сын бедного крестьянина ростом не больше большого пальца.</p>
+    <div class="glossary-links"><a href="tales/malchik-s-palchik.html">Мальчик-с-пальчик</a></div>
+  </article>
+  <article class="glossary-card" data-kind="place">
+    <div class="glossary-kind">Место и предмет</div>
+    <h3 class="glossary-name">Пряничный домик</h3>
+    <p class="glossary-desc">Избушка из хлеба, пирогов и леденцов в глубине леса, ловушка злой ведьмы.</p>
+    <div class="glossary-links"><a href="tales/genzel-i-gretel.html">Гензель и Гретель</a></div>
+  </article>
+  <article class="glossary-card" data-kind="place">
+    <div class="glossary-kind">Место и предмет</div>
+    <h3 class="glossary-name">Волшебное зеркало</h3>
+    <p class="glossary-desc">Зеркало злой королевы, которое всегда говорит только правду о красоте в королевстве.</p>
+    <div class="glossary-links"><a href="tales/belosnezhka.html">Белоснежка</a></div>
+  </article>
+  <article class="glossary-card" data-kind="place">
+    <div class="glossary-kind">Место и предмет</div>
+    <h3 class="glossary-name">Волшебный горшочек</h3>
+    <p class="glossary-desc">Глиняный дар доброй старушки, варящий сладкую кашу по заветному слову.</p>
+    <div class="glossary-links"><a href="tales/gorshochek-kashi.html">Горшочек каши</a></div>
+  </article>
+  <article class="glossary-card" data-kind="place">
+    <div class="glossary-kind">Место</div>
+    <h3 class="glossary-name">Город Бремен</h3>
+    <p class="glossary-desc">Свободный город, куда устремляются герои в поисках новой, достойной и вольной жизни.</p>
+    <div class="glossary-links"><a href="tales/bremenskie-muzykanty.html">Бременские музыканты</a></div>
+  </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>Якоб и Вильгельм Гримм</strong> — Избранные сказки из сборника «Детские и семейные сказки» (1812–1857).
+      Темы, размер шрифта и закладки сохраняются в вашем браузере и работают без интернета.
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Оглавление</a>
+      <a href="tales/bremenskie-muzykanty.html">Начать чтение</a>
+      <a href="characters.html">Герои и места</a>
+      <a href="about.html">О сборнике</a>
+    </div>
+  </div>
+</footer>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Вернуться наверх">↑</button>
+<script src="assets/reader.js"></script>
+</body>
+</html>
