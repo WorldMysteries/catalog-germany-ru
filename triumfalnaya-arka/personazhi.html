@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и места Парижа — Триумфальная арка — Ремарк</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="paper"]{--bg:#faf7f2;--bg-elevated:#f2ece2;--bg-card:#fff;--text:#211e1a;--text-muted:#6c645b;--accent:#8c3b2b;--border:#e4ddd2}
+    [data-theme="sepia"]{--bg:#f2e7d3;--bg-elevated:#e8d9be;--bg-card:#f7efe0;--text:#2e241b;--text-muted:#72614f;--accent:#7a3c22;--border:#dac9ad}
+    [data-theme="night"]{--bg:#131518;--bg-elevated:#1b1e23;--bg-card:#181b20;--text:#ded9cf;--text-muted:#969085;--accent:#cf8e55;--border:#2a2e35}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Literata','PT Serif',Georgia,serif;font-size:var(--reader-size,19px);line-height:1.75;min-height:100vh;display:flex;flex-direction:column}
+    a{color:var(--accent);text-decoration:none}a:hover{opacity:.82}
+    .topbar{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+    .topbar-inner{max-width:960px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand-nav{display:flex;align-items:center;gap:14px;font-family:'Inter',-apple-system,sans-serif;font-size:13px}
+    .brand-link{font-weight:600;color:var(--text)}.nav-sep{color:var(--border)}
+    .nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.nav-links a{color:var(--text-muted);font-size:13px}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+    .reader-controls{display:flex;align-items:center;gap:8px;font-family:'Inter',-apple-system,sans-serif}
+    .ctrl-group{display:inline-flex;align-items:center;background:var(--bg-elevated);border:1px solid var(--border);border-radius:7px;padding:2px}
+    .ctrl-btn{appearance:none;border:none;background:transparent;color:var(--text-muted);font-family:inherit;font-size:12px;font-weight:500;padding:4px 8px;border-radius:5px;cursor:pointer}
+    .ctrl-btn.active{background:var(--bg-card);color:var(--text)}
+    main{flex:1}.container-wide{max-width:960px;margin:0 auto;padding:36px 22px 64px}
+    .ep-header{margin-bottom:26px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+    .ep-eyebrow{font-family:'Inter',-apple-system,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+    .ep-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,4vw,2.75rem);line-height:1.12;font-weight:600;margin:0 0 10px}
+    .ep-subtitle{font-size:16px;font-style:italic;color:var(--text-muted);margin:0}
+    .filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 26px;font-family:'Inter',-apple-system,sans-serif}
+    .filter-btn{padding:7px 14px;border-radius:99px;border:1px solid var(--border);background:var(--bg-card);color:var(--text-muted);font-size:13px;font-family:inherit;cursor:pointer}
+    .filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+    .glossary-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+    .glossary-card{background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+    .glossary-type{font-family:'Inter',-apple-system,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600}
+    .glossary-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;font-weight:600;margin:0;line-height:1.18}
+    .glossary-sub{font-family:'Inter',-apple-system,sans-serif;font-size:12.5px;color:var(--text-muted);margin-top:-4px}
+    .glossary-desc{font-size:15.5px;line-height:1.62;margin:0}
+    .btn-row{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap;font-family:'Inter',-apple-system,sans-serif;font-size:13.5px;font-weight:500}
+    .btn-primary{padding:10px 18px;border-radius:8px;background:var(--accent);color:#fff}.btn-secondary{padding:9px 15px;border-radius:8px;background:var(--bg-elevated);border:1px solid var(--border);color:var(--text)}
+    .site-footer{border-top:1px solid var(--border);background:var(--bg-elevated);padding:26px 22px;font-size:14px;color:var(--text-muted)}
+    .footer-inner{max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:8px}.footer-inner p{margin:0}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><div class="brand-nav"><a href="index.html" class="brand-link">Триумфальная арка</a><span class="nav-sep">·</span><nav class="nav-links"><a href="index.html">Оглавление</a><a href="epizod-01.html">Читать</a><a href="personazhi.html" class="active">Герои и места</a><a href="posleslovie.html">Послесловие</a><a href="o-knige.html">О романе</a></nav></div><div class="reader-controls"><div class="ctrl-group"><button type="button" class="ctrl-btn" id="fontDec">A−</button><button type="button" class="ctrl-btn" id="fontInc">A+</button></div><div class="ctrl-group"><button type="button" class="ctrl-btn" data-theme-set="paper">Бумага</button><button type="button" class="ctrl-btn" data-theme-set="sepia">Сепия</button><button type="button" class="ctrl-btn" data-theme-set="night">Ночь</button></div></div></div></header>
+  <main class="container-wide">
+    <header class="ep-header">
+      <div class="ep-eyebrow">Справочник издания</div>
+      <h1 class="ep-title">Герои и места Парижа</h1>
+      <p class="ep-subtitle">Ключевые персонажи романа и парижские адреса предвоенного года (1938–1939).</p>
+    </header>
+    <div class="filter-row">
+      <button type="button" class="filter-btn active" data-filter="all">Все (15)</button>
+      <button type="button" class="filter-btn" data-filter="person">Персонажи (9)</button>
+      <button type="button" class="filter-btn" data-filter="place">Места Парижа (6)</button>
+    </div>
+    <div class="glossary-grid" id="grid">
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Главный герой</span><h2 class="glossary-name">Равик (Людвиг Фрезенбург)</h2><div class="glossary-sub">Немецкий хирург-эмигрант</div><p class="glossary-desc">Сорокалетний врач, бежавший из нацистского концлагеря после допросов в гестапо. Живёт в Париже без документов, нелегально оперирует в клиниках и лишь в финале возвращает себе настоящее имя.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Героиня</span><h2 class="glossary-name">Жоан Маду</h2><div class="glossary-sub">Певица и актриса, итальянка</div><p class="glossary-desc">Загадочная, эмоциональная женщина, встреченная Равиком на мосту Альма. Поёт в «Шехерезаде», боится одиночества, разрывается между жаждой яркой жизни и глубокой привязанностью к Равику.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Друг</span><h2 class="glossary-name">Борис Морозов</h2><div class="glossary-sub">Бывший русский полковник</div><p class="glossary-desc">Швейцар ночного заведения «Шехерезада», человек редкого достоинства и выдержки. Верный товарищ Равика, с которым они делят шахматы, кальвадос и трезвый взгляд на судьбу изгнанников.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Антагонист</span><h2 class="glossary-name">Ивонна Хааке (фон Хааке)</h2><div class="glossary-sub">Следователь гестапо</div><p class="glossary-desc">Нацистский палач, пытавший Равика в Берлине и погубивший Сибиллу. Случайно замечен Равиком у кафе «Фуке» на Елисейских Полях и поплатившийся жизнью в лесу под Парижем.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Пациентка и друг</span><h2 class="glossary-name">Кэт Хэгстрём</h2><div class="glossary-sub">Состоятельная американка</div><p class="glossary-desc">Пациентка Равика с неизлечимой болезнью, живущая между Парижем и Флоренцией. Отличается ясным умом, благородством и тихим мужеством перед лицом скорой смерти.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Врач</span><h2 class="glossary-name">Доктор Вебер</h2><div class="glossary-sub">Парижский хирург</div><p class="glossary-desc">Владелец преуспевающей практики, нанимающий Равика делать сложнейшие операции вместо себя. Уважает талант эмигранта и помогает ему в трудных ситуациях.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Клиника</span><h2 class="glossary-name">Эжени</h2><div class="glossary-sub">Старшая сестра клиники «Элизабет»</div><p class="glossary-desc">Строгая и набожная француженка, сначала настороженно относящаяся к нелегалу Равику, но постепенно проникающаяся глубоким уважением к его таланту и состраданию.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Жилец отеля</span><h2 class="glossary-name">Арон Гольдберг</h2><div class="glossary-sub">Пожилой беженец</div><p class="glossary-desc">Тихий сосед Равика по отелю «Энтернасьональ», олицетворяющий отчаяние бесправной эмиграции; не выдерживает ожидания новой катастрофы и кончает с собой.</p></article>
+      <article class="glossary-card" data-type="person"><span class="glossary-type">Воспоминание</span><h2 class="glossary-name">Сибилла</h2><div class="glossary-sub">Погибшая возлюбленная Равика</div><p class="glossary-desc">Женщина, арестованная вместе с Равиком в Германии при попытке бегства; не вынесла издевательств в застенках и покончила с собой в концлагере.</p></article>
+      <article class="glossary-card" data-type="place"><span class="glossary-type">Место · Символ</span><h2 class="glossary-name">Площадь Этуаль и Триумфальная арка</h2><div class="glossary-sub">Центральный лейтмотив романа</div><p class="glossary-desc">Монумент в конце Елисейских Полей, мимо которого Равик проходит почти каждую ночь. В мирное время светится огнями, а в финале исчезает в военной светомаскировке.</p></article>
+      <article class="glossary-card" data-type="place"><span class="glossary-type">Место · Встреча</span><h2 class="glossary-name">Мост Альма</h2><div class="glossary-sub">Переправа через Сену</div><p class="glossary-desc">Точка завязки романа: здесь дождливым ноябрьским вечером 1938 года Равик останавливает потерянную Жоан Маду.</p></article>
+      <article class="glossary-card" data-type="place"><span class="glossary-type">Место · Приют</span><h2 class="glossary-name">Отель «Энтернасьональ»</h2><div class="glossary-sub">Переулок у площади Этуаль</div><p class="glossary-desc">Неприметная гостиница для беженцев без документов, где все готовы к ночной облаве и хранят жизнь в одном чемодане.</p></article>
+      <article class="glossary-card" data-type="place"><span class="glossary-type">Место · Ночь</span><h2 class="glossary-name">«Шехерезада» и кафе «Фуке»</h2><div class="glossary-sub">Ночной Париж и Елисейские Поля</div><p class="glossary-desc">В «Шехерезаде» поёт Жоан и дежурит Морозов; у «Фуке» за дождливым стеклом Равик выслеживает своего давнего врага Хааке.</p></article>
+      <article class="glossary-card" data-type="place"><span class="glossary-type">Место · Профессия</span><h2 class="glossary-name">Клиника «Элизабет» и «Озирис»</h2><div class="glossary-sub">Работа вне закона</div><p class="glossary-desc">Клиника, где Равик проводит блестящие операции «призраком», и дом свиданий «Озирис», где он по утрам проводит медицинские осмотры.</p></article>
+      <article class="glossary-card" data-type="place"><span class="glossary-type">Место · Развязка</span><h2 class="glossary-name">Булонский и Сен-Жерменский лес</h2><div class="glossary-sub">Окраины Парижа</div><p class="glossary-desc">Тёмные лесные дороги к западу от столицы, где Равик приводит в исполнение приговор над Хааке, закрывая счёт с берлинским прошлым.</p></article>
+    </div>
+    <div class="btn-row"><a href="index.html" class="btn-secondary">← Вернуться к оглавлению</a><a href="epizod-01.html" class="btn-primary">К первому эпизоду →</a></div>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><p><strong>«Триумфальная арка»</strong> — Эрих Мария Ремарк, 1945. Работает автономно в любом браузере.</p></div></footer>
+  <script>(function(){const S={theme:'arc_theme_v1',font:'arc_font_v1'};let th=(()=>{try{return localStorage.getItem(S.theme)||'paper'}catch{return'paper'}})();let fs=(()=>{try{return parseInt(localStorage.getItem(S.font)||'19',10)}catch{return 19}})();function applyT(t){th=t;document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem(S.theme,t)}catch{};document.querySelectorAll('[data-theme-set]').forEach(b=>b.classList.toggle('active',b.dataset.themeSet===t))}function applyF(s){fs=Math.min(24,Math.max(15,s));document.documentElement.style.setProperty('--reader-size',fs+'px');try{localStorage.setItem(S.font,String(fs))}catch{}}applyT(th);applyF(fs);document.querySelectorAll('[data-theme-set]').forEach(b=>b.onclick=()=>applyT(b.dataset.themeSet));document.getElementById('fontDec').onclick=()=>applyF(fs-1);document.getElementById('fontInc').onclick=()=>applyF(fs+1);document.querySelectorAll('[data-filter]').forEach(btn=>btn.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.glossary-card').forEach(c=>{c.style.display=(f==='all'||c.dataset.type===f)?'flex':'none'})})})();</script>
+</body>
+</html>

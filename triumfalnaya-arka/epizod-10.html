@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Разрыв и последний звонок Жоан — Триумфальная арка — Ремарк</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="paper"]{--bg:#faf7f2;--bg-elevated:#f2ece2;--bg-card:#fff;--text:#211e1a;--text-muted:#6c645b;--accent:#8c3b2b;--accent-soft:rgba(140,59,43,.09);--border:#e4ddd2;--shadow:0 2px 14px rgba(33,30,26,.04)}
+    [data-theme="sepia"]{--bg:#f2e7d3;--bg-elevated:#e8d9be;--bg-card:#f7efe0;--text:#2e241b;--text-muted:#72614f;--accent:#7a3c22;--accent-soft:rgba(122,60,34,.11);--border:#dac9ad;--shadow:0 2px 14px rgba(46,36,27,.05)}
+    [data-theme="night"]{--bg:#131518;--bg-elevated:#1b1e23;--bg-card:#181b20;--text:#ded9cf;--text-muted:#969085;--accent:#cf8e55;--accent-soft:rgba(207,142,85,.13);--border:#2a2e35;--shadow:0 4px 20px rgba(0,0,0,.3)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Literata','PT Serif',Georgia,serif;font-size:var(--reader-size,19px);line-height:1.78;transition:background-color .25s ease,color .25s ease;min-height:100vh;display:flex;flex-direction:column}
+    a{color:var(--accent);text-decoration:none}a:hover{opacity:.82}
+    .progress-track{position:fixed;top:0;left:0;width:100%;height:3px;z-index:1000;pointer-events:none}
+    .progress-fill{height:100%;width:0%;background:var(--accent);transition:width .12s linear}
+    .topbar{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+    .topbar-inner{max-width:960px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand-nav{display:flex;align-items:center;gap:14px;font-family:'Inter',-apple-system,sans-serif;font-size:13px}
+    .brand-link{font-weight:600;color:var(--text);white-space:nowrap}.nav-sep{color:var(--border)}
+    .nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.nav-links a{color:var(--text-muted);font-size:13px;white-space:nowrap}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+    .reader-controls{display:flex;align-items:center;gap:8px;font-family:'Inter',-apple-system,sans-serif}
+    .ctrl-group{display:inline-flex;align-items:center;background:var(--bg-elevated);border:1px solid var(--border);border-radius:7px;padding:2px}
+    .ctrl-btn{appearance:none;border:none;background:transparent;color:var(--text-muted);font-family:inherit;font-size:12px;font-weight:500;padding:4px 8px;border-radius:5px;cursor:pointer}
+    .ctrl-btn.active{background:var(--bg-card);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+    .bookmark-btn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--border);background:var(--bg-elevated);color:var(--text-muted);font-family:'Inter',-apple-system,sans-serif;font-size:12px;font-weight:500;padding:5px 10px;border-radius:7px;cursor:pointer}
+    .bookmark-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+    main{flex:1}.container-read{max-width:710px;margin:0 auto;padding:38px 22px 72px}
+    .ep-header{margin-bottom:30px;padding-bottom:22px;border-bottom:1px solid var(--border)}
+    .ep-eyebrow{font-family:'Inter',-apple-system,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .ep-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,4vw,2.75rem);line-height:1.12;font-weight:600;margin:0 0 12px}
+    .ep-subtitle{font-size:16px;font-style:italic;color:var(--text-muted);margin:0}
+    .ep-prose p{margin:0 0 1.28em;hyphens:auto}
+    .ep-prose p:first-of-type::first-letter{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.1em;float:left;line-height:.85;padding-right:10px;padding-top:4px;color:var(--accent);font-weight:600}
+    .key-scene{margin:34px 0;padding:20px 22px;background:var(--bg-elevated);border-left:3px solid var(--accent);border-radius:0 10px 10px 0}
+    .key-scene-label{font-family:'Inter',-apple-system,sans-serif;font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:0 0 8px}
+    .key-scene p{margin:0;font-size:.94em;line-height:1.68}
+    .ep-cast{margin:32px 0;padding:18px 20px;background:var(--bg-card);border:1px solid var(--border);border-radius:10px}
+    .ep-cast-title{font-family:'Inter',-apple-system,sans-serif;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin:0 0 12px}
+    .chip-list{display:flex;flex-wrap:wrap;gap:8px}.chip-link{padding:5px 12px;border-radius:99px;background:var(--bg-elevated);border:1px solid var(--border);color:var(--text);font-family:'Inter',-apple-system,sans-serif;font-size:12.5px}
+    .ep-nav{margin-top:42px;padding-top:24px;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr auto 1fr;gap:12px}
+    .ep-nav-card{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:var(--bg-card);border:1px solid var(--border);border-radius:10px;color:var(--text)}
+    .ep-nav-card.next{text-align:right;align-items:flex-end}
+    .ep-nav-dir{font-family:'Inter',-apple-system,sans-serif;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:600}
+    .ep-nav-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;font-weight:600;line-height:1.25}
+    .ep-nav-center{display:inline-flex;align-items:center;justify-content:center;padding:0 16px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:10px;font-family:'Inter',-apple-system,sans-serif;font-size:12.5px;color:var(--text-muted)}
+    .site-footer{border-top:1px solid var(--border);background:var(--bg-elevated);padding:26px 22px;font-size:14px;color:var(--text-muted)}
+    .footer-inner{max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:8px}.footer-inner p{margin:0}
+    .footer-links{display:flex;flex-wrap:wrap;gap:14px;font-family:'Inter',-apple-system,sans-serif;font-size:13px}
+    @media(max-width:780px){.ep-nav{grid-template-columns:1fr}.ep-nav-card.next{text-align:left;align-items:flex-start}.ep-nav-center{padding:10px}}
+  </style>
+</head>
+<body data-page-id="epizod-10" data-prev="epizod-09.html" data-next="epizod-11.html">
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="topbar"><div class="topbar-inner"><div class="brand-nav"><a href="index.html" class="brand-link">Триумфальная арка</a><span class="nav-sep">·</span><nav class="nav-links"><a href="index.html">Оглавление</a><a href="epizod-01.html" class="active">Читать</a><a href="personazhi.html">Герои и места</a><a href="posleslovie.html">Послесловие</a><a href="o-knige.html">О романе</a></nav></div><div class="reader-controls"><div class="ctrl-group"><button type="button" class="ctrl-btn" id="fontDec">A−</button><button type="button" class="ctrl-btn" id="fontInc">A+</button></div><div class="ctrl-group"><button type="button" class="ctrl-btn" data-theme-set="paper">Бумага</button><button type="button" class="ctrl-btn" data-theme-set="sepia">Сепия</button><button type="button" class="ctrl-btn" data-theme-set="night">Ночь</button></div><button type="button" class="bookmark-btn" id="bookmarkBtn"><span id="bookmarkIcon">☆</span> <span id="bookmarkLabel">В закладки</span></button></div></div></header>
+  <main>
+    <article class="container-read">
+      <header class="ep-header">
+        <div class="ep-eyebrow"><span>Часть III · Эпизод 10 из 12</span><span>4 мин чтения</span></div>
+        <h1 class="ep-title">Эпизод 10. Разрыв и последний звонок Жоан</h1>
+        <p class="ep-subtitle">Париж, август 1939 · Отель «Энтернасьональ» и квартира Жоан</p>
+      </header>
+      <div class="ep-prose">
+        <p>Летом 1939 года отношения между Равиком и Жоан входят в болезненный круг ссор, кратких встреч и взаимной усталости. Однажды ночью Жоан в панике звонит Равику и умоляет приехать, уверяя, что ей грозит беда. Собрав врачебный саквояж, он мчится в её роскошную квартиру — и обнаруживает там всего лишь пьяную сцену ревности со стороны её любовника-актёра. Жоан сама признаётся, что слишком торопится жить, меняет увлечения и не умеет остановиться.</p>
+        <p>В ту же ночь телефон в «Энтернасьонале» звонит снова. Слышится взволнованный голос Жоан, но Равик, измученный её постоянными капризами и фальшивыми тревогами, решает не поддаваться игре и вешает трубку. Он остаётся в своём номере, убеждая себя, что наутро всё снова обернётся обычной ссорой.</p>
+        <p>Но через короткое время в дверь его комнаты раздаётся отчаянный стук. На пороге стоит перепуганный, бледный актёр: на этот раз тревога оказалась настоящей. В припадке безумной ревности он выстрелил в Жоан из револьвера и теперь в ужасе просит хирурга спасти её. Бросив всё, Равик выбегает в ночь.</p>
+      </div>
+      <aside class="key-scene">
+        <div class="key-scene-label">Ключевая сцена и смысл эпизода</div>
+        <p>Отклонённый второй звонок Жоан — одна из самых горьких сцен романа: привычка защищаться от боли заставляет Равика упустить последние минуты до выстрела.</p>
+      </aside>
+      <section class="ep-cast"><h2 class="ep-cast-title">Действующие лица и места эпизода</h2><div class="chip-list"><a href="personazhi.html" class="chip-link">Равик</a><a href="personazhi.html" class="chip-link">Жоан Маду</a><a href="personazhi.html" class="chip-link">Отель «Энтернасьональ»</a></div></section>
+      <nav class="ep-nav">
+        <a href="epizod-09.html" class="ep-nav-card prev"><span class="ep-nav-dir">← Предыдущий</span><span class="ep-nav-name">Булонский лес: приговор приведён в исполнение</span></a>
+        <a href="index.html" class="ep-nav-center">Оглавление</a>
+        <a href="epizod-11.html" class="ep-nav-card next"><span class="ep-nav-dir">Следующий →</span><span class="ep-nav-name">Ночь в клинике Вебера: бессилие хирурга</span></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><p><strong>«Триумфальная арка»</strong> — Эрих Мария Ремарк, 1945. Редакционный путеводитель по главам романа. Работает автономно в любом браузере.</p><div class="footer-links"><a href="index.html">Оглавление</a><a href="personazhi.html">Герои и места</a><a href="posleslovie.html">Послесловие</a><a href="o-knige.html">О романе</a></div></div></footer>
+  <script>(function(){const pageId=document.body.dataset.pageId,S={theme:'arc_theme_v1',font:'arc_font_v1',bm:'arc_bookmarks_v1',read:'arc_read_v1',last:'arc_last_page_v1'};function getJ(k,f){try{return JSON.parse(localStorage.getItem(k))||f}catch{return f}}function setJ(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}let th=(()=>{try{return localStorage.getItem(S.theme)||'paper'}catch{return'paper'}})();let fs=(()=>{try{return parseInt(localStorage.getItem(S.font)||'19',10)}catch{return 19}})();function applyT(t){th=t;document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem(S.theme,t)}catch{};document.querySelectorAll('[data-theme-set]').forEach(b=>b.classList.toggle('active',b.dataset.themeSet===t))}function applyF(s){fs=Math.min(24,Math.max(15,s));document.documentElement.style.setProperty('--reader-size',fs+'px');try{localStorage.setItem(S.font,String(fs))}catch{}}applyT(th);applyF(fs);const r=getJ(S.read,[]);if(!r.includes(pageId)){r.push(pageId);setJ(S.read,r)}try{localStorage.setItem(S.last,pageId)}catch{};const bmBtn=document.getElementById('bookmarkBtn'),bmI=document.getElementById('bookmarkIcon'),bmL=document.getElementById('bookmarkLabel');function updBm(){const b=getJ(S.bm,[]),on=b.includes(pageId);bmBtn.classList.toggle('saved',on);bmI.textContent=on?'★':'☆';bmL.textContent=on?'В закладках':'В закладки'}updBm();bmBtn.onclick=()=>{let b=getJ(S.bm,[]);b=b.includes(pageId)?b.filter(x=>x!==pageId):[...b,pageId];setJ(S.bm,b);updBm()};document.querySelectorAll('[data-theme-set]').forEach(b=>b.onclick=()=>applyT(b.dataset.themeSet));document.getElementById('fontDec').onclick=()=>applyF(fs-1);document.getElementById('fontInc').onclick=()=>applyF(fs+1);const pf=document.getElementById('progressFill');function updP(){const d=document.documentElement,m=d.scrollHeight-window.innerHeight;pf.style.width=(m>0?Math.min(100,Math.max(0,(window.scrollY/m)*100)):100).toFixed(1)+'%'}updP();window.addEventListener('scroll',updP,{passive:true});document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')location.href=document.body.dataset.prev;if(e.key==='ArrowRight')location.href=document.body.dataset.next;if(e.key.toLowerCase()==='b')bmBtn.click()})})();</script>
+</body>
+</html>

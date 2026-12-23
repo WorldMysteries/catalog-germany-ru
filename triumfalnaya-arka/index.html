@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Триумфальная арка — Эрих Мария Ремарк — издание-путеводитель</title>
+  <meta name="description" content="Многостраничное издание-путеводитель по роману Эриха Марии Ремарка «Триумфальная арка»: двенадцать эпизодов, словарь героев и мест Парижа, послесловие, закладки и три темы оформления.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root,
+    [data-theme="paper"] {
+      --bg: #faf7f2;
+      --bg-elevated: #f2ece2;
+      --bg-card: #ffffff;
+      --text: #211e1a;
+      --text-muted: #6c645b;
+      --accent: #8c3b2b;
+      --accent-soft: rgba(140, 59, 43, 0.09);
+      --border: #e4ddd2;
+      --shadow: 0 2px 14px rgba(33, 30, 26, 0.04);
+      --svg-sky-top: #ece5d8;
+      --svg-sky-bot: #f6f1e7;
+      --svg-arch: #2f2924;
+      --svg-arch-inner: #51473f;
+      --svg-glow: #d4894a;
+      --svg-ground: #3b332d;
+    }
+
+    [data-theme="sepia"] {
+      --bg: #f2e7d3;
+      --bg-elevated: #e8d9be;
+      --bg-card: #f7efe0;
+      --text: #2e241b;
+      --text-muted: #72614f;
+      --accent: #7a3c22;
+      --accent-soft: rgba(122, 60, 34, 0.11);
+      --border: #dac9ad;
+      --shadow: 0 2px 14px rgba(46, 36, 27, 0.05);
+      --svg-sky-top: #e3d3b6;
+      --svg-sky-bot: #efe2ca;
+      --svg-arch: #382a1e;
+      --svg-arch-inner: #5d4836;
+      --svg-glow: #c97b3a;
+      --svg-ground: #453527;
+    }
+
+    [data-theme="night"] {
+      --bg: #131518;
+      --bg-elevated: #1b1e23;
+      --bg-card: #181b20;
+      --text: #ded9cf;
+      --text-muted: #969085;
+      --accent: #cf8e55;
+      --accent-soft: rgba(207, 142, 85, 0.13);
+      --border: #2a2e35;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --svg-sky-top: #0c0e12;
+      --svg-sky-bot: #1a1f28;
+      --svg-arch: #0b0c0e;
+      --svg-arch-inner: #232832;
+      --svg-glow: #e09a56;
+      --svg-ground: #101318;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Literata', 'PT Serif', Georgia, serif;
+      font-size: var(--reader-size, 19px);
+      line-height: 1.78;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: opacity 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    a:hover {
+      opacity: 0.82;
+    }
+
+    /* Progress strip */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+      z-index: 1000;
+      pointer-events: none;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.12s linear;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 11px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13px;
+      min-width: 0;
+    }
+
+    .brand-link {
+      font-weight: 600;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .brand-link:hover {
+      color: var(--accent);
+      opacity: 1;
+    }
+
+    .nav-sep {
+      color: var(--border);
+      user-select: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      opacity: 1;
+    }
+
+    .reader-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .ctrl-group {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 2px;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .ctrl-btn:hover {
+      color: var(--text);
+    }
+
+    .ctrl-btn.active {
+      background: var(--bg-card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    .bookmark-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .bookmark-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .bookmark-btn.saved {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Main container */
+    main {
+      flex: 1;
+      width: 100%;
+    }
+
+    .container-wide {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 22px 64px;
+    }
+
+    .container-read {
+      max-width: 710px;
+      margin: 0 auto;
+      padding: 38px 22px 72px;
+    }
+
+    /* Hero section on cover */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.22fr 0.88fr;
+      gap: 38px;
+      align-items: center;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-author {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+
+    .hero-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.35rem, 4.6vw, 3.35rem);
+      line-height: 1.08;
+      font-weight: 600;
+      margin: 0 0 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      line-height: 1.68;
+      color: var(--text-muted);
+      margin: 0 0 22px;
+    }
+
+    .hero-quote {
+      margin: 0 0 24px;
+      padding: 12px 18px;
+      border-left: 2px solid var(--accent);
+      background: var(--bg-elevated);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      font-size: 16px;
+      line-height: 1.62;
+      color: var(--text);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+      color: #fff;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 9px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      opacity: 1;
+    }
+
+    .hero-art {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-art svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Status / Bookmarks strip */
+    .reading-status-bar {
+      margin-top: 24px;
+      padding: 14px 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13px;
+    }
+
+    .status-progress {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .mini-bar {
+      width: 120px;
+      height: 6px;
+      background: var(--bg-elevated);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .mini-bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 99px;
+      transition: width 0.3s ease;
+    }
+
+    .bookmarks-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .bm-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* Table of Contents */
+    .toc-section {
+      margin-top: 38px;
+    }
+
+    .toc-group {
+      margin-bottom: 34px;
+    }
+
+    .toc-group-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toc-item a {
+      display: grid;
+      grid-template-columns: 34px 1fr auto;
+      gap: 6px 14px;
+      align-items: baseline;
+      padding: 15px 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .toc-item a:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+      transform: translateY(-1px);
+      opacity: 1;
+    }
+
+    .toc-num {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .toc-body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc-ep-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .toc-ep-desc {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .toc-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .toc-badges {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .badge-read {
+      color: var(--text-muted);
+      background: var(--bg-elevated);
+      padding: 2px 7px;
+      border-radius: 99px;
+      font-size: 11px;
+    }
+
+    .badge-bm {
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 7px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .toc-note {
+      margin-top: 26px;
+      padding: 16px 20px;
+      background: var(--bg-elevated);
+      border-radius: 10px;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    /* Episode Reading View */
+    .ep-header {
+      margin-bottom: 30px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ep-eyebrow {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ep-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.12;
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+
+    .ep-subtitle {
+      font-size: 16px;
+      font-style: italic;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .ep-prose p {
+      margin: 0 0 1.28em;
+      text-align: left;
+      hyphens: auto;
+    }
+
+    .ep-prose p:first-of-type::first-letter {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 3.1em;
+      float: left;
+      line-height: 0.85;
+      padding-right: 10px;
+      padding-top: 4px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .key-scene {
+      margin: 34px 0;
+      padding: 20px 22px;
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+    }
+
+    .key-scene-label {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+
+    .key-scene p {
+      margin: 0;
+      font-size: 0.94em;
+      line-height: 1.68;
+      color: var(--text);
+    }
+
+    .ep-cast {
+      margin: 32px 0;
+      padding: 18px 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .ep-cast-title {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 99px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12.5px;
+    }
+
+    .chip-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      opacity: 1;
+    }
+
+    .ep-nav {
+      margin-top: 42px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    .ep-nav-card {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 14px 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+    }
+
+    .ep-nav-card:hover {
+      border-color: var(--accent);
+      opacity: 1;
+    }
+
+    .ep-nav-card.next {
+      text-align: right;
+      align-items: flex-end;
+    }
+
+    .ep-nav-dir {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .ep-nav-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .ep-nav-center {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .ep-nav-center:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      opacity: 1;
+    }
+
+    /* Characters & Places glossary */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 22px 0 26px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .glossary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .glossary-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .glossary-type {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .glossary-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.18;
+    }
+
+    .glossary-sub {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: -4px;
+    }
+
+    .glossary-desc {
+      font-size: 15.5px;
+      line-height: 1.62;
+      color: var(--text);
+      margin: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
+      padding: 28px 22px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13px;
+    }
+
+    /* Floating top button */
+    .scroll-top-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 40px;
+      height: 40px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 90;
+    }
+
+    .scroll-top-btn.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .scroll-top-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Page transition */
+    .fade-in {
+      animation: fadeIn 0.22s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 780px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .toc-item a {
+        grid-template-columns: 28px 1fr;
+      }
+
+      .toc-meta {
+        grid-column: 2;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 4px;
+      }
+
+      .ep-nav {
+        grid-template-columns: 1fr;
+      }
+
+      .ep-nav-card.next {
+        text-align: left;
+        align-items: flex-start;
+      }
+
+      .ep-nav-center {
+        padding: 10px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+      .reader-controls {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .nav-sep {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-nav">
+        <a href="index.html" class="brand-link" data-route="index">
+          <span>Триумфальная арка</span>
+        </a>
+        <span class="nav-sep">·</span>
+        <nav class="nav-links" aria-label="Навигация по изданию">
+          <a href="index.html" data-route="index">Оглавление</a>
+          <a href="epizod-01.html" data-route="epizod-01">Читать</a>
+          <a href="personazhi.html" data-route="personazhi">Герои и места</a>
+          <a href="posleslovie.html" data-route="posleslovie">Послесловие</a>
+          <a href="o-knige.html" data-route="o-knige">О романе</a>
+        </nav>
+      </div>
+
+      <div class="reader-controls">
+        <div class="ctrl-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" title="Уменьшить шрифт">A−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" title="Увеличить шрифт">A+</button>
+        </div>
+        <div class="ctrl-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-theme-set="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-theme-set="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-theme-set="night">Ночь</button>
+        </div>
+        <button type="button" class="bookmark-btn" id="bookmarkBtn" style="display:none;" aria-label="Добавить в закладки">
+          <span id="bookmarkIcon">☆</span>
+          <span id="bookmarkLabel">В закладки</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appRoot"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>«Триумфальная арка»</strong> (<em>Arc de Triomphe</em>) — Эрих Мария Ремарк, 1945. Многостраничное издание-путеводитель по роману: двенадцать эпизодов от ноябрьского дождя на мосту Альма до сентября 1939 года и послесловие о судьбе книги.</p>
+      <p>Издание содержит редакционный пересказ и путеводитель по главам, а не полный текст перевода. Настройки темы, размер шрифта, прочитанные эпизоды и закладки сохраняются в вашем браузере и работают автономно.</p>
+      <div class="footer-links">
+        <a href="index.html" data-route="index">Оглавление</a>
+        <a href="epizod-01.html" data-route="epizod-01">Начало чтения</a>
+        <a href="personazhi.html" data-route="personazhi">Герои и места Парижа</a>
+        <a href="posleslovie.html" data-route="posleslovie">Послесловие</a>
+        <a href="o-knige.html" data-route="o-knige">О романе</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Наверх" title="Наверх">↑</button>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE = {
+        theme: 'arc_theme_v1',
+        fontSize: 'arc_font_v1',
+        bookmarks: 'arc_bookmarks_v1',
+        read: 'arc_read_v1',
+        lastPage: 'arc_last_page_v1'
+      };
+
+      const EPISODES = [
+        {
+          id: 'epizod-01',
+          file: 'epizod-01.html',
+          num: 1,
+          group: 'part1',
+          groupTitle: 'Часть I · Без паспорта в ночном Париже',
+          title: 'Эпизод 1. Мост Альма: встреча под дождём',
+          shortTitle: 'Мост Альма: встреча под дождём',
+          desc: 'Ноябрьский вечер 1938 года: хирург-эмигрант без документов замечает на мосту потерянную женщину в мокром плаще — и в его замкнутую жизнь входит Жоан Маду.',
+          meta: 'Париж, ноябрь 1938 · Площадь Этуаль и мост Альма',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Париж поздней осени 1938 года открывается в романе под холодным дождём и светом уличных фонарей, размытым на мокрой мостовой. Равик — сорокалетний немецкий хирург без паспорта, гражданства и права на работу — возвращается через мост Альма. Пять лет назад он бежал из концлагеря после пыток в берлинском гестапо и с тех пор живёт в состоянии временного укрытия, избегая полиции и любых привязанностей. В туманной полутьме его внимание привлекает женщина в бледном дождевике: она идёт по тротуару так отрешённо, словно собирается шагнуть через парапет в Сену.',
+            'Равик окликает незнакомку, останавливает её и уводит в ближайшее кафе, где заказывает ей горячего грогу, а себе — кальвадос, напиток, который станет в романе верным спутником долгих ночных разговоров. Женщина почти не отвечает на вопросы, её движения скованы шоком: выясняется, что в дешёвом гостиничном номере на площади Милан только что умер мужчина, с которым она приехала из Италии и на которого опиралась в чужом городе. Она одна, без денег и знакомых, с лицом, в котором проступают усталость, красота и странное отсутствие инстинкта самосохранения.',
+            'Несмотря на привычку не впускать никого в свою жизнь, Равик берёт заботу на себя: связывается со своим работодателем, хирургом Вебером, чтобы уладить медицинские и полицейские формальности вокруг смерти спутника, вызволяет чемодан девушки у жадного хозяина гостиницы и устраивает её в другом отеле. Прежде чем разойтись, она пишет в его блокноте своё имя — Жоан Маду. Выйдя на улицу, Равик разрывает листок и бросает обрывки в сточную воду, надеясь пресечь историю в самом зачатке — но случайная встреча уже нарушила его хрупкое одиночество.'
+          ],
+          keyScene: 'Сцена на мосту Альма задаёт двойной нерв всего романа: врач, научившийся спасать чужие жизни и гасить собственные чувства, инстинктивно удерживает незнакомку от шага в пустоту — хотя оба они принадлежат к миру людей без опоры. Разорванный листок с именем Жоан становится тщетной попыткой Равика сохранить броню.',
+          cast: ['Равик', 'Жоан Маду', 'Доктор Вебер', 'Мост Альма']
+        },
+        {
+          id: 'epizod-02',
+          file: 'epizod-02.html',
+          num: 2,
+          group: 'part1',
+          groupTitle: 'Часть I · Без паспорта в ночном Париже',
+          title: 'Эпизод 2. Отель «Энтернасьональ»: убежище теней',
+          shortTitle: 'Отель «Энтернасьональ»: убежище теней',
+          desc: 'Хроника эмигрантского прибежища неподалёку от площади Этуаль: Гольдберг, Рут, Визенгоф и Равик живут от визы до облавы под суровым присмотром хозяйки.',
+          meta: 'Париж, осень 1938 · Отель «Энтернасьональ»',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Узкий и обшарпанный отель «Энтернасьональ» в переулке неподалёку от Триумфальной арки служит в книге маленькой картой предвоенной Европы. Под одной крышей здесь ютятся изгнанники, лишённые родины и законного статуса: немецкие евреи, австрийские беженцы, русские эмигранты и испанские республиканцы. Хозяйка отеля не задаёт лишних вопросов и терпит задержки с платой, пока жильцы ведут себя тихо и не навлекают на дом полицию. Здесь никто не хранит вещей, которые нельзя уложить в один чемодан за пять минут.',
+            'Обитатели отеля переживают крушение прежнего мира по-разному. Визенгоф пытается выжить мелкой спекуляцией и мечтает об американской визе; тихая Рут ищет малейшего человеческого тепла; пожилой Арон Гольдберг всё глубже погружается в безмолвное отчаяние, пока однажды его не находят повесившимся на оконной раме — он не вынес ожидания новой войны и бесконечной бездомности. Его смерть проходит сквозь коридоры без громких речей, как привычная расплата за эпоху, в которой клочок бумаги стал дороже человека.',
+            'Над этими судьбами незримо возвышается громада Триумфальной арки. Для туристов она — символ славы и побед, но для обитателей «Энтернасьоналя» её силуэт в дождливом небе означает границу между официальным Парижем и сумеречным городом бесправных. Равик, чьё настоящее имя — Людвиг Фрезенбург — скрыто за вымышленным прозвищем, проходит мимо арки почти каждую ночь, воспринимая её как холодный каменный ориентир в мире, где рушатся последние договоры и приближается новая катастрофа.'
+          ],
+          keyScene: 'Трагедия Арона Гольдберга и повседневные разговоры в коридорах «Энтернасьоналя» показывают, что главная болезнь эмиграции — не бедность, а юридическое небытие: человек жив и дышит, но для государств он просто не существует.',
+          cast: ['Равик', 'Арон Гольдберг', 'Отель «Энтернасьональ»', 'Триумфальная арка']
+        },
+        {
+          id: 'epizod-03',
+          file: 'epizod-03.html',
+          num: 3,
+          group: 'part1',
+          groupTitle: 'Часть I · Без паспорта в ночном Париже',
+          title: 'Эпизод 3. Операции «призрака» и дом «Озирис»',
+          shortTitle: 'Операции «призрака» и дом «Озирис»',
+          desc: 'Двойная жизнь нелегального хирурга: ювелирные операции за доктора Вебера в клинике «Элизабет» и утренние медицинские осмотры в заведении «Озирис».',
+          meta: 'Париж, осень 1938 · Клиника «Элизабет» и «Озирис»',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Профессиональное существование Равика построено на парадоксе: он один из лучших хирургов в городе, но официально не имеет права даже выписать рецепт. В частной клинике «Элизабет» он работает как «хирург-призрак» за обеспеченного и любящего покой доктора Вебера и менее искусного врача Дюрана. Когда на столе лежит сложный случай, именно Равик берёт в руки скальпель под маской ассистента, получая скромную долю гонорара. Операционная — единственное место, где его прошлое и бесправие исчезают, уступая место чистой точности рук.',
+            'Строгая старшая сестра Эжени поначалу смотрит на беглого иностранца с суровым недоверием, однако безупречное хладнокровие и сострадание Равика к пациентам постепенно превращают её в молчаливую союзницу. За пределами клиники у Равика есть ещё один источник заработка — регулярные утренние осмотры женщин в закрытом заведении «Озирис», которым управляет деловитая мадам. Там, среди приглушённого утреннего света и запаха пудры, врач сталкивается не с романтическими страстями, а с усталой будничностью жизни на окраине закона.',
+            'Между этими двумя полюсами — хирургической точностью и ночной усталостью — складывается философия Равика. Он не строит планов дальше ближайшей недели, презирает громкие утешения и знает цену человеческому телу: достаточно одного неверного движения или запоздалой помощи, чтобы жизнь оборвалась. Но именно эта привычка смотреть смерти в лицо делает его особенно уязвимым, когда среди его пациентов и случайных знакомых появляются люди, которых невозможно защитить одним лишь мастерством врача.'
+          ],
+          keyScene: 'Во время одной из операций за Вебера Равик доказывает, что искусство врача не зависит от лицензии на стене; однако после смерти молодой пациентки от последствий подпольного аборта в нём внезапно оживают воспоминания о берлинских застенках и погибшей Сибилле.',
+          cast: ['Равик', 'Доктор Вебер', 'Эжени', 'Клиника «Элизабет»', '«Озирис»']
+        },
+        {
+          id: 'epizod-04',
+          file: 'epizod-04.html',
+          num: 4,
+          group: 'part1',
+          groupTitle: 'Часть I · Без паспорта в ночном Париже',
+          title: 'Эпизод 4. «Шехерезада» и Борис Морозов',
+          shortTitle: '«Шехерезада» и Борис Морозов',
+          desc: 'Ночные беседы за шахматами с бывшим русским полковником; Жоан обретает сцену в «Шехерезаде», а их роман превращается в союз двух беспокойных сердец.',
+          meta: 'Париж, зима 1938 · Ночной клуб «Шехерезада»',
+          readTime: '5 мин чтения',
+          paragraphs: [
+            'Единственным настоящим другом Равика в Париже остаётся Борис Морозов — высокий седой русский эмигрант, бывший полковник, работающий швейцаром у входа в популярный ночной клуб «Шехерезада». Простояв смену в шинели с золотыми галунами перед подъезжающими лимузинами, Морозов садится с Равиком в маленьком бистро или в номере отеля за шахматную доску. Оба слишком хорошо знают, что значит потерять всё и начать жизнь с нуля на чужих мостовых, поэтому в их разговорах нет жалости к себе — только горькая ирония и редкая мужская верность.',
+            'Через знакомства Морозова и с помощью самого Равика Жоан Маду устраивается певицей в «Шехерезаду». В полумраке зала, когда луч прожектора выхватывает её фигуру у цыганского оркестра, в её низком волнующем голосе слышится то, что так притягивает Равика: жажда жить сегодняшней минутой и неспособность принадлежать чему-то устойчивому. После выступления они уходят в ночь, пьют ледяную водку или кальвадос, и между ними вспыхивает страсть, в которой нежность постоянно сменяется тревогой.',
+            'Равик быстро понимает, что Жоан невозможно удержать привычными мерками. Ей мало тихой привязанности — она требует подтверждения жизни через драму, внимание и смену впечатлений, словно боится остановиться и почувствовать пустоту. Равик, напротив, ищет в ней островок покоя после пережитого ужаса, но чем сильнее он привязывается к ней, тем острее боится нового предательства судьбы. Их любовь с самого начала напоминает перемирие между двумя людьми, которые разучились верить в завтрашний день.'
+          ],
+          keyScene: 'Вечер в «Шехерезаде», когда Равик сидит в темноте за графином водки и смотрит на Жоан в луче прожектора: впервые за долгие годы он позволяет себе не отворачиваться от чувства, хотя уже слышит в её голосе предчувствие грядущей разлуки.',
+          cast: ['Равик', 'Жоан Маду', 'Борис Морозов', '«Шехерезада»']
+        },
+        {
+          id: 'epizod-05',
+          file: 'epizod-05.html',
+          num: 5,
+          group: 'part2',
+          groupTitle: 'Часть II · Лицо из прошлого и Ривьера',
+          title: 'Эпизод 5. Призрак у «Фуке»: Ивонна Хааке',
+          shortTitle: 'Призрак у «Фуке»: Ивонна Хааке',
+          desc: 'За мокрым стеклом кафе на Елисейских Полях Равик узнаёт гестаповца, пытавшего его в Берлине и доведшего до гибели Сибиллу. Прошлое требует расчёта.',
+          meta: 'Париж, зима 1938–1939 · Елисейские Поля, кафе «Фуке»',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Зимним вечером, глядя через залитое дождём окно на перекрёсток Елисейских Полей возле знаменитого кафе «Фуке», Равик замирает: сквозь толпу прохожих мелькает сытое, самоуверенное лицо мужчины в штатском. Через мгновение прохожий исчезает, оставляя Равика в лихорадочном сомнении — он уверен, что видел фон Хааке, того самого следователя гестапо, который в Берлине допрашивал и пытал его, а затем сломал и довёл до самоубийства в лагере его возлюбленную Сибиллу.',
+            'Морозов осторожно пытается убедить друга, что память способна обмануть в дождливых сумерках большого города, но Равик уже не может вернуться к прежнему равнодушию. Дни напролёт, в любую свободную минуту, он садится у «Фуке» и на бульварах, вглядываясь в лица проходящих мимо немцев. В памяти вновь и вновь всплывает комната без окон, резкий свет лампы, глумливый голос следователя и беспомощное лицо Сибиллы. Прежнее оцепенение сменяется одной, жёсткой как сталь мыслью: если Хааке действительно в Париже, он не должен уйти безнаказанным.',
+            'Эта одержимость незаметно меняет и отношения с Жоан. Пока Равик живёт ожиданием встречи с палачом из прошлого, в его взгляде появляется отстранённость, которую Жоан принимает за охлаждение. В Париже меж тем сгущается тревога: газеты пишут о притязаниях Гитлера, на улицах спорят о мире любой ценой, и присутствие уверенного в себе эмиссара рейха на Елисейских Полях ощущается как вызов самой справедливости.'
+          ],
+          keyScene: 'Появление Хааке в тумане на Елисейских Полях разрушает иллюзию Равика, будто прошлое осталось за границей: палач спокойно прогуливается по свободному Парижу, пока его жертва прячется без имени и паспорта.',
+          cast: ['Равик', 'Ивонна Хааке', 'Борис Морозов', 'Сибилла', 'Кафе «Фуке»']
+        },
+        {
+          id: 'epizod-06',
+          file: 'epizod-06.html',
+          num: 6,
+          group: 'part2',
+          groupTitle: 'Часть II · Лицо из прошлого и Ривьера',
+          title: 'Эпизод 6. Депортация и отъезд на юг',
+          shortTitle: 'Депортация и отъезд на юг',
+          desc: 'Помощь пострадавшему на улице рабочему оборачивается арестом и высылкой в Швейцарию; вернувшись тайком, Равик застаёт в жизни Жоан перемены.',
+          meta: 'Париж — граница Швейцарии · Начало 1939 года',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Профессиональный долг играет с Равиком злую шутку: увидев на улице тяжело травмированного рабочего, он, не раздумывая, бросается оказывать первую помощь. Прибывшая полиция требует документы, и отсутствие вида на жительство мгновенно перевешивает спасённую жизнь. На суде к нему относятся почти формально — как к безымянному нарушителю паспортного режима — и приговаривают к тюремному сроку с последующей высылкой за пределы Франции.',
+            'После нескольких месяцев заключения Равика конвоируют к швейцарской границе и переправляют через линию. Оказавшись по ту сторону пограничного столба без средств и прав, он не собирается сдаваться: с помощью контрабандистских троп и холодной решимости ему удаётся нелегально пересечь границу обратно, добраться до Парижа и снова устроиться в знакомом номере отеля «Энтернасьональ». За время его отсутствия клиника, «Озирис» и кафе не изменились — изменилась только Жоан.',
+            'За три месяца вынужденного молчания Жоан не осталась одна. Не умея переносить одиночество и не зная, вернётся ли Равик, она сошлась с обеспеченным театральным актёром, переехала в дорогую квартиру и окружила себя новой блестящей жизнью. Когда Равик наконец находит её, между ними всё ещё горит прежнее притяжение, но прежней близости уже не вернуть: Жоан разрывается между комфортом, который даёт ей новый покровитель, и горькой правдой чувства, которое она испытывает к Равику.'
+          ],
+          keyScene: 'Арест у носилок спасённого рабочего — горькая кульминация абсурда эпохи: закон карает хирурга за милосердие, потому что на его имя нет печати префектуры.',
+          cast: ['Равик', 'Жоан Маду', 'Отель «Энтернасьональ»']
+        },
+        {
+          id: 'epizod-07',
+          file: 'epizod-07.html',
+          num: 7,
+          group: 'part2',
+          groupTitle: 'Часть II · Лицо из прошлого и Ривьера',
+          title: 'Эпизод 7. Антиб и Кэт Хэгстрём',
+          shortTitle: 'Антиб и Кэт Хэгстрём',
+          desc: 'Солнечное побережье Ривьеры весной 1939 года и встречи с американкой Кэт Хэгстрём — разговор о мужестве перед неизбежностью как короткая передышка перед бурей.',
+          meta: 'Антиб, Ривьера · Весна 1939 года',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Устав от парижских дождей, ссор с Жоан и постоянной тени преследования, Равик принимает приглашение Кэт Хэгстрём — состоятельной американки, которую он ранее оперировал в клинике Вебера. В залитом солнцем Антибе на Лазурном берегу всё кажется неправдоподобно мирным: белые виллы, солёный ветер Средиземного моря, неторопливые прогулки и светские гости, упорно не желающие замечать надвигающуюся войну.',
+            'Кэт Хэгстрём занимает особое место в кругу людей Равика. Она знает о своём тяжёлом онкологическом диагнозе и понимает, что времени у неё немного, но встречает будущее без истерики и самообмана — с тихим достоинством и тонким чувством юмора. В её обществе Равик отдыхает душой: с Кэт не нужно играть в страсть или защищаться от упрёков, она видит в нём прежде всего человека, способного ценить вкус каждого оставшегося дня.',
+            'Тем не менее идиллия Ривьеры не может удержать Равика надолго. Слишком многое в Париже остаётся незавершённым: тревожные письма Морозова, неясная судьба Жоан и, главное, невыплаченный долг памяти. Набирая силы под южным солнцем, Равик понимает, что его настоящее место — среди ночных бульваров столицы, где приближается час расчёта.'
+          ],
+          keyScene: 'Тихие беседы Равика и Кэт Хэгстрём на террасе над морем образуют нравственный контраст к лихорадочным отношениям с Жоан: перед лицом неизбежной смерти Кэт учит принятию без малодушия.',
+          cast: ['Равик', 'Кэт Хэгстрём', 'Антиб']
+        },
+        {
+          id: 'epizod-08',
+          file: 'epizod-08.html',
+          num: 8,
+          group: 'part2',
+          groupTitle: 'Часть II · Лицо из прошлого и Ривьера',
+          title: 'Эпизод 8. Охота на палача: возвращение в Париж',
+          shortTitle: 'Охота на палача: возвращение в Париж',
+          desc: 'Холодная выдержка хирурга: вернувшись в столицу, Равик вновь настигает Хааке, втирается в доверие под личиной скучающего соотечественника и готовит ловушку.',
+          meta: 'Париж, лето 1939 · Окрестности Елисейских Полей',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Вернувшись в Париж летом 1939 года, когда воздух уже наэлектризован предчувствием всеобщей мобилизации, Равик возобновляет ночные дежурства у «Фуке». Терпение вознаграждается: он снова видит фон Хааке, в этот раз вблизи. Бывший следователь не узнаёт измождённого узника, которого когда-то пытал пять лет назад, — перед ним спокойный, хорошо одетый мужчина с безупречным немецким выговором.',
+            'Равик завязывает с Хааке непринуждённую беседу за столиком, представляясь коммерсантом Хорном, давно живущим во Франции и тоскующим по прежней Германии. Легко подхватывая циничный тон гестаповца, он вызывает у того симпатию и узнаёт, что Хааке приезжает в Париж по делам службы и ищет лёгких ночных развлечений. Наживкой становится обещание показать по-настоящему закрытый и изысканный дом свиданий в пригороде, недоступный обычным туристам.',
+            'План Равика выверен с той же точностью, с какой он готовится к сложной операции. Он заранее находит старый автомобиль, подбирает тяжёлый гаечный ключ, изучает глухие просеки Булонского и Сен-Жерменского лесов. Вся его жизнь сводится к одной точке: больше нет ни жалости, ни сомнений, только долгая память о Сибилле и десятках других людей, чьи лица не дают ему уснуть.'
+          ],
+          keyScene: 'Разговор «коммерсанта Хорна» с Хааке за рюмкой в кафе — образец леденящего психологического напряжения: палач охотно смеётся в лицо своей будущей тени, не подозревая, что сам выбирает дорогу к приговору.',
+          cast: ['Равик', 'Ивонна Хааке', 'Кафе «Фуке»']
+        },
+        {
+          id: 'epizod-09',
+          file: 'epizod-09.html',
+          num: 9,
+          group: 'part3',
+          groupTitle: 'Часть III · Возмездие и затемнённый город',
+          title: 'Эпизод 9. Булонский лес: приговор приведён в исполнение',
+          shortTitle: 'Булонский лес: приговор приведён в исполнение',
+          desc: 'Тишина загородной дороги в лесу: Равик сводит старый счёт с гестаповцем, уничтожает следы и впервые за годы ощущает странную тишину облегчения.',
+          meta: 'Окрестности Парижа, лето 1939 · Булонский и Сен-Жерменский лес',
+          readTime: '5 мин чтения',
+          paragraphs: [
+            'Назначенным вечером Хааке садится в машину к «Хорну». Под мерный шум двигателя они выезжают из освещённых кварталов в густую темноту Булонского леса. Под предлогом мелкой поломки или проверки дороги Равик останавливает автомобиль на безлюдной аллее. Пока Хааке теряет бдительность, Равик наносит ему стремительный удар тяжёлым ключом, а затем переносит в глубь леса, где сводит последний счёт руками — без свидетелей и без права на помилование.',
+            'Перед самой развязкой Хааке успевает понять, кто стоит перед ним, — в его глазах проступает животный страх, столь непохожий на прежнее всесилие берлинского кабинета. Расправа оказывается жёсткой и лишённой театрального пафоса. Равик действует методично: переносит тело дальше, в Сен-Жерменский лес, раздельно закапывает одежду и труп, а документы сжигает, не оставляя полиции ни одной зацепки.',
+            'Вернувшись на рассвете в город и приняв долгую ванну, Равик прислушивается к себе. Он не чувствует ни раскаяния, ни триумфа — лишь странное освобождение, словно из груди вынули старый осколок. Призрак Сибиллы больше не требует ответа. Однако с исчезновением главной цели последних лет внутри хирурга образуется тихая пустота, в которой особенно слышен приближающийся грохот большой войны.'
+          ],
+          keyScene: 'Ночной рассвет после Сен-Жерменского леса: впервые за пять лет Равик спит без кошмаров — свершённое возмездие не возвращает прошлого, но закрывает самую мучительную рану его памяти.',
+          cast: ['Равик', 'Ивонна Хааке', 'Сибилла', 'Булонский лес']
+        },
+        {
+          id: 'epizod-10',
+          file: 'epizod-10.html',
+          num: 10,
+          group: 'part3',
+          groupTitle: 'Часть III · Возмездие и затемнённый город',
+          title: 'Эпизод 10. Разрыв и последний звонок Жоан',
+          shortTitle: 'Разрыв и последний звонок Жоан',
+          desc: 'Богатая квартира, ревнивый актёр, усталость от бесконечных ссор и примирений; ночной телефонный вызов, которому Равик не верит — до внезапного стука в дверь.',
+          meta: 'Париж, август 1939 · Отель «Энтернасьональ» и квартира Жоан',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Летом 1939 года отношения между Равиком и Жоан входят в болезненный круг ссор, кратких встреч и взаимной усталости. Однажды ночью Жоан в панике звонит Равику и умоляет приехать, уверяя, что ей грозит беда. Собрав врачебный саквояж, он мчится в её роскошную квартиру — и обнаруживает там всего лишь пьяную сцену ревности со стороны её любовника-актёра. Жоан сама признаётся, что слишком торопится жить, меняет увлечения и не умеет остановиться.',
+            'В ту же ночь телефон в «Энтернасьонале» звонит снова. Слышится взволнованный голос Жоан, но Равик, измученный её постоянными капризами и фальшивыми тревогами, решает не поддаваться игре и вешает трубку. Он остаётся в своём номере, убеждая себя, что наутро всё снова обернётся обычной ссорой.',
+            'Но через короткое время в дверь его комнаты раздаётся отчаянный стук. На пороге стоит перепуганный, бледный актёр: на этот раз тревога оказалась настоящей. В припадке безумной ревности он выстрелил в Жоан из револьвера и теперь в ужасе просит хирурга спасти её. Бросив всё, Равик выбегает в ночь.'
+          ],
+          keyScene: 'Отклонённый второй звонок Жоан — одна из самых горьких сцен романа: привычка защищаться от боли заставляет Равика упустить последние минуты до выстрела.',
+          cast: ['Равик', 'Жоан Маду', 'Отель «Энтернасьональ»']
+        },
+        {
+          id: 'epizod-11',
+          file: 'epizod-11.html',
+          num: 11,
+          group: 'part3',
+          groupTitle: 'Часть III · Возмездие и затемнённый город',
+          title: 'Эпизод 11. Ночь в клинике Вебера: бессилие хирурга',
+          shortTitle: 'Ночь в клинике Вебера: бессилие хирурга',
+          desc: 'Пуля в шейном отделе позвоночника: тот, кто спасал чужих пациентов, оказывается бессилен перед раной единственной любимой женщины и остаётся с ней до конца.',
+          meta: 'Париж, начало сентября 1939 · Клиника «Элизабет»',
+          readTime: '5 мин чтения',
+          paragraphs: [
+            'Равик доставляет истекающую кровью Жоан в клинику Вебера. На операционном столе он вскрывает рану и почти сразу видит приговор, который не в силах отменить ни один врач: пуля застряла глубоко в шейном отделе позвоночника, и извлечь её невозможно, не оборвав жизнь мгновенно. Хирург, чьи руки возвращали с того света безнадёжных больных, стоит над женщиной, которую любит, и впервые сталкивается с абсолютным бессилием.',
+            'Агония длится несколько часов, пока паралич медленно поднимается всё выше, отнимая движение и дыхание. Равик не отходит от кровати ни на шаг. В редкие просветления сознания между ними больше нет ни упрёков, ни тайн — остаётся только чистая, очищенная от всех обид нежность. Жоан понимает, что умирает, и просит Равика не оставлять её мучиться от удушья.',
+            'Когда судорога начинает сжимать её горло, Равик вводит смертельную дозу морфия, даруя ей тихий уход, о котором она умоляла. Над Парижем в эти самые часы уже сгущается рассвет 1 сентября — мир рушится в новую мировую войну, а для Равика с последним вдохом Жоан обрывается последняя живая нить, связывавшая его с этим городом.'
+          ],
+          keyScene: 'Прощание в палате клиники Вебера — вершина трагедии романа: Равик, всю жизнь боровшийся со смертью в операционной, из любви сам облегчает Жоан последний шаг.',
+          cast: ['Равик', 'Жоан Маду', 'Доктор Вебер', 'Эжени', 'Клиника «Элизабет»']
+        },
+        {
+          id: 'epizod-12',
+          file: 'epizod-12.html',
+          num: 12,
+          group: 'part3',
+          groupTitle: 'Часть III · Возмездие и затемнённый город',
+          title: 'Эпизод 12. 3 сентября 1939 года: имя Людвиг Фрезенбург',
+          shortTitle: '3 сентября 1939 года: Людвиг Фрезенбург',
+          desc: 'Объявление войны, облава в «Энтернасьонале», отказ от спасительного побега и полицейский фургон, уходящий в затемнённую ночь мимо невидимой Триумфальной арки.',
+          meta: 'Париж, 3 сентября 1939 · Отель «Энтернасьональ» и площадь Этуаль',
+          readTime: '4 мин чтения',
+          paragraphs: [
+            'Сразу после объявления Францией войны Германии 3 сентября 1939 года Париж погружается в режим светомаскировки. Опасаясь диверсантов и шпионов, полиция устраивает массовые облавы в эмигрантских кварталах, забирая в лагеря для интернированных всех граждан Германии и Австрии — не делая различия между сторонниками нацизма и теми, кто сам бежал от концлагерей.',
+            'Когда полицейские окружают отель «Энтернасьональ», у Равика ещё есть возможность ускользнуть: Борис Морозов готов помочь ему с документами русского эмигранта, но Равик отказывается от бегства. Потеряв Жоан и завершив свой расчёт с прошлым, он больше не хочет прятаться. На вопрос комиссара он впервые спокойно называет своё настоящее имя — Людвиг Фрезенбург — словно возвращая себе человеческое достоинство перед отправкой в неизвестность.',
+            'Вместе с другими задержанными обитателями отеля Равик садится в полицейский фургон. Машина выезжает на широкую площадь Этуаль и движется по затемнённому городу. Вокруг царит непроглядная тьма военного положения — даже громадная Триумфальная арка растворяется в чёрном небе, оставляя позади целый мир, который уже никогда не станет прежним.'
+          ],
+          keyScene: 'Финальный выезд из затемнённого Парижа: отказ от псевдонима «Равик» и возвращение имени Людвиг Фрезенбург превращают арест из поражения в внутреннюю свободу человека, которому больше нечего бояться.',
+          cast: ['Равик', 'Борис Морозов', 'Отель «Энтернасьональ»', 'Триумфальная арка']
+        }
+      ];
+
+      const EPILOGUE = {
+        id: 'posleslovie',
+        file: 'posleslovie.html',
+        title: 'Послесловие. Судьба романа: от Марлен Дитрих до всемирной славы',
+        shortTitle: 'Послесловие. Судьба романа',
+        meta: 'История текста · США, 1945 — СССР, 1959',
+        readTime: '5 мин чтения',
+        paragraphs: [
+          'Эрих Мария Ремарк работал над «Триумфальной аркой» в первые годы своей американской эмиграции — в конце тридцатых и начале сороковых годов, когда сам ещё остро переживал воспоминания о предвоенном Париже. Значительную часть атмосферы книги определил мучительный и страстный роман писателя с актрисой Марлен Дитрих, с которой он жил во Франции накануне Второй мировой войны. Многие черты противоречивой, неуловимой, живущей контрастами Жоан Маду — её резкие смены настроения, магнетизм, тяга к независимости и неспособность к тихому семейному быту — были подсказаны именно этим союзом.',
+          'Впервые роман увидел свет на английском языке в США в 1945 году (под названием <em>Arch of Triumph</em>), и лишь в 1946-м появилось немецкое издание. Книга мгновенно стала мировым бестселлером: миллионы читателей в Европе и Америке узнали в бесприютном хирурге Равике трагедию поколения «людей без паспортов», оказавшегося между двух мировых войн. Роман укрепил репутацию Ремарка как главного летописца потерянной и изгнанной Европы.',
+          'Особую судьбу книга получила у русскоязычных читателей. Первый русский перевод вышел в 1959 году в журнале «Иностранная литература» и мгновенно породил целую культурную волну: слова «кальвадос», «Шехерезада» и образы ночного Парижа стали паролем нескольких поколений интеллигенции. В 1948 году роман был экранизирован Льюисом Майлстоуном с Ингрид Бергман и Шарлем Буайе в главных ролях, а в 1984 году вышла телевизионная версия с Энтони Хопкинсом и Лесли-Энн Даун.',
+          '«Триумфальная арка» остаётся самой лиричной и в то же время самой горькой городской поэмой Ремарка. В ней нет фронтовых окопов, как в ранних книгах писателя, но воздух предвоенного Парижа дышит той же неизбежностью: пока под аркой горит огонь в честь павших в прошлой войне, город уже вступает в новую темноту — и единственным ответом человека на бессмысленность истории остаются верность профессии, дружба и готовность любить, «как будто всё в последний раз».'
+        ]
+      };
+
+      const GLOSSARY = [
+        {
+          type: 'person',
+          typeLabel: 'Главный герой',
+          name: 'Равик (Людвиг Фрезенбург)',
+          sub: 'Немецкий хирург-эмигрант',
+          desc: 'Сорокалетний врач, бежавший из нацистского концлагеря после допросов в гестапо. Живёт в Париже без документов, нелегально оперирует в клиниках и лишь в финале возвращает себе настоящее имя.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Героиня',
+          name: 'Жоан Маду',
+          sub: 'Певица и актриса, итальянка',
+          desc: 'Загадочная, эмоциональная женщина, встреченная Равиком на мосту Альма. Поёт в «Шехерезаде», боится одиночества, разрывается между жаждой яркой жизни и глубокой привязанностью к Равику.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Друг',
+          name: 'Борис Морозов',
+          sub: 'Бывший русский полковник',
+          desc: 'Швейцар ночного заведения «Шехерезада», человек редкого достоинства и выдержки. Верный товарищ Равика, с которым они делят шахматы, кальвадос и трезвый взгляд на судьбу изгнанников.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Антагонист',
+          name: 'Ивонна Хааке (фон Хааке)',
+          sub: 'Следователь гестапо',
+          desc: 'Нацистский палач, пытавший Равика в Берлине и погубивший Сибиллу. Случайно замечен Равиком у кафе «Фуке» на Елисейских Полях и поплатившийся жизнью в лесу под Парижем.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Пациентка и друг',
+          name: 'Кэт Хэгстрём',
+          sub: 'Состоятельная американка',
+          desc: 'Пациентка Равика с неизлечимой болезнью, живущая между Парижем и Флоренцией. Отличается ясным умом, благородством и тихим мужеством перед лицом скорой смерти.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Врач',
+          name: 'Доктор Вебер',
+          sub: 'Парижский хирург',
+          desc: 'Владелец преуспевающей практики, нанимающий Равика делать сложнейшие операции вместо себя. Уважает талант эмигранта и помогает ему в трудных ситуациях.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Клиника',
+          name: 'Эжени',
+          sub: 'Старшая сестра клиники «Элизабет»',
+          desc: 'Строгая и набожная француженка, сначала настороженно относящаяся к нелегалу Равику, но постепенно проникающаяся глубоким уважением к его таланту и состраданию.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Жилец отеля',
+          name: 'Арон Гольдберг',
+          sub: 'Пожилой беженец',
+          desc: 'Тихий сосед Равика по отелю «Энтернасьональ», олицетворяющий отчаяние бесправной эмиграции; не выдерживает ожидания новой катастрофы и кончает с собой.'
+        },
+        {
+          type: 'person',
+          typeLabel: 'Воспоминание',
+          name: 'Сибилла',
+          sub: 'Погибшая возлюбленная Равика',
+          desc: 'Женщина, арестованная вместе с Равиком в Германии при попытке бегства; не вынесла издевательств в застенках и покончила с собой в концлагере.'
+        },
+        {
+          type: 'place',
+          typeLabel: 'Место · Символ',
+          name: 'Площадь Этуаль и Триумфальная арка',
+          sub: 'Центральный лейтмотив романа',
+          desc: 'Монумент в конце Елисейских Полей, мимо которого Равик проходит почти каждую ночь. В мирное время светится огнями, а в финале исчезает в военной светомаскировке.'
+        },
+        {
+          type: 'place',
+          typeLabel: 'Место · Встреча',
+          name: 'Мост Альма',
+          sub: 'Переправа через Сену',
+          desc: 'Точка завязки романа: здесь дождливым ноябрьским вечером 1938 года Равик останавливает потерянную Жоан Маду.'
+        },
+        {
+          type: 'place',
+          typeLabel: 'Место · Приют',
+          name: 'Отель «Энтернасьональ»',
+          sub: 'Переулок у площади Этуаль',
+          desc: 'Неприметная гостиница для беженцев без документов, где все готовы к ночной облаве и хранят жизнь в одном чемодане.'
+        },
+        {
+          type: 'place',
+          typeLabel: 'Место · Ночь',
+          name: '«Шехерезада» и кафе «Фуке»',
+          sub: 'Ночной Париж и Елисейские Поля',
+          desc: 'В «Шехерезаде» поёт Жоан и дежурит Морозов; у «Фуке» за дождливым стеклом Равик выслеживает своего давнего врага Хааке.'
+        },
+        {
+          type: 'place',
+          typeLabel: 'Место · Профессия',
+          name: 'Клиника «Элизабет» и «Озирис»',
+          sub: 'Работа вне закона',
+          desc: 'Клиника, где Равик проводит блестящие операции «призраком», и дом свиданий «Озирис», где он по утрам проводит медицинские осмотры.'
+        },
+        {
+          type: 'place',
+          typeLabel: 'Место · Развязка',
+          name: 'Булонский и Сен-Жерменский лес',
+          sub: 'Окраины Парижа',
+          desc: 'Тёмные лесные дороги к западу от столицы, где Равик приводит в исполнение приговор над Хааке, закрывая счёт с берлинским прошлым.'
+        }
+      ];
+
+      function getSaved(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch {
+          return fallback;
+        }
+      }
+
+      function setSaved(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch {}
+      }
+
+      let currentTheme = (function () {
+        try { return localStorage.getItem(STORAGE.theme) || 'paper'; } catch { return 'paper'; }
+      })();
+      let currentFont = (function () {
+        try { return parseInt(localStorage.getItem(STORAGE.fontSize) || '19', 10); } catch { return 19; }
+      })();
+      let bookmarks = getSaved(STORAGE.bookmarks, []);
+      let readList = getSaved(STORAGE.read, []);
+      let currentRoute = 'index';
+      let glossaryFilter = 'all';
+
+      const appRoot = document.getElementById('appRoot');
+      const progressFill = document.getElementById('progressFill');
+      const bookmarkBtn = document.getElementById('bookmarkBtn');
+      const bookmarkIcon = document.getElementById('bookmarkIcon');
+      const bookmarkLabel = document.getElementById('bookmarkLabel');
+      const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+      function applyTheme(theme) {
+        currentTheme = ['paper', 'sepia', 'night'].includes(theme) ? theme : 'paper';
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        try { localStorage.setItem(STORAGE.theme, currentTheme); } catch {}
+        document.querySelectorAll('[data-theme-set]').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.themeSet === currentTheme);
+        });
+      }
+
+      function applyFontSize(size) {
+        currentFont = Math.min(24, Math.max(15, size));
+        document.documentElement.style.setProperty('--reader-size', currentFont + 'px');
+        try { localStorage.setItem(STORAGE.fontSize, String(currentFont)); } catch {}
+      }
+
+      function toggleBookmark(pageId) {
+        if (bookmarks.includes(pageId)) {
+          bookmarks = bookmarks.filter(x => x !== pageId);
+        } else {
+          bookmarks.push(pageId);
+        }
+        setSaved(STORAGE.bookmarks, bookmarks);
+        updateBookmarkBtn();
+      }
+
+      function markRead(pageId) {
+        if (!readList.includes(pageId)) {
+          readList.push(pageId);
+          setSaved(STORAGE.read, readList);
+        }
+      }
+
+      function updateBookmarkBtn() {
+        const isReadable = currentRoute.startsWith('epizod-') || currentRoute === 'posleslovie';
+        if (!isReadable) {
+          bookmarkBtn.style.display = 'none';
+          return;
+        }
+        bookmarkBtn.style.display = 'inline-flex';
+        const isSaved = bookmarks.includes(currentRoute);
+        bookmarkBtn.classList.toggle('saved', isSaved);
+        bookmarkIcon.textContent = isSaved ? '★' : '☆';
+        bookmarkLabel.textContent = isSaved ? 'В закладках' : 'В закладки';
+      }
+
+      function findCastTarget(name) {
+        return GLOSSARY.find(g => g.name.toLowerCase().includes(name.toLowerCase()) || name.toLowerCase().includes(g.name.toLowerCase()));
+      }
+
+      function getArcSvg() {
+        return `
+          <svg viewBox="0 0 420 290" role="img" aria-label="Париж ночью: силуэт Триумфальной арки под дождём">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--svg-sky-top)" />
+                <stop offset="100%" stop-color="var(--svg-sky-bot)" />
+              </linearGradient>
+              <radialGradient id="archGlow" cx="50%" cy="68%" r="42%">
+                <stop offset="0%" stop-color="var(--svg-glow)" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="var(--svg-glow)" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="420" height="290" fill="url(#skyGrad)" />
+            <circle cx="210" cy="180" r="120" fill="url(#archGlow)" />
+            <!-- Distant Paris rooflines -->
+            <path d="M0 198 L36 198 L36 176 L62 170 L84 176 L84 198 L120 198 L120 212 L0 212 Z" fill="var(--svg-arch-inner)" opacity="0.45"/>
+            <path d="M300 212 L300 182 L328 174 L356 180 L356 194 L390 194 L390 170 L420 175 L420 212 Z" fill="var(--svg-arch-inner)" opacity="0.45"/>
+            <!-- Arc de Triomphe silhouette -->
+            <g fill="var(--svg-arch)">
+              <rect x="128" y="66" width="164" height="14" rx="1"/>
+              <rect x="134" y="80" width="152" height="22"/>
+              <rect x="130" y="102" width="160" height="7"/>
+              <path d="M136 109 H284 V212 H242 V158 A32 36 0 0 0 178 158 V212 H136 Z"/>
+            </g>
+            <!-- Arch inner relief & eternal flame glow -->
+            <rect x="148" y="85" width="124" height="11" fill="var(--svg-arch-inner)" opacity="0.5"/>
+            <ellipse cx="210" cy="209" rx="10" ry="3.5" fill="var(--svg-glow)" opacity="0.85"/>
+            <path d="M210 196 Q214 203 210 208 Q206 203 210 196 Z" fill="var(--svg-glow)"/>
+            <!-- Boulevard & wet cobblestones -->
+            <rect x="0" y="212" width="420" height="78" fill="var(--svg-ground)" />
+            <path d="M150 212 L40 290 H380 L270 212 Z" fill="var(--svg-arch-inner)" opacity="0.22"/>
+            <!-- Street lamps -->
+            <circle cx="72" cy="176" r="4" fill="var(--svg-glow)"/>
+            <circle cx="72" cy="176" r="14" fill="var(--svg-glow)" opacity="0.2"/>
+            <rect x="70.5" y="180" width="3" height="36" fill="var(--svg-arch)"/>
+            <circle cx="348" cy="176" r="4" fill="var(--svg-glow)"/>
+            <circle cx="348" cy="176" r="14" fill="var(--svg-glow)" opacity="0.2"/>
+            <rect x="346.5" y="180" width="3" height="36" fill="var(--svg-arch)"/>
+            <!-- Reflections on wet pavement -->
+            <ellipse cx="72" cy="242" rx="4" ry="18" fill="var(--svg-glow)" opacity="0.22"/>
+            <ellipse cx="348" cy="242" rx="4" ry="18" fill="var(--svg-glow)" opacity="0.22"/>
+            <ellipse cx="210" cy="245" rx="12" ry="22" fill="var(--svg-glow)" opacity="0.16"/>
+            <!-- Subtle diagonal rain lines -->
+            <g stroke="var(--text-muted)" stroke-width="0.8" opacity="0.25">
+              <line x1="40" y1="20" x2="28" y2="55"/>
+              <line x1="95" y1="35" x2="83" y2="70"/>
+              <line x1="165" y1="12" x2="153" y2="48"/>
+              <line x1="255" y1="18" x2="243" y2="52"/>
+              <line x1="330" y1="30" x2="318" y2="64"/>
+              <line x1="385" y1="15" x2="373" y2="50"/>
+              <line x1="60" y1="110" x2="48" y2="145"/>
+              <line x1="365" y1="108" x2="353" y2="142"/>
+            </g>
+          </svg>
+        `;
+      }
+
+      function renderIndex() {
+        let lastSaved = null;
+        try { lastSaved = localStorage.getItem(STORAGE.lastPage); } catch {}
+        const lastEp = EPISODES.find(e => e.id === lastSaved) || (lastSaved === 'posleslovie' ? EPILOGUE : null);
+
+        const groups = [
+          { key: 'part1', heading: 'Часть I · Без паспорта в ночном Париже' },
+          { key: 'part2', heading: 'Часть II · Лицо из прошлого и Ривьера' },
+          { key: 'part3', heading: 'Часть III · Возмездие и затемнённый город' }
+        ];
+
+        const readCount = EPISODES.filter(e => readList.includes(e.id)).length + (readList.includes('posleslovie') ? 1 : 0);
+        const totalPages = EPISODES.length + 1;
+        const pct = Math.round((readCount / totalPages) * 100);
+
+        const bmChips = bookmarks.map(id => {
+          const item = EPISODES.find(e => e.id === id) || (id === 'posleslovie' ? EPILOGUE : null);
+          if (!item) return '';
+          return `<a class="bm-chip" href="${item.file}" data-route="${item.id}">★ ${item.shortTitle}</a>`;
+        }).join('');
+
+        appRoot.innerHTML = `
+          <div class="container-wide fade-in">
+            <section class="hero">
+              <div>
+                <p class="hero-author">Эрих Мария Ремарк</p>
+                <h1 class="hero-title">Триумфальная арка</h1>
+                <p class="hero-lead">
+                  Многостраничное издание-путеводитель по роману 1945 года: двенадцать эпизодов — от дождливого ноябрьского вечера у моста Альма до затемнённого Парижа сентября 1939-го — и послесловие о судьбе текста. Словарь героев и парижских адресов, лента прогресса, закладки и три темы оформления.
+                </p>
+                <blockquote class="hero-quote">
+                  Ноябрьским вечером, под тусклыми фонарями у моста Альма, в городе, где даже тени изгнанников живут без паспорта, хирург Равик останавливает незнакомку в мокром плаще…
+                </blockquote>
+                <div class="hero-actions">
+                  ${lastEp
+                    ? `<a href="${lastEp.file}" data-route="${lastEp.id}" class="btn-primary">Продолжить: ${lastEp.shortTitle} →</a>`
+                    : `<a href="epizod-01.html" data-route="epizod-01" class="btn-primary">Начать чтение →</a>`
+                  }
+                  <a href="personazhi.html" data-route="personazhi" class="btn-secondary">Герои и места</a>
+                  <a href="o-knige.html" data-route="o-knige" class="btn-secondary">О романе</a>
+                </div>
+              </div>
+              <div class="hero-art">
+                ${getArcSvg()}
+              </div>
+            </section>
+
+            <div class="reading-status-bar">
+              <div class="status-progress">
+                <span>Прочитано: <strong>${readCount} из ${totalPages}</strong></span>
+                <div class="mini-bar" aria-hidden="true">
+                  <div class="mini-bar-fill" style="width:${pct}%"></div>
+                </div>
+              </div>
+              ${bmChips ? `<div class="bookmarks-pill-row"><span>Закладки:</span>${bmChips}</div>` : `<span style="color:var(--text-muted)">Отмечайте главы звёздочкой, чтобы вернуться позже</span>`}
+            </div>
+
+            <section class="toc-section" id="toc">
+              ${groups.map(g => {
+                const eps = EPISODES.filter(e => e.group === g.key);
+                return `
+                  <div class="toc-group">
+                    <h2 class="toc-group-title">${g.heading}</h2>
+                    <ol class="toc-list">
+                      ${eps.map(ep => {
+                        const isRead = readList.includes(ep.id);
+                        const isBm = bookmarks.includes(ep.id);
+                        return `
+                          <li class="toc-item">
+                            <a href="${ep.file}" data-route="${ep.id}">
+                              <span class="toc-num">${String(ep.num).padStart(2, '0')}</span>
+                              <span class="toc-body">
+                                <span class="toc-ep-title">${ep.title}</span>
+                                <span class="toc-ep-desc">${ep.desc}</span>
+                              </span>
+                              <span class="toc-meta">
+                                <span>${ep.readTime}</span>
+                                <span class="toc-badges">
+                                  ${isBm ? `<span class="badge-bm">★ закладка</span>` : ''}
+                                  ${isRead ? `<span class="badge-read">✓ прочитано</span>` : ''}
+                                </span>
+                              </span>
+                            </a>
+                          </li>
+                        `;
+                      }).join('')}
+                    </ol>
+                  </div>
+                `;
+              }).join('')}
+
+              <div class="toc-group">
+                <h2 class="toc-group-title">Послесловие и справочник</h2>
+                <ol class="toc-list">
+                  <li class="toc-item">
+                    <a href="posleslovie.html" data-route="posleslovie">
+                      <span class="toc-num">XIII</span>
+                      <span class="toc-body">
+                        <span class="toc-ep-title">${EPILOGUE.title}</span>
+                        <span class="toc-ep-desc">Работа в американской эмиграции, образ Марлен Дитрих, триумф 1945 года, экранизации и культурная жизнь книги.</span>
+                      </span>
+                      <span class="toc-meta">
+                        <span>${EPILOGUE.readTime}</span>
+                        <span class="toc-badges">
+                          ${bookmarks.includes('posleslovie') ? `<span class="badge-bm">★ закладка</span>` : ''}
+                          ${readList.includes('posleslovie') ? `<span class="badge-read">✓ прочитано</span>` : ''}
+                        </span>
+                      </span>
+                    </a>
+                  </li>
+                </ol>
+              </div>
+
+              <p class="toc-note">
+                Деление на двенадцать эпизодов — редакционное. Каждая страница представляет собой подробный литературный пересказ ключевых событий романа, выделенную сцену и перечень действующих лиц, сверенный с оригинальным ходом действия «Триумфальной арки».
+              </p>
+            </section>
+          </div>
+        `;
+
+        progressFill.style.width = pct + '%';
+        document.title = 'Триумфальная арка — Эрих Мария Ремарк — издание-путеводитель';
+      }
+
+      function renderEpisode(ep) {
+        markRead(ep.id);
+        try { localStorage.setItem(STORAGE.lastPage, ep.id); } catch {}
+
+        const idx = EPISODES.findIndex(e => e.id === ep.id);
+        const prev = idx > 0 ? EPISODES[idx - 1] : null;
+        const next = idx < EPISODES.length - 1 ? EPISODES[idx + 1] : EPILOGUE;
+
+        const castHtml = ep.cast.map(c => {
+          return `<a href="personazhi.html" data-route="personazhi" class="chip-link">${c}</a>`;
+        }).join('');
+
+        appRoot.innerHTML = `
+          <article class="container-read fade-in">
+            <header class="ep-header">
+              <div class="ep-eyebrow">
+                <span>${ep.groupTitle} · Эпизод ${ep.num} из ${EPISODES.length}</span>
+                <span>${ep.readTime}</span>
+              </div>
+              <h1 class="ep-title">${ep.title}</h1>
+              <p class="ep-subtitle">${ep.meta}</p>
+            </header>
+
+            <div class="ep-prose">
+              ${ep.paragraphs.map(p => `<p>${p}</p>`).join('')}
+            </div>
+
+            <aside class="key-scene" aria-label="Ключевая сцена эпизода">
+              <div class="key-scene-label">Ключевая сцена и смысл эпизода</div>
+              <p>${ep.keyScene}</p>
+            </aside>
+
+            <section class="ep-cast">
+              <h2 class="ep-cast-title">Действующие лица и места эпизода</h2>
+              <div class="chip-list">${castHtml}</div>
+            </section>
+
+            <nav class="ep-nav" aria-label="Переход между эпизодами">
+              ${prev
+                ? `<a href="${prev.file}" data-route="${prev.id}" class="ep-nav-card prev">
+                    <span class="ep-nav-dir">← Предыдущий</span>
+                    <span class="ep-nav-name">${prev.shortTitle}</span>
+                  </a>`
+                : `<a href="index.html" data-route="index" class="ep-nav-card prev">
+                    <span class="ep-nav-dir">← Начало</span>
+                    <span class="ep-nav-name">К оглавлению</span>
+                  </a>`
+              }
+              <a href="index.html" data-route="index" class="ep-nav-center">Оглавление</a>
+              <a href="${next.file}" data-route="${next.id}" class="ep-nav-card next">
+                <span class="ep-nav-dir">Следующий →</span>
+                <span class="ep-nav-name">${next.shortTitle}</span>
+              </a>
+            </nav>
+          </article>
+        `;
+
+        document.title = `${ep.shortTitle} — Триумфальная арка — Ремарк`;
+        updateScrollProgress();
+      }
+
+      function renderEpilogue() {
+        markRead('posleslovie');
+        try { localStorage.setItem(STORAGE.lastPage, 'posleslovie'); } catch {}
+        const lastEp = EPISODES[EPISODES.length - 1];
+
+        appRoot.innerHTML = `
+          <article class="container-read fade-in">
+            <header class="ep-header">
+              <div class="ep-eyebrow">
+                <span>Послесловие издания</span>
+                <span>${EPILOGUE.readTime}</span>
+              </div>
+              <h1 class="ep-title">${EPILOGUE.title}</h1>
+              <p class="ep-subtitle">${EPILOGUE.meta}</p>
+            </header>
+
+            <div class="ep-prose">
+              ${EPILOGUE.paragraphs.map(p => `<p>${p}</p>`).join('')}
+            </div>
+
+            <nav class="ep-nav" aria-label="Навигация">
+              <a href="${lastEp.file}" data-route="${lastEp.id}" class="ep-nav-card prev">
+                <span class="ep-nav-dir">← Предыдущий</span>
+                <span class="ep-nav-name">${lastEp.shortTitle}</span>
+              </a>
+              <a href="index.html" data-route="index" class="ep-nav-center">Оглавление</a>
+              <a href="personazhi.html" data-route="personazhi" class="ep-nav-card next">
+                <span class="ep-nav-dir">Справочник →</span>
+                <span class="ep-nav-name">Герои и места Парижа</span>
+              </a>
+            </nav>
+          </article>
+        `;
+
+        document.title = 'Послесловие — Триумфальная арка — Ремарк';
+        updateScrollProgress();
+      }
+
+      function renderGlossary() {
+        const items = GLOSSARY.filter(item => glossaryFilter === 'all' || item.type === glossaryFilter);
+
+        appRoot.innerHTML = `
+          <div class="container-wide fade-in">
+            <header class="ep-header">
+              <div class="ep-eyebrow"><span>Справочник издания</span></div>
+              <h1 class="ep-title">Герои и места Парижа</h1>
+              <p class="ep-subtitle">Ключевые персонажи романа и парижские адреса, определяющие географию предвоенного года (1938–1939).</p>
+            </header>
+
+            <div class="filter-row" role="tablist" aria-label="Фильтр справочника">
+              <button type="button" class="filter-btn ${glossaryFilter === 'all' ? 'active' : ''}" data-gfilter="all">Все (${GLOSSARY.length})</button>
+              <button type="button" class="filter-btn ${glossaryFilter === 'person' ? 'active' : ''}" data-gfilter="person">Персонажи (${GLOSSARY.filter(x => x.type === 'person').length})</button>
+              <button type="button" class="filter-btn ${glossaryFilter === 'place' ? 'active' : ''}" data-gfilter="place">Места Парижа (${GLOSSARY.filter(x => x.type === 'place').length})</button>
+            </div>
+
+            <div class="glossary-grid">
+              ${items.map(g => `
+                <article class="glossary-card">
+                  <span class="glossary-type">${g.typeLabel}</span>
+                  <h2 class="glossary-name">${g.name}</h2>
+                  <div class="glossary-sub">${g.sub}</div>
+                  <p class="glossary-desc">${g.desc}</p>
+                </article>
+              `).join('')}
+            </div>
+
+            <div style="margin-top:34px; display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="index.html" data-route="index" class="btn-secondary">← Вернуться к оглавлению</a>
+              <a href="epizod-01.html" data-route="epizod-01" class="btn-primary">К первому эпизоду →</a>
+            </div>
+          </div>
+        `;
+
+        appRoot.querySelectorAll('[data-gfilter]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            glossaryFilter = btn.dataset.gfilter;
+            renderGlossary();
+          });
+        });
+
+        progressFill.style.width = '0%';
+        document.title = 'Герои и места Парижа — Триумфальная арка — Ремарк';
+      }
+
+      function renderAbout() {
+        appRoot.innerHTML = `
+          <article class="container-read fade-in">
+            <header class="ep-header">
+              <div class="ep-eyebrow"><span>Об издании и романе</span></div>
+              <h1 class="ep-title">Как устроен этот путеводитель</h1>
+              <p class="ep-subtitle">Париж накануне Второй мировой войны, мотивы романа и возможности чтения.</p>
+            </header>
+
+            <div class="ep-prose">
+              <p>Роман Эриха Марии Ремарка «Триумфальная арка» охватывает неполный год жизни — с дождливого ноября 1938-го до объявления войны 3 сентября 1939 года. Это хроника промежутка времени, когда Мюнхенское соглашение уже подписано, миллионы европейцев лишились дома и паспорта, а на бульварах Парижа мирная жизнь с её ночными огнями и кафе продолжается по инерции на краю пропасти.</p>
+              <p>В отличие от полного текста романа, данное издание представляет собой двенадцать подробных редакционных эпизодов с разбором ключевых сцен, словарём героев и парижских мест, а также послесловием об истории создания книги. Оно задумано как спокойное пространство для вдумчивого чтения без отвлекающих деталей.</p>
+            </div>
+
+            <div class="key-scene">
+              <div class="key-scene-label">Удобство чтения и клавиши</div>
+              <p>
+                В верхней панели доступны три темы оформления (<strong>Бумага</strong>, <strong>Сепия</strong>, <strong>Ночь</strong>), плавная настройка размера шрифта (<strong>A− / A+</strong>) и закладки. Навигация работает и с клавиатуры: стрелки <strong>←</strong> и <strong>→</strong> переключают эпизоды, клавиша <strong>B</strong> добавляет страницу в закладки, а <strong>T</strong> меняет тему оформления.
+              </p>
+            </div>
+
+            <div style="margin-top:32px; display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="index.html" data-route="index" class="btn-secondary">← К оглавлению</a>
+              <a href="epizod-01.html" data-route="epizod-01" class="btn-primary">Начать чтение →</a>
+            </div>
+          </article>
+        `;
+        progressFill.style.width = '0%';
+        document.title = 'О романе — Триумфальная арка — Ремарк';
+      }
+
+      function updateNavActive() {
+        document.querySelectorAll('.nav-links a').forEach(a => {
+          const r = a.dataset.route;
+          const isReadSection = r === 'epizod-01' && currentRoute.startsWith('epizod-');
+          a.classList.toggle('active', r === currentRoute || isReadSection);
+        });
+      }
+
+      function navigateTo(route, pushHash = true) {
+        currentRoute = route || 'index';
+        if (pushHash) {
+          try {
+            const targetHash = currentRoute === 'index' ? '' : '#' + currentRoute;
+            if (window.location.hash !== targetHash) {
+              history.pushState({ route: currentRoute }, '', targetHash || window.location.pathname + window.location.search);
+            }
+          } catch {}
+        }
+
+        if (currentRoute === 'index') {
+          renderIndex();
+        } else if (currentRoute === 'posleslovie') {
+          renderEpilogue();
+        } else if (currentRoute === 'personazhi') {
+          renderGlossary();
+        } else if (currentRoute === 'o-knige') {
+          renderAbout();
+        } else {
+          const ep = EPISODES.find(e => e.id === currentRoute);
+          if (ep) {
+            renderEpisode(ep);
+          } else {
+            currentRoute = 'index';
+            renderIndex();
+          }
+        }
+
+        updateNavActive();
+        updateBookmarkBtn();
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      function updateScrollProgress() {
+        const isReadable = currentRoute.startsWith('epizod-') || currentRoute === 'posleslovie';
+        if (!isReadable) return;
+        const doc = document.documentElement;
+        const scrollTop = window.scrollY || doc.scrollTop;
+        const maxScroll = doc.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100)) : 100;
+        progressFill.style.width = pct.toFixed(1) + '%';
+      }
+
+      // Intercept internal .html links seamlessly so everything works both standalone and multi-page
+      document.addEventListener('click', (e) => {
+        const link = e.target.closest('a[data-route]');
+        if (!link) return;
+        e.preventDefault();
+        navigateTo(link.dataset.route, true);
+      });
+
+      window.addEventListener('popstate', () => {
+        const hash = window.location.hash.replace('#', '');
+        navigateTo(hash || 'index', false);
+      });
+
+      window.addEventListener('scroll', () => {
+        updateScrollProgress();
+        scrollTopBtn.classList.toggle('visible', window.scrollY > 360);
+      }, { passive: true });
+
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.querySelectorAll('[data-theme-set]').forEach(btn => {
+        btn.addEventListener('click', () => applyTheme(btn.dataset.themeSet));
+      });
+
+      document.getElementById('fontDec').addEventListener('click', () => applyFontSize(currentFont - 1));
+      document.getElementById('fontInc').addEventListener('click', () => applyFontSize(currentFont + 1));
+
+      bookmarkBtn.addEventListener('click', () => {
+        if (currentRoute.startsWith('epizod-') || currentRoute === 'posleslovie') {
+          toggleBookmark(currentRoute);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+        if (e.key === 'ArrowRight') {
+          const idx = EPISODES.findIndex(ep => ep.id === currentRoute);
+          if (idx >= 0 && idx < EPISODES.length - 1) navigateTo(EPISODES[idx + 1].id);
+          else if (idx === EPISODES.length - 1) navigateTo('posleslovie');
+        } else if (e.key === 'ArrowLeft') {
+          if (currentRoute === 'posleslovie') navigateTo(EPISODES[EPISODES.length - 1].id);
+          else {
+            const idx = EPISODES.findIndex(ep => ep.id === currentRoute);
+            if (idx > 0) navigateTo(EPISODES[idx - 1].id);
+            else if (idx === 0) navigateTo('index');
+          }
+        } else if (e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'и') {
+          if (currentRoute.startsWith('epizod-') || currentRoute === 'posleslovie') {
+            toggleBookmark(currentRoute);
+          }
+        } else if (e.key.toLowerCase() === 't' || e.key.toLowerCase() === 'е') {
+          const order = ['paper', 'sepia', 'night'];
+          applyTheme(order[(order.indexOf(currentTheme) + 1) % order.length]);
+        }
+      });
+
+      // Initialize
+      applyTheme(currentTheme);
+      applyFontSize(currentFont);
+      const initialHash = window.location.hash.replace('#', '');
+      navigateTo(initialHash || 'index', false);
+    })();
+  </script>
+</body>
+</html>

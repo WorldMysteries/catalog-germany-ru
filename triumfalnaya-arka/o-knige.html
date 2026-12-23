@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О романе — Триумфальная арка — Ремарк</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="paper"]{--bg:#faf7f2;--bg-elevated:#f2ece2;--bg-card:#fff;--text:#211e1a;--text-muted:#6c645b;--accent:#8c3b2b;--border:#e4ddd2}
+    [data-theme="sepia"]{--bg:#f2e7d3;--bg-elevated:#e8d9be;--bg-card:#f7efe0;--text:#2e241b;--text-muted:#72614f;--accent:#7a3c22;--border:#dac9ad}
+    [data-theme="night"]{--bg:#131518;--bg-elevated:#1b1e23;--bg-card:#181b20;--text:#ded9cf;--text-muted:#969085;--accent:#cf8e55;--border:#2a2e35}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Literata','PT Serif',Georgia,serif;font-size:var(--reader-size,19px);line-height:1.78;min-height:100vh;display:flex;flex-direction:column}
+    a{color:var(--accent);text-decoration:none}a:hover{opacity:.82}
+    .topbar{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+    .topbar-inner{max-width:960px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand-nav{display:flex;align-items:center;gap:14px;font-family:'Inter',-apple-system,sans-serif;font-size:13px}
+    .brand-link{font-weight:600;color:var(--text)}.nav-sep{color:var(--border)}
+    .nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.nav-links a{color:var(--text-muted);font-size:13px}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+    .reader-controls{display:flex;align-items:center;gap:8px;font-family:'Inter',-apple-system,sans-serif}
+    .ctrl-group{display:inline-flex;align-items:center;background:var(--bg-elevated);border:1px solid var(--border);border-radius:7px;padding:2px}
+    .ctrl-btn{appearance:none;border:none;background:transparent;color:var(--text-muted);font-family:inherit;font-size:12px;font-weight:500;padding:4px 8px;border-radius:5px;cursor:pointer}
+    .ctrl-btn.active{background:var(--bg-card);color:var(--text)}
+    main{flex:1}.container-read{max-width:710px;margin:0 auto;padding:38px 22px 72px}
+    .ep-header{margin-bottom:30px;padding-bottom:22px;border-bottom:1px solid var(--border)}
+    .ep-eyebrow{font-family:'Inter',-apple-system,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+    .ep-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,4vw,2.75rem);line-height:1.12;font-weight:600;margin:0 0 12px}
+    .ep-subtitle{font-size:16px;font-style:italic;color:var(--text-muted);margin:0}
+    .ep-prose p{margin:0 0 1.28em}.ep-prose p:first-of-type::first-letter{font-family:'Cormorant Garamond',Georgia,serif;font-size:3.1em;float:left;line-height:.85;padding-right:10px;padding-top:4px;color:var(--accent);font-weight:600}
+    .key-scene{margin:34px 0;padding:20px 22px;background:var(--bg-elevated);border-left:3px solid var(--accent);border-radius:0 10px 10px 0}
+    .key-scene-label{font-family:'Inter',-apple-system,sans-serif;font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:0 0 8px}
+    .key-scene p{margin:0;font-size:.94em;line-height:1.68}
+    .btn-row{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap;font-family:'Inter',-apple-system,sans-serif;font-size:13.5px;font-weight:500}
+    .btn-primary{padding:10px 18px;border-radius:8px;background:var(--accent);color:#fff}.btn-secondary{padding:9px 15px;border-radius:8px;background:var(--bg-elevated);border:1px solid var(--border);color:var(--text)}
+    .site-footer{border-top:1px solid var(--border);background:var(--bg-elevated);padding:26px 22px;font-size:14px;color:var(--text-muted)}
+    .footer-inner{max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:8px}.footer-inner p{margin:0}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><div class="brand-nav"><a href="index.html" class="brand-link">Триумфальная арка</a><span class="nav-sep">·</span><nav class="nav-links"><a href="index.html">Оглавление</a><a href="epizod-01.html">Читать</a><a href="personazhi.html">Герои и места</a><a href="posleslovie.html">Послесловие</a><a href="o-knige.html" class="active">О романе</a></nav></div><div class="reader-controls"><div class="ctrl-group"><button type="button" class="ctrl-btn" id="fontDec">A−</button><button type="button" class="ctrl-btn" id="fontInc">A+</button></div><div class="ctrl-group"><button type="button" class="ctrl-btn" data-theme-set="paper">Бумага</button><button type="button" class="ctrl-btn" data-theme-set="sepia">Сепия</button><button type="button" class="ctrl-btn" data-theme-set="night">Ночь</button></div></div></div></header>
+  <main class="container-read">
+    <header class="ep-header">
+      <div class="ep-eyebrow">Об издании и романе</div>
+      <h1 class="ep-title">Как устроен этот путеводитель</h1>
+      <p class="ep-subtitle">Париж накануне Второй мировой войны, мотивы романа и возможности чтения.</p>
+    </header>
+    <div class="ep-prose">
+      <p>Роман Эриха Марии Ремарка «Триумфальная арка» охватывает неполный год жизни — с дождливого ноября 1938-го до объявления войны 3 сентября 1939 года. Это хроника промежутка времени, когда Мюнхенское соглашение уже подписано, миллионы европейцев лишились дома и паспорта, а на бульварах Парижа мирная жизнь с её ночными огнями и кафе продолжается по инерции на краю пропасти.</p>
+      <p>В отличие от полного текста романа, данное издание представляет собой двенадцать подробных редакционных эпизодов с разбором ключевых сцен, словарём героев и парижских мест, а также послесловием об истории создания книги. Оно задумано как спокойное пространство для вдумчивого чтения без отвлекающих деталей.</p>
+    </div>
+    <div class="key-scene">
+      <div class="key-scene-label">Удобство чтения и клавиши</div>
+      <p>В верхней панели доступны три темы оформления (<strong>Бумага</strong>, <strong>Сепия</strong>, <strong>Ночь</strong>), плавная настройка размера шрифта (<strong>A− / A+</strong>) и закладки. Навигация работает и с клавиатуры: стрелки <strong>←</strong> и <strong>→</strong> переключают эпизоды, а клавиша <strong>B</strong> добавляет страницу в закладки.</p>
+    </div>
+    <div class="btn-row"><a href="index.html" class="btn-secondary">← К оглавлению</a><a href="epizod-01.html" class="btn-primary">Начать чтение →</a></div>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><p><strong>«Триумфальная арка»</strong> — Эрих Мария Ремарк, 1945. Работает автономно в любом браузере.</p></div></footer>
+  <script>(function(){const S={theme:'arc_theme_v1',font:'arc_font_v1'};let th=(()=>{try{return localStorage.getItem(S.theme)||'paper'}catch{return'paper'}})();let fs=(()=>{try{return parseInt(localStorage.getItem(S.font)||'19',10)}catch{return 19}})();function applyT(t){th=t;document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem(S.theme,t)}catch{};document.querySelectorAll('[data-theme-set]').forEach(b=>b.classList.toggle('active',b.dataset.themeSet===t))}function applyF(s){fs=Math.min(24,Math.max(15,s));document.documentElement.style.setProperty('--reader-size',fs+'px');try{localStorage.setItem(S.font,String(fs))}catch{}}applyT(th);applyF(fs);document.querySelectorAll('[data-theme-set]').forEach(b=>b.onclick=()=>applyT(b.dataset.themeSet));document.getElementById('fontDec').onclick=()=>applyF(fs-1);document.getElementById('fontInc').onclick=()=>applyF(fs+1)})();</script>
+</body>
+</html>
