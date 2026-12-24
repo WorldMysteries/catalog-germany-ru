@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Германия. Зимняя сказка — Генрих Гейне · Электронное издание</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Германия. Зимняя сказка</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="active">Оглавление</a>
+        <a href="glavy-1-3.html">Читать с начала</a>
+        <a href="satira.html">Сатира</a>
+        <a href="motivy.html">Словарь</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-eyebrow">Генрих Гейне · Deutschland. Ein Wintermärchen</p>
+      <h1>Германия. Зимняя сказка</h1>
+      <p class="hero-subtitle">
+        Многостраничное издание-путеводитель по сатирической поэме 1844 года: 27 глав (<em>Caput I–XXVII</em>) зимнего путешествия из Парижа в Гамбург, разбор приёмов сатиры и цензуры, словарь городов, персонажей и символов, а также история создания и запрета книги.
+      </p>
+
+      <div class="epigraph">
+        <blockquote>«В печальном месяце ноябре / дни становились хмурей, / ветер срывал с деревьев листву — / тогда я отправился в Германию.»</blockquote>
+        <p class="epigraph-de">Im traurigen Monat November war’s, / Die Tage wurden trüber, / Der Wind riß von den Bäumen das Laub, / Da reist ich nach Deutschland hinüber.</p>
+        <cite>Глава I · «Германия. Зимняя сказка», 1844</cite>
+      </div>
+
+      <div class="route-strip" aria-label="Маршрут поэмы">
+        <a class="route-stop" href="glavy-1-3.html">Аахен</a>
+        <span class="route-arrow">→</span>
+        <a class="route-stop" href="glavy-4-7.html">Кёльн</a>
+        <span class="route-arrow">→</span>
+        <a class="route-stop" href="glavy-8-13.html">Вестфалия</a>
+        <span class="route-arrow">→</span>
+        <a class="route-stop" href="glavy-14-19.html">Кифхойзер</a>
+        <span class="route-arrow">→</span>
+        <a class="route-stop" href="glavy-20-27.html">Гамбург</a>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="glavy-1-3.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="satira.html">О сатире</a>
+        <a class="btn" href="motivy.html">Словарь</a>
+      </div>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <div class="meta-label">Путешествие</div>
+          <div class="meta-value">Осень–зима 1843</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Публикация</div>
+          <div class="meta-value">1844 · Гамбург</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Объём</div>
+          <div class="meta-value">27 глав (Caput I–XXVII)</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Страниц чтения</div>
+          <div class="meta-value">8 разделов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bookmarks-panel" id="bookmarksPanel" hidden>
+      <h2>Ваши закладки</h2>
+      <ul class="bookmarks-list" id="bookmarksList"></ul>
+    </section>
+
+    <section id="toc">
+      <div class="section-header">
+        <h2>Оглавление</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+          <button type="button" class="tab-btn is-active" data-toc-filter="all">Всё</button>
+          <button type="button" class="tab-btn" data-toc-filter="route">Путешествие (I–XXVII)</button>
+          <button type="button" class="tab-btn" data-toc-filter="ref">Разборы</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-toc-group="route">
+        <h3 class="toc-group-title">Путешествие — от границы до Гамбурга</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="glavy-1-3.html">
+              <span class="toc-kicker">Caput I–III</span>
+              <h4 class="toc-title">Граница, таможня и Аахен</h4>
+              <p class="toc-desc">Ноябрьский переезд, песня о «небесном рае» на земле, контрабанда в собственной голове и встреча с прусской каской в Аахене.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="glavy-4-7.html">
+              <span class="toc-kicker">Caput IV–VII</span>
+              <h4 class="toc-title">Кёльн и чёрный спутник</h4>
+              <p class="toc-desc">Недостроенный Кёльнский собор, дружеский разговор со стариком Рейном и ночной сон о палаче мысли и трёх королях.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="glavy-8-13.html">
+              <span class="toc-kicker">Caput VIII–XIII</span>
+              <h4 class="toc-title">Вестфалия и Тевтобургский лес</h4>
+              <p class="toc-desc">«Сентиментальные дубы» Вестфалии, воспоминание о победе Арминия, сломанная карета и речь к «согражданам волкам».</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="glavy-14-19.html">
+              <span class="toc-kicker">Caput XIV–XIX</span>
+              <h4 class="toc-title">Барбаросса в Кифхойзере и Ганновер</h4>
+              <p class="toc-desc">Сонный визит в волшебную гору к рыжебородому императору, рассказ о гильотине и дерзкий вывод: «нам вообще не нужны императоры».</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="glavy-20-27.html">
+              <span class="toc-kicker">Caput XX–XXVII</span>
+              <h4 class="toc-title">Гамбург, Гаммония и предупреждение королю</h4>
+              <p class="toc-desc">Ужин у матери, устрицы с издателем Кампе, котёл будущего у богини Гаммонии и пророческий финал, обращённый к новым людям.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="ref">
+        <h3 class="toc-group-title">Сатира, словарь и судьба поэмы</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="satira.html">
+              <span class="toc-kicker">Поэтика</span>
+              <h4 class="toc-title">Сатира, контраст и цензура</h4>
+              <p class="toc-desc">Как Гейне соединяет сон, газетный фельетон, народную песню и иронию — и почему название отсылает к Шекспиру.</p>
+              <span class="toc-meta"><span>разбор приёмов</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="motivy.html">
+              <span class="toc-kicker">Справочник</span>
+              <h4 class="toc-title">Словарь мест, имён и символов</h4>
+              <p class="toc-desc">Рейн, Барбаросса, Гаммония, Кёльнский собор, контрабанда, Пикельхаубе, Кампе и Арминий — с поиском и фильтром.</p>
+              <span class="toc-meta"><span>9 статей</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="istoriya.html">
+              <span class="toc-kicker">Контекст</span>
+              <h4 class="toc-title">История создания и запрет 1844 года</h4>
+              <p class="toc-desc">Реальная поездка 1843 года, издательство Hoffmann und Campe, запрет в Пруссии и ордер на арест поэта.</p>
+              <span class="toc-meta"><span>хронология 1831–1844</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="glavy-1-3.html">Начать чтение</a>
+        <a href="satira.html">Сатира</a>
+        <a href="motivy.html">Словарь</a>
+        <a href="istoriya.html">История</a>
+      </div>
+      <p class="footer-note">
+        Генрих Гейне, «Германия. Зимняя сказка» (Deutschland. Ein Wintermärchen, 1844). Многостраничное издание-путеводитель: разбор всех 27 глав (Caput I–XXVII), ключевые строки в оригинале и переводе, поэтика сатиры и словарь образов. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают без подключения к сети.
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

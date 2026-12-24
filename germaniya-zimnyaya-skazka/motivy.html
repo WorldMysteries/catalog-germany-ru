@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь мест, имён и символов — Германия. Зимняя сказка · Гейне</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Германия. Зимняя сказка</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="glavy-1-3.html">Путешествие</a>
+        <a href="satira.html">Сатира</a>
+        <a href="motivy.html" class="active">Словарь</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls">
+        <div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div>
+        <div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Словарь</span></nav>
+        <p class="chapter-eyebrow">Справочник</p>
+        <h1>Словарь мест, имён и символов</h1>
+        <p class="chapter-lead">
+          Девять опорных образов и остановок на пути из Парижа в Гамбург с поиском и фильтром.
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="motivy.html"
+            data-page-title="Словарь мест, имён и символов"
+            data-page-url="motivy.html">В закладки</button>
+          <span>9 статей</span>
+        </div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по городу, имени или символу…" aria-label="Поиск по словарю">
+      </div>
+
+      <div class="filter-tabs" role="tablist">
+        <button type="button" class="tab-btn is-active" data-motif-filter="all">Все (9)</button>
+        <button type="button" class="tab-btn" data-motif-filter="places">Города и реки</button>
+        <button type="button" class="tab-btn" data-motif-filter="heroes">Персонажи и мифы</button>
+        <button type="button" class="tab-btn" data-motif-filter="symbols">Символы</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-motif-cat="places">
+          <div class="glossary-head"><h3>Кёльнский собор</h3><span class="glossary-de">Kölner Dom</span></div>
+          <p>Во время поездки Гейне стоял недостроенным со времён Реформации; в поэме — эмблема попытки вернуть средневековье.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="places">
+          <div class="glossary-head"><h3>Рейн</h3><span class="glossary-de">Vater Rhein</span></div>
+          <p>Старая река в пятой главе разговаривает с поэтом как ворчливый, но верный друг, усталый от громких патриотических од.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="places">
+          <div class="glossary-head"><h3>Кифхойзер</h3><span class="glossary-de">Kyffhäuser</span></div>
+          <p>Волшебная гора, в которой по легенде спит император Фридрих Барбаросса, ожидая часа возрождения империи.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="heroes">
+          <div class="glossary-head"><h3>Барбаросса (Ротбарт)</h3><span class="glossary-de">Kaiser Rotbart</span></div>
+          <p>Спящий кайзер в главах XIV–XVI: встреча с ним превращается в весёлый спор между прошлым и современностью.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="heroes">
+          <div class="glossary-head"><h3>Гаммония</h3><span class="glossary-de">Hammonia</span></div>
+          <p>Богиня-покровительница Гамбурга, показанная Гейне в намеренно сниженном, комическом и домашнем облике.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="heroes">
+          <div class="glossary-head"><h3>Юлиус Кампе</h3><span class="glossary-de">Julius Campe</span></div>
+          <p>Гамбургский издатель Гейне, выпустивший «Зимнюю сказку» в 1844 году и угостивший автора устрицами с рейнвейном.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="symbols">
+          <div class="glossary-head"><h3>Контрабанда в голове</h3><span class="glossary-de">Konterbande im Kopfe</span></div>
+          <p>Ответ таможенникам во второй главе: свободные мысли и будущие книги невозможно найти в чемодане.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="symbols">
+          <div class="glossary-head"><h3>Пикельхаубе</h3><span class="glossary-de">Pickelhaube</span></div>
+          <p>Новая прусская каска с острым стальным шпилем — предмет насмешек поэта в третьей главе.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="symbols">
+          <div class="glossary-head"><h3>Котёл будущего</h3><span class="glossary-de">Zukunft Deutschlands</span></div>
+          <p>В мансарде Гаммонии символизирует будущее страны, запах которого повергает героя в обморок.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По этому запросу ничего не найдено. Очистите строку поиска или выберите другую категорию.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="satira.html"><div class="nav-dir">← Назад</div><div class="nav-title">Сатира и контраст</div></a>
+        <a class="nav-card next" href="istoriya.html"><div class="nav-dir">Далее →</div><div class="nav-title">История создания</div></a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="satira.html">Сатира</a><a href="istoriya.html">История</a></div><p class="footer-note">Издание-путеводитель по поэме Генриха Гейне «Германия. Зимняя сказка».</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
