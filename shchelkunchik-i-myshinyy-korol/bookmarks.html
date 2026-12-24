@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Закладки и прогресс — Щелкунчик и Мышиный король</title>
+    <meta name="description" content="Сохранённые закладки и история чтения сказки Э. Т. А. Гофмана." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>(function(){try{var p=JSON.parse(localStorage.getItem('nutcracker_reader_prefs_v1')||'{}');if(p.theme)document.documentElement.setAttribute('data-theme',p.theme);}catch(e){}})();</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="brand-mark">Щелкунчик</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html" class="site-nav__link">Оглавление</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="gallery.html" class="site-nav__link">Иллюстрации</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link" aria-current="page">Закладки</a>
+        </nav>
+        <a href="about.html" class="header-action">О книге</a>
+        <button type="button" class="mobile-menu-toggle" data-open-mobile-menu aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container--narrow">
+          <p class="kicker">Личная полка читателя</p>
+          <h1 class="page-hero__title">Закладки</h1>
+          <p class="page-hero__lead" id="reading-summary">Прочитано 0 из 14 глав.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container--narrow">
+          <div id="bookmarks-list"></div>
+
+          <div style="margin-top:44px;padding-top:24px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+            <span style="font-family:var(--font-ui);font-size:0.84rem;color:var(--ink-muted);">Закладки и отметки о прочитанных главах хранятся только на этом устройстве.</span>
+            <button type="button" class="btn btn--secondary" id="reset-reading-data">Очистить историю чтения</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <a href="index.html" class="site-footer__brand">Щелкунчик и Мышиный король</a>
+        <div class="site-footer__links">
+          <a href="index.html">Оглавление</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="gallery.html">Иллюстрации</a>
+          <a href="notes.html">Примечания</a>
+          <a href="about.html">О книге</a>
+        </div>
+        <div class="site-footer__note">
+          <span>Э. Т. А. Гофман · «Nußknacker und Mausekönig» (1816)</span>
+          <span>Настройки чтения и закладки сохраняются в вашем браузере</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+    <script src="js/reader.js"></script>
+  </body>
+</html>
