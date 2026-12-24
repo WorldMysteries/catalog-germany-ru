@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пролог в театре — Фауст — И. В. Гёте</title>
+    <meta name="description" content="«Пролог в театре» (Vorspiel auf dem Theater) — спор Директора, Поэта и Комика в трагедии Гёте «Фауст»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('faust_reader_prefs_v1') || '{}');
+        if (p.theme === 'sepia' || p.theme === 'night') document.documentElement.setAttribute('data-theme', p.theme);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/reader.css" />
+  </head>
+  <body data-scene-id="prolog-v-teatre">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn" id="tocOpenBtn" aria-label="Открыть оглавление" aria-expanded="false" aria-controls="tocDrawer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="15" y2="17"></line></svg>
+          </button>
+          <a href="index.html" class="brand-mark">Фауст</a>
+        </div>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="characters.html">Герои</a>
+          <a href="notes.html">Словарь</a>
+          <a href="about.html">О книге</a>
+          <a href="bookmarks.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по изданию">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+            <span class="kbd-hint" aria-hidden="true">/</span>
+          </button>
+          <div class="settings-anchor">
+            <button type="button" class="icon-btn" id="settingsOpenBtn" aria-label="Настройки чтения" aria-expanded="false" aria-controls="settingsPopover">
+              <span style="font-family: var(--font-display); font-size: 18px; font-weight: 600;">Аа</span>
+            </button>
+            <div class="settings-popover" id="settingsPopover" role="dialog" aria-label="Настройки чтения">
+              <div class="settings-group"><div class="settings-label"><span>Оформление</span></div><div class="segmented"><button type="button" data-set-theme="paper" class="is-active">Бумага</button><button type="button" data-set-theme="sepia">Сепия</button><button type="button" data-set-theme="night">Ночь</button></div></div>
+              <div class="settings-group"><div class="settings-label"><span>Размер шрифта</span><span class="settings-value" data-font-display>19 px</span></div><div class="font-stepper"><button type="button" data-font-step="-1">A−</button><span data-font-display>19 px</span><button type="button" data-font-step="1">A+</button></div></div>
+              <div class="settings-group"><div class="settings-label"><span>Ширина строки</span></div><div class="segmented"><button type="button" data-set-measure="narrow">Узкая</button><button type="button" data-set-measure="normal" class="is-active">Средняя</button><button type="button" data-set-measure="wide">Широкая</button></div></div>
+              <div class="settings-group"><button type="button" class="toggle-row" data-toggle-lines aria-pressed="false"><span>Нумерация стихов</span><span class="toggle-state">Выкл</span></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="readingProgressFill"></div></div>
+    </header>
+
+    <main class="reader-layout">
+      <article class="reader-article">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Вступление</span><span aria-hidden="true">/</span><span>Пролог в театре</span>
+        </nav>
+
+        <header class="scene-header">
+          <div class="scene-kicker">II · Вступление</div>
+          <h1 class="scene-title">Пролог в театре</h1>
+          <p class="scene-original">Vorspiel auf dem Theater</p>
+          <div class="scene-meta">
+            <span>Ключевые сцены и разбор</span><span aria-hidden="true">·</span><span>Директор · Поэт · Комик</span><span aria-hidden="true">·</span><span>4 мин чтения</span>
+          </div>
+        </header>
+
+        <div class="reading-body">
+          <p class="scene-setting">Директор театра, поэт и комик на подмостках перед началом представления.</p>
+
+          <p class="drop-cap">Сразу после лирического «Посвящения» Гёте вводит зрителя в шумный закулисный мир бродячего театра. Перед открытием занавеса сталкиваются три взгляда на предназначение поэзии: расчётливого хозяина сцены, романтически возвышенного поэта и находчивого комического актёра.<button type="button" class="fn-ref" data-fn="1" aria-label="Примечание 1">1</button></p>
+
+          <div class="editorial-bridge">
+            <strong>Директор театра</strong> начинает разговор с тревоги о сборах: толпа уже собралась, зрители жуют, перешёптываются и ждут яркого зрелища, которое увлечёт каждого сразу. Ему нужен не совершенный шедевр для избранных, а живое представление, полное действия, перемен и сюрпризов: «лишь массою покорить можно массу».
+          </div>
+
+          <div class="editorial-bridge">
+            <strong>Поэт</strong> отвечает негодованием. Он не желает угождать пёстрой толпе, которая в театре ищет лишь рассеяния и суеты. Его дело — уединение, тишина сердца, гармония, способная пережить свою эпоху и соединить разрозненные явления мира в единое стройное звучание.
+          </div>
+
+          <div class="editorial-bridge">
+            <strong>Комик</strong> мягко примиряет обоих. Будущее потомство, говорит он, не станет благодарить того, кто пренебрёг современниками. Искусство должно быть человечным, смешивать смех и слёзы, и главное — черпать сюжет прямо из гущи жизни: «кто схватит жизнь за горло, тот и будет интересен».
+          </div>
+
+          <div class="scene-divider">· · ·</div>
+
+          <p>В конце пролога директор подводит итог спору. Он требует от сцены вселенского размаха — чтобы подмостки вместили весь круг мироздания и провели зрителя сверху вниз сквозь небо, землю и преисподнюю.<button type="button" class="fn-ref" data-fn="2" aria-label="Примечание 2">2</button> Именно этот замысел готовит переход к «Прологу на небесах» и всей грандиозной архитектуре трагедии.</p>
+        </div>
+
+        <section class="footnotes-section" aria-labelledby="fn-heading">
+          <h2 class="footnotes-title" id="fn-heading">Примечания</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="fn-num">1</span><span class="fn-text">Сцена написана под влиянием индийской драмы Калидасы «Шакунтала», которая в 1791 году вышла в немецком переводе и также открывается беседой директора театра с актрисой.</span></li>
+            <li id="fn-2"><span class="fn-num">2</span><span class="fn-text">Знаменитая заключительная формула директора («от небес чрез землю к аду») задаёт вертикальную композицию всего «Фауста» — от «Пролога на небесах» к земным странствиям и глубинам человеческого падения.</span></li>
+          </ol>
+        </section>
+
+        <div class="scene-actions">
+          <div class="action-group">
+            <button type="button" class="action-btn" id="bookmarkBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg><span>В закладки</span></button>
+            <button type="button" class="action-btn" id="markReadBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Отметить прочитанным</span></button>
+          </div>
+          <a href="index.html" class="action-btn">Все разделы</a>
+        </div>
+
+        <nav class="scene-pager" aria-label="Переход между разделами">
+          <a href="01-posvyashchenie.html" class="pager-link" id="prevSceneLink"><span class="pager-label">← Назад</span><span class="pager-title">Посвящение</span></a>
+          <a href="03-prolog-na-nebesah.html" class="pager-link is-next" id="nextSceneLink"><span class="pager-label">Далее →</span><span class="pager-title">Пролог на небесах</span></a>
+        </nav>
+      </article>
+    </main>
+
+    <div class="fn-toast" id="fnToast" role="status" aria-live="polite"><div class="fn-toast-head"><span id="fnToastNum">Примечание</span><button type="button" class="fn-toast-close" id="fnToastClose">Закрыть</button></div><div id="fnToastBody"></div></div>
+    <div class="toc-backdrop" id="tocBackdrop"></div>
+    <aside class="toc-drawer" id="tocDrawer" aria-label="Оглавление книги"><div class="toc-drawer-head"><span class="toc-drawer-title">Оглавление</span><button type="button" class="icon-btn" id="tocCloseBtn" aria-label="Закрыть оглавление">✕</button></div><div class="toc-drawer-body" id="tocDrawerBody"></div></aside>
+    <div class="search-backdrop" id="searchBackdrop" role="dialog" aria-modal="true" aria-label="Поиск по изданию"><div class="search-dialog"><div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><input type="search" class="search-input" id="searchInput" placeholder="Поиск по сценам, именам и цитатам…" autocomplete="off" /><button type="button" class="search-close" id="searchCloseBtn">Esc</button></div><div class="search-results" id="searchResults"></div></div></div>
+    <script src="assets/search-index.js" defer></script>
+    <script src="assets/reader.js" defer></script>
+  </body>
+</html>

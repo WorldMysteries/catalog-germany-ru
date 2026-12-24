@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ночь — Фауст — И. В. Гёте</title>
+    <meta name="description" content="Сцена «Ночь» (Nacht) — знаменитый монолог Фауста в готической келье, встреча с Духом Земли и Вагнером." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('faust_reader_prefs_v1') || '{}');
+        if (p.theme === 'sepia' || p.theme === 'night') document.documentElement.setAttribute('data-theme', p.theme);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/reader.css" />
+  </head>
+  <body data-scene-id="noch">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn" id="tocOpenBtn" aria-label="Открыть оглавление" aria-expanded="false" aria-controls="tocDrawer"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="15" y2="17"></line></svg></button>
+          <a href="index.html" class="brand-mark">Фауст</a>
+        </div>
+        <nav class="site-nav" aria-label="Основная навигация"><a href="index.html">Оглавление</a><a href="characters.html">Герои</a><a href="notes.html">Словарь</a><a href="about.html">О книге</a><a href="bookmarks.html">Закладки</a></nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по изданию"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><span class="kbd-hint" aria-hidden="true">/</span></button>
+          <div class="settings-anchor">
+            <button type="button" class="icon-btn" id="settingsOpenBtn" aria-label="Настройки чтения" aria-expanded="false" aria-controls="settingsPopover"><span style="font-family: var(--font-display); font-size: 18px; font-weight: 600;">Аа</span></button>
+            <div class="settings-popover" id="settingsPopover" role="dialog" aria-label="Настройки чтения">
+              <div class="settings-group"><div class="settings-label"><span>Оформление</span></div><div class="segmented"><button type="button" data-set-theme="paper" class="is-active">Бумага</button><button type="button" data-set-theme="sepia">Сепия</button><button type="button" data-set-theme="night">Ночь</button></div></div>
+              <div class="settings-group"><div class="settings-label"><span>Размер шрифта</span><span class="settings-value" data-font-display>19 px</span></div><div class="font-stepper"><button type="button" data-font-step="-1">A−</button><span data-font-display>19 px</span><button type="button" data-font-step="1">A+</button></div></div>
+              <div class="settings-group"><div class="settings-label"><span>Ширина строки</span></div><div class="segmented"><button type="button" data-set-measure="narrow">Узкая</button><button type="button" data-set-measure="normal" class="is-active">Средняя</button><button type="button" data-set-measure="wide">Широкая</button></div></div>
+              <div class="settings-group"><button type="button" class="toggle-row" data-toggle-lines aria-pressed="false"><span>Нумерация стихов</span><span class="toggle-state">Выкл</span></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="readingProgressFill"></div></div>
+    </header>
+
+    <main class="reader-layout">
+      <article class="reader-article">
+        <nav class="breadcrumbs" aria-label="Путь"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Часть первая</span><span aria-hidden="true">/</span><span>Ночь</span></nav>
+        <header class="scene-header">
+          <div class="scene-kicker">01 · Часть первая</div>
+          <h1 class="scene-title">Ночь</h1>
+          <p class="scene-original">Nacht</p>
+          <div class="scene-meta"><span>Ключевые стихи и разбор</span><span aria-hidden="true">·</span><span>Перевод Н. А. Холодковского</span><span aria-hidden="true">·</span><span>6 мин чтения</span></div>
+        </header>
+
+        <figure class="scene-plate">
+          <img src="src/assets/images/scene_study_night_1798141846529.jpg" alt="Гравюра: ночной кабинет Фауста с книжными полками и свечой" referrerpolicy="no-referrer" />
+          <figcaption>Илл. 1. Готическая комната учёного при свете луны и одинокой свечи</figcaption>
+        </figure>
+
+        <div class="reading-body">
+          <p class="scene-setting">В высокой тесной готической комнате со сводами Фауст сидит, беспокойно ворочаясь, в кресле за письменным столом.</p>
+
+          <div class="speech">
+            <div class="speaker">Фауст</div>
+            <div class="stanza">
+              <div class="verse-line">Я философию постиг,</div>
+              <div class="verse-line">Я стал юристом, стал врачом…</div>
+              <div class="verse-line">Увы! с усердьем и трудом</div>
+              <div class="verse-line">И в богословье я проник —<button type="button" class="fn-ref" data-fn="1" aria-label="Примечание 1">1</button></div>
+              <div class="verse-line">И не умней я стал в конце концов,</div>
+              <div class="verse-line">Чем прежде был… Глупец я из глупцов!</div>
+            </div>
+          </div>
+
+          <p>Не находя ответа в пыльных фолиантах, Фауст обращается к лунному свету и к книге магии Нострадамуса. Он жаждет увидеть самую сущность природы — не мёртвые слова и формулы, а живой поток бытия.</p>
+
+          <div class="editorial-bridge">
+            <strong>Явление Духа Земли.</strong> Собрав волю, Фауст произносит заклинание и вызывает Духа Земли. Комнату озаряет красноватое пламя; перед учёным возникает грозный облик стихийной силы, непрерывно ткущей «живое одеянье Божества» из рождения и смерти. Дух отвергает Фауста словами, что тот подобен лишь тому духу, которого способен постичь, и исчезает.
+          </div>
+
+          <div class="editorial-bridge">
+            <strong>Входит Вагнер.</strong> На зов в халате и ночном колпаке появляется фамулус Вагнер,<button type="button" class="fn-ref" data-fn="2" aria-label="Примечание 2">2</button> решивший, что учитель читает греческую трагедию. Беседа обнажает пропасть между двумя натурами: Вагнер счастлив собирать крупицы прошлого из пергаментов и оттачивать красноречие, тогда как Фауст задыхается в стенах кабинета и томится по подлинной истине.
+          </div>
+
+          <div class="scene-divider">· · ·</div>
+
+          <p>Оставшись один перед рассветом, Фауст в глубоком отчаянии берёт с полки старинную склянку с ядом, готовый шагнуть за грань земного знания. В этот миг за окном торжественно раздаются колокола и хор ангелов, возвещающих пасхальное утро: «Христос воскрес!». Звук колоколов возвращает ему воспоминание о чистом детстве, слезах весенней молитвы и тихом тепле жизни. Сосуд с ядом опускается на стол — земля снова удерживает своего сына.</p>
+        </div>
+
+        <section class="footnotes-section" aria-labelledby="fn-heading">
+          <h2 class="footnotes-title" id="fn-heading">Примечания</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="fn-num">1</span><span class="fn-text">Перечислены четыре классических факультета средневекового университета: философия, юриспруденция, медицина и теология. Фауст получил звания по всем четырём, но пришёл к выводу о границах чисто книжной науки.</span></li>
+            <li id="fn-2"><span class="fn-num">2</span><span class="fn-text">Вагнер — ученик и помощник (фамулус) учёного, традиционный персонаж народной легенды о Фаусте. У Гёте он становится образцом добросовестного, но духовно ограниченного книжника.</span></li>
+          </ol>
+        </section>
+
+        <div class="scene-actions">
+          <div class="action-group">
+            <button type="button" class="action-btn" id="bookmarkBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg><span>В закладки</span></button>
+            <button type="button" class="action-btn" id="markReadBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Отметить прочитанным</span></button>
+          </div>
+          <a href="index.html" class="action-btn">Все разделы</a>
+        </div>
+
+        <nav class="scene-pager" aria-label="Переход между разделами">
+          <a href="03-prolog-na-nebesah.html" class="pager-link" id="prevSceneLink"><span class="pager-label">← Назад</span><span class="pager-title">Пролог на небесах</span></a>
+          <a href="05-u-gorodskih-vorot.html" class="pager-link is-next" id="nextSceneLink"><span class="pager-label">Далее →</span><span class="pager-title">У городских ворот</span></a>
+        </nav>
+      </article>
+    </main>
+
+    <div class="fn-toast" id="fnToast" role="status" aria-live="polite"><div class="fn-toast-head"><span id="fnToastNum">Примечание</span><button type="button" class="fn-toast-close" id="fnToastClose">Закрыть</button></div><div id="fnToastBody"></div></div>
+    <div class="toc-backdrop" id="tocBackdrop"></div>
+    <aside class="toc-drawer" id="tocDrawer" aria-label="Оглавление книги"><div class="toc-drawer-head"><span class="toc-drawer-title">Оглавление</span><button type="button" class="icon-btn" id="tocCloseBtn" aria-label="Закрыть оглавление">✕</button></div><div class="toc-drawer-body" id="tocDrawerBody"></div></aside>
+    <div class="search-backdrop" id="searchBackdrop" role="dialog" aria-modal="true" aria-label="Поиск по изданию"><div class="search-dialog"><div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><input type="search" class="search-input" id="searchInput" placeholder="Поиск по сценам, именам и цитатам…" autocomplete="off" /><button type="button" class="search-close" id="searchCloseBtn">Esc</button></div><div class="search-results" id="searchResults"></div></div></div>
+    <script src="assets/search-index.js" defer></script>
+    <script src="assets/reader.js" defer></script>
+  </body>
+</html>

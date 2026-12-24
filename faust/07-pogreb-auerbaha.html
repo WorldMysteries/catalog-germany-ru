@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Погреб Ауэрбаха и Кухня ведьмы — Фауст — И. В. Гёте</title>
+    <meta name="description" content="Сцены «Погреб Ауэрбаха в Лейпциге» и «Кухня ведьмы» из первой части трагедии Гёте «Фауст»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('faust_reader_prefs_v1') || '{}');
+        if (p.theme === 'sepia' || p.theme === 'night') document.documentElement.setAttribute('data-theme', p.theme);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/reader.css" />
+  </head>
+  <body data-scene-id="pogreb-auerbaha">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn" id="tocOpenBtn" aria-label="Открыть оглавление" aria-expanded="false" aria-controls="tocDrawer"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="15" y2="17"></line></svg></button>
+          <a href="index.html" class="brand-mark">Фауст</a>
+        </div>
+        <nav class="site-nav" aria-label="Основная навигация"><a href="index.html">Оглавление</a><a href="characters.html">Герои</a><a href="notes.html">Словарь</a><a href="about.html">О книге</a><a href="bookmarks.html">Закладки</a></nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по изданию"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><span class="kbd-hint" aria-hidden="true">/</span></button>
+          <div class="settings-anchor">
+            <button type="button" class="icon-btn" id="settingsOpenBtn" aria-label="Настройки чтения" aria-expanded="false" aria-controls="settingsPopover"><span style="font-family: var(--font-display); font-size: 18px; font-weight: 600;">Аа</span></button>
+            <div class="settings-popover" id="settingsPopover" role="dialog" aria-label="Настройки чтения">
+              <div class="settings-group"><div class="settings-label"><span>Оформление</span></div><div class="segmented"><button type="button" data-set-theme="paper" class="is-active">Бумага</button><button type="button" data-set-theme="sepia">Сепия</button><button type="button" data-set-theme="night">Ночь</button></div></div>
+              <div class="settings-group"><div class="settings-label"><span>Размер шрифта</span><span class="settings-value" data-font-display>19 px</span></div><div class="font-stepper"><button type="button" data-font-step="-1">A−</button><span data-font-display>19 px</span><button type="button" data-font-step="1">A+</button></div></div>
+              <div class="settings-group"><div class="settings-label"><span>Ширина строки</span></div><div class="segmented"><button type="button" data-set-measure="narrow">Узкая</button><button type="button" data-set-measure="normal" class="is-active">Средняя</button><button type="button" data-set-measure="wide">Широкая</button></div></div>
+              <div class="settings-group"><button type="button" class="toggle-row" data-toggle-lines aria-pressed="false"><span>Нумерация стихов</span><span class="toggle-state">Выкл</span></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="readingProgressFill"></div></div>
+    </header>
+
+    <main class="reader-layout">
+      <article class="reader-article">
+        <nav class="breadcrumbs" aria-label="Путь"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Часть первая</span><span aria-hidden="true">/</span><span>Погреб Ауэрбаха и Кухня ведьмы</span></nav>
+        <header class="scene-header">
+          <div class="scene-kicker">04 · Часть первая</div>
+          <h1 class="scene-title">Погреб Ауэрбаха и Кухня ведьмы</h1>
+          <p class="scene-original">Auerbachs Keller · Hexenküche</p>
+          <div class="scene-meta"><span>Изложение и разбор</span><span aria-hidden="true">·</span><span>Лейпциг · Преображение</span><span aria-hidden="true">·</span><span>4 мин чтения</span></div>
+        </header>
+
+        <div class="reading-body">
+          <p class="drop-cap">Первым делом Мефистофель пытается развлечь Фауста в «малом мире» — шумном и беззаботном студенческом пиру. Он переносит его в знаменитый лейпцигский погреб Ауэрбаха,<button type="button" class="fn-ref" data-fn="1" aria-label="Примечание 1">1</button> где четверо весёлых гуляк — Фрош, Брандер, Зибель и Альтмайер — поют заздравные и сатирические песни, включая «Песню о блохе».</p>
+
+          <p>Чтобы удивить компанию, Мефистофель сверлит дырочки в дубовом столе и выпускает из него вино разных сортов. Но едва капля проливается на пол, вспыхивает синее пламя, и между одураченными студентами вспыхивает потасовка. Фаусту скучно: грубая забава и дешёвые фокусы не способны тронуть его душу.</p>
+
+          <div class="scene-divider">· · ·</div>
+
+          <p>Тогда Мефистофель ведёт своего спутника в дымное логово — <strong>Кухню ведьмы</strong>, где над огромным котлом хлопочут обезьяны-мартышки. Здесь Фаусту предстоит вернуть утраченную юность. В старинном волшебном зеркале он впервые видит пленительный женский образ,<button type="button" class="fn-ref" data-fn="2" aria-label="Примечание 2">2</button> от которого не может оторвать взгляда.</p>
+
+          <div class="editorial-bridge">
+            <strong>Эликсир молодости.</strong> Вернувшаяся ведьма поначалу не узнаёт Мефистофеля без копыт и рогов, но после окрика покорно наливает Фаусту чашу волшебного напитка. Под звуки загадочной «таблицы умножения ведьмы» учёный осушает кубок — и выходит в мир помолодевшим, готовым к главному чувству своей жизни.
+          </div>
+        </div>
+
+        <section class="footnotes-section" aria-labelledby="fn-heading">
+          <h2 class="footnotes-title" id="fn-heading">Примечания</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="fn-num">1</span><span class="fn-text">В погребе Ауэрбаха в Лейпциге Гёте часто бывал в студенческие годы; сохранившаяся там старинная фреска XVI века изображает Фауста, выезжающего верхом на винной бочке.</span></li>
+            <li id="fn-2"><span class="fn-num">2</span><span class="fn-text">Напиток ведьмы обостряет стремление Фауста к идеальной красоте, предвещая и встречу с земной Маргаритой, и будущее появление античной Елены во второй части трагедии.</span></li>
+          </ol>
+        </section>
+
+        <div class="scene-actions">
+          <div class="action-group">
+            <button type="button" class="action-btn" id="bookmarkBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"></path></svg><span>В закладки</span></button>
+            <button type="button" class="action-btn" id="markReadBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Отметить прочитанным</span></button>
+          </div>
+          <a href="index.html" class="action-btn">Все разделы</a>
+        </div>
+
+        <nav class="scene-pager" aria-label="Переход между разделами">
+          <a href="06-kabinet-fausta.html" class="pager-link" id="prevSceneLink"><span class="pager-label">← Назад</span><span class="pager-title">Кабинет Фауста</span></a>
+          <a href="08-vecher-ulica.html" class="pager-link is-next" id="nextSceneLink"><span class="pager-label">Далее →</span><span class="pager-title">Улица и Вечер</span></a>
+        </nav>
+      </article>
+    </main>
+
+    <div class="fn-toast" id="fnToast" role="status" aria-live="polite"><div class="fn-toast-head"><span id="fnToastNum">Примечание</span><button type="button" class="fn-toast-close" id="fnToastClose">Закрыть</button></div><div id="fnToastBody"></div></div>
+    <div class="toc-backdrop" id="tocBackdrop"></div>
+    <aside class="toc-drawer" id="tocDrawer" aria-label="Оглавление книги"><div class="toc-drawer-head"><span class="toc-drawer-title">Оглавление</span><button type="button" class="icon-btn" id="tocCloseBtn" aria-label="Закрыть оглавление">✕</button></div><div class="toc-drawer-body" id="tocDrawerBody"></div></aside>
+    <div class="search-backdrop" id="searchBackdrop" role="dialog" aria-modal="true" aria-label="Поиск по изданию"><div class="search-dialog"><div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><input type="search" class="search-input" id="searchInput" placeholder="Поиск по сценам, именам и цитатам…" autocomplete="off" /><button type="button" class="search-close" id="searchCloseBtn">Esc</button></div><div class="search-results" id="searchResults"></div></div></div>
+    <script src="assets/search-index.js" defer></script>
+    <script src="assets/reader.js" defer></script>
+  </body>
+</html>

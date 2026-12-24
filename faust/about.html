@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О произведении — Фауст</title>
+    <meta name="description" content="История создания трагедии Иоганна Вольфганга Гёте «Фауст» и сведения о переводе Н. А. Холодковского." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('faust_reader_prefs_v1') || '{}');
+        if (p.theme === 'sepia' || p.theme === 'night') document.documentElement.setAttribute('data-theme', p.theme);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/reader.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn" id="tocOpenBtn" aria-label="Открыть оглавление" aria-expanded="false" aria-controls="tocDrawer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="15" y2="17"></line></svg>
+          </button>
+          <a href="index.html" class="brand-mark">Фауст</a>
+        </div>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="characters.html">Герои</a>
+          <a href="notes.html">Словарь</a>
+          <a href="about.html" aria-current="page">О книге</a>
+          <a href="bookmarks.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по изданию">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+            <span class="kbd-hint" aria-hidden="true">/</span>
+          </button>
+          <div class="settings-anchor">
+            <button type="button" class="icon-btn" id="settingsOpenBtn" aria-label="Настройки чтения" aria-expanded="false" aria-controls="settingsPopover">
+              <span style="font-family: var(--font-display); font-size: 18px; font-weight: 600;">Аа</span>
+            </button>
+            <div class="settings-popover" id="settingsPopover" role="dialog" aria-label="Настройки чтения">
+              <div class="settings-group">
+                <div class="settings-label"><span>Оформление</span></div>
+                <div class="segmented">
+                  <button type="button" data-set-theme="paper" class="is-active">Бумага</button>
+                  <button type="button" data-set-theme="sepia">Сепия</button>
+                  <button type="button" data-set-theme="night">Ночь</button>
+                </div>
+              </div>
+              <div class="settings-group">
+                <div class="settings-label"><span>Размер шрифта</span><span class="settings-value" data-font-display>19 px</span></div>
+                <div class="font-stepper">
+                  <button type="button" data-font-step="-1">A−</button>
+                  <span data-font-display>19 px</span>
+                  <button type="button" data-font-step="1">A+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="ref-article">
+      <nav class="breadcrumbs" aria-label="Путь">
+        <a href="index.html">Главная</a>
+        <span aria-hidden="true">/</span>
+        <span>О произведении</span>
+      </nav>
+
+      <header class="ref-header">
+        <h1 class="ref-title">О произведении</h1>
+        <p class="ref-lead">Шесть десятилетий замысла: от юношеского наброска «Прафауста» до запечатанной рукописи второй части, опубликованной уже после смерти Гёте.</p>
+      </header>
+
+      <article class="prose-section">
+        <p class="drop-cap">Иоганн Вольфганг Гёте работал над «Фаустом» почти всю свою сознательную жизнь — с начала 1770-х годов до лета 1831-го. Народная книга XVI века об учёном чернокнижнике, продающем душу дьяволу, превратилась под пером поэта в философскую драму о человеческом познании, сомнении, любви и стремлении к действию.</p>
+
+        <h2>Основные этапы создания</h2>
+        <p>В 1773–1775 годах возникает так называемый «Прафауст» (<em>Urfaust</em>) — ранняя редакция, в которой уже были заложены первые монологи учёного и почти вся трагедия Гретхен. В 1790 году выходит «Фауст. Фрагмент», а к 1808 году завершается первая часть в том виде, в котором её знает мир.</p>
+        <p>Вторую часть, охватывающую античную мифологию, императорский двор, создание искусственного человека и осушение морских берегов, Гёте закончил за несколько месяцев до кончины и завещал напечатать после смерти (1832).</p>
+
+        <h2>О переводе и составе настоящего издания</h2>
+        <p>Поэтические фрагменты и полные стихотворные тексты приведены в классическом переводе <strong>Николая Александровича Холодковского</strong> (1858–1921), перешедшем в общественное достояние. За свой труд переводчик был удостоен Пушкинской премии Императорской Академии наук.</p>
+        <p>Чтобы книга оставалась цельной и удобной для вдумчивого чтения, короткие лирические шедевры («Посвящение», «Комната Гретхен», баллада «Король в Фуле») даны полностью, а масштабные драматические акты сопровождаются точными редакторскими связками и краткими примечаниями.</p>
+
+        <h2>Подсказки для удобного чтения</h2>
+        <p>В верхней строке можно переключить оттенок страницы — «Бумага», «Сепия» или «Ночь», подобрать размер шрифта, ширину строки и включить нумерацию стихов. Клавиша <strong>/</strong> открывает поиск по сценам и цитатам, а стрелки <strong>←</strong> и <strong>→</strong> перелистывают соседние главы. Закладки и отметки о прочтении сохраняются автоматически в вашем браузере.</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>И. В. Гёте · «Фауст» · Перевод Н. А. Холодковского</span>
+        <div class="footer-links">
+          <a href="index.html">Оглавление</a>
+          <a href="characters.html">Герои</a>
+          <a href="notes.html">Словарь</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toc-backdrop" id="tocBackdrop"></div>
+    <aside class="toc-drawer" id="tocDrawer" aria-label="Оглавление книги">
+      <div class="toc-drawer-head">
+        <span class="toc-drawer-title">Оглавление</span>
+        <button type="button" class="icon-btn" id="tocCloseBtn" aria-label="Закрыть оглавление">✕</button>
+      </div>
+      <div class="toc-drawer-body" id="tocDrawerBody"></div>
+    </aside>
+
+    <div class="search-backdrop" id="searchBackdrop" role="dialog" aria-modal="true" aria-label="Поиск по изданию">
+      <div class="search-dialog">
+        <div class="search-input-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input type="search" class="search-input" id="searchInput" placeholder="Поиск по сценам, именам и цитатам…" autocomplete="off" />
+          <button type="button" class="search-close" id="searchCloseBtn">Esc</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <script src="assets/search-index.js" defer></script>
+    <script src="assets/reader.js" defer></script>
+  </body>
+</html>

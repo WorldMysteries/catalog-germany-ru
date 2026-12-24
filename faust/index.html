@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Фауст — Иоганн Вольфганг Гёте</title>
+    <meta name="description" content="Книжное издание трагедии Иоганна Вольфганга Гёте «Фауст» в переводе Н. А. Холодковского с примечаниями, гравюрами, поиском и настройками чтения." />
+    <meta property="og:title" content="Фауст — Иоганн Вольфганг Гёте" />
+    <meta property="og:description" content="Трагедия «Фауст» в классическом переводе Н. А. Холодковского с оглавлением, комментариями и удобным чтением." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('faust_reader_prefs_v1') || '{}');
+        if (p.theme === 'sepia' || p.theme === 'night') document.documentElement.setAttribute('data-theme', p.theme);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/reader.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn" id="tocOpenBtn" aria-label="Открыть оглавление" aria-expanded="false" aria-controls="tocDrawer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="15" y2="17"></line></svg>
+          </button>
+          <a href="index.html" class="brand-mark">Фауст</a>
+        </div>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html" aria-current="page">Оглавление</a>
+          <a href="characters.html">Герои</a>
+          <a href="notes.html">Словарь</a>
+          <a href="about.html">О книге</a>
+          <a href="bookmarks.html">Закладки</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по изданию">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+            <span class="kbd-hint" aria-hidden="true">/</span>
+          </button>
+
+          <div class="settings-anchor">
+            <button type="button" class="icon-btn" id="settingsOpenBtn" aria-label="Настройки чтения" aria-expanded="false" aria-controls="settingsPopover">
+              <span style="font-family: var(--font-display); font-size: 18px; font-weight: 600;">Аа</span>
+            </button>
+            <div class="settings-popover" id="settingsPopover" role="dialog" aria-label="Настройки чтения">
+              <div class="settings-group">
+                <div class="settings-label"><span>Оформление</span></div>
+                <div class="segmented" role="group" aria-label="Тема чтения">
+                  <button type="button" data-set-theme="paper" class="is-active">Бумага</button>
+                  <button type="button" data-set-theme="sepia">Сепия</button>
+                  <button type="button" data-set-theme="night">Ночь</button>
+                </div>
+              </div>
+              <div class="settings-group">
+                <div class="settings-label"><span>Размер шрифта</span><span class="settings-value" data-font-display>19 px</span></div>
+                <div class="font-stepper">
+                  <button type="button" data-font-step="-1" aria-label="Уменьшить шрифт">A−</button>
+                  <span data-font-display>19 px</span>
+                  <button type="button" data-font-step="1" aria-label="Увеличить шрифт">A+</button>
+                </div>
+              </div>
+              <div class="settings-group">
+                <div class="settings-label"><span>Ширина строки</span></div>
+                <div class="segmented" role="group" aria-label="Ширина колонки">
+                  <button type="button" data-set-measure="narrow">Узкая</button>
+                  <button type="button" data-set-measure="normal" class="is-active">Средняя</button>
+                  <button type="button" data-set-measure="wide">Широкая</button>
+                </div>
+              </div>
+              <div class="settings-group">
+                <button type="button" class="toggle-row" data-toggle-lines aria-pressed="false">
+                  <span>Нумерация стихов</span>
+                  <span class="toggle-state">Выкл</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-edition">
+        <div>
+          <p class="hero-kicker">
+            <span>Немецкая литература</span>
+            <span aria-hidden="true">·</span>
+            <span>Трагедия</span>
+            <span aria-hidden="true">·</span>
+            <span>1808 / 1832</span>
+          </p>
+          <h1 class="hero-title">Фауст</h1>
+          <p class="hero-subtitle">Иоганн Вольфганг Гёте</p>
+          <p class="hero-lead">
+            Издание для неспешного чтения в классическом русском переводе Николая Александровича Холодковского (1878). Тринадцать глав-сцен собраны в удобной последовательности с подстрочными примечаниями, гравюрами и словарём имён.
+          </p>
+
+          <div class="hero-actions">
+            <a href="01-posvyashchenie.html" class="btn-primary">Читать с начала</a>
+            <a href="#contents" class="btn-secondary">К оглавлению</a>
+          </div>
+
+          <dl class="dossier-grid">
+            <div class="dossier-item">
+              <dt>Переводчик</dt>
+              <dd>Н. А. Холодковский (1858–1921)</dd>
+            </div>
+            <div class="dossier-item">
+              <dt>Оригинал</dt>
+              <dd>Faust. Eine Tragödie</dd>
+            </div>
+            <div class="dossier-item">
+              <dt>Годы работы Гёте</dt>
+              <dd>1773–1831</dd>
+            </div>
+            <div class="dossier-item">
+              <dt>Состав издания</dt>
+              <dd>13 глав · словарь · комментарии</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="cover-frame">
+          <img src="src/assets/images/faust_cover_etching_1798141845689.jpg" alt="Гравюра: кабинет доктора Фауста ночью при свете свечи" referrerpolicy="no-referrer" />
+          <figcaption class="cover-caption">Фронтиспис. Доктор Фауст в своей готической келье</figcaption>
+        </figure>
+      </section>
+
+      <aside class="resume-strip" id="resumeStrip" aria-label="Продолжить чтение">
+        <div>
+          <div class="resume-meta" id="resumeMeta">Вы остановились здесь</div>
+          <div class="resume-title" id="resumeTitle">Посвящение</div>
+        </div>
+        <a href="01-posvyashchenie.html" class="btn-primary" id="resumeLink">Продолжить чтение</a>
+      </aside>
+
+      <section class="section-block" id="contents" aria-labelledby="contents-heading">
+        <div class="section-heading-row">
+          <h2 class="section-title" id="contents-heading">Оглавление</h2>
+          <span class="section-note" id="editionReadCount">13 разделов</span>
+        </div>
+
+        <ol class="contents-list">
+          <li class="contents-row">
+            <a class="contents-link" href="01-posvyashchenie.html">
+              <span class="contents-num">I</span>
+              <span class="contents-name">Посвящение<span class="contents-sub">Zueignung</span></span>
+              <span class="contents-desc">Лирическое обращение поэта к «туманным виденьям» юности.</span>
+              <span class="contents-meta" data-scene-status="posvyashchenie">Полный текст · 3 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="02-prolog-v-teatre.html">
+              <span class="contents-num">II</span>
+              <span class="contents-name">Пролог в театре<span class="contents-sub">Vorspiel auf dem Theater</span></span>
+              <span class="contents-desc">Спор Директора, Поэта и Комика о природе театра и зрителя.</span>
+              <span class="contents-meta" data-scene-status="prolog-v-teatre">Ключевые сцены · 4 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="03-prolog-na-nebesah.html">
+              <span class="contents-num">III</span>
+              <span class="contents-name">Пролог на небесах<span class="contents-sub">Prolog im Himmel</span></span>
+              <span class="contents-desc">Песнь трёх архангелов и спор Господа с Мефистофелем о человеке.</span>
+              <span class="contents-meta" data-scene-status="prolog-na-nebesah">Ключевые сцены · 5 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="04-noch.html">
+              <span class="contents-num">01</span>
+              <span class="contents-name">Ночь<span class="contents-sub">Nacht</span></span>
+              <span class="contents-desc">Монолог Фауста в келье, беседа с Вагнером и пасхальный колокольный звон.</span>
+              <span class="contents-meta" data-scene-status="noch">Ключевые сцены · 6 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="05-u-gorodskih-vorot.html">
+              <span class="contents-num">02</span>
+              <span class="contents-name">У городских ворот<span class="contents-sub">Vor dem Tor</span></span>
+              <span class="contents-desc">Весенняя прогулка за городом, «две души» и встреча с чёрным пуделем.</span>
+              <span class="contents-meta" data-scene-status="u-gorodskih-vorot">Ключевые сцены · 5 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="06-kabinet-fausta.html">
+              <span class="contents-num">03</span>
+              <span class="contents-name">Кабинет Фауста<span class="contents-sub">Studierzimmer</span></span>
+              <span class="contents-desc">Перевод Логоса, явление Мефистофеля и заключение пари.</span>
+              <span class="contents-meta" data-scene-status="kabinet-fausta">Ключевые сцены · 7 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="07-pogreb-auerbaha.html">
+              <span class="contents-num">04</span>
+              <span class="contents-name">Погреб Ауэрбаха и Кухня ведьмы<span class="contents-sub">Auerbachs Keller · Hexenküche</span></span>
+              <span class="contents-desc">Лейпцигское застолье со студентами и волшебный напиток молодости.</span>
+              <span class="contents-meta" data-scene-status="pogreb-auerbaha">Разбор сцены · 4 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="08-vecher-ulica.html">
+              <span class="contents-num">05</span>
+              <span class="contents-name">Улица и Вечер<span class="contents-sub">Straße · Abend</span></span>
+              <span class="contents-desc">Первая встреча с Маргаритой и полная баллада «Король в Фуле».</span>
+              <span class="contents-meta" data-scene-status="vecher-ulica">Баллада и сцены · 5 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="09-sad.html">
+              <span class="contents-num">06</span>
+              <span class="contents-name">Сад<span class="contents-sub">Garten</span></span>
+              <span class="contents-desc">Тихий вечер в саду Марты Швердтлейн и зарождение любви Гретхен.</span>
+              <span class="contents-meta" data-scene-status="sad">Разбор сцены · 4 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="10-komnata-grethen.html">
+              <span class="contents-num">07</span>
+              <span class="contents-name">Комната Гретхен<span class="contents-sub">Gretchens Stube</span></span>
+              <span class="contents-desc">Полный текст песни Маргариты за прялкой «Покоя нет, душа скорбит».</span>
+              <span class="contents-meta" data-scene-status="komnata-grethen">Полный текст · 3 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="11-valpurgieva-noch.html">
+              <span class="contents-num">08</span>
+              <span class="contents-name">Вальпургиева ночь<span class="contents-sub">Walpurgisnacht</span></span>
+              <span class="contents-desc">Подъём на вершину Броккена в ночь на первое мая и тревожное видение.</span>
+              <span class="contents-meta" data-scene-status="valpurgieva-noch">Разбор сцены · 4 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="12-tyurma.html">
+              <span class="contents-num">09</span>
+              <span class="contents-name">Тюрьма<span class="contents-sub">Kerker</span></span>
+              <span class="contents-desc">Последняя встреча Фауста и Маргариты и голос свыше.</span>
+              <span class="contents-meta" data-scene-status="tyurma">Ключевые сцены · 5 мин</span>
+            </a>
+          </li>
+          <li class="contents-row">
+            <a class="contents-link" href="13-chast-vtoraya.html">
+              <span class="contents-num">Эпилог</span>
+              <span class="contents-name">Часть вторая: обзор и финал<span class="contents-sub">Faust. Zweiter Teil</span></span>
+              <span class="contents-desc">Путь к свободному труду и итоговые слова Фауста о «высшем миге».</span>
+              <span class="contents-meta" data-scene-status="chast-vtoraya">Обзор и стихи · 5 мин</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <blockquote class="epigraph-band">
+        <p class="epigraph-verse">«Часть вечной силы я, всегда желавший зла, творившей лишь благое.»</p>
+        <footer class="epigraph-source">Мефистофель · Кабинет Фауста · перевод Н. А. Холодковского</footer>
+      </blockquote>
+
+      <section class="section-block" aria-labelledby="companion-heading">
+        <div class="section-heading-row">
+          <h2 class="section-title" id="companion-heading">Справочный аппарат</h2>
+          <span class="section-note">К чтению трагедии</span>
+        </div>
+
+        <div class="companion-grid">
+          <a href="characters.html" class="companion-card">
+            <h3>Действующие лица</h3>
+            <p>Небесный пролог, земной круг Фауста и Маргариты, духи и аллегорические образы с переходом к нужным сценам.</p>
+          </a>
+          <a href="notes.html" class="companion-card">
+            <h3>Словарь и комментарии</h3>
+            <p>Краткие пояснения ключевых мотивов: Логос, Фула, Броккен, Вальпургиева ночь и русские переводы «Фауста».</p>
+          </a>
+          <a href="about.html" class="companion-card">
+            <h3>О произведении</h3>
+            <p>История создания от «Прафауста» до второй части 1832 года и заметка о переводе Н. А. Холодковского.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>И. В. Гёте · «Фауст» · Перевод Н. А. Холодковского (1878, общественное достояние)</span>
+        <div class="footer-links">
+          <a href="characters.html">Герои</a>
+          <a href="notes.html">Словарь</a>
+          <a href="about.html">О книге</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toc-backdrop" id="tocBackdrop"></div>
+    <aside class="toc-drawer" id="tocDrawer" aria-label="Оглавление книги">
+      <div class="toc-drawer-head">
+        <span class="toc-drawer-title">Оглавление</span>
+        <button type="button" class="icon-btn" id="tocCloseBtn" aria-label="Закрыть оглавление">✕</button>
+      </div>
+      <div class="toc-drawer-body" id="tocDrawerBody"></div>
+    </aside>
+
+    <div class="search-backdrop" id="searchBackdrop" role="dialog" aria-modal="true" aria-label="Поиск по изданию">
+      <div class="search-dialog">
+        <div class="search-input-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input type="search" class="search-input" id="searchInput" placeholder="Поиск по сценам, именам и цитатам…" autocomplete="off" />
+          <button type="button" class="search-close" id="searchCloseBtn">Esc</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <script src="assets/search-index.js" defer></script>
+    <script src="assets/reader.js" defer></script>
+  </body>
+</html>
