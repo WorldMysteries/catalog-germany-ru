@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кубок — Баллады · Шиллер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Баллады Шиллера</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="kubok.html" class="active">Баллады</a><a href="geroi-i-obrazy.html">Образы</a><a href="sravnenie.html">С Гёте</a><a href="istoriya.html">1797 год</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Кубок</span></nav>
+        <p class="chapter-eyebrow">Баллада · 1797 · Der Taucher</p>
+        <h1>Кубок</h1>
+        <p class="chapter-lead">Прекрасная и суровая притча о границе между отвагой и безумным вызовом судьбе.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="kubok.html" data-page-title="Кубок (Der Taucher)" data-page-url="kubok.html">В закладки</button><span>Время чтения: ~4 минуты</span></div>
+      </header>
+
+      <div class="prose">
+        <p>Со скалы у берегов Сицилии король бросает золотой кубок в чёрный водоворот Харибды и обещает подарить его тому, кто осмелится достать сокровище. Опытные рыцари молчат — и только безымянный молодой оруженосец бросается в ревущую пучину.</p>
+        <p>Вопреки отчаянию толпы юноша выплывает живым и приносит кубок к ногам монарха. Он рассказывает о леденящем ужасе морского дна, о бездне, где нет человеческого слова, и о чудовищах во тьме. Но королю мало чуда: разжигая азарт, он снова швыряет кубок в море и обещает руку дочери тому, кто спустится второй раз.</p>
+
+        <div class="quote-card">
+          <blockquote>«Кто отважится, рыцарь или паж, нырнуть в эту пучину? Золотой кубок бросаю я вниз — уже проглотила его чёрная пасть.»</blockquote>
+          <p class="quote-orig">«Wer wagt es, Rittersmann oder Knapp, / Zu tauchen in diesen Schlund? / Einen goldnen Becher werf ich hinab, / Verschlungen schon hat ihn der schwarze Mund.»</p>
+          <div class="quote-footer"><span>Первая строфа баллады «Кубок» (1797)</span><button type="button" class="btn btn-sm" data-copy-quote>Копировать</button></div>
+        </div>
+
+        <p>Ослеплённый надеждой на любовь и славу, юноша снова прыгает — но на этот раз бездна не возвращает его. Баллада основана на старинной сицилийской легенде о ныряльщике Кола Пеше (<em>Colapesce</em>), о которой Шиллер позже узнал уже после окончания стихотворения.</p>
+        <div class="motif-tags"><span class="tag tag-accent">Харибда</span><span class="tag tag-gold">Испытание гордыни</span><span class="tag">1797</span></div>
+      </div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="index.html"><div class="nav-dir">← Назад</div><div class="nav-title">Оглавление издания</div></a>
+        <a class="nav-card next" href="perchatka.html"><div class="nav-dir">Далее →</div><div class="nav-title">Перчатка</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="perchatka.html">Перчатка</a><a href="geroi-i-obrazy.html">Образы</a></div><p class="footer-note">Издание-путеводитель по балладам Фридриха Шиллера.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

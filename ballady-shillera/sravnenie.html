@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шиллер и Гёте — Баллады · Шиллер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Баллады Шиллера</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="kubok.html">Баллады</a><a href="geroi-i-obrazy.html">Образы</a><a href="sravnenie.html" class="active">С Гёте</a><a href="istoriya.html">1797 год</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Шиллер и Гёте</span></nav>
+        <p class="chapter-eyebrow">Сравнительный разбор</p>
+        <h1>Шиллер и Гёте: два взгляда на балладу</h1>
+        <p class="chapter-lead">Плодотворная дружба двух классиков родила в 1797 году редкий диалог — и показала, насколько разными бывают поэтические миры.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="sravnenie.html" data-page-title="Шиллер и Гёте: сравнение" data-page-url="sravnenie.html">В закладки</button><span>Время чтения: ~4 минуты</span></div>
+      </header>
+
+      <div class="prose">
+        <p>В ходе «года баллад» Шиллер и Гёте обменивались сюжетами и письмами почти каждую неделю. Гёте подарил Шиллеру замысел «Ивиковых журавлей», а сам в это же время писал «Ученика чародея» и «Коринфскую невесту».</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Черта</th>
+                <th>Баллады Шиллера</th>
+                <th>Баллады Гёте</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Главный стержень</td>
+                <td>Нравственный выбор, идея долга, чести и справедливости</td>
+                <td>Живая природа, стихийное чувство, тайна мира</td>
+              </tr>
+              <tr>
+                <td>Характер героя</td>
+                <td>Символический образ, испытывающий предел человеческой воли</td>
+                <td>Пластичный, земной и конкретный человек</td>
+              </tr>
+              <tr>
+                <td>Роль сверхъестественного</td>
+                <td>Средство показать высший закон и совесть</td>
+                <td>Древняя природная или фольклорная сила</td>
+              </tr>
+              <tr>
+                <td>Примеры 1797 года</td>
+                <td>«Кубок», «Перчатка», «Ивиковы журавли», «Поликратов перстень»</td>
+                <td>«Ученик чародея», «Кладоискатель», «Коринфская невеста»</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-box">
+          <h3>Общее наследие</h3>
+          <p>Несмотря на различие темпераментов, оба поэта вывели балладу из простого пересказа легенды на уровень большой философской лирики — где напряжённый сюжет держит внимание с первой строфы до последней.</p>
+        </div>
+        <div class="motif-tags"><span class="tag tag-accent">Веймарский диалог</span><span class="tag tag-gold">Гёте и Шиллер</span></div>
+      </div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="geroi-i-obrazy.html"><div class="nav-dir">← Назад</div><div class="nav-title">Герои и символы</div></a>
+        <a class="nav-card next" href="istoriya.html"><div class="nav-dir">Далее →</div><div class="nav-title">«Год баллад» (1797)</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="geroi-i-obrazy.html">Образы</a><a href="istoriya.html">1797 год</a></div><p class="footer-note">Издание-путеводитель по балладам Фридриха Шиллера.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

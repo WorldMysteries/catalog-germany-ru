@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Герои и символы — Баллады · Шиллер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Баллады Шиллера</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="kubok.html">Баллады</a><a href="geroi-i-obrazy.html" class="active">Образы</a><a href="sravnenie.html">С Гёте</a><a href="istoriya.html">1797 год</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Герои и символы</span></nav>
+        <p class="chapter-eyebrow">Словарь цикла</p>
+        <h1>Герои и символы баллад</h1>
+        <p class="chapter-lead">От античных мифов до рыцарских легенд — ключевые персонажи и знаки судьбы с поиском и фильтром.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="geroi-i-obrazy.html" data-page-title="Герои и символы" data-page-url="geroi-i-obrazy.html">В закладки</button><span>9 статей</span></div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по имени, балладе или символу…" aria-label="Поиск по героям и символам">
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Категории образов">
+        <button type="button" class="tab-btn is-active" data-role-filter="all">Все (9)</button>
+        <button type="button" class="tab-btn" data-role-filter="antiquity">Античность (3)</button>
+        <button type="button" class="tab-btn" data-role-filter="medieval">Средневековье (3)</button>
+        <button type="button" class="tab-btn" data-role-filter="symbols">Символы судьбы (3)</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-role-cat="antiquity">
+          <div class="glossary-head"><h3>Поликрат и Амасис</h3><span class="glossary-role">«Поликратов перстень»</span></div>
+          <p>Правитель Самоса, ослеплённый безоблачной удачей, и мудрый египетский царь, умеющий читать предупреждения судьбы. Их диалог раскрывает античную идею меры и возмездия за чрезмерную гордыню.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="antiquity">
+          <div class="glossary-head"><h3>Поэт Ивик</h3><span class="glossary-role">«Ивиковы журавли»</span></div>
+          <p>Певец, чья гибель становится испытанием для всего греческого мира. Его имя и память оживают через искусство и пролетающую стаю птиц, настигая убийц среди многотысячного театра.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="antiquity">
+          <div class="glossary-head"><h3>Мёр и Дионисий</h3><span class="glossary-role">«Порука»</span></div>
+          <p>Непреклонный друг, готовый умереть за данное слово, и подозрительный тиран Сиракуз, побеждённый не мечом, а величием человеческой верности.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="medieval">
+          <div class="glossary-head"><h3>Безымянный паж</h3><span class="glossary-role">«Кубок»</span></div>
+          <p>Отважный юноша, осмелившийся спуститься в пучину Харибды ради чести и любви. Его трагедия — напоминание о том, как легко азарт и власть превращают подвиг в бессмысленную жертву.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="medieval">
+          <div class="glossary-head"><h3>Рыцарь Делорж</h3><span class="glossary-role">«Перчатка»</span></div>
+          <p>Образец холодного, трезвого достоинства. Доказав свою смелость перед лицом хищников, он отказывается быть игрушкой в руках капризной Кунигунды.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="medieval">
+          <div class="glossary-head"><h3>Рыцарь Тогенбург</h3><span class="glossary-role">«Рыцарь Тогенбург»</span></div>
+          <p>Герой тихой, отрешённой верности. Он не ищет мести или жалости, а до самой смерти хранит светлый образ возлюбленной, глядя на окно её кельи.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="symbols">
+          <div class="glossary-head"><h3>Золотой кубок</h3><span class="glossary-role">Символ искушения</span></div>
+          <p>Драгоценная награда, брошенная в Харибду. Соединяет красоту славы и бездну смертельной опасности, в которую монарх толкает чужую жизнь.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="symbols">
+          <div class="glossary-head"><h3>Хор Эринний</h3><span class="glossary-role">Символ совести</span></div>
+          <p>Грозные богини мщения в коринфском театре. В балладе Шиллера они воплощают силу искусства, способного пронзить самую чёрствую душу и заставить преступника выдать себя.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="symbols">
+          <div class="glossary-head"><h3>Возвращённый перстень</h3><span class="glossary-role">Символ рока</span></div>
+          <p>Жертва, которую море не принимает. Превращает дар судьбы в грозный знак того, что грядущую катастрофу уже невозможно откупить.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По вашему запросу ничего не найдено. Попробуйте изменить слова поиска или вкладку.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="poruka.html"><div class="nav-dir">← Назад</div><div class="nav-title">Порука</div></a>
+        <a class="nav-card next" href="sravnenie.html"><div class="nav-dir">Далее →</div><div class="nav-title">Шиллер и Гёте</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="poruka.html">Порука</a><a href="sravnenie.html">С Гёте</a></div><p class="footer-note">Издание-путеводитель по балладам Фридриха Шиллера.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

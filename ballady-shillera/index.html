@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фридрих Шиллер — Баллады · Издание для чтения</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Баллады Шиллера</span></a><nav class="main-nav"><a href="index.html" class="active">Оглавление</a><a href="kubok.html">Баллады</a><a href="geroi-i-obrazy.html">Образы</a><a href="sravnenie.html">С Гёте</a><a href="istoriya.html">1797 год</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-eyebrow">Фридрих Шиллер · Год баллад (1797–1798)</p>
+      <h1>Баллады</h1>
+      <p class="hero-subtitle">Шесть знаменитых историй о долге, гордыне, рыцарской чести, дружбе и возмездии — созданных в творческом соревновании с Иоганном Вольфгангом Гёте.</p>
+      <div class="epigraph">
+        <blockquote>«Вы, журавли под небесами, я вас в свидетели зову!»</blockquote>
+        <cite>Фридрих Шиллер, «Ивиковы журавли» (перевод В. А. Жуковского)</cite>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="kubok.html">Начать чтение</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+      </div>
+    </section>
+
+    <section class="meta-strip" aria-label="Сведения об издании">
+      <div class="meta-item"><div class="meta-label">Автор</div><div class="meta-value">Фридрих Шиллер</div></div>
+      <div class="meta-item"><div class="meta-label">Главные годы</div><div class="meta-value">1797–1798</div></div>
+      <div class="meta-item"><div class="meta-label">В издании</div><div class="meta-value">6 баллад + разбор</div></div>
+      <div class="meta-item"><div class="meta-label">Альманах</div><div class="meta-value">Musen-Almanach</div></div>
+    </section>
+
+    <section class="bookmarks-panel" id="bookmarksPanel" hidden>
+      <h2>Ваши закладки</h2>
+      <ul class="bookmarks-list" id="bookmarksList"></ul>
+    </section>
+
+    <section id="toc">
+      <div class="section-header">
+        <h2>Оглавление</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Разделы оглавления">
+          <button type="button" class="tab-btn is-active" data-toc-filter="all">Все (9)</button>
+          <button type="button" class="tab-btn" data-toc-filter="ballads">Баллады (6)</button>
+          <button type="button" class="tab-btn" data-toc-filter="guide">Путеводитель (3)</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-toc-group="ballads">
+        <h3 class="toc-group-title">Избранные баллады</h3>
+        <ul class="toc-grid">
+          <li class="toc-card"><a href="kubok.html"><span class="toc-kicker">1797 · Der Taucher</span><h4 class="toc-title">Кубок</h4><p class="toc-desc">Юноша дважды ныряет в пучину Харибды за золотым кубком короля — плата за дерзость и тщеславие.</p><div class="toc-meta"><span>Сицилия</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="perchatka.html"><span class="toc-kicker">1797 · Der Handschuh</span><h4 class="toc-title">Перчатка</h4><p class="toc-desc">Рыцарь Делорж спускается на арену к диким зверям и холодно бросает перчатку в лицо даме.</p><div class="toc-meta"><span>Франция · Двор</span><span>~3 мин</span></div></a></li>
+          <li class="toc-card"><a href="polykratov-persten.html"><span class="toc-kicker">1797 · Polykrates</span><h4 class="toc-title">Поликратов перстень</h4><p class="toc-desc">Тирану Самоса везёт во всём — и именно это безмерное счастье пугает его друга-царя.</p><div class="toc-meta"><span>Самос</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="ivikovy-zhuravli.html"><span class="toc-kicker">1797 · Ibykus</span><h4 class="toc-title">Ивиковы журавли</h4><p class="toc-desc">Стая журавлей и хор Эринний в Коринфе заставляют убийц поэта выдать самих себя.</p><div class="toc-meta"><span>Коринф</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="rytsar-togenburg.html"><span class="toc-kicker">1797 · Toggenburg</span><h4 class="toc-title">Рыцарь Тогенбург</h4><p class="toc-desc">Молчаливая верность крестоносца, который до конца жизни смотрит на окно монастыря.</p><div class="toc-meta"><span>Швейцария</span><span>~3 мин</span></div></a></li>
+          <li class="toc-card"><a href="poruka.html"><span class="toc-kicker">1798 · Die Bürgschaft</span><h4 class="toc-title">Порука</h4><p class="toc-desc">Верность слову и дружбе побеждает бурю, разбойников и холодную жестокость тирана.</p><div class="toc-meta"><span>Сиракузы</span><span>~4 мин</span></div></a></li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="guide">
+        <h3 class="toc-group-title">Путеводитель по циклу</h3>
+        <ul class="toc-grid">
+          <li class="toc-card"><a href="geroi-i-obrazy.html"><span class="toc-kicker">Словарь</span><h4 class="toc-title">Герои и символы</h4><p class="toc-desc">От пажа и рыцаря Делоржа до Эринний и Поликратова перстня — с поиском и фильтром по эпохам.</p><div class="toc-meta"><span>9 статей</span><span>Справочник</span></div></a></li>
+          <li class="toc-card"><a href="sravnenie.html"><span class="toc-kicker">Разбор</span><h4 class="toc-title">Шиллер и Гёте</h4><p class="toc-desc">Два подхода к балладе: этическая притча о долге и свободе рядом с живой стихией природы.</p><div class="toc-meta"><span>Таблица</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="istoriya.html"><span class="toc-kicker">Контекст</span><h4 class="toc-title">«Год баллад» (1797)</h4><p class="toc-desc">Переписка друзей, «Альманах муз» 1798 года и знаменитые русские переложения Жуковского.</p><div class="toc-meta"><span>Хронология</span><span>~4 мин</span></div></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="kubok.html">Кубок</a><a href="perchatka.html">Перчатка</a><a href="ivikovy-zhuravli.html">Ивиковы журавли</a><a href="poruka.html">Порука</a><a href="sravnenie.html">С Гёте</a><a href="istoriya.html">1797 год</a></div><p class="footer-note">Издание-путеводитель по балладам Фридриха Шиллера (1797–1798). Для перелистывания разделов используйте клавиши ← и →.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
