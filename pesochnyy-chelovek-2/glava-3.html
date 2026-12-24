@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Глава третья. Разоблачение — Песочный человек — Гофман</title>
+<meta name="description" content="Э. Т. А. Гофман — Песочный человек. Полный текст в переводе М. Бекетовой.">
+<style>
+:root{--fs:18px}
+[data-theme="paper"]{--bg:#faf6ee;--surface:#fffdf7;--surface2:#f3ecdd;--text:#221c15;--muted:#6b6257;--border:#e8e0d0;--accent:#8c2f1b;--accent-soft:#f5e6dd}
+[data-theme="sepia"]{--bg:#f3e9d2;--surface:#fbf3dd;--surface2:#eadfc4;--text:#3d2e1f;--muted:#7a6a52;--border:#ddd0b0;--accent:#7c4a1e;--accent-soft:#f0e2c4}
+[data-theme="night"]{--bg:#141210;--surface:#1e1b18;--surface2:#26221e;--text:#e8e0d0;--muted:#a89e8d;--border:#2e2a25;--accent:#d4a373;--accent-soft:#2e2419}
+[data-theme="ink"]{--bg:#0f1419;--surface:#16202a;--surface2:#1c2a38;--text:#dbe4ee;--muted:#8a9bb0;--border:#243447;--accent:#7fb3d5;--accent-soft:#1a2f42}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--border);z-index:50}
+.progress>div{height:100%;background:var(--accent);width:0%}
+header{position:sticky;top:3px;background:var(--bg);border-bottom:1px solid var(--border);z-index:40}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.head{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--surface);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{padding:8px 12px;border-radius:8px;color:var(--muted);font-size:14px}
+nav a.active{background:var(--accent-soft);color:var(--accent)}
+.controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.controls button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+.controls button.active{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+main{padding:24px 0 48px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px}
+h1{font-family:Georgia,serif;font-size:32px;line-height:1.15;margin:8px 0}
+h2{font-family:Georgia,serif;font-size:24px;margin:24px 0 12px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.lead{color:var(--muted);font-size:16px;line-height:1.7}
+.quote{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 16px;border-radius:12px;font-family:Georgia,serif;font-style:italic;margin:20px 0}
+.article{font-family:Georgia,"Times New Roman",serif;font-size:var(--fs);line-height:1.85}
+.article p{margin:0 0 1.3em;position:relative}
+.article p:first-of-type::first-letter{font-size:3.2em;line-height:.85;float:left;padding-right:.12em;padding-top:.08em;color:var(--accent);font-weight:700}
+.article p.bookmarked{background:var(--accent-soft);border-radius:6px;padding:.3em .5em}
+.bm{position:absolute;right:-8px;top:4px;width:28px;height:28px;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;opacity:0;font-size:14px}
+.article p:hover .bm{opacity:1}
+.bm.on{opacity:1;background:var(--accent);color:var(--surface)}
+.toc{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px}
+.toc a{display:flex;gap:14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;color:var(--text)}
+.toc a:hover{border-color:var(--accent);text-decoration:none}
+.num{width:44px;height:44px;border-radius:12px;background:var(--surface2);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;flex-shrink:0}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.prevnext a{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;color:var(--text)}
+.prevnext a:hover{border-color:var(--accent);text-decoration:none}
+.prevnext .r{text-align:right}
+.grid{display:grid;gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.person{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+footer{border-top:1px solid var(--border);background:var(--surface);padding:28px 0;margin-top:24px}
+footer .wrap{display:grid;gap:16px}
+@media(min-width:720px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+.small{font-size:13px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:10px 16px;font-size:14px;font-weight:600;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+</style>
+</head>
+<body data-chapter="glava-3">
+<div class="progress"><div id="bar"></div></div>
+<header><div class="wrap"><div class="head">
+<a class="logo" href="index.html" style="color:var(--text)"><span class="logo-mark">П</span><span>Песочный человек<br><small style="font-weight:400;color:var(--muted)">Гофман · 1816</small></span></a>
+<nav><a class="" href="index.html">Оглавление</a><a class="" href="geroi.html">Герои и места</a><a class="" href="o-knige.html">О новелле</a></nav>
+<div class="controls"><button data-theme-btn="paper" title="Бумага">Бумага</button><button data-theme-btn="sepia" title="Сепия">Сепия</button><button data-theme-btn="night" title="Ночь">Ночь</button><button data-theme-btn="ink" title="Чернила">Чернила</button><button data-font-btn="0">Мелкий</button><button data-font-btn="1">Обычный</button><button data-font-btn="2">Крупный</button><button data-font-btn="3">Очень крупный</button></div>
+</div></div></header>
+<main><div class="wrap">
+<div class="small"><a href="index.html">Оглавление</a> / Глава третья. Разоблачение · Страница 6 из 8</div>
+<div class="card" style="margin-top:16px">
+<div class="eyebrow">Глава третья</div>
+<h1>Разоблачение</h1>
+<div class="lead">Драка за Олимпию, глаза и безумие</div>
+<p class="lead">Спаланцани и Коппола дерутся за куклу, Олимпия оказывается автоматом без глаз. Натанаэль сходит с ума, крича «Вертись, деревянная кукла!», и попадает в сумасшедший дом.</p>
+<div class="quote">«Гей, гей, гей! Огненный круг! Вертись, деревянная кукла, вертись!»</div>
+<div class="article"><p id="para-0">Поднимаясь по лестнице, он услышал страшный шум, доносившийся, похоже, из рабочего кабинета Спаланцани. Раздавались топанье, треск, хлопанье, удары в дверь, и ко всему этому присоединялись брань и проклятия:<button class="bm" data-bm="glava-3-0" data-href="glava-3.html#para-0" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p><p id="para-1">«Пусти, пусти, проклятый негодяй! Ты посвятил этому душу и тело? Ха, ха, ха, ха!.. Но ведь и мы не сидели сложа руки! Глаза-то ведь сделал я, я! — А я — заводной механизм! — Болван ты со своим механизмом. — Проклятая собака, безмозглый часовщик! — Пошел вон! — Сатана! — Стой, скотина! Стой! — Убирайся! — Пусти!..»<button class="bm" data-bm="glava-3-1" data-href="glava-3.html#para-1" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p><p id="para-2">То были голоса Спаланцани и ужасного Коппелиуса, которые ругались и наскакивали друг на друга. Натанаэль ворвался в комнату, охваченный безотчетным страхом. Профессор держал за плечи какую-то женскую фигуру, а итальянец Коппола держал ее за ноги, и оба, яростно споря, тянули ее в разные стороны.<button class="bm" data-bm="glava-3-2" data-href="glava-3.html#para-2" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p><p id="para-3">Натанаэль в смертельном ужасе отпрянул, узнав фигуру Олимпии. Он хотел уже было броситься к ним, чтобы отнять возлюбленную у этих разъяренных людей, но в эту минуту Коппола со страшной силой вырвал фигуру из рук профессора и нанес ею Спаланцани такой сокрушительный удар, что тот повалился на стол, где стояли бутыли, реторты, колбы и стеклянные цилиндры. Все эти сосуды разлетелись на тысячи осколков. Коппола перекинул женскую фигуру через плечо и с мерзким визгливым смехом побежал вниз по лестнице, задевая за ступени ее безобразно свешивающимися ногами, которые вращались и с деревянным стуком бились о ступени.<button class="bm" data-bm="glava-3-3" data-href="glava-3.html#para-3" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p><div class="quote">«Гей, гей, гей! Огненный круг! Вертись, деревянная кукла, вертись!»</div><p id="para-4">Натанаэль застыл на месте. Он слишком отчетливо увидел, что на смертельно бледном, восковом лице Олимпии нет глаз, на их месте чернели дыры: это была бездушная кукла. Спаланцани катался по полу, стеклянные осколки поранили ему голову, грудь и руку, кровь текла ручьями, но он собрал все свои силы и закричал: «За ним, в погоню! Что же ты медлишь! Коппелиус, Коппелиус! Он украл у меня мой лучший автомат! Я работал над ним двадцать лет, вложил в него всю душу; механизм, речь, походка — все мое дело, лишь глаза, глаза похищены у тебя!<button class="bm" data-bm="glava-3-4" data-href="glava-3.html#para-4" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p><p id="para-5">Проклятый мерзавец! Верни мне Олимпию, вот тебе глаза!» Натанаэль увидел на полу пару кровавых глаз, устремленных на него. Спаланцани схватил их здоровой рукой и швырнул в Натанаэля, так что они ударились об его грудь. Тут безумие впилось в него огненными когтями, вошло в его душу, терзая ум и сердце. «Гей, гей, гей! Огненный круг! Огненный круг, вертись веселей, веселей. Вертись, деревянная кукла, вертись, красотка, живей!» Он бросился на профессора и схватил его за горло.<button class="bm" data-bm="glava-3-5" data-href="glava-3.html#para-5" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p><p id="para-6">Он задушил бы его, если бы на шум не сбежались люди; они оттащили неиствующего Натанаэля и спасли таким образом жизнь профессору, после чего перевязали ему раны. Зигмунд, несмотря на всю свою силу, не мог справиться с беснующимся безумцем, который беспрестанно кричал ужасным голосом: «Вертись, деревянная кукла!» и изо всех сил отбивался сжатыми кулаками. Наконец общими усилиями удалось побороть его, поваливши на пол и связав веревками. Слова его перешли в ужасающий животный вой. В таком состоянии его и отвезли в сумасшедший дом.<button class="bm" data-bm="glava-3-6" data-href="glava-3.html#para-6" data-title="Глава третья. Разоблачение" title="Закладка">☆</button></p></div>
+<div style="text-align:center" class="small">— Конец страницы —</div>
+<div class="card" style="margin-top:16px"><strong>Закладки</strong><div id="bm-list"></div></div>
+</div>
+<div class="prevnext"><a href="glava-2.html"><span class="small">← Предыдущая</span><br><strong>Глава вторая. Олимпия</strong></a><a class="r" href="glava-4.html"><span class="small">Следующая →</span><br><strong>Глава четвёртая. Выздоровление</strong></a></div>
+<p class="small">Клавиши ← → — предыдущая / следующая страница · Закладка — ☆ у абзаца</p>
+</div></main>
+<footer><div class="wrap">
+<div><strong>Песочный человек</strong><p class="small">Эрнст Теодор Амадей Гофман · Der Sandmann · 1816. Перевод М. Бекетовой, 1896. Текст — общественное достояние.</p></div>
+<div><strong>Навигация</strong><p class="small"><a href="index.html">Оглавление</a><br><a href="geroi.html">Герои и места</a><br><a href="o-knige.html">О новелле</a><br><a href="pisma-1.html">Начать чтение</a></p></div>
+<div><strong>Издание</strong><p class="small">8 страниц чтения · Темы, шрифт и закладки сохраняются в браузере · Работает автономно</p></div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var theme=load('sandman-theme','paper');
+  var fontIdx=load('sandman-font',1);
+  var sizes=[16,18,20,22];
+  function apply(){
+    document.body.setAttribute('data-theme',theme);
+    root.style.setProperty('--fs',sizes[fontIdx]+'px');
+    document.querySelectorAll('[data-theme-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-theme-btn')===theme)});
+    document.querySelectorAll('[data-font-btn]').forEach(function(b){b.classList.toggle('active',parseInt(b.getAttribute('data-font-btn'),10)===fontIdx)});
+  }
+  document.querySelectorAll('[data-theme-btn]').forEach(function(b){b.addEventListener('click',function(){theme=b.getAttribute('data-theme-btn');save('sandman-theme',theme);apply()})});
+  document.querySelectorAll('[data-font-btn]').forEach(function(b){b.addEventListener('click',function(){fontIdx=parseInt(b.getAttribute('data-font-btn'),10);save('sandman-font',fontIdx);apply()})});
+  apply();
+  // progress
+  var bar=document.getElementById('bar');
+  function onScroll(){
+    var el=document.documentElement;
+    var total=el.scrollHeight-el.clientHeight;
+    var p=total>0?(el.scrollTop/total)*100:0;
+    if(bar)bar.style.width=p+'%';
+    if(p>92){
+      var id=document.body.getAttribute('data-chapter');
+      if(id){
+        var read=load('sandman-read',[]);
+        if(read.indexOf(id)===-1){read.push(id);save('sandman-read',read)}
+        save('sandman-last',id);
+      }
+    }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  // bookmarks: buttons with data-para
+  var bookmarks=load('sandman-bookmarks',[]);
+  function refreshBm(){
+    document.querySelectorAll('[data-bm]').forEach(function(btn){
+      var key=btn.getAttribute('data-bm');
+      var on=bookmarks.some(function(b){return b.id===key});
+      btn.classList.toggle('on',on);
+      btn.textContent=on?'★':'☆';
+      var p=btn.closest('p');
+      if(p)p.classList.toggle('bookmarked',on);
+    });
+    var list=document.getElementById('bm-list');
+    if(list){
+      if(bookmarks.length===0){list.innerHTML='<p class="small">Пока нет закладок. Нажмите ☆ у абзаца.</p>'}
+      else{
+        list.innerHTML='';
+        bookmarks.forEach(function(b){
+          var a=document.createElement('a');
+          a.href=b.href;a.textContent=b.title+' — '+b.snippet.slice(0,60)+'…';
+          a.style.display='block';a.style.padding='8px 0';a.style.fontSize='13px';
+          list.appendChild(a);
+        });
+      }
+    }
+  }
+  document.querySelectorAll('[data-bm]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var key=btn.getAttribute('data-bm');
+      var idx=bookmarks.findIndex(function(b){return b.id===key});
+      if(idx>=0){bookmarks.splice(idx,1)}
+      else{
+        var p=btn.closest('p');
+        var text=p?p.textContent:'';
+        bookmarks.push({id:key,href:btn.getAttribute('data-href'),title:btn.getAttribute('data-title'),snippet:text.slice(0,140),createdAt:Date.now()});
+      }
+      save('sandman-bookmarks',bookmarks);refreshBm();
+    });
+  });
+  refreshBm();
+})();
+</script>
+</body>
+</html>

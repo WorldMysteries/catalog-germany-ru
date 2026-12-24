@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Глава первая. Возвращение домой — Песочный человек — Гофман</title>
+<meta name="description" content="Э. Т. А. Гофман — Песочный человек. Полный текст в переводе М. Бекетовой.">
+<style>
+:root{--fs:18px}
+[data-theme="paper"]{--bg:#faf6ee;--surface:#fffdf7;--surface2:#f3ecdd;--text:#221c15;--muted:#6b6257;--border:#e8e0d0;--accent:#8c2f1b;--accent-soft:#f5e6dd}
+[data-theme="sepia"]{--bg:#f3e9d2;--surface:#fbf3dd;--surface2:#eadfc4;--text:#3d2e1f;--muted:#7a6a52;--border:#ddd0b0;--accent:#7c4a1e;--accent-soft:#f0e2c4}
+[data-theme="night"]{--bg:#141210;--surface:#1e1b18;--surface2:#26221e;--text:#e8e0d0;--muted:#a89e8d;--border:#2e2a25;--accent:#d4a373;--accent-soft:#2e2419}
+[data-theme="ink"]{--bg:#0f1419;--surface:#16202a;--surface2:#1c2a38;--text:#dbe4ee;--muted:#8a9bb0;--border:#243447;--accent:#7fb3d5;--accent-soft:#1a2f42}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--border);z-index:50}
+.progress>div{height:100%;background:var(--accent);width:0%}
+header{position:sticky;top:3px;background:var(--bg);border-bottom:1px solid var(--border);z-index:40}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.head{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--surface);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{padding:8px 12px;border-radius:8px;color:var(--muted);font-size:14px}
+nav a.active{background:var(--accent-soft);color:var(--accent)}
+.controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.controls button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+.controls button.active{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+main{padding:24px 0 48px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px}
+h1{font-family:Georgia,serif;font-size:32px;line-height:1.15;margin:8px 0}
+h2{font-family:Georgia,serif;font-size:24px;margin:24px 0 12px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.lead{color:var(--muted);font-size:16px;line-height:1.7}
+.quote{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 16px;border-radius:12px;font-family:Georgia,serif;font-style:italic;margin:20px 0}
+.article{font-family:Georgia,"Times New Roman",serif;font-size:var(--fs);line-height:1.85}
+.article p{margin:0 0 1.3em;position:relative}
+.article p:first-of-type::first-letter{font-size:3.2em;line-height:.85;float:left;padding-right:.12em;padding-top:.08em;color:var(--accent);font-weight:700}
+.article p.bookmarked{background:var(--accent-soft);border-radius:6px;padding:.3em .5em}
+.bm{position:absolute;right:-8px;top:4px;width:28px;height:28px;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;opacity:0;font-size:14px}
+.article p:hover .bm{opacity:1}
+.bm.on{opacity:1;background:var(--accent);color:var(--surface)}
+.toc{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px}
+.toc a{display:flex;gap:14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;color:var(--text)}
+.toc a:hover{border-color:var(--accent);text-decoration:none}
+.num{width:44px;height:44px;border-radius:12px;background:var(--surface2);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;flex-shrink:0}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.prevnext a{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;color:var(--text)}
+.prevnext a:hover{border-color:var(--accent);text-decoration:none}
+.prevnext .r{text-align:right}
+.grid{display:grid;gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.person{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+footer{border-top:1px solid var(--border);background:var(--surface);padding:28px 0;margin-top:24px}
+footer .wrap{display:grid;gap:16px}
+@media(min-width:720px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+.small{font-size:13px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:10px 16px;font-size:14px;font-weight:600;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+</style>
+</head>
+<body data-chapter="glava-1">
+<div class="progress"><div id="bar"></div></div>
+<header><div class="wrap"><div class="head">
+<a class="logo" href="index.html" style="color:var(--text)"><span class="logo-mark">П</span><span>Песочный человек<br><small style="font-weight:400;color:var(--muted)">Гофман · 1816</small></span></a>
+<nav><a class="" href="index.html">Оглавление</a><a class="" href="geroi.html">Герои и места</a><a class="" href="o-knige.html">О новелле</a></nav>
+<div class="controls"><button data-theme-btn="paper" title="Бумага">Бумага</button><button data-theme-btn="sepia" title="Сепия">Сепия</button><button data-theme-btn="night" title="Ночь">Ночь</button><button data-theme-btn="ink" title="Чернила">Чернила</button><button data-font-btn="0">Мелкий</button><button data-font-btn="1">Обычный</button><button data-font-btn="2">Крупный</button><button data-font-btn="3">Очень крупный</button></div>
+</div></div></header>
+<main><div class="wrap">
+<div class="small"><a href="index.html">Оглавление</a> / Глава первая. Возвращение домой · Страница 4 из 8</div>
+<div class="card" style="margin-top:16px">
+<div class="eyebrow">Глава первая</div>
+<h1>Возвращение домой</h1>
+<div class="lead">Коппола, стихотворение и поединок</div>
+<p class="lead">Натанаэль возвращается к Кларе и Лотару, но Коппола снова появляется в доме. Стихотворение о Коппелиусе, ссора с Кларой и поединок с Лотаром на рапирах.</p>
+<div class="quote">«Натанаэль, дорогой мой Натанаэль! Брось в огонь эту безумную, нелепую, сумасшедшую сказку!»</div>
+<div class="article"><p id="para-0">Ничего не может быть более странного и поразительного, чем то, что случилось с моим бедным другом, молодым студентом Натанаэлем, и о чем я намериваюсь рассказать тебе, любезный читатель. Бывало ли с тобой, что какое-нибудь чувство всецело наполняло твою душу, мысли и сердце, вытесняя все остальное? Все в тебе клокочет; кровь кипит в жилах огненным потоком, обдавая краской твои щеки. Взгляд так странен, как будто ловит в пустом пространстве образ, незримый для других, и речь прерывается тяжкими вздохами? Друзья спрашивают: что с вами, дражайший?<button class="bm" data-bm="glava-1-0" data-href="glava-1.html#para-0" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-1">Что вас заботит? И тогда ты хочешь передать возникшую перед твоим внутренним взором картину со всеми ее живыми красками, тенями и светом и стараешься подыскать слова, хотя бы для того, чтобы начать свой рассказ. Тебе кажется, что ты должен сейчас же, в первом же слове, соединить все то чудесное, дивное, страшное, веселое и ужасное, что ты видишь, чтобы оно пронзило всех как электрическим током.<button class="bm" data-bm="glava-1-1" data-href="glava-1.html#para-1" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-2">Но всякое слово кажется тебе бесцветным, холодным и мертвым, и ты все ищешь, подыскиваешь, измышляешь, запинаешься, и несносные вопросы друзей охлаждают жар твоей души подобно ледяным порывам ветра, пока жар этот не угаснет совсем.<button class="bm" data-bm="glava-1-2" data-href="glava-1.html#para-2" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-3">Но если ты, как отважный художник, сразу набрасываешь несколькими смелыми штрихами образ своего видения, то ты уже с большей легкостью находишь потом все более и более яркие краски и живая толпа живописных образов увлекает твоих друзей, и они, как и ты, увидят себя посреди той картины, которая возникла в твоей душе!<button class="bm" data-bm="glava-1-3" data-href="glava-1.html#para-3" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-4">Я должен признаться, благосклонный читатель, что никто, собственно, не расспрашивал меня об истории молодого Натанаэля; но ты ведь знаешь, что я принадлежу к той странной породе авторов, которые, если они носят в себе что-либо, подобное только что описанному мною, чувствуют себя так, точно всякий встречный и даже весь мир, вопрошает: «Так в чем же там дело? Расскажите, милейший!» И вот меня непреодолимо тянет поговорить с тобой о роковой жизни Натанаэля. Ее необычность, ее поразительность потрясли мою душу; именно по этой причине и еще потому, что я хотел, о, читатель, чтобы ты пережил вместе со мной все чудеса этого рассказа, я так мучился, желая начать историю Натанаэля как можно значительнее, оригинально и впечатляюще.<button class="bm" data-bm="glava-1-4" data-href="glava-1.html#para-4" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-5">«Однажды…» — это прекрасное начало для всякого рассказа, но для этого — слишком банально! «В провинциальном городке С. жил…» — это уже лучше, по крайней мере соответствует фактам. Или так: «Убирайся к черту! — воскликнул студент Натанаэль, дикий взор его был полон ярости и ужаса, когда продавец барометров Коппола…» Это я и вправду уже написал, когда мне показалось, что дикий взгляд студента Натанаэля несколько смешон. Но ведь история эта вовсе не забавна.<button class="bm" data-bm="glava-1-5" data-href="glava-1.html#para-5" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-6">Мне не приходили в голову никакие слова, которые могли бы хоть сколько-нибудь отразить сияние красок возникшей во мне картины. И я решил не начинать совсем. Поэтому прошу тебя, любезный читатель, считать эти три письма, переданные мне моим другом Лотаром, за абрис картины, на которую я при рассказе буду стараться накладывать все больше и больше красок. Может быть, мне удастся, как хорошему портретисту, удачно схватить некоторые лица и ты найдешь сходство, не зная оригинала, и тебе даже покажется, что ты нередко видел их собственными глазами.<button class="bm" data-bm="glava-1-6" data-href="glava-1.html#para-6" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-7">Ты, может быть, подумаешь тогда, о, читатель, что ничего нет более удивительного и безумного, чем действительная жизнь, и что только ее и мог уловить писатель — как смутное отражение в негладко отшлифованном зеркале.<button class="bm" data-bm="glava-1-7" data-href="glava-1.html#para-7" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-8">Чтобы поведать все то, что нужно знать с самого начала, следует прибавить к упомянутым письмам, что вскоре после того, как умер отец Натанаэля, мать его взяла в дом Клару и Лотара, детей одного дальнего родственника, тоже умершего и оставившего их сиротами. Клара и Натанаэль почувствовали друг к другу сильную склонность, которой не мог бы противиться ни один человек на земле; они уже были обручены, когда Натанаэль оставил свой дом, чтобы продолжать свое образование в Г. Оттуда написал он свое последнее письмо и там же слушал лекции знаменитого профессора физики Спаланцани.<button class="bm" data-bm="glava-1-8" data-href="glava-1.html#para-8" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-9">Теперь я могу спокойно продолжать свою историю; но в эту минуту образ Клары так живо возник перед моими глазами, что я не могу от него оторваться, как это всегда случалось со мной, когда она с прелестной улыбкой смотрела на меня. Клару нельзя было назвать красивой; так думали все, кто понимал красоту, так сказать, казенным образом. Но архитекторы хвалили соразмерность ее фигуры, художники находили, что ее затылок, плечи и грудь, пожалуй, уж слишком целомудренны, но зато все влюблялись в ее дивные, как у Марии-Магдалины, волосы и в особенности распространялись о колорите Батони. Один из них, сущий фантазер, престранным образом сравнил глаза Клары с озером Рейсдаля, в котором отражаются чистая лазурь безоблачного неба, лес, цветистые луга, весь богатый ландшафт пестрой, веселой жизни.<button class="bm" data-bm="glava-1-9" data-href="glava-1.html#para-9" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-10">Но поэты и музыканты шли еще дальше. «Что озеро? Что зеркало? — говорили они. — Разве случалось нам видеть, чтобы глаза этой девушки не сияли дивной гармонией? Глядя на нее, мы словно начинаем слышать пленительные небесные напевы, которые проникают к нам в душу так, что все в ней просыпается и воскресает?<button class="bm" data-bm="glava-1-10" data-href="glava-1.html#para-10" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-11">Если же мы при этом поем не особенно умно, то, вероятно, сами немного значим, и это мы ясно читаем в тонкой улыбке, которая скользит по губам Клары, когда мы начинаем изображать нечто, претендующее быть песней, хотя это всего лишь отдельные звуки, бессвязные и хаотично скачущие». Так оно и было. У Клары было живое и сильное воображение веселого, беспечного ребенка, глубоко чувствительное нежное сердце и проницательный ум. Сомнительные, уклончивые люди не имели у нее успеха.<button class="bm" data-bm="glava-1-11" data-href="glava-1.html#para-11" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-12">Она была немногословна, несмотря на свою открытую натуру, но ее светлый взор и тонкая ироническая улыбка говорили: «Милые друзья мои, как можете вы заставить меня смотреть на ваши расплывчатые теневые картины как на настоящие фигуры, полные движения и жизни?»<button class="bm" data-bm="glava-1-12" data-href="glava-1.html#para-12" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-13">Многие считали Клару холодной, бесчувственной и прозаичной; но другие, более глубоко и ясно понимающие жизнь, любили эту сердечную, умную, доверчивую, как дитя, девушку, но никто не любил ее больше Натанаэля, который бодро и весело продвигался в постижении наук и искусств. Клара тоже всей душой привязалась к своему милому; первая тень омрачила ее жизнь, когда он с ней расстался. С каким восторгом бросилась она в его объятия, когда он, как и обещал в последнем письме к Лотару, возвратился в родной город и вошел в свой дом. Случилось так, как Натанаэль и предполагал; в ту минуту, как он увидел Клару, он позабыл и ее глубокомысленное письмо, и адвоката Коппелиуса, все дурные настроения улетучились.<button class="bm" data-bm="glava-1-13" data-href="glava-1.html#para-13" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-14">Однако Натанаэль был прав, когда писал своему другу Лотару, что неприятный образ продавца барометров Копполы враждебно повлиял на его жизнь. Все это почувствовали, так как в первые же дни обнаружилась в Натанаэле очень большая перемена. Он впал в мрачное раздумье и казался таким странным, каким никогда его не видали. Вся жизнь его была наполнена сновидениями и предчувствиями; он все время твердил, что всякий человек, считающий себя свободным, на самом деле служит страшной игре темных сил, и бесполезно с этим бороться, лучше смиренно покориться воле судьбы. Он заходил так далеко, что утверждал: безумие верить, будто в науке и искусстве можно творить самостоятельно, так как вдохновение, без которого невозможно творить, не рождается в душе, а есть только воздействие какого-нибудь высшего начала.<button class="bm" data-bm="glava-1-14" data-href="glava-1.html#para-14" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-15">Разумной Кларе были в высшей степени противны эти мистические бредни, но, по-видимому, всякие возражения не имели результата. Только тогда, когда Натанаэль заявил, что Коппелиус — это злое начало, которое подчинило его себе с той самой минуты, когда он подслушивал за занавеской, и что этот отвратительный демон ужаснейшим образом помешает счастью их любви, Клара сделалась очень серьезна и сказала:<button class="bm" data-bm="glava-1-15" data-href="glava-1.html#para-15" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-16">— Да, Натанаэль, ты прав. Коппелиус — злое, враждебное начало, он может оказать страшное, разрушительное действие, как дьявольская сила, которая явственно вторглась в нашу жизнь, но только в том случае, если ты не изгонишь его из своего ума и сердца. Пока ты в него веришь, он существует, его могущество заключается в твоей вере!<button class="bm" data-bm="glava-1-16" data-href="glava-1.html#para-16" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-17">Натанаэля очень рассердило то, что Клара полагала, что демон существует только в его душе, он был готов выступить перед ней с целым мистическим трактатом о дьяволе и темных силах, но Клара, к немалому неудовольствию Натанаэля, с досадой перебила его какой-то небрежной фразой. Он считал, что холодным и нечувствительным душам недоступны такие глубокие тайны, не осознавая, что к таким низменным натурам причисляет и Клару, — он не оставлял попыток посвятить ее в эти тайны. Рано утром, когда Клара помогала готовить завтрак, он стоял подле нее и читал ей всякие мистические книги, так что Клара наконец спросила:<button class="bm" data-bm="glava-1-17" data-href="glava-1.html#para-17" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-18">— Милый Натанаэль, что если я тебя самого сочту злым началом, враждебно влияющим на мой кофе? Ведь если я брошу все и буду смотреть, как ты того желаешь, только на тебя, когда ты читаешь, то кофе убежит и все останутся без завтрака!<button class="bm" data-bm="glava-1-18" data-href="glava-1.html#para-18" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><div class="quote">«Натанаэль, дорогой мой Натанаэль! Брось в огонь эту безумную, нелепую, сумасшедшую сказку!»</div><p id="para-19">Натанаэль в сердцах захлопнул книгу и выбежал из комнаты. Прежде он особенно хорошо писал милые, живые рассказы, которые Клара слушала с величайшим удовольствием; теперь его сочинения были мрачны, непонятны и бесформенны; Клара не говорила ему этого, щадя его, но он прекрасно понимал, как могла бы она отозваться о его творениях. Ничего не было для нее убийственнее скуки; в ее взгляде и речах сквозила тогда неудержимая сонливость. Сочинения Натанаэля были действительно очень скучны. Его досада на холодность и прозаичность Клары вес возрастала, Клара же не могла побороть своего неудовольствия туманным, мрачным и скучным мистицизмом Натанаэля, и так они в душе все более и более отдалялись друг от друга, сами того не замечая.<button class="bm" data-bm="glava-1-19" data-href="glava-1.html#para-19" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-20">Натанаэль себе признавался, что образ отвратительного Коппелиуса побледнел в его воображении и ему часто бывало трудно живо описать его в своих сочинениях, где он выступал в роли злого рока. Тогда ему пришло в голову избрать сюжетом одного из стихотворений свое мрачное предчувствие, будто Коппелиус помешает его счастью. Он представил в стихах себя и Клару: их соединяют узы верной любви, но время от времени точно какая-то черная рука является в их жизни и всякий раз лишает их какой-нибудь из радостей.<button class="bm" data-bm="glava-1-20" data-href="glava-1.html#para-20" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-21">Наконец, когда они стоят уже перед алтарем, появляется страшный Коппелиус и дотрагивается до прекрасных глаз Клары; кровавые брызги обжигают грудь Натанаэля. Коппелиус хватает его и бросает в пылающий огненный круг, который вертится с быстротою смерча, со страшным ревом, увлекая его за собой. Кажется, будто ураган гневно бичует пенящиеся волны, и они вздымаются подобно черным, белоголовым великанам.<button class="bm" data-bm="glava-1-21" data-href="glava-1.html#para-21" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-22">Сквозь этот дикий рев слышит он голос Клары: «Разве не можешь ты на меня взглянуть? Коппелиус обманул тебя, это не мои глаза опалили твою грудь, это горячие капли твоей собственной крови, — мои глаза невредимы, посмотри на меня!» Натанаэль думает: «Это — Клара, она будет со мной вечно». Мысль эта с силой пробивает огненный круг, он перестает вращаться, и в черной бездне замирает рев бури. Натанаэль смотрит в глаза Клары; но из этих глаз приветливо взирает на него сама смерть.<button class="bm" data-bm="glava-1-22" data-href="glava-1.html#para-22" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-23">В то время как Натанаэль сочинял эти стихи, он был очень спокоен и весел, он переделывал каждую строчку и, увлекшись мистической стороной, не успокоился до тех пор, пока все не стало гладко и благозвучно. Когда же он наконец завершил свой труд и прочел стихи вслух, его охватили страх и дикий ужас. «Чей это страшный голос?» — воскликнул Натанаэль. Вскоре, однако, ему снова показалось, что это — очень удачное стихотворение и он решил, что оно должно воспламенить холодные чувства Клары, хотя навряд ли смог бы объяснить, зачем воспламенять Клару и к чему, собственно, приведет то, что он будет пугать ее страшными образами, предсказывающими ей ужасную судьбу, которая разрушит ее счастье.<button class="bm" data-bm="glava-1-23" data-href="glava-1.html#para-23" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-24">Натанаэль и Клара сидели в маленьком садике возле дома; Клара была очень весела, ибо те три дня, что Натанаэль писал свое новое стихотворение, он не досаждал ей своими снами и предчувствиями. Натанаэль так же весело и живо говорил о радостных вещах, как бывало прежде, так что Клара сказала:<button class="bm" data-bm="glava-1-24" data-href="glava-1.html#para-24" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-25">— Ну, теперь ты опять мой, видишь, как мы провели этого злого Коппелиуса?<button class="bm" data-bm="glava-1-25" data-href="glava-1.html#para-25" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-26">Тут только Натанаэль вспомнил, что у него в кармане лежат стихи, которые он собирался ей прочесть. Он тотчас же вынул листки и стал читать, а Клара, ожидая по обыкновению чего-нибудь скучного, принялась спокойно вязать. Но по мере того, как все более и более стали сгущаться тучи, она оставила свою работу и стала пристально смотреть Натанаэлю в глаза. Тот безудержно продолжал свое чтение, щеки его горели от внутреннего жара, из глаз катились слезы. Наконец он кончил и, застонав в совершенном изнеможении, схватил руку Клары и вздохнул, словно в безнадежной скорби:<button class="bm" data-bm="glava-1-26" data-href="glava-1.html#para-26" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-27">— Ах, Клара, Клара!<button class="bm" data-bm="glava-1-27" data-href="glava-1.html#para-27" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-28">Клара нежно прижала его к сердцу и проговорила тихо, но медленно и серьезно: «Натанаэль, дорогой мой Натанаэль! Брось в огонь эту безумную, нелепую, сумасшедшую сказку!»<button class="bm" data-bm="glava-1-28" data-href="glava-1.html#para-28" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-29">Тут Натанаэль вскочил, оттолкнул от себя Клару и, вскричав: «Проклятый, бездушный автомат!» — бросился прочь.<button class="bm" data-bm="glava-1-29" data-href="glava-1.html#para-29" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-30">Оскорбленная Клара залилась горькими слезами: «Ах, он никогда не любил меня, он не понимает меня!» — рыдала она.<button class="bm" data-bm="glava-1-30" data-href="glava-1.html#para-30" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-31">Тут в беседку вошел Лотар, и Клара вынуждена была рассказать ему о том, что случилось. Он всем сердцем любил сестру, каждое слово ее обиды жгло ему душу так, что неудовольствие, которое он давно уже носил в сердце против мечтательного Натанаэля, разгорелось в безумную ярость.<button class="bm" data-bm="glava-1-31" data-href="glava-1.html#para-31" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-32">Он пошел к Натанаэлю и стал суровыми словами упрекать его за безрассудство и жестокое отношение к любимой сестре, на что тот отвечал ему так же запальчиво. За фантастического, сумасшедшего дурака было отплачено жалким, пошлым, низменным человеком. Поединок был неизбежен. Они решили драться следующим утром за садом, выбрав по академическому обычаю остро отточенные рапиры. Молчаливые и мрачные, бродили они вокруг. Клара слышала их жаркий спор и заметила, что в сумерках учитель фехтования принес рапиры. Она догадывалась, что произойдет. Придя на место поединка, Лотар и Натанаэль все в том же мрачном молчании сбросили с себя сюртуки; с кровожадно горящими глазами они уже были готовы напасть друг на друга, как в садовую калитку вбежала Клара и бросилась к ним. Рыдая, она воскликнула:<button class="bm" data-bm="glava-1-32" data-href="glava-1.html#para-32" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-33">— Ужасные, дикие люди! Убейте меня прежде, чем вы начнете сражаться!.. Разве могла бы я жить на свете, если бы мой возлюбленный убил моего брата или брат — возлюбленного.<button class="bm" data-bm="glava-1-33" data-href="glava-1.html#para-33" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-34">Лотар опустил оружие и молча смотрел в землю; в душу же Натанаэля вместе с невыносимой печалью вернулась вся любовь, какую он чувствовал к прелестной Кларе в лучшие дни своей чудесной юности. Смертоносное оружие выпало из его рук, и он пал к ногам Клары.<button class="bm" data-bm="glava-1-34" data-href="glava-1.html#para-34" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-35">— Простишь ли ты меня когда-нибудь, моя единственная, бесценная Клара!.. Простишь ли ты меня, дорогой брат мой Лотар!<button class="bm" data-bm="glava-1-35" data-href="glava-1.html#para-35" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p><p id="para-36">Лотар был тронут глубокой скорбью друга; плача, обнялись эти трое примиренных людей и поклялись никогда больше не расставаться и вечно любить друг друга.<button class="bm" data-bm="glava-1-36" data-href="glava-1.html#para-36" data-title="Глава первая. Возвращение домой" title="Закладка">☆</button></p></div>
+<div style="text-align:center" class="small">— Конец страницы —</div>
+<div class="card" style="margin-top:16px"><strong>Закладки</strong><div id="bm-list"></div></div>
+</div>
+<div class="prevnext"><a href="pisma-3.html"><span class="small">← Предыдущая</span><br><strong>Письмо третье. Натанаэль — Лотару</strong></a><a class="r" href="glava-2.html"><span class="small">Следующая →</span><br><strong>Глава вторая. Олимпия</strong></a></div>
+<p class="small">Клавиши ← → — предыдущая / следующая страница · Закладка — ☆ у абзаца</p>
+</div></main>
+<footer><div class="wrap">
+<div><strong>Песочный человек</strong><p class="small">Эрнст Теодор Амадей Гофман · Der Sandmann · 1816. Перевод М. Бекетовой, 1896. Текст — общественное достояние.</p></div>
+<div><strong>Навигация</strong><p class="small"><a href="index.html">Оглавление</a><br><a href="geroi.html">Герои и места</a><br><a href="o-knige.html">О новелле</a><br><a href="pisma-1.html">Начать чтение</a></p></div>
+<div><strong>Издание</strong><p class="small">8 страниц чтения · Темы, шрифт и закладки сохраняются в браузере · Работает автономно</p></div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var theme=load('sandman-theme','paper');
+  var fontIdx=load('sandman-font',1);
+  var sizes=[16,18,20,22];
+  function apply(){
+    document.body.setAttribute('data-theme',theme);
+    root.style.setProperty('--fs',sizes[fontIdx]+'px');
+    document.querySelectorAll('[data-theme-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-theme-btn')===theme)});
+    document.querySelectorAll('[data-font-btn]').forEach(function(b){b.classList.toggle('active',parseInt(b.getAttribute('data-font-btn'),10)===fontIdx)});
+  }
+  document.querySelectorAll('[data-theme-btn]').forEach(function(b){b.addEventListener('click',function(){theme=b.getAttribute('data-theme-btn');save('sandman-theme',theme);apply()})});
+  document.querySelectorAll('[data-font-btn]').forEach(function(b){b.addEventListener('click',function(){fontIdx=parseInt(b.getAttribute('data-font-btn'),10);save('sandman-font',fontIdx);apply()})});
+  apply();
+  // progress
+  var bar=document.getElementById('bar');
+  function onScroll(){
+    var el=document.documentElement;
+    var total=el.scrollHeight-el.clientHeight;
+    var p=total>0?(el.scrollTop/total)*100:0;
+    if(bar)bar.style.width=p+'%';
+    if(p>92){
+      var id=document.body.getAttribute('data-chapter');
+      if(id){
+        var read=load('sandman-read',[]);
+        if(read.indexOf(id)===-1){read.push(id);save('sandman-read',read)}
+        save('sandman-last',id);
+      }
+    }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  // bookmarks: buttons with data-para
+  var bookmarks=load('sandman-bookmarks',[]);
+  function refreshBm(){
+    document.querySelectorAll('[data-bm]').forEach(function(btn){
+      var key=btn.getAttribute('data-bm');
+      var on=bookmarks.some(function(b){return b.id===key});
+      btn.classList.toggle('on',on);
+      btn.textContent=on?'★':'☆';
+      var p=btn.closest('p');
+      if(p)p.classList.toggle('bookmarked',on);
+    });
+    var list=document.getElementById('bm-list');
+    if(list){
+      if(bookmarks.length===0){list.innerHTML='<p class="small">Пока нет закладок. Нажмите ☆ у абзаца.</p>'}
+      else{
+        list.innerHTML='';
+        bookmarks.forEach(function(b){
+          var a=document.createElement('a');
+          a.href=b.href;a.textContent=b.title+' — '+b.snippet.slice(0,60)+'…';
+          a.style.display='block';a.style.padding='8px 0';a.style.fontSize='13px';
+          list.appendChild(a);
+        });
+      }
+    }
+  }
+  document.querySelectorAll('[data-bm]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var key=btn.getAttribute('data-bm');
+      var idx=bookmarks.findIndex(function(b){return b.id===key});
+      if(idx>=0){bookmarks.splice(idx,1)}
+      else{
+        var p=btn.closest('p');
+        var text=p?p.textContent:'';
+        bookmarks.push({id:key,href:btn.getAttribute('data-href'),title:btn.getAttribute('data-title'),snippet:text.slice(0,140),createdAt:Date.now()});
+      }
+      save('sandman-bookmarks',bookmarks);refreshBm();
+    });
+  });
+  refreshBm();
+})();
+</script>
+</body>
+</html>

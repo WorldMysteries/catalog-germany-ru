@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Глава четвёртая. Выздоровление — Песочный человек — Гофман</title>
+<meta name="description" content="Э. Т. А. Гофман — Песочный человек. Полный текст в переводе М. Бекетовой.">
+<style>
+:root{--fs:18px}
+[data-theme="paper"]{--bg:#faf6ee;--surface:#fffdf7;--surface2:#f3ecdd;--text:#221c15;--muted:#6b6257;--border:#e8e0d0;--accent:#8c2f1b;--accent-soft:#f5e6dd}
+[data-theme="sepia"]{--bg:#f3e9d2;--surface:#fbf3dd;--surface2:#eadfc4;--text:#3d2e1f;--muted:#7a6a52;--border:#ddd0b0;--accent:#7c4a1e;--accent-soft:#f0e2c4}
+[data-theme="night"]{--bg:#141210;--surface:#1e1b18;--surface2:#26221e;--text:#e8e0d0;--muted:#a89e8d;--border:#2e2a25;--accent:#d4a373;--accent-soft:#2e2419}
+[data-theme="ink"]{--bg:#0f1419;--surface:#16202a;--surface2:#1c2a38;--text:#dbe4ee;--muted:#8a9bb0;--border:#243447;--accent:#7fb3d5;--accent-soft:#1a2f42}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--border);z-index:50}
+.progress>div{height:100%;background:var(--accent);width:0%}
+header{position:sticky;top:3px;background:var(--bg);border-bottom:1px solid var(--border);z-index:40}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.head{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--surface);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{padding:8px 12px;border-radius:8px;color:var(--muted);font-size:14px}
+nav a.active{background:var(--accent-soft);color:var(--accent)}
+.controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.controls button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+.controls button.active{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+main{padding:24px 0 48px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px}
+h1{font-family:Georgia,serif;font-size:32px;line-height:1.15;margin:8px 0}
+h2{font-family:Georgia,serif;font-size:24px;margin:24px 0 12px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.lead{color:var(--muted);font-size:16px;line-height:1.7}
+.quote{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 16px;border-radius:12px;font-family:Georgia,serif;font-style:italic;margin:20px 0}
+.article{font-family:Georgia,"Times New Roman",serif;font-size:var(--fs);line-height:1.85}
+.article p{margin:0 0 1.3em;position:relative}
+.article p:first-of-type::first-letter{font-size:3.2em;line-height:.85;float:left;padding-right:.12em;padding-top:.08em;color:var(--accent);font-weight:700}
+.article p.bookmarked{background:var(--accent-soft);border-radius:6px;padding:.3em .5em}
+.bm{position:absolute;right:-8px;top:4px;width:28px;height:28px;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;opacity:0;font-size:14px}
+.article p:hover .bm{opacity:1}
+.bm.on{opacity:1;background:var(--accent);color:var(--surface)}
+.toc{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px}
+.toc a{display:flex;gap:14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;color:var(--text)}
+.toc a:hover{border-color:var(--accent);text-decoration:none}
+.num{width:44px;height:44px;border-radius:12px;background:var(--surface2);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;flex-shrink:0}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.prevnext a{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;color:var(--text)}
+.prevnext a:hover{border-color:var(--accent);text-decoration:none}
+.prevnext .r{text-align:right}
+.grid{display:grid;gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.person{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+footer{border-top:1px solid var(--border);background:var(--surface);padding:28px 0;margin-top:24px}
+footer .wrap{display:grid;gap:16px}
+@media(min-width:720px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+.small{font-size:13px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:10px 16px;font-size:14px;font-weight:600;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+</style>
+</head>
+<body data-chapter="glava-4">
+<div class="progress"><div id="bar"></div></div>
+<header><div class="wrap"><div class="head">
+<a class="logo" href="index.html" style="color:var(--text)"><span class="logo-mark">П</span><span>Песочный человек<br><small style="font-weight:400;color:var(--muted)">Гофман · 1816</small></span></a>
+<nav><a class="" href="index.html">Оглавление</a><a class="" href="geroi.html">Герои и места</a><a class="" href="o-knige.html">О новелле</a></nav>
+<div class="controls"><button data-theme-btn="paper" title="Бумага">Бумага</button><button data-theme-btn="sepia" title="Сепия">Сепия</button><button data-theme-btn="night" title="Ночь">Ночь</button><button data-theme-btn="ink" title="Чернила">Чернила</button><button data-font-btn="0">Мелкий</button><button data-font-btn="1">Обычный</button><button data-font-btn="2">Крупный</button><button data-font-btn="3">Очень крупный</button></div>
+</div></div></header>
+<main><div class="wrap">
+<div class="small"><a href="index.html">Оглавление</a> / Глава четвёртая. Выздоровление · Страница 7 из 8</div>
+<div class="card" style="margin-top:16px">
+<div class="eyebrow">Глава четвёртая</div>
+<h1>Выздоровление</h1>
+<div class="lead">Дом, Клара и Лотар</div>
+<p class="lead">Натанаэль пробуждается в родительском доме, выздоравливает благодаря заботе матери, Клары и Лотара. Наследство, имение и решение жениться на Кларе.</p>
+<div class="quote">«Наконец-то, наконец, дорогой мой Натанаэль, ты исцелился от этой страшной болезни и теперь снова будешь мой!»</div>
+<div class="article"><p id="para-0">Любезный читатель, прежде чем продолжить свой рассказ о несчастном Натанаэле, я могу уверить тебя — если ты принимаешь хоть какое-нибудь участие в искусном создателе механизмов Спаланцани, — что он совершенно излечился от своих ран. Однако он должен был оставить университет, так как история Натанаэля привлекла всеобщее внимание и вообще было признано совершенно непозволительным обманом приводить в общество вместо живой особы деревянную куклу (ведь Олимпия благополучно посещала светские чаепития).<button class="bm" data-bm="glava-4-0" data-href="glava-4.html#para-0" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-1">Юристы далее называли это искусным и тем более заслуживающим строго наказания подлогом, ибо он был направлен против общества и так ловко обставлен, что ни один человек (за исключением некоторых наблюдательных студентов) его не заметил, хотя теперь все разыгрывали из себя мудрецов и ссылались на разные вещи, которые казались им подозрительными. Эти господа не обнародовали, однако, ничего особенного.<button class="bm" data-bm="glava-4-1" data-href="glava-4.html#para-1" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-2">Ну, могло ли, например, кому-нибудь показаться подозрительным, что, по словам одного изящного господина, Олимпия против всякого обыкновения чаще ела, чем зевала? Этим, по мнению франта, подпитывалось движение скрытого механизма, отчего заметно слышался треск и т. д. Профессор поэзии и красноречия взял щепотку табаку, похлопал по табакерке, откашлялся и торжественно возвестил: — Многоуважаемые господа и дамы! Неужто вы не замечаете, в чем тут соль? Все дело в аллегории, это не что иное, как метафора! Вы понимаете меня! Sapienti sat!<button class="bm" data-bm="glava-4-2" data-href="glava-4.html#para-2" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-3">Но многих из многоуважаемых господ такое объяснение вовсе не удовлетворило; история с механической куклой пустила в их душах глубокие корни, и в них поселилось самое скверное недоверие к человеческим особям.<button class="bm" data-bm="glava-4-3" data-href="glava-4.html#para-3" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-4">Чтобы удостовериться в том, что они влюблены не в деревянную куклу, многие обожатели требовали, чтобы их возлюбленные не совсем в такт пели и танцевали, чтобы они во время чтения вслух вязали или вышивали, играли с собачкой и т. д., а главное, чтобы они не только слушали, но и говорили сами, да так, чтобы их речи действительно выражали мысли и чувства. У многих любовный союз стал крепче и душевнее, другие же спокойно разошлись. «Да, ни в чем нельзя быть уверенным», — говорили то те, то другие.<button class="bm" data-bm="glava-4-4" data-href="glava-4.html#para-4" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-5">На чайных вечерах все стали страшно зевать и ничего не ели, чтобы отклонить всякое подозрение. Спаланцани, как уже было сказано, должен был уехать, чтобы избежать разбирательства, предпринятого против автомата, обманным образом введенного в человеческое общество. Коппола тоже исчез.<button class="bm" data-bm="glava-4-5" data-href="glava-4.html#para-5" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-6">Натанаэлю казалось, что он пробудился от страшного, тяжелого сна. Он открыл глаза и почувствовал, как в душу его небесной теплотой льется неописуемое блаженство. Он лежал на кровати в своей комнате, в родительском доме, над ним склонилась Клара, а поблизости стояли мать и Лотар.<button class="bm" data-bm="glava-4-6" data-href="glava-4.html#para-6" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-7">— Наконец-то, наконец, дорогой мой Натанаэль, ты исцелился от этой страшной болезни и теперь снова будешь мой! — сказала Клара и обняла Натанаэля. У того от печали и радости полились из глаз слезы, и он громко простонал:<button class="bm" data-bm="glava-4-7" data-href="glava-4.html#para-7" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><div class="quote">«Наконец-то, наконец, дорогой мой Натанаэль, ты исцелился от этой страшной болезни и теперь снова будешь мой!»</div><p id="para-8">— О, Клара! Моя Клара!<button class="bm" data-bm="glava-4-8" data-href="glava-4.html#para-8" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-9">Тут вошел Зигмунд, который все это время поддерживал друга в его несчастии. Натанаэль протянул ему руку:<button class="bm" data-bm="glava-4-9" data-href="glava-4.html#para-9" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-10">— Ты не оставил меня, верный друг! Всякий след безумия исчез благодаря заботливому уходу матери, возлюбленной и друзей. Скоро Натанаэль совсем поправился.<button class="bm" data-bm="glava-4-10" data-href="glava-4.html#para-10" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-11">Между тем их дом посетило счастье: умер старый скупой дядюшка, от которого никто ничего не ждал, и оставил матери помимо значительного состояния имение в красивой местности неподалеку от города. Туда решили переселиться мать, Лотар и Натанаэль со своей Кларой, с которой он намеревался теперь вступить в брак. Натанаэль стал удивительно кроток и мягок, как ребенок, теперь только открылась ему дивная, небесно чистая душа Клары. Никто не делал даже отдаленных намеков на прошлое. Только когда уезжал Зигмунд, Натанаэль сказал ему:<button class="bm" data-bm="glava-4-11" data-href="glava-4.html#para-11" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-12">— Боже мой, друг! На какой плохой дороге я был! Но, к счастью, ангел вовремя направил меня на светлую стезю. То была моя. Клара!<button class="bm" data-bm="glava-4-12" data-href="glava-4.html#para-12" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p><p id="para-13">Зигмунд не позволил ему продолжать, опасаясь, что могут воскреснуть болезненные воспоминания…<button class="bm" data-bm="glava-4-13" data-href="glava-4.html#para-13" data-title="Глава четвёртая. Выздоровление" title="Закладка">☆</button></p></div>
+<div style="text-align:center" class="small">— Конец страницы —</div>
+<div class="card" style="margin-top:16px"><strong>Закладки</strong><div id="bm-list"></div></div>
+</div>
+<div class="prevnext"><a href="glava-3.html"><span class="small">← Предыдущая</span><br><strong>Глава третья. Разоблачение</strong></a><a class="r" href="glava-5.html"><span class="small">Следующая →</span><br><strong>Глава пятая. Башня ратуши</strong></a></div>
+<p class="small">Клавиши ← → — предыдущая / следующая страница · Закладка — ☆ у абзаца</p>
+</div></main>
+<footer><div class="wrap">
+<div><strong>Песочный человек</strong><p class="small">Эрнст Теодор Амадей Гофман · Der Sandmann · 1816. Перевод М. Бекетовой, 1896. Текст — общественное достояние.</p></div>
+<div><strong>Навигация</strong><p class="small"><a href="index.html">Оглавление</a><br><a href="geroi.html">Герои и места</a><br><a href="o-knige.html">О новелле</a><br><a href="pisma-1.html">Начать чтение</a></p></div>
+<div><strong>Издание</strong><p class="small">8 страниц чтения · Темы, шрифт и закладки сохраняются в браузере · Работает автономно</p></div>
+</div></footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var theme=load('sandman-theme','paper');
+  var fontIdx=load('sandman-font',1);
+  var sizes=[16,18,20,22];
+  function apply(){
+    document.body.setAttribute('data-theme',theme);
+    root.style.setProperty('--fs',sizes[fontIdx]+'px');
+    document.querySelectorAll('[data-theme-btn]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-theme-btn')===theme)});
+    document.querySelectorAll('[data-font-btn]').forEach(function(b){b.classList.toggle('active',parseInt(b.getAttribute('data-font-btn'),10)===fontIdx)});
+  }
+  document.querySelectorAll('[data-theme-btn]').forEach(function(b){b.addEventListener('click',function(){theme=b.getAttribute('data-theme-btn');save('sandman-theme',theme);apply()})});
+  document.querySelectorAll('[data-font-btn]').forEach(function(b){b.addEventListener('click',function(){fontIdx=parseInt(b.getAttribute('data-font-btn'),10);save('sandman-font',fontIdx);apply()})});
+  apply();
+  // progress
+  var bar=document.getElementById('bar');
+  function onScroll(){
+    var el=document.documentElement;
+    var total=el.scrollHeight-el.clientHeight;
+    var p=total>0?(el.scrollTop/total)*100:0;
+    if(bar)bar.style.width=p+'%';
+    if(p>92){
+      var id=document.body.getAttribute('data-chapter');
+      if(id){
+        var read=load('sandman-read',[]);
+        if(read.indexOf(id)===-1){read.push(id);save('sandman-read',read)}
+        save('sandman-last',id);
+      }
+    }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  // bookmarks: buttons with data-para
+  var bookmarks=load('sandman-bookmarks',[]);
+  function refreshBm(){
+    document.querySelectorAll('[data-bm]').forEach(function(btn){
+      var key=btn.getAttribute('data-bm');
+      var on=bookmarks.some(function(b){return b.id===key});
+      btn.classList.toggle('on',on);
+      btn.textContent=on?'★':'☆';
+      var p=btn.closest('p');
+      if(p)p.classList.toggle('bookmarked',on);
+    });
+    var list=document.getElementById('bm-list');
+    if(list){
+      if(bookmarks.length===0){list.innerHTML='<p class="small">Пока нет закладок. Нажмите ☆ у абзаца.</p>'}
+      else{
+        list.innerHTML='';
+        bookmarks.forEach(function(b){
+          var a=document.createElement('a');
+          a.href=b.href;a.textContent=b.title+' — '+b.snippet.slice(0,60)+'…';
+          a.style.display='block';a.style.padding='8px 0';a.style.fontSize='13px';
+          list.appendChild(a);
+        });
+      }
+    }
+  }
+  document.querySelectorAll('[data-bm]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var key=btn.getAttribute('data-bm');
+      var idx=bookmarks.findIndex(function(b){return b.id===key});
+      if(idx>=0){bookmarks.splice(idx,1)}
+      else{
+        var p=btn.closest('p');
+        var text=p?p.textContent:'';
+        bookmarks.push({id:key,href:btn.getAttribute('data-href'),title:btn.getAttribute('data-title'),snippet:text.slice(0,140),createdAt:Date.now()});
+      }
+      save('sandman-bookmarks',bookmarks);refreshBm();
+    });
+  });
+  refreshBm();
+})();
+</script>
+</body>
+</html>
