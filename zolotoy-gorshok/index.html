@@ -1,0 +1,1290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Золотой горшок — Э. Т. А. Гофман · читать по стражам</title>
+<meta name="description" content="«Золотой горшок» Э. Т. А. Гофмана: сказка из новых времён в двенадцати стражах. Удобное чтение: оглавление, темы, настройка шрифта, продолжение с места остановки.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23efe3cd'/%3E%3Cpath d='M18 36h28c0 9-6 16-14 16s-14-7-14-16z' fill='none' stroke='%239d7722' stroke-width='4'/%3E%3Cpath d='M32 34V14M32 16c-6-4-12-5-16-2 4 3 9 5 16 2M32 16c6-4 12-5 16-2-4 3-9 5-16 2' fill='none' stroke='%236b7238' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#efe3cd">
+<meta property="og:title" content="Золотой горшок — Э. Т. А. Гофман">
+<meta property="og:description" content="Сказка из новых времён в двенадцати стражах. Студент Ансельм, золотисто-зелёная змейка и саламандр в должности архивариуса.">
+<meta property="og:type" content="book">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem("gt:theme");if(!t){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"sepia"}var d=document.documentElement;d.setAttribute("data-theme",t);var f=localStorage.getItem("gt:fs");if(f)d.style.setProperty("--fs",f+"px")}catch(e){}})()</script>
+<style>/* «Золотой горшок» — чтение. Чистый CSS, без сборки. */
+
+:root {
+  --serif: "Literata", "Lora", "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", Georgia, serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --fs: 19px;
+  --lh: 1.75;
+  --measure: 40rem;
+  --gap: 1.15em;
+
+  --sidebar-w: 296px;
+  --topbar-h: 58px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* ── Темы ─────────────────────────────────────────────── */
+html[data-theme="light"] {
+  --paper: #f6f2e9;
+  --paper-2: #fffdf8;
+  --ink: #241f1a;
+  --ink-soft: #4d443b;
+  --ink-mute: #7b7065;
+  --line: #ded5c4;
+  --line-soft: #ebe3d5;
+  --accent: #8a6a1f;
+  --accent-2: #6f7f3f;
+  --gold: #b08a2e;
+  --glow: rgba(176, 138, 46, 0.14);
+  --topbar: rgba(246, 242, 233, 0.92);
+  --shadow: 0 1px 2px rgba(60, 45, 20, 0.06), 0 12px 32px rgba(60, 45, 20, 0.07);
+}
+html[data-theme="sepia"] {
+  --paper: #efe3cd;
+  --paper-2: #f6ecdb;
+  --ink: #3a2f22;
+  --ink-soft: #55452f;
+  --ink-mute: #7d6a4f;
+  --line: #d5c3a4;
+  --line-soft: #e4d7bd;
+  --accent: #7d5a1c;
+  --accent-2: #6b7238;
+  --gold: #9d7722;
+  --glow: rgba(157, 119, 34, 0.16);
+  --topbar: rgba(239, 227, 205, 0.92);
+  --shadow: 0 1px 2px rgba(70, 50, 20, 0.08), 0 12px 32px rgba(70, 50, 20, 0.1);
+}
+html[data-theme="dark"] {
+  --paper: #14171b;
+  --paper-2: #1a1e23;
+  --ink: #e2ded6;
+  --ink-soft: #b9b3a8;
+  --ink-mute: #8e8880;
+  --line: #2c3238;
+  --line-soft: #23282d;
+  --accent: #d3ac5a;
+  --accent-2: #9ab06a;
+  --gold: #d3ac5a;
+  --glow: rgba(211, 172, 90, 0.12);
+  --topbar: rgba(20, 23, 27, 0.92);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: var(--fs);
+  line-height: var(--lh);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-kerning: normal;
+  hyphens: auto;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent-2); }
+::selection { background: var(--glow); color: var(--ink); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+#article, .sheet { scroll-margin-top: calc(var(--topbar-h) + 24px); }
+h1, h2 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* ── Верхняя панель ───────────────────────────────────── */
+.topbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: var(--topbar-h);
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  background: var(--topbar);
+  backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.topbar .brand {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  letter-spacing: 0.02em;
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand b { font-weight: 600; white-space: nowrap; }
+.brand span {
+  color: var(--ink-mute);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-style: italic;
+}
+.brand span::before { content: "·"; margin-right: 8px; color: var(--line); }
+
+.iconbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: 500 13px/1 var(--sans);
+  cursor: pointer;
+  transition: background 0.18s var(--ease), color 0.18s var(--ease), border-color 0.18s var(--ease);
+  flex: 0 0 auto;
+}
+.iconbtn:hover { background: var(--paper-2); color: var(--accent); border-color: var(--line); }
+.iconbtn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.topbar .spacer { flex: 1 1 auto; }
+.topbar .a-wrap { display: flex; align-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 10px; }
+.topbar .a-wrap .iconbtn { border: 0; width: 30px; height: 30px; }
+.topbar .a-wrap .fs-val { font: 600 12px/1 var(--sans); color: var(--ink-mute); width: 2.4em; text-align: center; }
+
+.progress {
+  position: fixed;
+  top: var(--topbar-h);
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: transparent;
+  z-index: 41;
+}
+.progress i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--accent-2), var(--gold)); }
+
+/* ── Оглавление ───────────────────────────────────────── */
+.toc-toggle { display: inline-flex; }
+.toc {
+  position: fixed;
+  top: var(--topbar-h);
+  bottom: 0;
+  left: 0;
+  width: min(86vw, var(--sidebar-w));
+  background: var(--paper);
+  border-right: 1px solid var(--line-soft);
+  z-index: 45;
+  padding: 22px 8px 30px 16px;
+  overflow-y: auto;
+  transform: translateX(-102%);
+  transition: transform 0.32s var(--ease);
+  overscroll-behavior: contain;
+}
+.toc[data-open="true"] { transform: none; box-shadow: var(--shadow); }
+.toc h2 {
+  font: 600 11px/1 var(--sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin: 18px 12px 8px;
+}
+.toc .bookmark {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--ink-mute);
+  margin: 14px 12px 0;
+  line-height: 1.5;
+}
+.toc .bookmark a { color: var(--accent); }
+.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: v; }
+.toc li { counter-increment: v; }
+.toc a {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 1.4;
+  font-family: var(--serif);
+}
+.toc a::before {
+  content: counter(v, decimal-leading-zero);
+  font: 500 10.5px/1 var(--sans);
+  color: var(--ink-mute);
+  letter-spacing: 0.06em;
+  min-width: 1.9em;
+  padding-top: 0.2em;
+}
+.toc a:hover { background: var(--paper-2); color: var(--ink); }
+.toc a[aria-current="page"] { background: var(--glow); color: var(--accent); font-weight: 600; }
+.toc a[aria-current="page"]::before { color: var(--accent); }
+.toc .extras { border-top: 1px solid var(--line-soft); margin-top: 14px; padding-top: 4px; }
+.scrim {
+  position: fixed;
+  inset: var(--topbar-h) 0 0 0;
+  background: rgba(20, 16, 10, 0.45);
+  z-index: 44;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
+}
+.scrim[data-open="true"] { opacity: 1; pointer-events: auto; }
+
+/* на широких экранах оглавление живёт постоянно */
+@media (min-width: 1180px) {
+  :root { --sidebar-w: 296px; }
+  .toc-toggle, .scrim { display: none; }
+  .toc {
+    transform: none;
+    box-shadow: none;
+    border-right-color: var(--line-soft);
+    padding-left: 24px;
+  }
+  .sheet { margin-left: var(--sidebar-w); }
+}
+
+/* ── Лист чтения ──────────────────────────────────────── */
+.sheet { padding: calc(var(--topbar-h) + 34px) 22px 40px; }
+.page { max-width: var(--measure); margin: 0 auto; }
+
+.kicker {
+  font: 600 11.5px/1 var(--sans);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 14px;
+}
+h1 {
+  font-size: clamp(1.85rem, 5.4vw, 2.6rem);
+  line-height: 1.14;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  margin: 0 0 14px;
+  font-variant-numeric: lining-nums;
+}
+.chapter-meta {
+  font: 400 12.5px/1.5 var(--sans);
+  color: var(--ink-mute);
+  margin: 0 0 26px;
+  letter-spacing: 0.03em;
+}
+.rule {
+  height: 1px;
+  background: linear-gradient(90deg, var(--line), transparent);
+  margin: 0 0 28px;
+  border: 0;
+}
+
+.summary {
+  border-left: 2px solid var(--gold);
+  background: linear-gradient(90deg, var(--glow), transparent 70%);
+  padding: 14px 18px 14px 20px;
+  margin: 0 0 34px;
+  border-radius: 0 12px 12px 0;
+}
+.summary p { margin: 0; font-size: 0.92em; color: var(--ink-soft); line-height: 1.68; }
+.summary-label {
+  display: block;
+  font: 600 10.5px/1 var(--sans);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+/* ── Проза ────────────────────────────────────────────── */
+.prose p, .page > p, .page > div > p { margin: 0 0 var(--gap); }
+.page p { orphans: 3; widows: 3; }
+p.lead::first-letter {
+  float: left;
+  font-size: 3.15em;
+  line-height: 0.8;
+  padding: 0.06em 0.12em 0 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+kbd {
+  font: 600 11px/1 var(--sans);
+  padding: 3px 6px;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--paper-2);
+  color: var(--ink-soft);
+}
+em { font-style: italic; }
+strong { font-weight: 600; }
+
+blockquote {
+  margin: 0 0 var(--gap);
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid var(--line);
+  color: var(--ink-soft);
+  font-style: italic;
+  font-size: 0.97em;
+}
+blockquote.song { font-style: normal; font-size: 0.95em; }
+blockquote.song p { margin: 0 0 0.6em; }
+
+.note {
+  margin: 0 0 26px;
+  padding: 14px 16px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  background: var(--paper-2);
+  font-size: 0.88em;
+  line-height: 1.62;
+  color: var(--ink-soft);
+}
+.note p { margin: 0; }
+.note-n {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--glow);
+  color: var(--accent);
+  font: 600 10px/1 var(--sans);
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+
+.divider {
+  text-align: center;
+  color: var(--gold);
+  font-size: 1.15em;
+  letter-spacing: 0.6em;
+  margin: 34px 0 30px;
+  user-select: none;
+}
+.chapter-end {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--ink-mute);
+  margin-top: 8px;
+}
+.chapter-end a { white-space: nowrap; }
+
+h2 {
+  font-size: 1.06rem;
+  margin: 34px 0 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+h2:first-of-type { margin-top: 26px; }
+ul, ol { padding-left: 1.15em; margin: 0 0 var(--gap); }
+li { margin-bottom: 0.4em; }
+
+table.grid { width: 100%; border-collapse: collapse; margin: 0 0 var(--gap); font-size: 0.92em; }
+table.grid th {
+  text-align: left;
+  font: 600 11px/1.2 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  border-bottom: 1px solid var(--line);
+  padding: 0 10px 8px 0;
+}
+table.grid td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--line-soft); vertical-align: top; color: var(--ink-soft); }
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); margin-top: 6px; }
+.card {
+  border: 1px solid var(--line-soft);
+  border-radius: 14px;
+  padding: 18px 18px 16px;
+  background: var(--paper-2);
+}
+.card h2 { margin: 0 0 4px; font-size: 1.02rem; }
+.card p { margin: 0; font-size: 0.9em; color: var(--ink-soft); line-height: 1.62; }
+.card .card-role {
+  font: 500 11px/1.4 var(--sans);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+
+/* ── Навигация по главам ──────────────────────────────── */
+.pn {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 46px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-soft);
+}
+.pn a {
+  display: block;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 13px 15px;
+  background: var(--paper-2);
+  transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.pn a:hover { border-color: var(--accent); transform: translateY(-1px); }
+.pn .dir { font: 600 10.5px/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); display: block; margin-bottom: 6px; }
+.pn .lbl { font-size: 0.95em; color: var(--ink); line-height: 1.35; }
+.pn a.next { text-align: right; }
+.pn a.next:hover { border-color: var(--gold); }
+.pn a[aria-disabled="true"] { opacity: 0.4; pointer-events: none; }
+
+/* ── Обложка / дом ───────────────────────────────────── */
+.cover {
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 20% 0%, var(--glow), transparent 60%),
+    var(--paper-2);
+  padding: clamp(26px, 5vw, 44px) clamp(22px, 5vw, 46px) clamp(24px, 4vw, 38px);
+  margin-bottom: 30px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+.cover .orn { display: block; margin: 0 0 4px; }
+.cover .cover-note {
+  font-size: 0.93em;
+  line-height: 1.62;
+  color: var(--ink-soft);
+  margin: 0;
+  max-width: 34em;
+}
+.cover .author-line { font: 500 12px/1 var(--sans); letter-spacing: 0.26em; text-transform: uppercase; color: var(--ink-mute); margin: 18px 0 10px; }
+.cover h1 { margin: 0 0 10px; font-size: clamp(2.1rem, 7.5vw, 3.4rem); }
+.cover .sub { font-size: 1.05em; font-style: italic; color: var(--ink-soft); margin: 0 0 18px; }
+.cover .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 22px; }
+.cover .tags span {
+  font: 500 11px/1 var(--sans);
+  letter-spacing: 0.05em;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink-mute);
+}
+.cover .start {
+  margin-top: 26px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font: 600 14px/1 var(--sans);
+  color: var(--paper-2);
+  background: linear-gradient(135deg, var(--accent-2), var(--gold));
+  border-radius: 999px;
+  padding: 13px 22px;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+.cover .start:hover { filter: brightness(1.06); color: #fff; }
+
+.tocgrid { display: grid; gap: 8px; }
+.tocrow {
+  display: grid;
+  grid-template-columns: 2.6rem 1fr auto;
+  gap: 12px;
+  align-items: baseline;
+  text-decoration: none;
+  padding: 13px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: background 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+.tocrow:hover { background: var(--paper-2); border-color: var(--line-soft); }
+.tocrow .n { font: 500 11px/1 var(--sans); color: var(--gold); letter-spacing: 0.06em; }
+.tocrow .t { color: var(--ink); }
+.tocrow .t small { display: block; color: var(--ink-mute); font-size: 0.78em; line-height: 1.45; margin-top: 3px; font-family: var(--sans); }
+.tocrow .m { font: 400 11.5px/1 var(--sans); color: var(--ink-mute); white-space: nowrap; }
+.tocrow[aria-current="page"] { background: var(--glow); }
+
+.extras-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); }
+.extras-grid a {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-decoration: none;
+  background: var(--paper-2);
+}
+.extras-grid a:hover { border-color: var(--accent); }
+.extras-grid b { display: block; font-size: 0.98em; color: var(--ink); margin-bottom: 4px; }
+.extras-grid small { color: var(--ink-mute); font-family: var(--sans); font-size: 12px; line-height: 1.5; }
+
+.readingnow {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper-2);
+  padding: 15px 17px;
+  margin-bottom: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+.readingnow .info { color: var(--ink-mute); }
+.readingnow .info b { color: var(--ink); font-weight: 600; }
+.readingnow a { font-weight: 600; white-space: nowrap; }
+
+/* ── Подвал ───────────────────────────────────────────── */
+.footer {
+  margin: 44px 0 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-soft);
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--ink-mute);
+  line-height: 1.6;
+}
+.footer .row { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+.footer a { color: var(--ink-soft); }
+.footer .note-line { margin-top: 10px; max-width: 34em; }
+
+.totop {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--topbar);
+  backdrop-filter: blur(8px);
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-size: 15px;
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.totop[data-show="true"] { opacity: 1; transform: none; pointer-events: auto; }
+
+/* ── Мелочи ───────────────────────────────────────────── */
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--paper-2);
+  color: var(--accent);
+  padding: 10px 14px;
+  border-radius: 0 0 10px 0;
+  z-index: 60;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+.skip:focus { left: 0; }
+hr.rule { height: 1px; border: 0; }
+
+@media print {
+  .topbar, .toc, .scrim, .progress, .totop, .pn { display: none !important; }
+  .sheet { padding: 0; }
+  body { background: #fff; color: #000; font-size: 11.5pt; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#article">Перейти к оглавлению</a>
+<div class="sheet">
+
+  <div class="cover" id="article">
+    
+<svg class="orn" viewBox="0 0 132 104" role="img" aria-label="Золотой горшок с пальмой" width="132" height="104">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--gold)" stop-opacity=".95"/>
+      <stop offset="1" stop-color="var(--gold)" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="var(--accent-2)" stop-opacity=".85"/>
+      <stop offset="1" stop-color="var(--accent-2)" stop-opacity=".25"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linecap="round">
+    <path d="M34 62c-3 0-5 2-5 5s2 5 5 5h64c3 0 5-2 5-5s-2-5-5-5z"/>
+    <path d="M40 62c0-14 11-22 26-22s26 8 26 22"/>
+    <path d="M46 72l4 22c0 3 2 5 5 5h22c3 0 5-2 5-5l4-22"/>
+  </g>
+  <g stroke="url(#leaf)" fill="none" stroke-width="2.4" stroke-linecap="round">
+    <path d="M66 40V10"/>
+    <path d="M66 12c-9-6-18-7-25-3 6 5 14 8 25 3"/>
+    <path d="M66 12c9-6 18-7 25-3-6 5-14 8-25 3"/>
+    <path d="M66 24c-8-5-15-6-21-2 5 4 12 6 21 2"/>
+    <path d="M66 24c8-5 15-6 21-2-5 4-12 6-21 2"/>
+  </g>
+  <g fill="var(--gold)">
+    <circle cx="20" cy="18" r="1.9" opacity=".8"/>
+    <circle cx="112" cy="12" r="1.5" opacity=".7"/>
+    <circle cx="104" cy="34" r="1.2" opacity=".6"/>
+    <circle cx="14" cy="42" r="1.2" opacity=".6"/>
+  </g>
+</svg>
+    <p class="author-line">Эрнст Теодор Амадей Гофман · 1814</p>
+    <h1>Золотой горшок</h1>
+    <p class="sub">Сказка из новых времён · двенадцать страж</p>
+    <p class="cover-note">История студента Ансельма, который научился видеть то, чего не видит рассудок. Подробный пересказ по стражам: все повороты, все лица, все испытания студента Ансельма — и его выбор между стеклянным сосудом и золотисто-зелёным сиянием.</p>
+    <div class="tags">
+      <span>Дрезден, 1814</span><span>романтизм</span><span>волшебная сказка</span><span>≈ 85 минут</span>
+    </div>
+    <a class="start" href="ch01.html" data-nav="ch01">Начать чтение →</a>
+  </div>
+
+  <div class="readingnow" id="readingnow" hidden></div>
+
+  <section class="page" aria-labelledby="contents-h">
+    <h2 id="contents-h" style="margin-top:0">Содержание</h2>
+    <hr class="rule" />
+    <div class="tocgrid">
+    <a class="tocrow" href="ch01.html" data-nav="ch01">
+      <span class="n">01</span>
+      <span class="t"><b>Первая стража. Корзина с яблоками</b><small>День Вознесения, три часа пополудни. Студент Ансельм опрокидывает корзину старой торговки яблоками у Чёрных ворот — и с этого мгновения его жизнь перестаёт быть обычной.</small></span>
+      <span class="m">6 мин</span>
+    </a>
+    <a class="tocrow" href="ch02.html" data-nav="ch02">
+      <span class="n">02</span>
+      <span class="t"><b>Вторая стража. В доме конректора</b><small>Ансельм приходит в себя у конректора Паульмана. Голубые глаза его дочери Вероники напоминают ему о змейке, а регистратор Геребранд приносит новость о работе.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch03.html" data-nav="ch03">
+      <span class="n">03</span>
+      <span class="t"><b>Третья стража. Пунш и саламандр</b><small>Вечер с пуншем, фосфорные искры и рассказ архивариуса Линдгорста: история саламандра, змей и золотого горшка, выросшего из драконовой крови.</small></span>
+      <span class="m">8 мин</span>
+    </a>
+    <a class="tocrow" href="ch04.html" data-nav="ch04">
+      <span class="n">04</span>
+      <span class="t"><b>Четвёртая стража. Дверь с медным кольцом</b><small>Ансельм идёт к архивариусу — и не может войти: на двери вместо молотка проступает лицо старухи, а из темноты тянутся сухие пальцы.</small></span>
+      <span class="m">6 мин</span>
+    </a>
+    <a class="tocrow" href="ch05.html" data-nav="ch05">
+      <span class="n">05</span>
+      <span class="t"><b>Пятая стража. Пальма в архиве</b><small>Наконец Ансельм попадает в дом Линдгорста. Копировальная палата, пальма в золотисто-зелёном сиянии, три змейки и голос Серпентины.</small></span>
+      <span class="m">8 мин</span>
+    </a>
+    <a class="tocrow" href="ch06.html" data-nav="ch06">
+      <span class="n">06</span>
+      <span class="t"><b>Шестая стража. Хрустальный чертог</b><small>Лодочная прогулка по Эльбе оборачивается падением в воду — и Ансельм оказывается в хрустальном дворце, запертый в стеклянном сосуде.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch07.html" data-nav="ch07">
+      <span class="n">07</span>
+      <span class="t"><b>Седьмая стража. Драконова кровь</b><small>Огненный гость разрушает хрустальную темницу. Серпентина рассказывает о золотом горшке и о том, кто в нём отражается.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch08.html" data-nav="ch08">
+      <span class="n">08</span>
+      <span class="t"><b>Восьмая стража. Зеркало Вероники</b><small>Вероника идёт к старой торговке за любовным приворотом и получает зеркальце, в котором видит Ансельма. Цена загадана — ведьмин час.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch09.html" data-nav="ch09">
+      <span class="n">09</span>
+      <span class="t"><b>Девятая стража. По ту сторону чар</b><small>Ансельм разрывается между двумя жизнями: надворная советница Вероника и пальма с сияющими змейками. Чары старухи тянут его в привычный мир.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch10.html" data-nav="ch10">
+      <span class="n">10</span>
+      <span class="t"><b>Десятая стража. Чернильное пятно</b><small>Последний, самый трудный лист. Ансельм должен переписать текст, которого не знает никто в целом мире, — и не пролить ни капли чернил.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch11.html" data-nav="ch11">
+      <span class="n">11</span>
+      <span class="t"><b>Одиннадцатая стража. Огонь и искупление</b><small>Стекло, насмешки и полное отчаяние. Но в хрустальный чертог входит саламандр, и старая торговка узнаёт, что её власти приходит конец.</small></span>
+      <span class="m">7 мин</span>
+    </a>
+    <a class="tocrow" href="ch12.html" data-nav="ch12">
+      <span class="n">12</span>
+      <span class="t"><b>Двенадцатая стража. Атлантида</b><small>Свадьба в саду пальм, золотой горшок в руках Ансельма и довольно земное счастье Вероники. Финал, в котором каждому достаётся своё.</small></span>
+      <span class="m">8 мин</span>
+    </a>
+    </div>
+
+    <h2>Справки</h2>
+    <hr class="rule" />
+    <div class="extras-grid">
+    <a href="author.html" data-nav="author"><b>Эрнст Теодор Амадей Гофман</b><small>Кто он: юрист, музыкант, рисовальщик, капельмейстер, рассказчик ночных историй.</small></a>
+    <a href="work.html" data-nav="work"><b>О «Золотом горшке»</b><small>1814 год, Дрезден, «Фантазии в манере Калло», двойная бухгалтерия обыденного и чудесного.</small></a>
+    <a href="characters.html" data-nav="characters"><b>Действующие лица</b><small>Ансельм, Серпентина, Линдгорст, Вероника, Паульман, Геребранд и старая торговка яблоками.</small></a>
+    </div>
+
+    <h2>Как читать</h2>
+    <hr class="rule" />
+    <ul>
+      <li><strong>Оглавление</strong> — кнопка ☰ слева вверху; на широком экране оно всегда на месте.</li>
+      <li><strong>Шрифт</strong> — A− и A+ в верхней панели; размер запоминается.</li>
+      <li><strong>Три темы</strong> — светлая, сепия, тёмная. Переключатель ☽/☀ или клавиша <kbd>T</kbd>.</li>
+      <li><strong>Глава дальше и назад</strong> — клавиши ← и →, либо карточки под текстом.</li>
+      <li><strong>Позиция</strong> сохраняется сама: вернувшись на страницу, вы продолжите с того же места.</li>
+    </ul>
+    <p class="chapter-end" style="margin-top:26px">Пересказ выполнен по оригинальному сюжету 1814 года; проза — собственная. <a href="work.html" data-nav="work">Подробнее о тексте →</a></p>
+  </section>
+</div>
+<script>window.BOOK={"book":{"title":"Золотой горшок","subtitle":"Сказка из новых времён","author":"Э. Т. А. Гофман","authorShort":"Гофман","originalTitle":"Der goldne Topf. Ein Märchen aus den neuen Zeiten","year":"1814","tagline":"История студента Ансельма, который научился видеть то, чего не видит рассудок","coverAlt":"Золотой горшок"},"chapters":[{"id":"ch01","file":"ch01.html","kicker":"Первая стража","title":"Корзина с яблоками","minutes":6,"summary":"День Вознесения, три часа пополудни. Студент Ансельм опрокидывает корзину старой торговки яблоками у Чёрных ворот — и с этого мгновения его жизнь перестаёт быть обычной.","tags":["Дрезден","знакомство","проклятие"],"html":"<p class=\"kicker\">Первая стража</p>\n<h1>Корзина с яблоками</h1>\n<p class=\"chapter-meta\">6 минут чтения · 1 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>День Вознесения, три часа пополудни, Дрезден. Студент Ансельм, бегущий по своим неудачам, опрокидывает корзину старой торговки яблоками. Скорбные слова старухи и три змейки в ветвях дерева переворачивают его день — и всю его жизнь.</p>\n</aside>\n\n<p class=\"lead\">Кто из нас в юности не был уверен, что родился под несчастливой звездой? Студент Ансельм был уверен в этом твёрдо. Он опаздывал всюду, где только можно было опоздать; документы, которые ему доверяли, переписывал с кляксами; в кармане у него звенели две-три монеты, и то лишь потому, что звенеть больше было нечем.</p>\n\n<p>День Вознесения, около трёх часов пополудни. Ансельм шёл через Старый рынок к Чёрным воротам. Он спешил — в тот час в пригороде должны были собраться молодые люди из его круга, там будут гулять, там будет музыка, там, наконец, будет молодая дочь конректора Паульмана, Вероника. Ансельм уже заранее сгорал от нетерпения и от страха: он знал, что скажет какую-нибудь неловкость, что будет стоять в стороне, что весь вечер будет думать о том, как неловко он стоит.</p>\n\n<p>У самых Чёрных ворот, в тени старого дерева, сидела на низком табурете старая торговка яблоками, перед ней — плетёная корзина, полная до краёв.</p>\n\n<p>Ансельм был рассеян. Он зацепил корзину локтем, корзина опрокинулась, и яблоки рассыпались по мостовой, покатившись во все стороны, точно разбуженные зверьки.</p>\n\n<p>— Экий неловкий, безобразный молодой человек! — завопила старуха таким скрипучим голосом, что у Ансельма похолодели кончики пальцев. — Гони, гони скорее, собери мои яблоки, беги за ними, беги, не то худо будет! Беги, беги, беги!</p>\n\n<p>Ансельм бросился подбирать яблоки. Он ползал на коленях по мостовой, собирал яблоки горстями, отдавал их, снова ронял, извинялся, а старуха всё кричала: «Беги, беги!» — и этот крик отдавался у него в ушах, как будто не на городской площади он стоял, а в каком-то чудовищном сне, где нельзя пошевелить рукой, чтобы не сделать хуже.</p>\n\n<p>Наконец корзина была наполнена, но яблоки не ложились ровно; старуха начала перекладывать их, ворча и вздыхая. Ансельм стоял перед ней, не смея ни уйти, ни остаться.</p>\n\n<p>И тогда в ветвях дерева над его головой что-то зашевелилось, зашумело, как будто тёплый ветер пробежал по листьям. Он поднял глаза.</p>\n\n<p>По ветвям, легко и плавно, скользили три маленькие змейки. Две были тёмно-зелёного отлива, третья — золотисто-зелёная, светившаяся изнутри, как тонкая бронза на солнце. Они не боялись его. Они глядели на него. И у золотисто-зелёной змейки глаза были такие ясные, так странно и нежно устремлённые на него, что Ансельм ощутил в груди нечто похожее на удар — то ли страх, то ли восторг, то ли внезапную, безотчётную тоску по чему-то, чего он никогда не видел и названия чему не знал.</p>\n\n<p>Змейки заскользили по стволу вниз, к самой земле, к самой корзине, и что-то зашептали — неслышно, шелестя, как листва. Он не разобрал слов. Но ему почудилось, что в этом шёпоте было произнесено его имя.</p>\n\n<p>— Проклятие! — простонал Ансельм. — О, я, несчастный! Я понимаю, я чувствую: это злой рок гонит меня по дороге! И меня, и яблоки, и змей…</p>\n\n<p>Он рванулся прочь. Он бежал, не разбирая дороги, через проходные дворы, через узкие переулки, где сохнущее бельё хлопало над головой; он ударился плечом о выступ дома, шляпа свалилась, он поднял её и побежал снова — до тех пор, пока, задыхаясь, не упал в густой кустарник на пустыре, зарывшись лицом в листья.</p>\n\n<p>Он лежал, и сердце его колотилось. От запаха зелени, от глухого шума города, от пережитого удара в груди у него кружилась голова. Он говорил сам с собою, как говорят люди, оставшиеся наедине с собою в страшную минуту: «Что со мной? Я нездоров — это солнце, эта духота… Я бежал как безумный… И ведь я всегда был неловким, но не до такой же степени…»</p>\n\n<p>Он хотел подняться — и не мог. Ноги не держали. Из кустов он видел чужие спины, идущие по тропе, слышал, как где-то далеко и весело заиграла музыка, и думал: вот там, там мои, там Вероника, а я лежу в кустах, как беглый каторжник, и не могу двинуться.</p>\n\n<p>— Эй, что вы там ищете? — раздался над ним добродушный голос. — Не вишен ли? Вы слишком поздно пришли: вишни уже съедены птицами.</p>\n\n<p>Ансельм поднял голову. Перед ним стоял плотный, весёлый господин, в котором он с трудом, сквозь листву, узнал регистратора Геребранда, — того самого, что каждый день заходил к конректору Паульману и знал все новости города раньше, чем они случались.</p>\n\n<p>— Регистратор! — воскликнул Ансельм, поднимаясь на локтях. — Ради всего святого, выведите меня отсюда! Я, кажется, запутался в этих кустах, и мне никак не выбраться!</p>\n\n<p>Геребранд раздвинул ветви, взял его за руку и вытащил на тропу — с некоторым усилием, потому что Ансельм, в самом деле, запутался в кустарнике, как в сетях. Молодой человек стоял перед ним бледный, растрёпанный, с листвой в волосах, и глаза его горели.</p>\n\n<p>— Уж не провалились ли вы в подземный мир? — смеясь, спросил Геребранд. — Что за вид у вас, милый Ансельм! Дорогой мой, вы так смотрите, будто видели духов.</p>\n\n<p>— Духов? — повторил Ансельм, и голос его дрогнул. — Может быть, и видел. Может быть, и теперь вижу.</p>\n\n<p>Он схватил регистратора за руку и, сам не замечая того, что делает, зашептал ему в самое ухо сбивчиво и горячо: про корзину, про старуху, про её скрипучий голос, про три змейки, про золотисто-зелёную, про глаза, которые глядели на него так, как не глядят ни люди, ни звери.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>«Стража» (нем. <em> Vigilie</em>, ночь при гробе) — так Гофман называет главы сказки. Двенадцать страж — двенадцать ночных дозоров, из которых складывается «дневная» жизнь Дрездена.</p>\n</aside>\n\n<p>Геребранд слушал, моргая. Потом добродушно рассмеялся, обнял его за плечи и сказал, что все молодые люди немного поэты, что солнце сегодня печёт нещадно и что лучшее средство от видений — это добрый обед в обществе рассудительных людей.</p>\n\n<p>— Идёмте к конректору, — сказал он. — Вероника играет на фортепиано так, что в кофейнях прекращают стучать ложками. Идёмте, идёмте, там вас отпоют чаем.</p>\n\n<p>Ансельм пошёл. Он шёл рядом с Геребрандом, слушал его болтовню, кивал, отвечал невпопад — и всё оглядывался назад, на Чёрные ворота, туда, где у дерева сидела на табурете старуха с корзиной яблок.</p>\n\n<p>Старухи там уже не было. Но оттого ли, что он бежал слишком быстро, оттого ли, что сердце его всё ещё билось где-то у горла, ему казалось, что скрипучий голос гонится за ним по пятам и повторяет одно и то же слово, которого он не может разобрать.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец первой стражи · далее: <a href=\"ch02.html\" data-nav=\"ch02\">Вторая стража — В доме конректора</a></p>"},{"id":"ch02","file":"ch02.html","kicker":"Вторая стража","title":"В доме конректора","minutes":7,"summary":"Ансельм приходит в себя у конректора Паульмана. Голубые глаза его дочери Вероники напоминают ему о змейке, а регистратор Геребранд приносит новость о работе.","tags":["Паульман","Вероника","Геребранд"],"html":"<p class=\"kicker\">Вторая стража</p>\n<h1>В доме конректора</h1>\n<p class=\"chapter-meta\">7 минут чтения · 2 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Ансельм приходит в себя в доме конректора Паульмана. Голубые глаза Вероники будят в нём воспоминание о змейке, а регистратор приносит новость, которая обещает студенту деньги: надо переписывать рукописи архивариуса Линдгорста.</p>\n</aside>\n\n<p class=\"lead\">Квартира конректора Паульмана находилась на третьем этаже, окна выходили в тихий переулок, и в комнате, где жила Вероника, стоял старый, слегка расстроенный рояль. Ансельм сидел у окна, обхватив голову руками, и слушал, как в соседней комнате стучат ложки о чашки. Геребранд уже рассказывал историю про змейки, и рассказывал её, как рассказывают всякую историю о чудачествах студентов — с юмором, с прибаутками, так что конректор хохотал до слёз.</p>\n\n<p>Вошла Вероника с чайником.</p>\n\n<p>Ей было шестнадцать. Она была мила, весела, болтлива и любила, когда в доме бывали молодые люди: тогда можно было надеть новое платье. Она посмотрела на Ансельма — и вдруг тихонько поставила чайник, потому что увидела, что ему дурно.</p>\n\n<p>— Господин Ансельм, — сказала она, — вы совсем бледны. Выпейте чаю, с ромашкой… Ах, господин Ансельм, что с вами?</p>\n\n<p>Он поднял на неё глаза — и сердце его сжалось вторично за этот день.</p>\n\n<p>У Вероники были голубые глаза, чистые и глубокие, как ясное небо в мае. Но в то мгновение, когда она наклонилась к нему, в этих глазах блеснуло нечто такое, отчего Ансельм вздрогнул: не то отражение свечи, не то отблеск зелёного золота, — и ему почудилось, что это глаза той, золотисто-зелёной, из ветвей над корзиной.</p>\n\n<p>— Вероника! — воскликнул он вне себя. — Голубая! Какая вы голубая!</p>\n\n<p>— Что вы, господин Ансельм, — засмеялась она, покрываясь румянцем, — про глаза говорят «голубые», про небо говорят «голубое», а про барышню так не говорят.</p>\n\n<p>В комнату вошёл конректор Паульман, добрейший из людей, в домашнем колпаке, с трубкой. Он был вдов и знал наизусть все болезни своих студентов. Он пощупал у Ансельма пульс, покачал головою, посмотрел на язык и сказал, что это всё от желудка: молодые люди нынче питаются булками и ожиданиями.</p>\n\n<p>Потом заговорил Геребранд — о городе, о театре, о том, что в Дрездене снова не хватает переписчиков.</p>\n\n<p>— Кстати, — сказал он, поворачиваясь к Ансельму, — вы ведь пишете красивой рукой, хотя и с кляксами. Есть дело. Вы слышали об архивариусе Линдгорсте? У него собрание восточных рукописей, а ему нужен человек, который переписывал бы их начисто. Говорят, платит он отменно — звонкой монетой, не векселями. Хотите, я вас ему представлю? Человек он странный, но денег не считает.</p>\n\n<p>Ансельм слушал вполуха. Он смотрел на Веронику, и в нём боролись два чувства: одно — тёплое, домашнее, пахнущее чаем и ромашкой; другое — странное, щемящее, с привкусом зелёного золота, о котором он не умел сказать ни слова.</p>\n\n<p>— Переписывать рукописи, — проговорил он наконец. — А что за рукописи?</p>\n\n<p>— А кто их знает, — добродушно отвечал Геребранд. — Говорят, арабские, халдейские, ещё какие-то. Сам архивариус говорит, что в его собрании есть такие вещи, каких нет ни в одной библиотеке мира. Только, — прибавил он, понижая голос, — одно условие он ставит непременно: переписчик не должен ни в коем случае мазать. Ни капли чернил мимо. Он говорит: «Чернила — это кровь документа».</p>\n\n<p>Все рассмеялись. Ансельм тоже попробовал улыбнуться, но улыбка вышла кривая: он вспомнил свои кляксы и то, как старуха у Чёрных ворот кричала ему вслед.</p>\n\n<p>Вечер прошёл тихо. Вероника играла вальсы — она играла их с маленькими отступлениями от такта, отчего вальсы казались живее. Ансельм сидел в углу. Время от времени Вероника взглядывала на него, и в этом взгляде было столько мягкой, домашней заботы, что Ансельму становилось легко и стыдно за свою тоску.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Гофман выстраивает сказку на двух женских образах: Вероника — «обычная» жизнь, уют, чин, дом; Серпентина — жизнь поэтическая. Ни одна из них не показана злой: вопрос только в том, кому достанется Ансельм.</p>\n</aside>\n\n<p>Уже ночью, когда Геребранд ушёл и конректор закурил последнюю трубку, Ансельм, прощаясь, вдруг остановился на пороге.</p>\n\n<p>— Господин конректор, — сказал он, — а вы не знаете, кто такая старуха, что продаёт яблоки у Чёрных ворот?</p>\n\n<p>Паульман пожал плечами: да, знает, торговка как торговка, сидит там тридцать лет, яблоки кисловаты.</p>\n\n<p>— И только? — тихо спросил Ансельм. — И только…</p>\n\n<p>Он спустился по лестнице. На лестнице было темно, и в темноте ему почудилось, что по стене скользнула тень, как будто кто-то в плаще шёл впереди него и держал в руках корзину. Он не обернулся: он уже начал бояться собственных глаз.</p>\n\n<p>Дома, в своей каморке, он зажёг свечу, сел к столу и вдруг, поддавшись необъяснимому порыву, начал рисовать на клочке бумаги ветви дерева и три тонкие полосы, скользящие по ним. Он рисовал долго, без таланта, зато с упорством. А когда кончил, ему показалось, что на бумаге не ветви, а что-то совсем другое — что-то похожее на двери, которых он никогда не видел.</p>\n\n<p>Он уснул за столом, и во сне золотисто-зелёная змейка обвилась вокруг его руки и заговорила с ним человеческим голосом. Слов он не помнил. Помнил только, что голос этот был ясный и звонкий, как серебряные колокольчики, и что проснулся он счастливым.</p>\n\n<p>А утром, на самом деле, пришло письмо: регистратор писал, что архивариус Линдгорст ждёт Ансельма в субботу, в полдень, у себя в доме, и что рукописи, которые нужно переписать, лежат в особых шкафах, где хранится «самое дорогое».</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец второй стражи · далее: <a href=\"ch03.html\" data-nav=\"ch03\">Третья стража — Пунш и саламандр</a></p>"},{"id":"ch03","file":"ch03.html","kicker":"Третья стража","title":"Пунш и саламандр","minutes":8,"summary":"Вечер с пуншем, фосфорные искры и рассказ архивариуса Линдгорста: история саламандра, змей и золотого горшка, выросшего из драконовой крови.","tags":["Линдгорст","Атлантида","сказка в сказке"],"html":"<p class=\"kicker\">Третья стража</p>\n<h1>Пунш и саламандр</h1>\n<p class=\"chapter-meta\">8 минут чтения · 3 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Вечер с пуншем у Паульмана. Архивариус Линдгорст зажигает огонь в вине, пугает конректора и рассказывает историю саламандра, полюбившего змейку, — историю о золотом горшке и об Атлантиде.</p>\n</aside>\n\n<p class=\"lead\">В субботу вечером у конректора Паульмана собрались: регистратор Геребранд, студент Ансельм и — к общему удивлению — архивариус Линдгорст, человек, которого в этом доме видели нечасто.</p>\n\n<p>Это был высокий, сухой старик с пронзительным взглядом из-под густых бровей; одет он был по старомодному, в чёрном, с седым париком. Он говорил немного, отрывисто, но каждое его слово звучало так, будто оно было вырезано из металла. Конректор его немножко побаивался, Геребранд перед ним заискивал, а Вероника утверждала, что от архивариуса всегда пахнет странными, тонкими духами.</p>\n\n<p>В тот вечер готовили пунш. Готовил его сам Геребранд, с большой торжественностью: сахар на медном сите, ром, лимонная корка, кипяток. И когда сахар, облитый ромом, вспыхнул синим пламенем, а комната наполнилась кисловато-сладким паром, — архивариус вдруг подался вперёд, взял ложку и повёл ею над чашей.</p>\n\n<p>Пламя взметнулось вверх. По стенам и потолку заметались блики; в голубом огне что-то сверкнуло, как будто кто-то сыпал в него мелкие искры, и все увидели: в пламени ходит маленькая фигура, тонкая, гибкая, как будто человек из огня. Фигура поклонилась, подняла руки и растворилась.</p>\n\n<p>— Господин архивариус! — закричал конректор, вскакивая. — Ради бога, не жгите так! Вы подожжёте дом!</p>\n\n<p>— Не извольте беспокоиться, — отвечал Линдгорст спокойно, — огонь мне подчиняется более, чем вы полагаете.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>История о саламандре, рассказанная за пуншем, — знаменитая «сказка в сказке». В её основе — учение о четырёх стихиях: саламандры (огонь), сильфы (воздух), ундины (вода) и гномы (земля), подчинённые князю духов, духу Земли.</p>\n</aside>\n\n<p>Пунш разлили по чашкам. Ансельм выпил одну, вторую; от огня, от вина и от усталости голова у него сделалась горячей и лёгкой. Архивариус посмотрел на него из-под бровей — так, что Ансельму показалось, будто старик читает у него в груди, — и спросил:</p>\n\n<p>— Ну-с, молодой человек. Вы, кажется, видели кое-что из моего наследства?</p>\n\n<p>— О! — вырвалось у Ансельма. — Вы, может быть, знаете про змеек?</p>\n\n<p>— Знаю, — сказал архивариус. — И, если вам угодно, расскажу, откуда они.</p>\n\n<p>И он рассказал — тихим, ровным голосом, от которого в комнате стало тихо, а пламя свечей перестало дрожать.</p>\n\n<blockquote>\n  <p>В древние времена, когда на земле было меньше пепла и больше огня, князь духов послал в Атлантиду, в страну, где живут все поэты, своих слуг. Один из них был саламандр — дух огня, жар, облечённый телом; он пылал, как молния, и был женат на своей лилии…</p>\n</blockquote>\n\n<p>Он говорил о саламандре, который нарушит запрет князя духов, и о наказании, которое за этим последует. Саламандр был изгнан на землю, где живут люди, и осуждён жить среди бумаг и пыли, среди чиновников и кухонных котлов; носят его по здешнему имени — а имя это всякий произносит по-своему. Трижды он падал в кипяток; и трижды выходил из него живым, но с потерями. Последнее из его наказаний — служить архивариусом.</p>\n\n<p>Золотой горшок, рассказывал он дальше, вырос из драконовой крови, которую один из побеждённых духов уронил на землю. В нём отражается всё то высшее, что только может увидеть человеческий глаз; и тот, кому назначено владеть горшком, найдёт в нём своё отражение и по нему узнает себя. Кто-то из юношей, живущих на земле и по видимости занимающихся перепиской бумаг, обыкновенно и бывает этим избранником.</p>\n\n<p>— А змейки? — прошептал Ансельм.</p>\n\n<p>— Змейки — дочери саламандра, — отвечал архивариус. — Их три, и все они пребывают там, где пребывают их матери — в саду, где растёт пальма.</p>\n\n<p>Тут конректор Паульман, давно уже ёрзавший на стуле, не выдержал.</p>\n\n<p>— Господин архивариус! — воскликнул он с отчаянием. — Это же… это всё сказки! Милый Ансельм, ради бога, не слушайте! У вас и без того горячка, а тут ещё такие вещи… Саламандры! пальмы! змейки! О, я всегда говорил, что от такого чтения добра не бывает!</p>\n\n<p>— Полно, полно, — смеялся Геребранд, наполняя чашки. — Пусть рассказывает, я обожаю сказки. А вы, Ансельм, что же вы молчите?</p>\n\n<p>Ансельм встал. Он стоял, поддерживаясь рукою о край стола, и глаза его блестели.</p>\n\n<p>— Я, — сказал он, — я верю каждому слову. Я верю в саламандра и в пальму, и в то, что змейки — его дочери. Я верю, что золотой горшок… — голос его сорвался, — я верю, что я видел ту, которая…</p>\n\n<p>Он не договорил и упал на стул. Конректор всплеснул руками, Вероника побежала за ромашкой, Геребранд налил ему вина, и все в один голос заговорили о том, что молодому человеку надобно больше бывать на воздухе.</p>\n\n<p>А архивариус, единственный во всей комнате, не спешил. Он посмотрел на Ансельма долгим взглядом, и на тонких его губах появилось что-то, отдалённо похожее на улыбку.</p>\n\n<p>— Завтра в двенадцать, — сказал он, вставая и застёгивая плащ. — Вы придёте ко мне в дом, молодой человек. И постарайтесь только одно: не проливать чернил.</p>\n\n<p>Когда за ним закрылась дверь, в комнате наступило молчание. Потом конректор заметил, что от архива? от архивариуса всегда делается сквозняк. А Вероника, убирая чашки, шепнула Геребранду:</p>\n\n<p>— Он, кажется, и в самом деле немного волшебник.</p>\n\n<p>Ансельм в тот вечер возвращался домой пешком, и город казался ему чужим и новым: фонари светили не так, вода в канале блестела не так, и где-то за домами, за крышами, в чёрном небе, он чувствовал на себе взгляд — ясный, зелёно-золотой, идущий оттуда, где была пальма.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец третьей стражи · далее: <a href=\"ch04.html\" data-nav=\"ch04\">Четвёртая стража — Дверь с медным кольцом</a></p>"},{"id":"ch04","file":"ch04.html","kicker":"Четвёртая стража","title":"Дверь с медным кольцом","minutes":6,"summary":"Ансельм идёт к архивариусу — и не может войти: на двери вместо молотка проступает лицо старухи, а из темноты тянутся сухие пальцы.","tags":["испытание","страх"],"html":"<p class=\"kicker\">Четвёртая стража</p>\n<h1>Дверь с медным кольцом</h1>\n<p class=\"chapter-meta\">6 минут чтения · 4 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>В субботу, в полдень, Ансельм идёт к дому архивариуса — и не может войти. Медный дверной молоток принимает облик лица старой торговки, а из тёмного проёма на него глядит то, что он уже видел у Чёрных ворот.</p>\n</aside>\n\n<p class=\"lead\">Дом, в котором жил архивариус Линдгорст, стоял в стороне от шумных улиц, за высокой стеной, и в стенах было мало окон. Ансельм пришёл в субботу, в полдень, как ему было назначено, в своём лучшем сюртуке, с новыми чернилами и перьями в кармане. Накануне он почистил сюртук, а утром побывал в бане; на бобры для волос денег уже не хватило, и он пригладил их мокрою ладонью.</p>\n\n<p>Он остановился у двери. Дверь была старая, окованная железом, с узкими полосами света по краям, и в середине её висел тяжёлый медный молоток — кольцо, продетое в пасть бронзовой львиной головы.</p>\n\n<p>Ансельм поднял руку, чтобы постучать.</p>\n\n<p>И в это мгновение молоток повернулся, вытянулся и стал лицом. Это было лицо старой торговки яблоками: длинное, сморщенное, с прищуренными злыми глазами, с беззубым ртом, растянутым в усмешку. Медь заскрипела, как скрипел голос у Чёрных ворот.</p>\n\n<p>— Экий неловкий! — произнесло лицо. — Опять ты опрокинул мою корзину? И опять пришёл сюда? Иди, иди, беги прочь, безобразный! Тебе тут нечего искать, беги, беги, беги!</p>\n\n<p>Ансельм отшатнулся. В ушах у него зазвенело, перед глазами пошли круги. Из тёмного проёма, из глубины подъезда, тянуло холодом, и в этом холоде что-то шевелилось — вроде бы ветви, скорее пальцы, сухие, цепкие пальцы, тянувшиеся к его горлу.</p>\n\n<p>— Прочь! — крикнул он не своим голосом и бросился бежать.</p>\n\n<p>Он бежал долго, без дороги, и очнулся только на берегу Эльбы. Вода была серая и тихая, по ней шёл паром, с парома махали руками. Ансельм сел на камень и долго сидел так, не в силах понять, что было с ним.</p>\n\n<p>«Я, кажется, схожу с ума, — думал он. — Я видел, как медное кольцо стало лицом. Я видел пальцы в темноте. Никто этого не видел, кроме меня. Геребранд рассказывал обо всём этом как о забавной причуде, конректор считает, что у меня горячка… А что, если они правы? Что, если у меня просто горячка, и всё — змейки, голос, глаза — только бред, который пройдёт вместе с жаром?»</p>\n\n<p>И, как это бывает с людьми неуверенными, он тут же построил целую теорию. Он стал доказывать самому себе, что никакого архива не существует, что рукописей никто не поручит такому растяпе, как он, что старуха была просто старуха, а змейки — игра света в листьях. Он почти убедил себя. Ему стало легче. Он поднялся, отряхнул сюртук и пошёл в кофейню — пить шоколад и читать газету, как все рассудительные люди.</p>\n\n<p>Но за стаканом шоколада ему стало скучно, потом тревожно, потом невыносимо. Газета рассказывала о ценах на зерно. Ансельм отложил её и подумал: «А ведь там, в тёмном подъезде, я испугался. Просто испугался, как мальчишка. Если я не приду в субботу, я не узнаю. Не узнаю — и буду всю жизнь думать об этом».</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Ключевой мотив сказки: страх перед чудесным. Дверь не заперта — заперт сам Ансельм, его «нутро», пропитанное страхом перед насмешками рассудительных людей. Его будут гонять от этой двери трижды.</p>\n</aside>\n\n<p>Он вернулся. Было уже около шести, вечерело, и дом архивариуса выделялся на фоне серого неба чёрным, ровным силуэтом.</p>\n\n<p>Ансельм подошёл к двери и, не давая себе времени одуматься, взялся за медное кольцо и постучал — раз, другой, третий.</p>\n\n<p>Кольцо было просто кольцом. Оно глухо стучало по железу, и звук уходил внутрь дома, в глубину, и там, в глубине, растворялся. Никто не отворял. Ансельм стучал ещё. Смеркалось; по переулку пробежал человек с фонарём и оглянулся на него с недоумением.</p>\n\n<p>И тогда Ансельм, потеряв всякую надежду, опустился на каменные ступени и закрыл лицо руками. Он просидел так, кажется, долго. В доме было тихо; окна не светились. «Его нет дома, — думал Ансельм. — Или он смотрит на меня из окна и смеётся. Или меня вовсе никогда не звали».</p>\n\n<p>В темноте к нему вернулся тот самый гул, который он слышал у Чёрных ворот, — тихий, ровный шум, похожий на то, как будто далеко-далеко кто-то листает огромные книги. Он поднял голову. Дом стоял всё так же, чёрный и молчаливый.</p>\n\n<p>— Ансельм! — сказал голос над его ухом.</p>\n\n<p>Он обернулся. У решётки стоял архивариус Линдгорст — в плаще, с тростью, как будто только что вернулся с прогулки.</p>\n\n<p>— Так-то вы держите слово? — спросил архивариус. — Я ждал вас в полдень. Вы стучали, но вы не вошли: вы убежали. Отчего, позвольте узнать?</p>\n\n<p>— Господин архивариус, — прошептал Ансельм, — у вашей двери… у вашей двери молоток…</p>\n\n<p>— Молоток, — спокойно повторил Линдгорст, — да, молоток. Ну-с, а что молоток?</p>\n\n<p>И он положил руку на медное кольцо. И Ансельм увидел, что рука архивариуса слегка светится в темноте, — не золотым, а тёплым, красноватым светом, как угли под пеплом.</p>\n\n<p>— Завтра, — сказал архивариус, — вы придёте опять. И придёте непременно. Идите домой и не думайте слишком много: размышление — хорошее упражнение, но дурная привычка.</p>\n\n<p>Он толкнул дверь, и она отворилась беззвучно, и из проёма пахнуло теплом, и в глубине коридора мелькнул золотисто-зелёный свет, как будто там, внутри, стояла на солнце пальма. Дверь закрылась. Ансельм остался на улице, в темноте, один.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец четвёртой стражи · далее: <a href=\"ch05.html\" data-nav=\"ch05\">Пятая стража — Пальма в архиве</a></p>"},{"id":"ch05","file":"ch05.html","kicker":"Пятая стража","title":"Пальма в архиве","minutes":8,"summary":"Наконец Ансельм попадает в дом Линдгорста. Копировальная палата, пальма в золотисто-зелёном сиянии, три змейки и голос Серпентины.","tags":["Серпентина","руны","поэзия"],"html":"<p class=\"kicker\">Пятая стража</p>\n<h1>Пальма в архиве</h1>\n<p class=\"chapter-meta\">8 минут чтения · 5 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Ансельм наконец входит в дом архивариуса. Коридоры, шкафы с рукописями, а в конце — комната, где растёт пальма, и в её листьях живут три змейки. Одна из них — та самая, чьи глаза он запомнил на всю жизнь.</p>\n</aside>\n\n<p class=\"lead\">В следующий субботний день, ровно в двенадцать, Ансельм стоял у двери с трепещущим сердцем. Он постучал. Кольцо было просто кольцом. Дверь отворилась сама.</p>\n\n<p>Внутри был коридор, длинный, узкий, уходивший вглубь. По стенам его тянулись шкафы, и в шкафах, за стеклами, лежали свитки. Ансельм шёл и чувствовал, как под ногами у него пружинит пол, точно он идёт не по доскам, а по чему-то живому. Свет падал сверху, ровный, золотисто-зелёный, как сквозь листву.</p>\n\n<p>— Сюда, — сказал голос архивариуса, и Ансельм увидел его в конце коридора.</p>\n\n<p>Они прошли три, четыре, пять комнат. В одной лежали камни и минералы; в другой стояли инструменты, каких Ансельм не видел ни в одной мастерской; в третьей не было ничего, кроме огромного глобуса, и на глобусе были изображены страны, которых нет на географических картах.</p>\n\n<p>— Здесь, — сказал наконец архивариус, останавливаясь перед низкою дверью, — ваша мастерская. Смотрите же: рукописи, что вы будете переписывать, лежат в этих шкафах. Бумага особенная, чернила особенные. Вы будете работать с тремя листами, не более. И главное — вы помните условие? Ни одной капли чернил мимо пергамента.</p>\n\n<p>Он отворил дверь.</p>\n\n<p>Ансельм вошёл — и остановился, не в силах сделать шага. Комната была высокая, просторная; посреди неё, из каменного пола, росла пальма. Листья её уходили под потолок; ствол был гладкий, тёмный, с рисунком, похожим на письмена; свет, который лился сверху, был не солнечный, а именно золотисто-зелёный, мягкий, и в нём всё дышало, как в оранжерее перед грозой.</p>\n\n<p>А по листьям пальмы, легко и плавно, скользили три змейки. Две тёмно-зелёные, третья золотисто-зелёная, с глазами, которые светились.</p>\n\n<p>Ансельм не мог ни говорить, ни дышать. Он упал на колени, сам не зная зачем, и так стоял, глядя вверх.</p>\n\n<p>И тогда змейки заскользили вниз, по стволу, всё ниже и ниже, и золотисто-зелёная приблизилась к нему и обвила его руку. Он почувствовал прохладу, лёгкое давление и, вместе с тем, такое блаженство, какого не знал ни разу в жизни.</p>\n\n<blockquote class=\"song\">\n  <p>В зелёном шуме, в листве пальмовой,<br>\n  где свет разлит по стволу тёплый,<br>\n  я ждала тебя, мой светлый, мой долгий,<br>\n  и дождалась — и спою о доме.</p>\n  <p>О том крае, где нет ни счёта, ни часа,<br>\n  где утро играет в каплях росных,<br>\n  где тот, кто любит, не расстаётся —<br>\n  и где горшок золотой хранит наше имя.</p>\n</blockquote>\n\n<p>Она пела. Она пела неслышно, шелестом, и Ансельм понимал её без слов. Она говорила, что зовут её Серпентина, что она — дочь саламандра, что отец её осуждён жить на земле среди людей, а она сама живёт в этой пальме и будет жить в ней до тех пор, пока не наступит день, когда золотой горшок, выросший из драконовой крови, найдёт своего хозяина.</p>\n\n<p>— Ансельм, — шептала она, — в тебе есть то, чего нет у других. Ты видишь то, чего не видят рассудительные люди. Ты рождён поэтом, хотя об этом не подозреваешь. Иди сюда, к пальме, и работай. Только не спрашивай, для чего. И не проливай чернил.</p>\n\n<p>Всё это было одно мгновение. Потом змейки скрылись в листве, свет сделался тише, и Ансельм увидел, что он стоит у маленького столика, что перед ним на пюпитре лежит свиток, что в руке у него перо, а на столике стоят чернила в агатовой чашечке.</p>\n\n<p>Архивариус стоял рядом.</p>\n\n<p>— Итак, — сказал он, — вот первый лист. Переписывайте. Вы увидите, что буквы здесь необычные; но рука сама найдёт их, если вы не будете ей мешать. Помните: не думать о том, как вы пишете.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Условие «не проливать чернил» — не бюрократическая причуда. В этом мире чернила есть кровь документа, а клякса — рана, которую нельзя исправить. Чудесное не прощает небрежности: поэзия, по Гофману, требует точности.</p>\n</aside>\n\n<p>Ансельм сел. Он макнул перо и стал переписывать.</p>\n\n<p>Он не понимал ни одного знака. Знаки были похожи на письмена, на растения, на маленькие изогнутые фигурки; в них чудились лица и крылья. Но рука шла по пергаменту уверенно, легко, и линии выходили чистыми и прекрасными, так что Ансельм сам любовался ими. Время исчезло. Он не знал, сколько часов прошло, когда архивариус тронул его за плечо и сказал: «Довольно на сегодня».</p>\n\n<p>На улице был уже вечер. Ансельм шёл, как пьяный. Всё, что он видел по дороге — фонари, мостовые, людей — казалось ему тусклым и ненастоящим по сравнению с той золотисто-зелёной комнатой, которую он оставил за собою.</p>\n\n<p>С этого дня он приходил в дом архивариуса каждый день в двенадцать. Он переписал второй лист, третий начался. За каждый лист он получал деньги — архивариус, в самом деле, платил отменно, звонкою монетой, отсчитывая её с таким видом, как будто платил за что-то совсем другое. Ансельм снял лучшую комнату, купил новое платье, нанял учителя танцев. Он сделался, как ему казалось, счастливым человеком.</p>\n\n<p>Но в разговорах с людьми он путался. Когда Геребранд спрашивал его, что он переписывает, он отвечал: «Письмена», — и краснел. Когда Вероника, глядя на него ясными голубыми глазами, говорила: «Господин Ансельм, вы теперь со мной не разговариваете», — он начинал говорить много, сбивчиво и не умел остановиться.</p>\n\n<p>Он жил в двух домах, и одна половина его не знала, что делает другая.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец пятой стражи · далее: <a href=\"ch06.html\" data-nav=\"ch06\">Шестая стража — Хрустальный чертог</a></p>"},{"id":"ch06","file":"ch06.html","kicker":"Шестая стража","title":"Хрустальный чертог","minutes":7,"summary":"Лодочная прогулка по Эльбе оборачивается падением в воду — и Ансельм оказывается в хрустальном дворце, запертый в стеклянном сосуде.","tags":["Эльба","стекло","ведьма"],"html":"<p class=\"kicker\">Шестая стража</p>\n<h1>Хрустальный чертог</h1>\n<p class=\"chapter-meta\">7 минут чтения · 6 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Лодочная прогулка на Эльбе. В воде Ансельм видит отражение, которое не его, — и падает за борт. Он попадает в хрустальный дворец на дне реки, где старая торговка показывает ему его будущее жилище: стеклянный сосуд на полке.</p>\n</aside>\n\n<p class=\"lead\">Студенты, с которыми Ансельм ходил на лекции, уговорили его поехать кататься на лодке. Отказаться было неловко: он и так уже давно слыл среди них чудаком, который сидит по целым дням в каком-то архиве и не пьёт с ними пива.</p>\n\n<p>День был ясный, тихий. Эльба блестела, гребли лениво, шутили, пели. Ансельм сидел на корме и постепенно оттаивал: ему было хорошо, весело, почти беззаботно. Он смеялся, рассказывал смешную историю про профессора, забылся на минуту — и наклонился над водою, глядя на своё отражение.</p>\n\n<p>Отражение было не его.</p>\n\n<p>В воде глядело на него лицо старой торговки яблоками. Оно не улыбалось. Оно смотрело так, как смотрят на вещи, которые уже решили взять. Ансельм вскрикнул, подался назад, лодка качнулась — и он, неловкий, как всегда, не удержал равновесия и упал в воду.</p>\n\n<p>Все потом уверяли, что он тотчас вынырнул, что его вытащили, что он отделался испугом и мокрым платьем. Так оно и было в том мире, где сидели в лодке студенты.</p>\n\n<p>Но сам Ансельм в тот же миг почувствовал, как его тянет вниз, как будто под ним открылась воронка. Вода обняла его мягко и повлекла. Он не мог ни кричать, ни бороться; свет над головою сделался зеленоватым, потом синим, потом похожим на прозрачный камень. Ему было не страшно: только очень, очень тесно.</p>\n\n<p>И потом он увидел: перед ним стены из горного хрусталя. Он был внесён — он не понял, как именно — в зал, огромный и холодный, где всё было из стекла и хрусталя: колонны, своды, пол, и даже тонкий, звенящий воздух. По стенам, от пола до потолка, тянулись полки, и на полках стояли стеклянные сосуды — большие бутыли, банки, колбы, цилиндры.</p>\n\n<p>В некоторых из них что-то шевелилось.</p>\n\n<p>— Смотри, — сказал рядом скрипучий голос.</p>\n\n<p>Возле него стояла старая торговка яблоками, но теперь она была одета по-иному, в тёмное, блестящее, как чешуя, и на голове у неё было что-то вроде короны из полированного хрусталя. Она указывала рукою на пустой сосуд, что стоял на средней полке.</p>\n\n<p>— Смотри внимательно, — повторила она. — Это — твоя будущая квартира. Ну, как тебе нравится? Светлая, чистая, сухая, и для жилья, поверь мне, довольно просторная. Ты будешь сидеть здесь очень, очень долго. И я буду приходить и смотреть на тебя.</p>\n\n<p>— Кто вы? — прошептал Ансельм.</p>\n\n<p>— Я? — старуха засмеялась, и смех её заполнил весь хрустальный зал, как будто по стеклу провели железом. — Я — та, кто держит на земле всё то, что вы, молодые люди, зовёте «здравым смыслом». Я — хранительница порядка. Мой долг — заботиться о том, чтобы ни один юноша не сбился с пути и не вообразил себе лишнего.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Хрустальный дворец — образ двойной: это тюрьма и вместе с тем музей «правильных» людей. Стекло прозрачно, но герметично: из него всё видно и из него ничего не выйдет.</p>\n</aside>\n\n<p>Она протянула к нему сухие пальцы — те самые, что тянулись к нему из тёмного подъезда, — и Ансельм ощутил, что не может пошевелиться. Его подняло, понесло, поставило в сосуд. Стекло сомкнулось вокруг него. Он стукнул по нему кулаками — звук вышел тоненький, стеклянный, никуда не пошедший. Он кричал — и видел, что снаружи никто не слышит.</p>\n\n<p>— Ты недоволен? — спросила старуха, наклоняясь к сосуду. — Посмотри на своих соседей, их никто не заставлял. Все они пришли сюда сами: усердно, разумно, шаг за шагом. Каждый из них некогда видел свою пальму. И каждый вовремя спохватился.</p>\n\n<p>Ансельм прижался лицом к стеклу и стал рассматривать соседние сосуды. В одном сидел, скорчившись, маленький, серый человечек, который что-то безостановочно писал на маленькой дощечке и каждые мгновения стряхивал с неё написанное. В другом — толстяк в чиновничьем мундире, распаренный, красный, с выражением глубочайшего довольства; он ничего не делал и, кажется, был счастлив. В третьем — юноша с тонким, усталым лицом; он глядел в одну точку, и на его губах застыла улыбка, от которой становилось жутко.</p>\n\n<p>— А этот вот, — старуха любовно указала на толстяка, — был большим мечтателем. Целых четыре года воображал. Зато теперь — полнейший покой: ни желаний, ни тревог, ни поэзии. Прекрасный, здоровый, правильный экземпляр.</p>\n\n<p>— За что? — крикнул Ансельм. — За что вы держите меня? Я ничего не сделал!</p>\n\n<p>— А вот за это, — отвечала старуха. — За то, что ты видел. Смотри, вот твоя бумага.</p>\n\n<p>И она показала ему лист пергамента. Ансельм узнал его: третий лист, самый сложный, тот, который он должен был переписать у архивариуса. На пергаменте было пятно — маленькое, чёрное, расплывшееся. Клякса.</p>\n\n<p>— Это ты, — сказала старуха. — Ты ещё не знаешь этого, но это уже случилось. Ты посмотришь не туда, ты подумаешь не о том, ты макнешь перо слишком глубоко — и капля упадёт. И тогда ты придёшь ко мне, в этот сосуд, и останешься здесь. Ты придёшь, милый мальчик, непременно придёшь.</p>\n\n<p>Стекла зазвенели. Полки уходили вверх, одна над другою, в бесконечность, и во всех сосудах, на всех полках, что-то тихо шевелилось. И Ансельм понял вдруг, что этих полок — тысячи, что они стоят здесь не одну сотню лет, и что старуха говорит правду: он будет сидеть в стекле, и время в стекле не идёт, и его будут раз в год протирать тряпкой.</p>\n\n<p>Он упал на дно сосуда и заплакал. И сквозь слёзы, сквозь хрусталь, сквозь толщу воды над головою он видел маленькое, далёкое, тёплое пятно света, которое было не солнцем — а зелёным золотом пальмы.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец шестой стражи · далее: <a href=\"ch07.html\" data-nav=\"ch07\">Седьмая стража — Драконова кровь</a></p>"},{"id":"ch07","file":"ch07.html","kicker":"Седьмая стража","title":"Драконова кровь","minutes":7,"summary":"Огненный гость разрушает хрустальную темницу. Серпентина рассказывает о золотом горшке и о том, кто в нём отражается.","tags":["освобождение","золотой горшок"],"html":"<p class=\"kicker\">Седьмая стража</p>\n<h1>Драконова кровь</h1>\n<p class=\"chapter-meta\">7 минут чтения · 7 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>В хрустальный чертог приходит огонь. Саламандр вырывает Ансельма из стекла, а Серпентина рассказывает ему всё о золотом горшке, о драконовой крови и о его собственном назначении.</p>\n</aside>\n\n<p class=\"lead\">Сколько он просидел в стекле, Ансельм не знал. Здесь не было ни дня, ни ночи; время не шло, а стояло, как вода в запруде, и от этого стояния тело его наливалось тоскою.</p>\n\n<p>Иногда старуха приходила и сидела подле, на хрустальной скамье, и говорила с ним — долго, ровно, неотступно. Она рассказывала ему про выгодную службу, про надёжную невесту, про домик в предместье, про то, как славно живётся человеку, который раз и навсегда отказался от лишнего. Она была очень убедительна. Постепенно Ансельм начинал находить её доводы разумными и даже утешительными; тоска отступала, и вместе с нею уходили силы.</p>\n\n<p>И в тот самый час, когда он уже почти согласился с нею, — по хрустальному залу прошёл гул.</p>\n\n<p>Пол дрогнул. Зазвенели сосуды на полках, и в этом звоне послышался тонкий, отчаянный плач. Из-под свода, сверху, упал свет — не зеленоватый, не водяной, а яркий, тёплый, красно-золотой, и в этом свете по хрустальному полу пошёл огонь.</p>\n\n<p>Он шёл неторопливо, ровно, как ходит человек, привыкший, что перед ним расступаются. Он не дымил и не трещал. Где он проходил, стены плавились и стекали каплями, как воск.</p>\n\n<p>Старуха вскочила. Она выросла, вытянулась, простёрла руки, и пальцы её сделались длинными и острыми, как иглы; из-под хрустальной короны поднялись и зашевелились седые волосы.</p>\n\n<p>— Ты не смеешь! — крикнула она голосом, от которого дрогнул весь зал. — Он мой! Он видел пятно, он подписан, он — мой!</p>\n\n<p>Огонь остановился и сказал голосом архивариуса Линдгорста:</p>\n\n<p>— Он твой до срока. Ты знаешь порядок не хуже меня. У тебя есть право на час сомнения — и только. Твой час прошёл.</p>\n\n<p>Саламандр поднял руку. Стекло сосуда, в котором сидел Ансельм, лопнуло беззвучно и рассыпалось тонким, звенящим пеплом. Ансельм упал на хрустальный пол, поднялся на колени, потом на ноги — и не мог устоять: в груди у него горело, как будто он выпил огня.</p>\n\n<p>— Теперь — за мной, — сказал саламандр. — И смотри под ноги.</p>\n\n<p>Они шли по хрустальному дворцу, и стены расступались перед ними, и полки с сосудами уходили в стороны, и в сосудах что-то тревожно шевелилось. Ансельм оглянулся один раз: старуха стояла посреди зала, маленькая, сжавшаяся, и короны на ней уже не было. Она глядела ему вслед, и взгляд её был не злой, а очень усталый.</p>\n\n<p>Потом была вода, толща воды, прохлада, свет, — и Ансельм, мокрый, дрожащий, стоял на берегу Эльбы, на том самом месте, где сидел на камне после первого бегства от двери.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Час сомнения — единственное право ведьмы в этой истории. Заметьте: её не убивают и не побеждают силой, её просто ограничивают правилом. Гофманская фантастика юридична: у чудесного есть устав.</p>\n</aside>\n\n<p>Рядом стоял архивариус Линдгорст, сухой, чёрный, со тростью, как на городской улице.</p>\n\n<p>— Ну-с, — сказал он, — теперь вы знаете, как это бывает. Вам было дано время, и вы его употребили. Что ж, всякий человек имеет право посидеть в стекле; вопрос лишь в том, чтобы вовремя попросить, чтобы его оттуда выпустили.</p>\n\n<p>— Господин архивариус, — прошептал Ансельм, — я… я, кажется, подумаю ещё.</p>\n\n<p>— Подумайте, — отвечал Линдгорст спокойно. — Но помните: третий лист ещё не переписан. А до тех пор, пока он не переписан, ни вы, ни я, ни она, ни одна из моих дочерей не можем считать дело оконченным.</p>\n\n<p>Он пошёл прочь. Ансельм поплёлся за ним.</p>\n\n<p>И в этот вечер, в комнате с пальмою, Ансельм услыхал то, чего не забудет до самой последней страницы.</p>\n\n<p>Золотисто-зелёная змейка скользнула по стволу вниз и обвила его руку, и голос её звучал тише и серьёзнее, чем прежде.</p>\n\n<p>— Ансельм, — сказала она, — слушай про золотой горшок. Он вырос из капли драконовой крови, которая упала на землю, когда мой отец победил чёрного дракона. Он стоит в саду, и в нём отражается всё то, что человек видит, когда становится поэтом. Не тот, кто сочиняет стихи, и не тот, кто переписывает чужое, — а тот, кто видит. Отец мой осуждён жить здесь, в пыли, среди бумаг; но осуждение его кончится тогда, когда найдётся человек, который полюбит меня и будет достоин горшка. Тогда мы уйдём в Атлантиду — в страну, где нет ни часов, ни служебных расписаний, где растения поют, а камни светятся. Ты, Ансельм, видишь это. Осталось одно: написать третий лист и не поставить на него пятна.</p>\n\n<p>— А если поставлю? — тихо спросил Ансельм.</p>\n\n<p>— Тогда, — отвечала Серпентина, — ты сядешь в стекло. И не на час.</p>\n\n<p>Свет над пальмою погас. Ансельм сидел в темноте, прижимая руку к груди, и чувствовал на руке прохладное кольцо — там, где обвивалась змейка.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец седьмой стражи · далее: <a href=\"ch08.html\" data-nav=\"ch08\">Восьмая стража — Зеркало Вероники</a></p>"},{"id":"ch08","file":"ch08.html","kicker":"Восьмая стража","title":"Зеркало Вероники","minutes":7,"summary":"Вероника идёт к старой торговке за любовным приворотом и получает зеркальце, в котором видит Ансельма. Цена загадана — ведьмин час.","tags":["Вероника","приворот","ведьмин час"],"html":"<p class=\"kicker\">Восьмая стража</p>\n<h1>Зеркало Вероники</h1>\n<p class=\"chapter-meta\">7 минут чтения · 8 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Пока Ансельм переписывает листы, Вероника выбирает своё. Она идёт к старой торговке за помощью — и получает зеркальце, в котором видит своего избранника. Но у дара есть цена: ведьмин час.</p>\n</aside>\n\n<p class=\"lead\">Вероника Паульман была девушка рассудительная и добрая. Она любила Ансельма уже, примерно, полтора года, и любовь её была очень правильная: она знала, что выйдет за него замуж, что будет вести его хозяйство, что он со временем получит место и что они будут жить недалеко от её отца.</p>\n\n<p>В мечтах у неё всё уже было устроено. Ансельм сделается надворным советником — нет, сначала асессором, потом советником; у них будет маленький домик с палисадником в предместье; по утрам она будет пить с ним кофе, а по воскресеньям они будут ходить к отцу. Она даже знала, какого цвета будут занавески: жёлтые.</p>\n\n<p>Но Ансельм переменялся на глазах. Он приходил к ним всё реже, сидел молча, глядел в сторону, отвечал невпопад; однажды, когда она спросила его, любит ли он её, он взял её за руку, поглядел на неё так странно, что ей стало больно, и сказал: «Вероника, у вас глаза цвета неба». И вышел.</p>\n\n<p>Конректор Паульман был в отчаянии. Геребранд утешал его, как умел, и заодно утешал Веронику, что выходило у него очень хорошо: он рассказывал смешные истории, приносил конфеты и напоминал, что на свете есть люди и поуравновешеннее.</p>\n\n<p>И вот однажды, когда Вероника шла с корзинкой за покупками, у самых Чёрных ворот, у старого дерева, её окликнули.</p>\n\n<p>— Барышня! Барышня, подите сюда, у меня яблоки сладкие.</p>\n\n<p>На табурете сидела старая торговка. Вероника знала её: все в квартале покупали у неё яблоки. Она подошла, чтобы купить фунт, — и старуха, наклонившись к ней, сказала вполголоса:</p>\n\n<p>— А что, барышня, у вас беда с молодым человеком? То-то же. А отчего? А оттого, что он влюблён не в вас.</p>\n\n<p>Вероника вздрогнула. Оглядеться кругом она не успела: старуха уже держала её за руку, и пальцы её были сухие и крепкие.</p>\n\n<p>— Не бойся, дитя, — продолжала старуха, и голос её стал мягче и ближе, как будто говорил кто-то у неё самого плеча. — Я тебе помогу. Ты хочешь, чтобы он женился на тебе? Ты хочешь быть госпожою надворною советницею, с домиком в предместье и жёлтыми занавесками? Хорошо. Это всё может быть. Только надо дело сделать в срок.</p>\n\n<p>— Что надо сделать? — прошептала Вероника, глядя на неё во все глаза.</p>\n\n<p>— Пойдёшь ко мне сегодня в полночь, — сказала старуха. — Придёшь — узнаешь. А вот это возьми пока.</p>\n\n<p>И она вложила ей в руку маленькое круглое зеркальце, старенькое, в потёртой медной оправе.</p>\n\n<p>Вероника шла домой, крепко сжимая зеркальце в кармане. Ей было и страшно, и любопытно, и как-то легко. Дома она заперлась в своей комнате, достала зеркальце и поглядела в него.</p>\n\n<p>В зеркальце был Ансельм.</p>\n\n<p>Он сидел в незнакомой комнате, за маленьким столиком, перед ним лежал пергамент; над ним, сверху, лился золотисто-зелёный свет, и в этом свете Ансельм писал — сосредоточенно, вдохновенно, красивее, чем она когда-либо его видела. И вдруг он поднял голову, как будто почувствовав, что на него смотрят; и лицо у него было такое, что Вероника заплакала.</p>\n\n<p>Он не был её. Он был чужой — весь, до последней мысли.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Сцена с зеркалом — переломная: Вероника впервые честно видит, что её Ансельм уже не её. Выбор, который она сделает через минуту, — не злодейство, а отчаяние. У Гофмана почти никто не бывает просто дурным.</p>\n</aside>\n\n<p>Она сидела, прижав зеркальце к груди, и плакала, и плакала до тех пор, пока не решилась. Тогда она вытерла глаза, посмотрела на себя в обыкновенное трюмо — на круглую, хорошенькую, аккуратную девушку с голубыми глазами, — и сказала вслух:</p>\n\n<p>— А чем я виновата, что у него пальма? Я тоже хочу жить.</p>\n\n<p>В полночь она вышла из дому. Отец спал; на лестнице было темно; она сошла вниз, прошла переулком и очутилась у Чёрных ворот. Дверь в старом доме была растворена.</p>\n\n<p>Комната, в которую её ввели, была маленькая, чёрная от копоти, с низким потолком. На очаге кипел котелок. Старуха сидела на табурете.</p>\n\n<p>— Ну, — сказала она, — слушай. Твой молодец нынче в пятницу будет переписывать последний лист. Ты придёшь к нему под окно, в ведьмин час, и скажешь несколько слов. Он оторвётся, обернётся на тебя — и перо дрогнет. Больше ничего не надо. Одна капля чернил, и он — мой. А твой будет: я тебе его очищу, вымою, одеколоном выведу из него всю пальму, и через год он сделается асессором.</p>\n\n<p>— Я не могу, — прошептала Вероника.</p>\n\n<p>— Можешь, — отвечала старуха. — Ты уже согласилась, когда взяла зеркальце.</p>\n\n<p>И Вероника, к ужасу своему, поняла, что это правда. Зеркальце лежало у неё в кармане и было тёплое, как живое.</p>\n\n<p>Старуха вынула из ящика лист бумаги, мелко исписанный, и положила перед нею на стол.</p>\n\n<p>— Подпишись. Только твоё имя — этого довольно. Остальное я допишу.</p>\n\n<p>Вероника взяла перо. Ей казалось, что рука чужая. Она вывела: «Вероника Паульман» — и в тот же миг в углу комнаты, в тёмном углу, за котелком, что-то вздохнуло так, что у неё похолодели ноги.</p>\n\n<p>— Ступай, — сказала старуха. — В пятницу, в ведьмин час. И не опаздывай: я не люблю ждать.</p>\n\n<p>Дома Вероника легла и тотчас уснула — тяжёлым, без сновидений сном. А утром, когда она расчёсывала волосы, она поймала себя на том, что думает о жёлтых занавесках, и что мысль эта ей приятна, и что она почти весела.</p>\n\n<p>Только зеркальце она спрятала в ящик, под платки, и в тот день ни разу в него не посмотрела.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец восьмой стражи · далее: <a href=\"ch09.html\" data-nav=\"ch09\">Девятая стража — По ту сторону чар</a></p>"},{"id":"ch09","file":"ch09.html","kicker":"Девятая стража","title":"По ту сторону чар","minutes":7,"summary":"Ансельм разрывается между двумя жизнями: надворная советница Вероника и пальма с сияющими змейками. Чары старухи тянут его в привычный мир.","tags":["выбор","два мира"],"html":"<p class=\"kicker\">Девятая стража</p>\n<h1>По ту сторону чар</h1>\n<p class=\"chapter-meta\">7 минут чтения · 9 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Ансельм между двумя жизнями. В кофейне, за стаканом шоколада, он почти соглашается стать рассудительным человеком; по дороге к архивариусу его догоняют чары — и в самой обычной улице он вдруг видит пальму.</p>\n</aside>\n\n<p class=\"lead\">На другой день Ансельм проснулся поздно, с тяжёлой головой, и первое, что он подумал, было: «Я нездоров. Со мной делается что-то ненормальное».</p>\n\n<p>Он лежал и с тревогой пересматривал всё, что случилось с ним за последние недели. И чем дольше он смотрел, тем более всё это ему не нравилось. Он, человек, изучавший право; он, которому обещано место; он, у которого в кармане теперь настоящие деньги — он ползает на коленях перед пальмой, слушает змейку, переписывает знаки, которых не понимает, и воображает, что сидел в стекле на дне Эльбы!</p>\n\n<p>«Надо остановиться, — решил он. — Завтра пойду к Геребранду, попрошу его замолвить слово, поступлю на службу, буду обедать у Паульмана по воскресеньям. Всё это пройдёт».</p>\n\n<p>Он встал, оделся, вышел и пошёл в кофейню.</p>\n\n<p>В кофейне было тепло, пахло табаком; в окно светило солнце. За столиками сидели люди, читали газеты, спорили о ценах на зерно. Ансельм сел, заказал шоколад и развернул газету. Он читал её очень старательно, строка за строкой, и чувствовал, как с каждой строкою в него входит покой.</p>\n\n<p>— Господин Ансельм! — раздался голос, и к столику подсел Геребранд, красный, довольный, с приветствием на устах. — Как я рад! Давно вас не видел. Ну, как ваша поэзия, как рукописи, как господин архивариус? Слыхал я, слыхал: платит он вам хорошо. Умный человек! А всё-таки, милый мой, вы мне скажите: не чудно ли вам там, у него? Ходят ведь толки.</p>\n\n<p>— Толки? — переспросил Ансельм и почувствовал, что краснеет.</p>\n\n<p>— Да так, пустое, — засмеялся регистратор. — Говорят, будто у него в доме никто не бывает, будто двери заперты, будто вас видели выходящим от него в полночь. А ведь вы сами понимаете: в полночь люди спят. Вот я и говорю: молодому человеку надобно жениться. У Паульмана, знаете, девица — золото, не девица. И потом — домик, палисадник, по воскресеньям кофе… А, чёрт возьми, я, кажется, начинаю заговариваться, как старая дева!</p>\n\n<p>Он захохотал, хлопнул Ансельма по плечу, и Ансельм рассмеялся вместе с ним — искренне, свободно. На минуту ему стало так хорошо, так просто, как не бывало давно. Всё, о чём говорил Геребранд, было понятно и приятно. Домик. Палисадник. Кофе. Как будто кто-то приложил к его глазам мягкие, тёплые очки, и сквозь них мир казался уютным и круглым.</p>\n\n<p>«Вот так и надо, — думал он. — Вот так и живут люди. И я так буду жить».</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Кофейня, газета, спор о ценах — это и есть армия старой торговки. Она не применяет силы: она предлагает удобное. Удобство — её главное заклинание.</p>\n</aside>\n\n<p>Он расплатился, простился и пошёл. Он решил зайти к Паульману, сказать Веронике несколько приятных слов, а к архивариусу больше не ходить. Но чтобы сказать несколько приятных слов, надо было иметь лицо, а лицо у него было горячее и растерянное, и он пошёл не к Паульману, а просто по улице, куда глаза глядят.</p>\n\n<p>И вот он шёл по самой обыкновенной улице: дома, лавки, вывески, мальчишки, собака. Шёл, опустив голову. И вдруг он заметил, что тротуар под его ногами чуть-чуть блестит, — не мокрый, а именно блестит, зеленоватым золотом, как будто под камнем лежит металл.</p>\n\n<p>Он поднял голову. И увидел: вон там, из-за угла, из окна третьего этажа, свисает ветка — не ясень и не липа, а ветка с длинными, тонкими, сизовато-зелёными листьями. И по ней, легко и плавно, скользит тёмно-зелёная змейка. А выше, в листве, — золотистое сияние, и в нём что-то светится и глядит на него.</p>\n\n<p>Ансельм остановился. Прохожие обходили его, оглядываясь: стоит человек посреди улицы, глядит вверх, на глухую стену.</p>\n\n<p>И он сделал усилие — из тех усилий, которые стоят человеку всей его привычной жизни, — и пошёл дальше, к дому архивариуса.</p>\n\n<p>Дверь была отворена. Он прошёл коридорами, не встретив никого, и вошёл в комнату с пальмою.</p>\n\n<p>Золотисто-зелёный свет лился сверху. На столике лежал третий лист — самый сложный, исписанный знаками, похожими на живые существа. Рядом стояла агатовая чашечка с чернилами.</p>\n\n<p>Золотисто-зелёная змейка скользнула вниз по стволу и обвила его руку.</p>\n\n<p>— Ансельм, — сказала она, — сегодня пятница. Ты перепишешь этот лист, и всё кончится. Слушай меня внимательно: этой ночью, в ведьмин час, кто-то будет звать тебя по имени. Ты узнаешь голос. Не оборачивайся.</p>\n\n<p>— Не оборачивайся, — повторил Ансельм.</p>\n\n<p>— И не смотри ни на что, кроме пергамента. Ты пишешь знаки, которые старше всех городов; они не терпят, чтобы писавший смотрел в сторону. Помни: одна капля — и всё, что мы сделали, будет разрушено. Ты сядешь в стекло. И я не смогу прийти к тебе туда.</p>\n\n<p>— А если я всё-таки не могу? — тихо спросил Ансельм. — Если мне тяжело? Если я человек, и мне хочется жить, как живут все?</p>\n\n<p>Серпентина молчала. Потом она подняла голову, и глаза её были совсем близко.</p>\n\n<p>— Тогда, — сказала она, — тебе будет хорошо. Тебе будет очень хорошо, и очень покойно, и очень однообразно. И ты умрёшь, не узнав, кем мог быть.</p>\n\n<p>Свет над пальмою задрожал. Ансельм сел к столику, обмакнул перо и начал писать.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец девятой стражи · далее: <a href=\"ch10.html\" data-nav=\"ch10\">Десятая стража — Чернильное пятно</a></p>"},{"id":"ch10","file":"ch10.html","kicker":"Десятая стража","title":"Чернильное пятно","minutes":7,"summary":"Последний, самый трудный лист. Ансельм должен переписать текст, которого не знает никто в целом мире, — и не пролить ни капли чернил.","tags":["испытание","поражение"],"html":"<p class=\"kicker\">Десятая стража</p>\n<h1>Чернильное пятно</h1>\n<p class=\"chapter-meta\">7 минут чтения · 10 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Ведьмин час. Под окнами раздаётся голос Вероники, и Ансельм, который писал уже последний знак, оборачивается. Капля падает на пергамент.</p>\n</aside>\n\n<p class=\"lead\">Он писал долго. Знаки шли тяжело, как будто третий лист сопротивлялся; в них было больше изгибов, больше внутренних завитков, и Ансельму приходилось останавливаться и долго всматриваться, прежде чем рука находила движение. Несколько раз ему казалось, что он пишет не знаки, а маленькие танцы; он чувствовал в кончике пера тёплую дрожь, и это было похоже на то, как будто кто-то ведёт его руку.</p>\n\n<p>Лист был почти переписан.</p>\n\n<p>За окном, в мире, где шли часы, темнело. В комнате с пальмою темноты не было и не могло быть: золотисто-зелёный свет стоял ровно, как вода в сосуде. Но Ансельм чувствовал, что время идёт, и шло оно к какому-то пределу. Несколько раз ему чудился шелест в листве, и тогда он наклонялся ниже, к самому пергаменту, и продолжал.</p>\n\n<p>Оставалось переписать последние три знака.</p>\n\n<p>И тут — в глубине дома, где-то за коридорами, за пятью комнатами, за дверями, за шкафами со свитками, — раздался голос. Он шёл издалека, но был ясен до последней буквы; он шёл прямо сквозь стены, минуя все замки, и Ансельм узнал его прежде, чем разобрал слова.</p>\n\n<p>«Ансельм! Ансельм! Где ты, Ансельм?»</p>\n\n<p>Это был голос Вероники.</p>\n\n<p>Он вскочил. Перо в руке дрогнуло. Золотисто-зелёный свет над пальмою заколебался, как под ветром, и Ансельм увидел — не в комнате, не в воздухе, а прямо перед собою, между собой и пергаментом, — лицо Вероники. Она стояла в саду, в ночи, под самым окном, в капоре и плаще; лицо её было залито слезами; она тянула к нему руки.</p>\n\n<p>«Ансельм, — говорил голос, — ты забыл меня? Я жду тебя, Ансельм. Иди ко мне, Ансельм, меня одну. Я люблю тебя, Ансельм!»</p>\n\n<p>И, в то же время, где-то в самом низу, под этим голосом, скрипел другой голос, тонкий и довольный, как скрип перьев? как скрип медного кольца: «Обернись, обернись, обернись».</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Заметьте, как устроено искушение: в нём нет ни одного слова лжи. Вероника и в самом деле ждала его; она и в самом деле любила его. Гофман почти никогда не прибегает к обману — только к половинной правде.</p>\n</aside>\n\n<p>Ансельм сделал то, чего делать было нельзя.</p>\n\n<p>Он обернулся.</p>\n\n<p>И в то же мгновение агатовая чашечка качнулась, перо дрогнуло в его пальцах, и капля чернил — тяжёлая, чёрная, блестящая — упала на пергамент.</p>\n\n<p>Сначала он не понял. Он уставился на пятно, на круг, который медленно, с тихим шипением расползался по пергаменту, съедая знаки. Знаки, те самые, которые он выводил столько часов, бледнели, оседали, исчезали, — и вот уже весь лист был чёрным, гладким, пустым, и на чёрном не было ничего.</p>\n\n<p>Комната дрогнула.</p>\n\n<p>Золотисто-зелёный свет хлынул к потолку и погас, как вода, ушедшая в пол. Пальма не стояла больше посреди комнаты: она свернулась, ушла, осела, и Ансельм, схватившись за стол, чтобы не упасть, ощутил под руками не полированное дерево, а сырую, холодную каменную плиту. Было темно. Пахло плесенью и гнилой водой. Где-то капало.</p>\n\n<p>Он стоял в узком, низком подвале, и стены его были из хрусталя.</p>\n\n<p>— Ну, — сказал рядом знакомый скрипучий голос, — вот и всё. Ты подписал сам, и я даже пальцем тебя не тронула.</p>\n\n<p>И в хрустальном мраке, по стенам, по полкам, до самого верха, он увидел стеклянные сосуды, и их были тысячи, и в них что-то тихонько шевелилось. А на средней полке, ровно, аккуратно, стоял его собственный — пустой, вымытый, готовый.</p>\n\n<p>— Полезай, — сказала старуха. — Или, хочешь, я тебя поставлю? Мне не трудно.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец десятой стражи · далее: <a href=\"ch11.html\" data-nav=\"ch11\">Одиннадцатая стража — Огонь и искупление</a></p>"},{"id":"ch11","file":"ch11.html","kicker":"Одиннадцатая стража","title":"Огонь и искупление","minutes":7,"summary":"Стекло, насмешки и полное отчаяние. Но в хрустальный чертог входит саламандр, и старая торговка узнаёт, что её власти приходит конец.","tags":["расплата","спасение"],"html":"<p class=\"kicker\">Одиннадцатая стража</p>\n<h1>Огонь и искупление</h1>\n<p class=\"chapter-meta\">7 минут чтения · 11 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Ансельм в стекле. Ни пальмы, ни змейки, ни надежды. Он говорит то, что не говорил никогда, — и в хрустальный чертог входит саламандр, чтобы разрушить его до основания.</p>\n</aside>\n\n<p class=\"lead\">Он сидел в стекле долго — так долго, что перестал понимать, значит ли «долго» что-нибудь. Времени здесь не было. Была только тоска, и тоска была ровная, без начала и без конца, как дыхание.</p>\n\n<p>Старуха приходила часто. Она больше не торопилась и не пугала. Она приносила с собою хрустальную скамейку, ставила её перед его сосудом, садилась и рассказывала. У неё было бесконечное количество историй — все они кончались одинаково хорошо: человек устроился, человек женился, человек получил место, человек купил домик, человек был доволен, человек умер спокойно. Ансельм слушал. Он уже не спорил. Ему было почти тепло.</p>\n\n<p>Иногда она говорила ему: «А ведь ты, пожалуй, и не поэт. Подумай сам: стихов ты не писал, музыки не сочинял, картин не писал. Ты только переписывал чужие знаки, да и то с кляксой. Где же тут поэзия?»</p>\n\n<p>И он соглашался: где же тут поэзия.</p>\n\n<p>А в те часы, когда старуха уходила, в хрустальном зале наступала тишина, и тогда — издали, сквозь толщу воды, сквозь хрусталь, сквозь стекло его собственного сосуда, — до него долетало что-то такое, от чего он плакал, не чувствуя слёз. Он не знал, что это: может быть, запах зелени, может быть, звук серебряного колокольчика, может быть, просто память о том, что где-то есть пальма, у которой листья уходят под потолок и свет стоит, как вода.</p>\n\n<p>И однажды — он не выдержал.</p>\n\n<p>Он поднялся на ноги. Он упёрся руками в стекло. И он закричал — насколько хватало голоса, а голоса не было слышно, но он кричал:</p>\n\n<p>— Серпентина! Серпентина! Я знаю, что ты слышишь! Я был глупым, я был трусливым, я был неловким, я обернулся, я посадил пятно! Но я видел тебя, я видел твои глаза, и я не могу, я не хочу, чтобы их не было! Пусть я не поэт! Пусть я не умею писать знаков! Пусть я буду переписчиком, камердинером, рассыльным, нищим! Только не здесь! Только не в стекле! Серпентина, я люблю тебя — и этого никто не отнимет, ни она, ни я сам!</p>\n\n<p>Он упал на дно сосуда.</p>\n\n<p>И тогда хрустальный зал наполнился красно-золотым светом.</p>\n\n<p>Стены пошли трещинами, и трещины светились. Полки накренились; тысячи стеклянных сосудов зазвенели разом, и звон этот был похож на крик. Огонь шёл по залу — от края к краю, широкий, ровный, бездымный, и где он проходил, хрусталь не плавился, а исчезал, как исчезает соль в воде.</p>\n\n<p>Старуха выросла посреди зала. Она была огромна, и корона на ней была из тёмного хрусталя, и волосы её стояли дыбом, и она держала в руках свиток, исписанный мелким почерком, — тот самый, что лежал на чёрном столе под котелком.</p>\n\n<p>— У меня расписка! — крикнула она. — У меня подписано! Здесь, внизу, стоит её имя!</p>\n\n<p>Огонь остановился.</p>\n\n<p>— Верно, — сказал голос архивариуса Линдгорста. — Подписано. Но подписано не им.</p>\n\n<p>— Так её!</p>\n\n<p>— Ей я сам займусь, — отвечал саламандр. — Она ещё не знает, что подписала. А ты знаешь, что бывает с расписками, взятыми у плачущих?</p>\n\n<p>Свиток в руках старухи вспыхнул. Он сгорел мгновенно, без пепла, и вместе с ним, где-то далеко, в комнате под крышей, в ящике под платками, лопнуло и рассыпалось медное зеркальце.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Сожжённый свиток — единственное «чудесное» вмешательство в судьбу Вероники. Её никто не наказывает: расписку, взятую у плачущей, просто признают недействительной. У Гофмана даже волшебство уважает человеческую слабость.</p>\n</aside>\n\n<p>Старуха закричала. Крик её был ужасен, но длился недолго: огонь обнял её, и она сгорела так же быстро, как свиток, оставив после себя запах мокрой золы и несколько кислых яблок на хрустальном полу.</p>\n\n<p>Сосуд, в котором сидел Ансельм, лопнул беззвучно.</p>\n\n<p>Он лежал на каменных плитах, на берегу Эльбы, под утренним небом, мокрый, обессиленный, живой. Над ним стоял архивариус Линдгорст — обычный, сухой, в чёрном, с тростью.</p>\n\n<p>— Ну-с, — сказал он, — вставайте. Простудитесь.</p>\n\n<p>— Господин архивариус, — прошептал Ансельм, — третий лист… я его испортил.</p>\n\n<p>— Естественно, — отвечал Линдгорст. — Но, заметьте, вы его переписали почти весь. А главное — вы наконец сказали вслух то, что следовало сказать раньше. Это, если угодно, и есть настоящий третий лист. Вставайте, идёмте: работа ждёт, а я не могу держать рукописи в беспорядке.</p>\n\n<p>Ансельм поднялся. Было раннее утро; по реке шёл белый пар; город просыпался, скрипели телеги, где-то убирали ставни. Всё было обычное, серое, доброе — и Ансельм шёл по нему к дому архивариуса, и ему казалось, что он идёт по улице впервые в жизни и видит её впервые: каждую трещину в камне, каждый чёрный кружок от фонаря на мостовой.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец одиннадцатой стражи · далее: <a href=\"ch12.html\" data-nav=\"ch12\">Двенадцатая стража — Атлантида</a></p>"},{"id":"ch12","file":"ch12.html","kicker":"Двенадцатая стража","title":"Атлантида","minutes":8,"summary":"Свадьба в саду пальм, золотой горшок в руках Ансельма и довольно земное счастье Вероники. Финал, в котором каждому достаётся своё.","tags":["финал","Атлантида","поэзия"],"html":"<p class=\"kicker\">Двенадцатая стража</p>\n<h1>Атлантида</h1>\n<p class=\"chapter-meta\">8 минут чтения · 12 из 12 страж</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Золотой горшок отдают тому, кто его заслужил. Свадьба в саду пальм, поэтическая жизнь в Атлантиде — и очень земное счастье Вероники Паульман.</p>\n</aside>\n\n<p class=\"lead\">Третий лист был переписан начисто в один день. Ансельм не помнил этого дня. Он помнил только, что рука его шла по пергаменту без остановки, что знаки выходили сами, и что, когда он писал последний, в комнате с пальмою сделалось очень тихо, как перед концом хорошей музыки.</p>\n\n<p>Потом архивариус Линдгорст взял лист, поднял его, и лист вспыхнул — но не сгорел, а обратился в тонкий, длинный, светящийся свиток, который он свернул и убрал в один из своих шкафов, за стекло.</p>\n\n<p>— Готово, — сказал он. — Теперь идёмте. Вас ждут.</p>\n\n<p>Он повёл Ансельма через комнату с минералами, через комнату с инструментами, через комнату с глобусом, на котором изображены страны, каких нет на картах. И в конце коридора, где раньше была глухая стена, стояла отворённая дверь.</p>\n\n<p>За дверью был сад.</p>\n\n<p>Ни Ансельм, ни кто-либо из людей, о которых мы имеем достоверные сведения, не сумел бы описать этот сад. Была пальма — та самая, посредине, огромная, с листьями, уходившими ввысь; и таких пальм было много, и между ними бежали каналы, и в каналах вода была не вода, а жидкий свет. Всё дышало, всё пело, всё светилось: листья, камни, стволы, воздух. Не было ни часов, ни календаря, ни служебных расписаний, ни вопросов о ценах на зерно.</p>\n\n<p>И в золотисто-зелёном сиянии, по стволу главной пальмы, вниз скользила змейка — золотисто-зелёная, с глазами, которые он узнал бы из миллиона.</p>\n\n<p>Она спустилась, обвилась вокруг его руки, потом легко поднялась и — обратилась. Перед Ансельмом стояла девушка, и глаза её были всё те же: ясные, глубокие, светившиеся изнутри зелёным золотом. Она была одета в длинное, тонкое, как будто из листьев, и на голове у неё был маленький золотой ободок.</p>\n\n<p>— Серпентина, — сказал Ансельм.</p>\n\n<p>— Ансельм, — отвечала она. — Ты долго думал. Но ты всё-таки дошёл.</p>\n\n<p>Архивариус Линдгорст, стоя позади них, кашлянул.</p>\n\n<p>— Итак, — сказал он официальным тоном, — имею честь вручить. Ансельм! Вот он, золотой горшок.</p>\n\n<p>Он указал тростью. На невысоком камне, в середине сада, стоял горшок из чистого золота, и в нём росла лилия, и всё вокруг отражалось в его стенках, и отражалось так, что Ансельм, наклонившись, увидел в блестящем круге не себя — себя и всё, что он любил, разом, яснее, чем когда-либо видел что-либо в жизни.</p>\n\n<p>— Смотри, — сказал Линдгорст, — и запомни, как это выглядит. Потом ты будешь видеть это везде: в капле воды, в изломе камня, в лице человека, в звуке струны. Это и есть то, что называется поэзией. Не занятие, не ремесло и не талант — а зрение.</p>\n\n<aside class=\"note\">\n  <span class=\"note-n\">1</span>\n  <p>Финальная страница — самая гофманская во всей сказке: Ансельм получает не должность и не золото, а особое зрение. И Гофман тут же, с невозмутимостью нотариуса, устраивает судьбу всех остальных.</p>\n</aside>\n\n<p>Была свадьба. Пели растения, звучали металлы, и в саду пальм гуляли гости, среди которых Ансельм с изумлением узнал нескольких своих знакомых — впрочем, они выглядели иначе, чем в кофейне. Саламандр, отец Серпентины, произнёс короткую речь, в которой выразил надежду, что осуждение его тем самым окончено, и что он может, наконец, возвратиться к своим делам.</p>\n\n<p>А что же Вероника?</p>\n\n<p>С Вероникою Паульман всё обстояло наилучшим образом. Зеркальце в ящике под платками лопнуло в тот же час, когда сгорел свиток; она проснулась с ощущением, что с плеч её сняли мокрое покрывало, и в тот же день, гуляя с отцом, встретила регистратора Геребранда, который был так обрадован, что сейчас же предложил ей руку и сердце.</p>\n\n<p>Она стала госпожою надворною советницею. У них был домик в предместье с палисадником; по утрам она пила с мужем кофе, по воскресеньям они ходили к отцу, а по четвергам у них собиралось общество: конректоры, профессора, чиновники и молодые студенты, которые пили пунш и спорили о ценах на зерно. Занавески в гостиной были, как она и предвидела, жёлтые.</p>\n\n<p>Иногда, впрочем, в тихий вечер, когда она сидела у окна и дождь шёл по жёлтым занавескам, на неё находило нечто непонятное: она вставала, отпирала ящик, вынимала обручок от разбитого зеркальца и глядела в пустую медь. И потом вздыхала, убирала обручок и говорила сама себе: «Что за вздор приходит в голову порядочной женщине». И шла смотреть, не подгорели ли булки.</p>\n\n<p>Что же до старой торговки яблоками, то яблоки у Чёрных ворот продавала после неё другая старуха, тоже кисловатые, и никто в квартале не заметил подмены.</p>\n\n<p>Ансельм же стал поэтом в Атлантиде. Он не написал ни одной строчки стихов, не сочинил ни одной симфонии, не нарисовал ни одной картины; он просто жил среди пальм, занимался, как говорил архивариус, «переписыванием знаков, которых никто, кроме него, не читает», и видел. И если вам, читатель, случится встретить человека, который смотрит на самую обыкновенную улицу так, как будто никогда её не видел, — не спешите считать его чудаком. Может быть, он просто из тех, у кого в кармане — золотой горшок.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Конец двенадцатой стражи · конец сказки · <a href=\"index.html\" data-nav=\"home\">Вернуться к оглавлению</a></p>"}],"extras":[{"id":"author","file":"author.html","kicker":"Справки","title":"Эрнст Теодор Амадей Гофман","minutes":5,"summary":"Кто он: юрист, музыкант, рисовальщик, капельмейстер, рассказчик ночных историй.","html":"<p class=\"kicker\">Справки</p>\n<h1>Эрнст Теодор Амадей Гофман</h1>\n<p class=\"chapter-meta\">5 минут чтения</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Юрист по образованию, музыкант по призванию, рисовальщик по привычке и рассказчик по необходимости. Человек, который жил в трёх городах сразу и описал то, что происходит между двумя из них.</p>\n</aside>\n\n<p class=\"lead\">Эрнст Теодор Вильгельм Гофман родился 24 января 1776 года в Кёнигсберге. «Теодор Амадей» он сделает себя сам много лет спустя, поменяв в собственном имени третье слово на имя Моцарта: редкий случай, когда человек переписывает себя как рукопись.</p>\n\n<p>Он учился праву — блестяще, без всякой охоты, и в двадцать три года уже служил. Дальше его судьба похожа на судьбу чиновника, которого постоянно переводят: Кёнигсберг, Глогау, Берлин, Позен, Плоцк, Варшава, Бамберг, Лейпциг, Дрезден, снова Берлин. Он ведёт уголовные дела, ведёт канцелярии, ведёт театральные оркестры, ставит оперы, дирижирует, пишет рецензии, рисует карикатуры, сочиняет музыку и — между всем этим — рассказы, из которых потом составятся «Фантазии в манере Калло».</p>\n\n<p>Такая жизнь не оставляет времени на размышление о том, кто ты. Гофман решал этот вопрос характерным для него образом: он держал в порядке два стола. На одном лежали бумаги чужих дел, на другом — ноты, рисунки и листы с первыми строками «Золотого горшка». Оба стола стояли в одной комнате, и оба были для него настоящими.</p>\n\n<h2>Три занятия</h2>\n<p><strong>Право.</strong> Он был хорошим юристом, и это заметно в его прозе: чудесное у него всегда оформлено — со сроками, условиями, расписками, правами, часом сомнения и правилами, которые соблюдают даже духи.</p>\n<p><strong>Музыка.</strong> Он считал себя в первую очередь музыкантом; писал оперы, рецензировал Бетховена, служил капельмейстером. Отсюда структура его рассказов: они не столько описываются, сколько разыгрываются, и в «Золотом горшке» есть увертюра, три явления, побочная партия (Вероника) и финал с хором.</p>\n<p><strong>Рисунок.</strong> Он рисовал быстро, остро, насмешливо, и рисовал то же, что писал: уродливое и смешное в человеческом лице. Отсюда его «каллотская манера»: уродство, взятое с нежностью.</p>\n\n<h2>Что с ним было в Дрездене</h2>\n<p>В Дрездене Гофман служил в 1813–1814 годах, в разгар войн, и видел город, в котором только что стояли чужие войска. «Золотой горшок» написан именно тогда и именно там: Ансельм бежит по реальным улицам, у реальных Чёрных ворот сидит реальная торговка, по реальной Эльбе идёт реальный паром. Это один из немногих волшебных рассказов, к которому можно приложить городскую карту.</p>\n\n<h2>Признание и болезнь</h2>\n<p>К 1816 году он стал известен. Потом были «Эликсиры сатаны», «Ночные рассказы», «Житейские воззрения кота Мурра», «Повелитель блох», «Щелкунчик», из которого Чайковский сделает балет, и «Крошка Цахес». Слава пришла, здоровья не осталось: он лечился, шутил, работал, диктовал последние страницы и умер 25 июня 1822 года, в сорок шесть лет, в Берлине.</p>\n\n<p>Он оставил после себя формулу, которую потом будут разворачивать все, от Бальзака до Кафки и от Достоевского до Оффенбаха: обыденное и чудесное — не два мира, а один, и разделены они не пространством, а вниманием.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Справка · далее: <a href=\"work.html\" data-nav=\"work\">О «Золотом горшке»</a></p>"},{"id":"work","file":"work.html","kicker":"Справки","title":"О «Золотом горшке»","minutes":6,"summary":"1814 год, Дрезден, «Фантазии в манере Калло», двойная бухгалтерия обыденного и чудесного.","html":"<p class=\"kicker\">Справки</p>\n<h1>О «Золотом горшке»</h1>\n<p class=\"chapter-meta\">6 минут чтения</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>1814 год, Дрезден, двенадцать страж. Как устроена сказка, кто в ней двойник кого и почему её называют самым тёплым текстом немецкого романтизма.</p>\n</aside>\n\n<p class=\"lead\">«Золотой горшок. Сказка из новых времён» (нем. <em>Der goldne Topf. Ein Märchen aus den neuen Zeiten</em>) написан в 1814 году и вошёл в сборник «Фантазии в манере Калло» (1815). Подзаголовок важен: «из новых времён» — значит, действие происходит не в рыцарские века, а в нынешнем Дрездене, среди чиновников, студентов, кофеен и цен на зерно. Волшебство врывается в повседневность, не отменяя её: по расписанию.</p>\n\n<h2>Двенадцать страж</h2>\n<p>Гофман делит повествование не на главы, а на «стражи» — <em>Vigilien</em>, ночные дозоры. Это слово из церковного обихода: стража — ночное бдение у гроба. Двенадцать страж, то есть двенадцать бессонниц, складываются в «дневную» биографию Ансельма. Счёт часов здесь ведётся не по городским часам.</p>\n\n<h2>Как устроен сюжет</h2>\n<p>У сказки есть скелет, который легко разглядеть:</p>\n<ul>\n  <li><strong>Неловкость.</strong> Герой с самого начала опрокидывает корзину: он человек, у которого всё валится из рук.</li>\n  <li><strong>Взор.</strong> Он видит то, чего не видят остальные, и за это его считают нездоровым.</li>\n  <li><strong>Испытание.</strong> Ему дают работу с одним-единственным условием — не проливать чернил.</li>\n  <li><strong>Искушение.</strong> Не злодей, а самое доброе в его жизни: голос, который зовёт его по имени.</li>\n  <li><strong>Пятно.</strong> Поражение наступает не от трусости, а от простого человеческого движения — он обернулся.</li>\n  <li><strong>Слово.</strong> Спасает его не подвиг, а фраза, произнесённая вслух в полной темноте.</li>\n</ul>\n\n<h2>Двойники</h2>\n<p>Все персонажи существуют парами, и ни одна пара не повторяет другую.</p>\n<table class=\"grid\">\n  <thead><tr><th>Обыденное</th><th>Поэтическое</th></tr></thead>\n  <tbody>\n    <tr><td>Вероника — дом, чин, палисадник</td><td>Серпентина — пальма, зелёное золото, Атлантида</td></tr>\n    <tr><td>Конректор Паульман — беспокойный здравый смысл</td><td>Архивариус Линдгорст — саламандр в отставке</td></tr>\n    <tr><td>Старая торговка — порядок в стеклянном сосуде</td><td>Драконова кровь — золотой горшок</td></tr>\n    <tr><td>Кофейня, газета, цены на зерно</td><td>Копировальная палата, письмена, каналы из света</td></tr>\n  </tbody>\n</table>\n\n<h2>Четыре стихии</h2>\n<p>В основе «сказки в сказке», рассказанной за пуншем, — учение о стихиях: саламандры (огонь), сильфы (воздух), ундины (вода), гномы (земля), подчинённые духу Земли. Ансельм встречается, в сущности, с двумя: с саламандром, который ведёт его вверх, и с существом воды и стекла, которое держит его внизу. Вода в этой книге — не романтическая, а тюремная: в ней не тонут, в ней стоят на полке.</p>\n\n<h2>Почему читается легко</h2>\n<p>Среди произведений Гофмана «Золотой горшок» — самое тёплое и почти единственное, где никто не остаётся наказанным. Старуха сгорает по правилам, Вероника получает свой домик с жёлтыми занавесками, конректор — зятя-надворного советника, Геребранд — жену и пунш по четвергам, а Ансельм — зрение. Хэппи-энд здесь распределён всем, кто просил. Разница лишь в том, что одни просили покоя, а один попросил глаз.</p>\n\n<h2>О тексте на этих страницах</h2>\n<p>Сказка написана в 1814 году и давно перешла в общественное достояние. На этом сайте она представлена в виде подробного пересказа, близкого к тексту, — по стражам, с сохранением всех поворотов и всех действующих лиц. Это не копия какого-либо существующего русского перевода: проза здесь своя, а сюжет — гофмановский.</p>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Справка · далее: <a href=\"characters.html\" data-nav=\"characters\">Действующие лица</a></p>"},{"id":"characters","file":"characters.html","kicker":"Справки","title":"Действующие лица","minutes":5,"summary":"Ансельм, Серпентина, Линдгорст, Вероника, Паульман, Геребранд и старая торговка яблоками.","html":"<p class=\"kicker\">Справки</p>\n<h1>Действующие лица</h1>\n<p class=\"chapter-meta\">5 минут чтения</p>\n\n<aside class=\"summary\">\n  <span class=\"summary-label\">Кратко</span>\n  <p>Кто есть кто в «Золотом горшке»: студент, змейка, саламандр в должности архивариуса, дочь конректора, сам конректор, регистратор и старуха с яблоками.</p>\n</aside>\n\n<div class=\"cards\">\n  <article class=\"card\">\n    <h2>Ансельм</h2>\n    <p class=\"card-role\">Студент, переписчик, избранник</p>\n    <p>Молодой человек, о котором известно, что он неловок, рассеян, беден и опаздывает. Всё, что с ним происходит, он встречает одинаково: сначала восторг, потом паника, потом стыд за свой восторг, потом — очень поздно — решение. По профессии он юрист, по призванию — переписчик чужих знаков, по существу — человек, который видит. На вопросы о том, поэт ли он, отвечает уклончиво.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Серпентина</h2>\n    <p class=\"card-role\">Золотисто-зелёная змейка, дочь саламандра</p>\n    <p>Живёт в пальме в копировальной палате. Голос — серебряные колокольчики, характер — прямой и без утешительной лжи: она говорит Ансельму правду о стекле, не смягчая. Не воюет, не колдует и не переубеждает; всё, что она делает, — присутствует и ждёт.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Архивариус Линдгорст</h2>\n    <p class=\"card-role\">Саламандр в отставке, хранитель рукописей</p>\n    <p>Высокий сухой старик с пронзительным взглядом, седой парик, чёрное платье, трость. По виду — чиновник из прошлого века, по документам — огненный дух, осуждённый службой в здешнем мире. Ведёт себя со всеми подчёркнуто официально: у него есть устав, он знает правила и требует, чтобы их знали другие. Ненавидит беспорядок в шкафах.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Вероника Паульман</h2>\n    <p class=\"card-role\">Дочь конректора, шестнадцать лет</p>\n    <p>Хорошенькая, аккуратная, хозяйственная, с голубыми глазами. Любит Ансельма полтора года, планирует жёлтые занавески. Единственный персонаж сказки, который совершает настоящий проступок — и единственный, кому за него ничего не бывает. Финал её счастливый, и об этом сообщено со всей серьёзностью.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Конректор Паульман</h2>\n    <p class=\"card-role\">Отец Вероники, добрый скептик</p>\n    <p>Вдов, в домашнем колпаке, с трубкой. Знает наизусть все болезни студентов, ставит диагнозы от желудка и искренне страдает, когда его гости заговаривают о саламандрах. Не злодей и не глупец: просто человек, для которого невидимого не существует, потому что его нельзя пощупать.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Регистратор Геребранд</h2>\n    <p class=\"card-role\">Знает все новости города</p>\n    <p>Плотный, весёлый, обходительный. Вытаскивает Ансельма из кустов, приносит новость о работе, варит пунш, шутит, женится. Никогда не спорит ни с одним из двух миров и потому единственный чувствует себя в обоих прекрасно.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Старая торговка яблоками</h2>\n    <p class=\"card-role\">Хранительница порядка</p>\n    <p>Сидит на табурете у Чёрных ворот, торгует кисловатыми яблоками. Основное занятие — не торговля, а содержание стеклянных сосудов с людьми, которые вообразили себе лишнего. Оружие — не колдовство, а разумные доводы и очень точный расчёт времени. Её права строго ограничены: она может взять человека только в его собственный час сомнения.</p>\n  </article>\n\n  <article class=\"card\">\n    <h2>Три змейки</h2>\n    <p class=\"card-role\">Дочери саламандра</p>\n    <p>Две тёмно-зелёные и одна золотисто-зелёная. Появляются в ветвях у Чёрных ворот, потом в пальме в архиве. Занимаются тем, что скользят по листьям и глядят — чего, по мнению остальных персонажей, делать не следует.</p>\n  </article>\n</div>\n\n<div class=\"divider\" aria-hidden=\"true\">❦</div>\n\n<p class=\"chapter-end\">Справка · <a href=\"ch01.html\" data-nav=\"ch01\">Начать чтение — Первая стража</a></p>"}]};</script>
+<script>/* «Золотой горшок» — читалка. Чистый JS, без зависимостей. */
+(function () {
+  "use strict";
+
+  var LS = {
+    get: function (k, d) {
+      try {
+        var v = localStorage.getItem(k);
+        return v === null ? d : v;
+      } catch (e) { return d; }
+    },
+    set: function (k, v) {
+      try { localStorage.setItem(k, v); } catch (e) {}
+    },
+    del: function (k) {
+      try { localStorage.removeItem(k); } catch (e) {}
+    }
+  };
+
+  var THEMES = ["light", "sepia", "dark"];
+  var THEME_ICON = { light: "☀", sepia: "◐", dark: "☾" };
+  var THEME_NAME = { light: "Светлая", sepia: "Сепия", dark: "Тёмная" };
+  var FS_MIN = 16, FS_MAX = 24, FS_STEP = 1;
+
+  function el(tag, cls, html) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (html != null) n.innerHTML = html;
+    return n;
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+  function plural(n, one, few, many) {
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return one;
+    if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return few;
+    return many;
+  }
+
+  function Reader() { this.ready = false; }
+  var P = Reader.prototype;
+
+  /* ── запуск ─────────────────────────────────────────── */
+  P.init = function (cfg) {
+    var self = this;
+    this.cfg = cfg;
+    this.book = cfg.book || {};
+    this.chapters = cfg.chapters || [];
+    this.extras = cfg.extras || [];
+    this.flow = this.chapters.concat(this.extras);
+    this.mode = cfg.mode || "page";
+    this.current = cfg.current || null;
+    this.target = cfg.target || null;
+    this.homeHTML = this.target ? this.target.innerHTML : null;
+
+    this.applyTheme(LS.get("gt:theme", null) || this.preferredTheme());
+    this.applyFont(parseFloat(LS.get("gt:fs", "19")) || 19);
+
+    this.buildTopbar();
+    this.buildProgress();
+    this.buildToc();
+    this.buildTotop();
+
+    if (this.mode === "app") this.setupApp();
+    this.renderNav();
+    this.renderBookmark();
+    this.restoreScroll();
+    this.bindScroll();
+    this.bindKeys();
+    this.bindClicks();
+
+    this.ready = true;
+    if (typeof this.cfg.onReady === "function") this.cfg.onReady(this);
+    return this;
+  };
+
+  P.preferredTheme = function () {
+    try {
+      if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) return "dark";
+    } catch (e) {}
+    return "sepia";
+  };
+
+  P.currentNode = function () {
+    var id = this.current;
+    if (!id) return null;
+    for (var i = 0; i < this.flow.length; i++) if (this.flow[i].id === id) return this.flow[i];
+    return null;
+  };
+  P.currentIndex = function () {
+    for (var i = 0; i < this.flow.length; i++) if (this.flow[i].id === this.current) return i;
+    return -1;
+  };
+
+  /* ── темы и кегль ──────────────────────────────────── */
+  P.applyTheme = function (t) {
+    if (THEMES.indexOf(t) < 0) t = "light";
+    document.documentElement.setAttribute("data-theme", t);
+    LS.set("gt:theme", t);
+    var btn = document.querySelector('[data-act="theme"]');
+    if (btn) {
+      btn.innerHTML = THEME_ICON[t];
+      btn.setAttribute("aria-label", "Тема оформления: " + THEME_NAME[t]);
+      btn.title = "Тема: " + THEME_NAME[t];
+    }
+    this.theme = t;
+  };
+  P.cycleTheme = function () {
+    var i = THEMES.indexOf(this.theme);
+    this.applyTheme(THEMES[(i + 1) % THEMES.length]);
+  };
+  P.applyFont = function (px) {
+    px = Math.min(FS_MAX, Math.max(FS_MIN, Math.round(px)));
+    document.documentElement.style.setProperty("--fs", px + "px");
+    LS.set("gt:fs", String(px));
+    var out = document.querySelector('[data-out="fs"]');
+    if (out) out.textContent = px + "px";
+    this.fs = px;
+  };
+  P.stepFont = function (d) { this.applyFont((this.fs || 19) + d * FS_STEP); };
+
+  /* ── верхняя панель ────────────────────────────────── */
+  P.buildTopbar = function () {
+    var bar = el("div", "topbar");
+    bar.setAttribute("role", "banner");
+    var toggle = el("button", "iconbtn toc-toggle", "☰");
+    toggle.type = "button";
+    toggle.setAttribute("aria-label", "Оглавление");
+    toggle.setAttribute("aria-controls", "toc");
+    toggle.setAttribute("data-act", "toc");
+    bar.appendChild(toggle);
+
+    var node = this.currentNode();
+    var label = node ? node.title : this.book.title;
+    var brand = el("a", "brand",
+      "<b>" + esc(this.book.title) + "</b>" +
+      "<span>" + esc(this.mode === "app" && this.current ? label : (node ? node.kicker + " · " + label : this.book.subtitle)) + "</span>");
+    brand.href = "index.html";
+    brand.setAttribute("data-nav", "home");
+    bar.appendChild(brand);
+
+    bar.appendChild(el("span", "spacer"));
+
+    var wrap = el("div", "a-wrap");
+    var minus = el("button", "iconbtn", "A−");
+    minus.type = "button"; minus.setAttribute("data-act", "fs-"); minus.setAttribute("aria-label", "Уменьшить шрифт");
+    var val = el("span", "fs-val", (this.fs || 19) + "px");
+    val.setAttribute("data-out", "fs");
+    var plus = el("button", "iconbtn", "A+");
+    plus.type = "button"; plus.setAttribute("data-act", "fs+"); plus.setAttribute("aria-label", "Увеличить шрифт");
+    wrap.appendChild(minus); wrap.appendChild(val); wrap.appendChild(plus);
+    bar.appendChild(wrap);
+
+    var theme = el("button", "iconbtn", THEME_ICON[this.theme] || "☀");
+    theme.type = "button"; theme.setAttribute("data-act", "theme");
+    bar.appendChild(theme);
+
+    var old = document.querySelector(".topbar");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    document.body.insertBefore(bar, document.body.firstChild);
+  };
+
+  P.buildProgress = function () {
+    var old = document.querySelector(".progress");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var p = el("div", "progress", "<i></i>");
+    p.setAttribute("aria-hidden", "true");
+    document.body.appendChild(p);
+  };
+
+  P.buildTotop = function () {
+    var old = document.querySelector(".totop");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var b = el("button", "totop", "↑");
+    b.type = "button";
+    b.setAttribute("aria-label", "Наверх");
+    document.body.appendChild(b);
+  };
+
+  /* ── оглавление ────────────────────────────────────── */
+  P.buildToc = function () {
+    var nav = el("nav", "toc");
+    nav.id = "toc";
+    nav.setAttribute("aria-label", "Оглавление");
+
+    var head = el("h2", null, "Содержание");
+    nav.appendChild(head);
+
+    var ol = el("ol");
+    for (var i = 0; i < this.chapters.length; i++) {
+      var c = this.chapters[i];
+      var li = el("li");
+      var a = el("a", null, "<span class='k'>" + esc(c.kicker) + ". " + esc(c.title) + "</span>");
+      a.href = c.file;
+      a.setAttribute("data-nav", c.id);
+      li.appendChild(a);
+      ol.appendChild(li);
+    }
+    nav.appendChild(ol);
+
+    nav.appendChild(el("h2", null, "Справки"));
+    var ex = el("ol", "extras");
+    for (var j = 0; j < this.extras.length; j++) {
+      var x = this.extras[j];
+      var li2 = el("li");
+      var a2 = el("a", null, "<span class='k'>" + esc(x.title) + "</span>");
+      a2.href = x.file;
+      a2.setAttribute("data-nav", x.id);
+      li2.appendChild(a2);
+      ex.appendChild(li2);
+    }
+    nav.appendChild(ex);
+
+    var bm = el("div", "bookmark");
+    bm.id = "toc-bookmark";
+    nav.appendChild(bm);
+
+    var old = document.querySelector(".toc");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    document.body.appendChild(nav);
+
+    var scrim = el("div", "scrim");
+    scrim.setAttribute("data-open", "false");
+    scrim.id = "scrim";
+    var oldS = document.querySelector(".scrim");
+    if (oldS && oldS.parentNode) oldS.parentNode.removeChild(oldS);
+    document.body.appendChild(scrim);
+
+    this.markCurrent();
+  };
+
+  P.markCurrent = function () {
+    var links = document.querySelectorAll(".toc a[data-nav]");
+    for (var i = 0; i < links.length; i++) {
+      var on = links[i].getAttribute("data-nav") === this.current;
+      if (on) links[i].setAttribute("aria-current", "page");
+      else links[i].removeAttribute("aria-current");
+    }
+    var bm = document.getElementById("toc-bookmark");
+    if (bm && this.current) {
+      var n = this.currentNode();
+      bm.innerHTML = n ? "Вы читаете: <a href='" + esc(n.file) + "' data-nav='" + esc(n.id) + "'>" + esc(n.kicker) + ". " + esc(n.title) + "</a>" : "";
+    }
+  };
+
+  P.toggleToc = function (open) {
+    var nav = document.getElementById("toc");
+    var scrim = document.getElementById("scrim");
+    if (!nav) return;
+    var now = open == null ? nav.getAttribute("data-open") !== "true" : !!open;
+    nav.setAttribute("data-open", now ? "true" : "false");
+    if (scrim) scrim.setAttribute("data-open", now ? "true" : "false");
+    var btn = document.querySelector('[data-act="toc"]');
+    if (btn) btn.setAttribute("aria-pressed", now ? "true" : "false");
+    if (!now) this.focusArticle();
+  };
+  P.focusArticle = function () {
+    var art = document.querySelector(".sheet");
+    if (art) art.setAttribute("tabindex", "-1");
+  };
+
+  /* ── prev / next ───────────────────────────────────── */
+  P.renderNav = function () {
+    var host = document.querySelector(".sheet");
+    var old = document.querySelector(".pn");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    if (!host || this.currentIndex() < 0) return;
+
+    var i = this.currentIndex();
+    var prev = this.flow[i - 1] || null;
+    var next = this.flow[i + 1] || null;
+
+    var pn = el("div", "pn");
+    pn.appendChild(this.navCard(prev, "Назад", "←"));
+    pn.appendChild(this.navCard(next, "Далее", "→"));
+    host.appendChild(pn);
+  };
+  P.navCard = function (node, dir, arrow) {
+    var a = el("a", dir.toLowerCase() === "далее" ? "next" : "prev");
+    if (!node) {
+      a.setAttribute("aria-disabled", "true");
+      a.innerHTML = "<span class='dir'>" + esc(dir) + "</span><span class='lbl'>—</span>";
+      return a;
+    }
+    a.href = node.file;
+    a.setAttribute("data-nav", node.id);
+    a.innerHTML = "<span class='dir'>" + esc(arrow) + " " + esc(dir) + "</span>" +
+      "<span class='lbl'>" + esc(node.kicker) + ". " + esc(node.title) + "</span>";
+    return a;
+  };
+
+  /* ── подвал ────────────────────────────────────────── */
+  P.buildFooter = function (html) {
+    var host = document.querySelector(".sheet");
+    if (!host) return;
+    var f = el("div", "footer");
+    f.innerHTML = html ||
+      "<div class='row'>" +
+        "<span>Э. Т. А. Гофман · «Золотой горшок» · 1814</span>" +
+        "<span><a href='index.html' data-nav='home'>Оглавление</a> · <a href='author.html' data-nav='author'>Об авторе</a> · <a href='work.html' data-nav='work'>О сказке</a></span>" +
+      "</div>" +
+      "<p class='note-line'>Подробный пересказ по двенадцати стражам. Проза пересказа — собственная; сюжет, персонажи и все повороты — гофмановские.</p>";
+    var old = document.querySelector(".sheet > .footer");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    host.appendChild(f);
+  };
+
+  /* ── прогресс, позиция, скролл ─────────────────────── */
+  P.bindScroll = function () {
+    var self = this, raf = 0;
+    function onScroll() {
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = 0;
+        var doc = document.documentElement;
+        var h = doc.scrollHeight - window.innerHeight;
+        var pct = h > 0 ? Math.min(1, Math.max(0, window.pageYOffset / h)) : 0;
+        var bar = document.querySelector(".progress i");
+        if (bar) bar.style.width = (pct * 100).toFixed(2) + "%";
+        var up = document.querySelector(".totop");
+        if (up) up.setAttribute("data-show", window.pageYOffset > 900 ? "true" : "false");
+        if (pct > 0.02) {
+          LS.set("gt:pos:" + location.pathname, String(Math.round(window.pageYOffset)));
+          if (self.current) LS.set("gt:last", JSON.stringify({ id: self.current, pct: Math.round(pct * 100) }));
+        }
+      });
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    onScroll();
+  };
+
+  P.restoreScroll = function () {
+    var saved = parseFloat(LS.get("gt:pos:" + location.pathname, "0")) || 0;
+    if (saved > 60) window.scrollTo(0, saved);
+  };
+
+  /* ── закладка «продолжить чтение» ─────────────────── */
+  P.renderBookmark = function () {
+    var host = document.getElementById("readingnow");
+    if (!host) return;
+    var raw = LS.get("gt:last", null);
+    if (!raw) { if (host.parentNode) host.parentNode.removeChild(host); return; }
+    host.removeAttribute("hidden");
+    var data;
+    try { data = JSON.parse(raw); } catch (e) { return; }
+    var node = null;
+    for (var i = 0; i < this.flow.length; i++) if (this.flow[i].id === data.id) node = this.flow[i];
+    if (!node || !data.pct || data.pct >= 98) { if (host.parentNode) host.parentNode.removeChild(host); return; }
+    host.innerHTML = "<span class='info'>Читается: <b>" + esc(node.kicker) + ". " + esc(node.title) + "</b> — " +
+      data.pct + "%" + "</span>" +
+      "<a href='" + esc(node.file) + "' data-nav='" + esc(node.id) + "'>Продолжить →</a>";
+  };
+
+  /* ── клавиатура ────────────────────────────────────── */
+  P.bindKeys = function () {
+    var self = this;
+    document.addEventListener("keydown", function (e) {
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+      var t = e.target;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+
+      if (e.key === "Escape") { self.toggleToc(false); return; }
+      if (e.key === "ArrowRight" || (e.key === " " && e.shiftKey)) { self.go(1); return; }
+      if (e.key === "ArrowLeft") { self.go(-1); return; }
+      if (e.key === "t" || e.key === "т") { self.cycleTheme(); return; }
+      if (e.key === "+" || e.key === "=" || e.key === "х") { self.stepFont(1); return; }
+      if (e.key === "-" || e.key === "_") { self.stepFont(-1); return; }
+    });
+  };
+
+  P.go = function (dir) {
+    var i = this.currentIndex();
+    if (i < 0) return;
+    var node = this.flow[i + dir];
+    if (!node) return;
+    if (this.mode === "app") this.navigate(node.id);
+    else location.href = node.file;
+  };
+
+  /* ── клики ─────────────────────────────────────────── */
+  P.bindClicks = function () {
+    var self = this;
+    document.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest("[data-act]") : null;
+      if (btn) {
+        var act = btn.getAttribute("data-act");
+        if (act === "toc") { e.preventDefault(); self.toggleToc(); return; }
+        if (act === "fs+") { e.preventDefault(); self.stepFont(1); return; }
+        if (act === "fs-") { e.preventDefault(); self.stepFont(-1); return; }
+        if (act === "theme") { e.preventDefault(); self.cycleTheme(); return; }
+        if (act === "top") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+      }
+
+      var link = e.target.closest ? e.target.closest("a[data-nav]") : null;
+      if (link) {
+        var id = link.getAttribute("data-nav");
+        if (self.mode === "app" && id && id !== "__raw__") {
+          e.preventDefault();
+          if (id === "home") self.navigate("home");
+          else self.navigate(id);
+          self.toggleToc(false);
+        } else if (id) {
+          self.toggleToc(false);
+        }
+      }
+    });
+
+    var scrim = document.getElementById("scrim");
+    if (scrim) scrim.addEventListener("click", function () { self.toggleToc(false); });
+
+    var up = document.querySelector(".totop");
+    if (up) {
+      up.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      up.setAttribute("data-act", "top");
+    }
+  };
+
+  /* ── режим «одной страницы» (весь текст внутри) ─────── */
+  P.setupApp = function () {
+    var self = this;
+    window.addEventListener("hashchange", function () {
+      var id = (location.hash || "").replace(/^#\/?/, "") || "home";
+      self.render(id);
+    });
+    var id = (location.hash || "").replace(/^#\/?/, "") || "home";
+    this.render(id, true);
+  };
+
+  P.navigate = function (id) {
+    var target = "#/" + id;
+    if (location.hash === target) this.render(id);
+    else location.hash = target;
+  };
+
+  P.render = function (id, silent) {
+    if (!this.target) return;
+    var node = null, i;
+    for (i = 0; i < this.flow.length; i++) if (this.flow[i].id === id) node = this.flow[i];
+
+    if (!node || !node.html) {
+      this.target.innerHTML = this.homeHTML || "";
+      this.current = null;
+      document.title = this.book.title + " — Э. Т. А. Гофман · читать по стражам";
+    } else {
+      this.target.innerHTML = "<article class='page'>" + node.html + "</article>";
+      this.current = id;
+      document.title = node.kicker + ". " + node.title + " — «Золотой горшок»";
+    }
+
+    LS.del("gt:pos:" + location.pathname);
+    this.buildTopbar();
+    this.markCurrent();
+    this.renderNav();
+    this.renderBookmark();
+    this.buildFooter();
+    if (!silent) window.scrollTo(0, 0);
+    var art = this.target.querySelector("article, .page");
+    if (art) art.setAttribute("tabindex", "-1");
+    var prog = document.querySelector(".progress i");
+    if (prog) prog.style.width = "0%";
+  };
+
+  window.Reader = new Reader();
+  window.ReaderLS = LS;
+  window.ReaderUtils = { plural: plural, esc: esc };
+})();
+</script>
+<script>/* Боот титульной страницы. Два режима:
+   page  — рядом лежат отдельные файлы глав, переход идёт по настоящим .html;
+   app   — читалка прямо здесь, глава выбирается адресом #/ch07.
+   Режим выбирается автоматически: проверяем, отвечает ли сервер настоящей страницей главы. */
+(function () {
+  "use strict";
+
+  var MARKER = "gt-page-marker";
+
+  function boot() {
+    var cfg = window.BOOK;
+    if (!cfg) return;
+    var target = document.querySelector(".sheet .page-host") || document.querySelector(".sheet");
+    var startId = (location.hash || "").replace(/^#\/?/, "") || "home";
+
+    window.Reader.init({
+      mode: "app",
+      book: cfg.book,
+      chapters: cfg.chapters,
+      extras: cfg.extras,
+      current: null,
+      target: target
+    });
+    window.Reader.buildFooter();
+
+    probe(function (pagesExist) {
+      if (pagesExist) {
+        /* Каталог собран целиком: ссылки ведут на ch01.html … ch12.html */
+        window.Reader.mode = "page";
+        var node = find(startId);
+        if (node && node.file) {
+          try { location.replace(node.file); } catch (e) {}
+        }
+      } else {
+        /* Доступна только эта страница — читаем главы внутри неё */
+        window.Reader.mode = "app";
+        if (startId !== "home") window.Reader.render(startId, true);
+      }
+    });
+  }
+
+  function find(id) {
+    var list = (window.BOOK.chapters || []).concat(window.BOOK.extras || []);
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+
+  /* GET, а не HEAD: некоторые серверы на любой адрес отвечают титульной страницей.
+     Поэтому проверяем не код ответа, а особую метку внутри настоящей главы. */
+  function probe(done) {
+    var first = (window.BOOK.chapters || [])[0];
+    if (!first) return done(true);
+    var xhr;
+    try { xhr = new XMLHttpRequest(); } catch (e) { return done(false); }
+    var settled = false;
+    function finish(ok) {
+      if (settled) return;
+      settled = true;
+      done(ok);
+    }
+    xhr.open("GET", first.file, true);
+    xhr.onload = function () {
+      var text = String(xhr.responseText || "");
+      finish(text.indexOf(MARKER) !== -1);
+    };
+    xhr.onerror = function () { finish(false); };
+    xhr.ontimeout = function () { finish(false); };
+    try { xhr.send(); } catch (e) { finish(false); }
+    setTimeout(function () { finish(false); }, 2500);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+</script>
+</body>
+</html>
