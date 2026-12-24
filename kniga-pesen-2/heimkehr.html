@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Возвращение — Генрих Гейне, Книга песен</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body data-cycle="heimkehr" class="mode-both size-m theme-light">
+    <header class="site">
+      <div class="author">Генрих Гейне · Книга песен</div>
+      <h1>Возвращение</h1>
+      <div class="sub">Heimkehr</div>
+      <nav>
+        <a href="index.html">Содержание</a>
+        <a href="intermezzo.html">Лирическое интермеццо</a>
+        <a href="about.html">О книге</a>
+      </nav>
+    </header>
+    <div class="toolbar">
+      <div class="group">
+        <span class="label">Текст:</span>
+        <button data-set="mode" data-val="both">Оба</button>
+        <button data-set="mode" data-val="de">Немецкий</button>
+        <button data-set="mode" data-val="ru">Перевод</button>
+      </div>
+      <div class="group">
+        <span class="label">Размер:</span>
+        <button data-set="size" data-val="s">A−</button>
+        <button data-set="size" data-val="m">A</button>
+        <button data-set="size" data-val="l">A+</button>
+        <button data-set="size" data-val="xl">A++</button>
+      </div>
+      <div class="group">
+        <button data-set="theme" data-val="light">Светлая</button>
+        <button data-set="theme" data-val="dark">Тёмная</button>
+      </div>
+    </div>
+    <main>
+      <div id="poems"></div>
+      <div class="pager" id="pager"></div>
+    </main>
+    <footer class="site">Генрих Гейне, «Книга песен»</footer>
+    <script src="assets/poems.js"></script>
+    <script src="assets/reader.js"></script>
+  </body>
+</html>
