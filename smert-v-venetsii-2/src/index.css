@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Cormorant Garamond", Georgia, serif;
+    --font-literata: "Literata", "Merriweather", Georgia, serif;
+    --font-display: "Playfair Display", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-feature-settings: "liga" 1, "kern" 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Reader Themes */
+.theme-paper {
+  --bg-main: #fcfaf6;
+  --bg-surface: #f4efe4;
+  --bg-elevated: #ede6d6;
+  --text-main: #2b241e;
+  --text-secondary: #5e5246;
+  --text-muted: #827568;
+  --border-color: #e4dbc9;
+  --accent: #8b2612;
+  --accent-hover: #6e1c0c;
+  --accent-soft: rgba(139, 38, 18, 0.08);
+  --quote-border: #8b2612;
+}
+
+.theme-sepia {
+  --bg-main: #f3e9d7;
+  --bg-surface: #e9deca;
+  --bg-elevated: #dfd2bc;
+  --text-main: #3a2e22;
+  --text-secondary: #635240;
+  --text-muted: #88745f;
+  --border-color: #d6c6ad;
+  --accent: #9a3518;
+  --accent-hover: #7b260f;
+  --accent-soft: rgba(154, 53, 24, 0.1);
+  --quote-border: #9a3518;
+}
+
+.theme-night {
+  --bg-main: #13161a;
+  --bg-surface: #1b1f24;
+  --bg-elevated: #242a32;
+  --text-main: #e4ded5;
+  --text-secondary: #aaa296;
+  --text-muted: #7e786f;
+  --border-color: #2b323c;
+  --accent: #dca368;
+  --accent-hover: #f0be89;
+  --accent-soft: rgba(220, 163, 104, 0.12);
+  --quote-border: #dca368;
+}
+
+.theme-lido {
+  --bg-main: #182022;
+  --bg-surface: #222b2e;
+  --bg-elevated: #2c373a;
+  --text-main: #e2e4dc;
+  --text-secondary: #a4aaa0;
+  --text-muted: #798175;
+  --border-color: #2f3c40;
+  --accent: #68b8a0;
+  --accent-hover: #86ceb8;
+  --accent-soft: rgba(104, 184, 160, 0.12);
+  --quote-border: #68b8a0;
+}
+
+.reader-theme {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Typography styles */
+.font-book-serif {
+  font-family: var(--font-serif);
+}
+
+.font-book-literata {
+  font-family: var(--font-literata);
+}
+
+.font-book-display {
+  font-family: var(--font-display);
+}
+
+.font-book-sans {
+  font-family: var(--font-sans);
+}
+
+/* Drop-cap */
+.drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.8em;
+  line-height: 0.82;
+  padding-top: 4px;
+  padding-right: 12px;
+  padding-bottom: 2px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Selection */
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Примечания — Томас Манн, Смерть в Венеции</title>
+  <meta name="description" content="О тексте, переводе и источниках повести Томаса Манна «Смерть в Венеции»." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="btn btn-icon" id="tocBtn" title="Оглавление (клавиша T)" aria-label="Оглавление">☰</button>
+      <div class="brand"><strong>Смерть в Венеции</strong> · Томас Манн</div>
+      <div class="tools">
+        <button class="btn btn-icon" id="sizeDown" title="Уменьшить шрифт (−)" aria-label="Уменьшить шрифт">A−</button>
+        <span class="settings"><span class="label hide-sm" id="sizeVal">19</span></span>
+        <button class="btn btn-icon" id="sizeUp" title="Увеличить шрифт (+)" aria-label="Увеличить шрифт">A+</button>
+        <button class="btn" id="themeBtn" title="Сменить тему" aria-label="Сменить тему"><span class="hide-sm" id="themeLabel">Светлая</span><span>◐</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="toc-overlay" id="tocOverlay"></div>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="Оглавление">
+    <button class="btn" id="tocClose" style="float:right">✕</button>
+    <h2>Смерть в Венеции</h2>
+    <div class="toc-author">Томас Манн</div>
+    <ol id="tocList"></ol>
+    <p style="margin-top:22px"><a href="index.html">← На титульную страницу</a></p>
+  </aside>
+
+  <main class="reader-wrap">
+    <article class="page notes">
+      <header class="chapter-head">
+        <div class="eyebrow">Справочно</div>
+        <h1>Примечания<span class="roman">о тексте</span></h1>
+      </header>
+
+      <div class="text">
+        <h2>Об оригинале</h2>
+        <p>«Смерть в Венеции» (нем. <em>Der Tod in Venedig</em>) — повесть Томаса Манна, впервые опубликована в 1912 году. Она состоит из пяти глав, которые в этом издании имеют римские номера I–V. Немецкий текст Манна (умер в 1955 году) находится в общественном достоянии.</p>
+
+        <h2>О переводе</h2>
+        <p>Русский текст на этом сайте — новый перевод, выполненный по немецкому оригиналу. Он не является копией какого-либо опубликованного русского издания: современные переводы (например, издания АСТ и Азбуки) защищены авторским правом и здесь не воспроизводятся.</p>
+        <p>Перевод старается сохранить ритм и синтаксис Манна: длинные периоды с придаточными, повторы, слова-ключи («Ein Hauch», «Schönheit», «Abgrund»), а также интонацию иронии и торжественности. Там, где буквальный перевод звучал бы неуклюже, выбиралась более привычная для русского читателя конструкция.</p>
+
+        <h2>Структура</h2>
+        <p>В оригинале разделы нумеруются римскими цифрами без заголовков. Здесь каждой части дан номер и краткое название для удобства навигации:</p>
+        <p>
+          I — прогулка в Мюнхене и встреча с незнакомцем;<br />
+          II — биография и творческий путь Ашенбаха;<br />
+          III — путешествие в Венецию и первое знакомство с Тадзио;<br />
+          IV — жизнь на Лидо, пляж, диалог Сократа и Федра, письмо;<br />
+          V — признаки эпидемии, преследование, смерть.
+        </p>
+
+        <h2>Как пользоваться читалкой</h2>
+        <p>
+          <strong>☰</strong> — оглавление. <strong>A− / A+</strong> — размер шрифта. <strong>◐</strong> — тема:
+          светлая, сепия или ночная. Настройки и место чтения сохраняются в браузере.
+          На клавиатуре: <em>←</em> и <em>→</em> — соседняя глава, <em>+</em> и <em>−</em> — размер шрифта,
+          <em>T</em> — оглавление, <em>Esc</em> — закрыть оглавление.
+        </p>
+
+        <h2>Источник оригинала</h2>
+        <p>Немецкий текст взят из проекта «Гутенберг» (projekt-gutenberg.org), раздел «Der Tod in Venedig», первое издание — 1912 год.</p>
+      </div>
+
+      <nav class="chapter-nav">
+        <a href="chapter-5.html" class="prev"><span class="label">← Назад</span><span class="title">V. Глава пятая</span></a>
+        <a href="index.html" class="next"><span class="label">На главную</span><span class="title">Титульная страница</span></a>
+      </nav>
+    </article>
+  </main>
+
+  <script src="reader.js"></script>
+</body>
+</html>
