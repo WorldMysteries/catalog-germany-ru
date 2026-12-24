@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I. Книга певца (Моганни-наме) — Западно-восточный диван</title>
+  <meta name="description" content="Первая книга «Западно-восточного дивана» Гёте: Хиджра, Талисманы, Блаженное томление, Фетва, Стихии и Четыре благодати с параллельными немецкими оригиналами." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem('divan_reader_prefs_v1') || '{}');
+      if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
+      if (p.size) document.documentElement.style.setProperty('--read-size', p.size + 'px');
+      if (p.line) document.documentElement.style.setProperty('--read-line', String(p.line));
+      if (p.measure) document.documentElement.style.setProperty('--read-measure', p.measure + 'px');
+    } catch (e) {}
+  </script>
+</head>
+<body data-book-num="I" data-book-title="Книга певца">
+  <a class="skip-link" href="#main">Перейти к тексту</a>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="readingProgressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">Западно-восточный диван</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html#ogl" class="nav-link">Оглавление</a>
+        <a href="primechaniya.html" class="nav-link">Заметки</a>
+        <a href="izbrannoe.html" class="nav-link">Хрестоматия</a>
+        <a href="zakladki.html" class="nav-link">Закладки<span id="bookmarkCountNav"></span></a>
+        <a href="poisk.html" class="nav-link">Поиск</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn-reader-settings" data-open-settings aria-label="Настройки чтения">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+          <span>Оформление</span>
+        </button>
+        <button type="button" class="btn-mobile-menu" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavPanel" aria-label="Меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-panel" id="mobileNavPanel">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html#ogl">Оглавление двенадцати книг</a></li>
+      <li><a href="primechaniya.html">Заметки и словарь</a></li>
+      <li><a href="o-knige.html">О книге и истории создания</a></li>
+      <li><a href="izbrannoe.html">Хрестоматия</a></li>
+      <li><a href="zakladki.html">Мои закладки</a></li>
+      <li><a href="poisk.html">Поиск</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+    <section class="book-hero">
+      <div class="reading-shell">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#ogl">Оглавление</a>
+          <span aria-hidden="true">/</span>
+          <span>I. Книга певца</span>
+        </nav>
+
+        <div class="book-header-center">
+          <p class="book-roman">Книга I · Моганни-наме</p>
+          <h1 class="book-title">Книга певца</h1>
+          <p class="book-orig-title">Buch des Sängers</p>
+          <p class="book-meta-line">6 стихотворений · 1814–1815 гг. · около 5 мин чтения</p>
+        </div>
+
+        <div class="book-toolbar">
+          <div class="toolbar-group">
+            <button type="button" class="toolbar-btn" data-toggle-originals data-label-on="Скрыть оригиналы" data-label-off="Показать оригиналы рядом" aria-pressed="false">Показать оригиналы рядом</button>
+          </div>
+          <div class="toolbar-group">
+            <a href="02-hafiz-name.html" class="toolbar-btn">Следующая книга →</a>
+          </div>
+        </div>
+
+        <details class="book-toc-inline">
+          <summary><span>Стихотворения этой книги (6)</span><span aria-hidden="true">▾</span></summary>
+          <ul class="book-toc-links">
+            <li><a href="#hidzhra">1. Хиджра</a></li>
+            <li><a href="#talisman">2. Талисманы</a></li>
+            <li><a href="#blazhennoe-tomlenie">3. Блаженное томление</a></li>
+            <li><a href="#fetva">4. Фетва</a></li>
+            <li><a href="#elementy">5. Стихии</a></li>
+            <li><a href="#chetyre-blagodati">6. Четыре благодати</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <div class="reading-shell">
+      <div class="reading-column book-intro">
+        <p class="drop-cap">
+          Открывая «Западно-восточный диван», Гёте зовёт читателя в странствие духа —
+          не по картам и караванным путям, а из утомлённой войнами Европы в прозрачный,
+          утренний мир патриархов, виноградников и свободного слова. Первая книга задаёт
+          тональность всему циклу: здесь встречаются доверие к миру, мужество обновления
+          и весёлое уважение к поэту из Шираза.
+        </p>
+      </div>
+
+      <section class="poems-stream">
+        <article class="poem-block" id="hidzhra">
+          <div class="poem-head">
+            <div class="poem-title-wrap">
+              <h2 class="poem-title">Хиджра<a class="fn-ref" id="ref-1" href="#fn-1">[1]</a></h2>
+              <span class="poem-sub">Hegire · декабрь 1814</span>
+            </div>
+            <div class="poem-controls">
+              <button type="button" class="icon-btn" data-poem-orig-toggle aria-pressed="false" title="Показать немецкий оригинал">Оригинал</button>
+              <button type="button" class="icon-btn" data-bookmark-id="b1-hidzhra" data-bookmark-title="Хиджра" data-bookmark-book="I. Книга певца" data-bookmark-url="books/01-moganni-name.html#hidzhra" data-bookmark-excerpt="Север, Запад, Юг — в разладе, трон дрожит и царства пали…" aria-pressed="false"><span class="bm-label">В закладки</span></button>
+              <button type="button" class="icon-btn" data-copy-target="#hidzhra .poem-ru" title="Скопировать">Копия</button>
+            </div>
+          </div>
+          <div class="poem-grid">
+            <div class="poem-ru">
+              <p class="poem-lang-label">Русское переложение</p>
+              <p class="stanza">Север, Запад, Юг — в разладе,
+трон дрожит и царства пали;
+ты беги к Востоку ясному —
+в воздух ранних патриархов!
+Там средь песен и средь винной
+сладости любви и пира
+источник Хозра<a class="fn-ref" id="ref-2" href="#fn-2">[2]</a> возвращает
+юность чистому дыханью.</p>
+              <p class="stanza">Там, где слово не скупилось,
+там, где правдой дорожили,
+к колыбели человечества
+припаду душой усталой.
+Где вера шире, мысль свободней,
+где не кружит спор пустой,
+где старцы молча принимают
+небо над своей тропой.</p>
+              <p class="stanza">К пастухам я в гости выйду,
+отдохну в прохладе рощи,
+провожая караваны
+с шалью, мускусом и кофе;
+по пустыне до базара
+путь проляжет между гор,
+и Хафиза голос чистый
+зазвучит во весь простор.</p>
+              <p class="stanza">Пусть в купели чистой песни
+отмывается усталость;
+отворяйте двери рая,
+если стих правдив и чист!
+Как на ветке зреет плод,
+зреет замысел высокий —
+там, где мудрость и веселье
+сплелись в один живой венок.</p>
+            </div>
+            <div class="poem-orig">
+              <p class="poem-lang-label">Немецкий оригинал (Гёте)</p>
+              <p class="stanza">Nord und West und Süd zersplittern,
+Throne bersten, Reiche zittern,
+Flüchte du, im reinen Osten
+Patriarchenluft zu kosten,
+Unter Lieben, Trinken, Singen
+Soll dich Chisers Quell verjüngen.</p>
+              <p class="stanza">Dort, im Reinen und im Rechten,
+Will ich menschlichen Geschlechten
+In des Ursprungs Tiefe dringen,
+Wo sie noch von Gott empfingen
+Himmelslehr’ in Erdesprachen,
+Und sich nicht den Kopf zerbrachen.</p>
+              <p class="stanza">Will mich unter Hirten mischen,
+An Oasen mich erfrischen,
+Wenn mit Karawanen wandle,
+Schawl, Kaffee und Moschus handle;
+Jeden Pfad will ich betreten
+Von der Wüste zu den Städten.</p>
+              <p class="stanza">Wolltet ihr ihm dies beneiden
+Oder etwa gar verleiden;
+Wisset nur, daß Dichterworte
+Um des Paradieses Pforte
+Immer leise klopfend schweben,
+Sich erbittend ew’ges Leben.</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
+        </div>
+
+        <article class="poem-block" id="talisman">
+          <div class="poem-head">
+            <div class="poem-title-wrap">
+              <h2 class="poem-title">Талисманы</h2>
+              <span class="poem-sub">Talismane · 1814</span>
+            </div>
+            <div class="poem-controls">
+              <button type="button" class="icon-btn" data-poem-orig-toggle aria-pressed="false">Оригинал</button>
+              <button type="button" class="icon-btn" data-bookmark-id="b1-talisman" data-bookmark-title="Талисманы" data-bookmark-book="I. Книга певца" data-bookmark-url="books/01-moganni-name.html#talisman" data-bookmark-excerpt="Богу принадлежит Восток, Богу принадлежит и Запад…" aria-pressed="false"><span class="bm-label">В закладки</span></button>
+              <button type="button" class="icon-btn" data-copy-target="#talisman .poem-ru">Копия</button>
+            </div>
+          </div>
+          <div class="poem-grid">
+            <div class="poem-ru">
+              <p class="poem-lang-label">Русское переложение</p>
+              <p class="stanza">Богу принадлежит Восток,
+Богу принадлежит и Запад!
+Северные и южные земли
+покоятся в мире Его дланей.</p>
+              <p class="stanza">Он, единственно правый,
+желает каждому правды;
+и средь сотен священных имён
+пусть это имя славится выше всех. Аминь.</p>
+              <p class="stanza">В двух дарах дышит человек:
+вбирает воздух — и выдыхает его.
+Первый теснит нас, второй освежает;
+так удивительно сплетена наша жизнь.
+Благодари же Бога, когда Он сжимает тебя,
+и благодари Его, когда отпускает.</p>
+            </div>
+            <div class="poem-orig">
+              <p class="poem-lang-label">Немецкий оригинал (Гёте)</p>
+              <p class="stanza">Gottes ist der Orient!
+Gottes ist der Occident!
+Nord- und südliches Gelände
+Ruht im Frieden seiner Hände.</p>
+              <p class="stanza">Er, der einzige Gerechte,
+Will für jedermann das Rechte.
+Sei, von seinen hundert Namen,
+Dieser hochgelobet! Amen.</p>
+              <p class="stanza">Im Atemholen sind zweierlei Gnaden:
+Die Luft einziehen, sich ihrer entladen.
+Jenes bedrängt, dieses erfrischt;
+So wunderbar ist das Leben gemischt.
+Du danke Gott, wenn er dich preßt,
+Und dank’ ihm, wenn er dich wieder entläßt.</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
+        </div>
+
+        <article class="poem-block" id="blazhennoe-tomlenie">
+          <div class="poem-head">
+            <div class="poem-title-wrap">
+              <h2 class="poem-title">Блаженное томление<a class="fn-ref" id="ref-3" href="#fn-3">[3]</a></h2>
+              <span class="poem-sub">Selige Sehnsucht · Висбаден, 31 июля 1814</span>
+            </div>
+            <div class="poem-controls">
+              <button type="button" class="icon-btn" data-poem-orig-toggle aria-pressed="false">Оригинал</button>
+              <button type="button" class="icon-btn" data-bookmark-id="b1-tomlenie" data-bookmark-title="Блаженное томление" data-bookmark-book="I. Книга певца" data-bookmark-url="books/01-moganni-name.html#blazhennoe-tomlenie" data-bookmark-excerpt="Никому не говорите, только мудрым открывайте…" aria-pressed="false"><span class="bm-label">В закладки</span></button>
+              <button type="button" class="icon-btn" data-copy-target="#blazhennoe-tomlenie .poem-ru">Копия</button>
+            </div>
+          </div>
+          <div class="poem-grid">
+            <div class="poem-ru">
+              <p class="poem-lang-label">Русское переложение</p>
+              <p class="stanza">Никому не говорите —
+только мудрым открывайте:
+чернь тотчас же осмеёт.
+Славлю я живое сердце,
+что стремится сгинуть в пламя.</p>
+              <p class="stanza">В холоде любовных ночек,
+где ты зачат, где сам зача́л,
+странный трепет озаряет
+при сиянье тихой свечи.</p>
+              <p class="stanza">Больше не держит тебя
+покрывало ночной тени;
+новым порывом ты взметнёшься
+к высшему слиянью света.</p>
+              <p class="stanza">Даль тебе уже не страх,
+ты летишь, пленён сияньем, —
+и, взыскуя яркий луч,
+ты, мотылёк, сгораешь в нём.</p>
+              <p class="stanza">И пока не знаешь ты
+этого: «Умри и стань!» —
+лишь угрюмым остаёшься
+гостем на земле ночной.</p>
+            </div>
+            <div class="poem-orig">
+              <p class="poem-lang-label">Немецкий оригинал (Гёте)</p>
+              <p class="stanza">Sagt es niemand, nur den Weisen,
+Weil die Menge gleich verhöhnet,
+Das Lebend’ge will ich preisen,
+Das nach Flammentod sich sehnet.</p>
+              <p class="stanza">In der Liebesnächte Kühlung,
+Die dich zeugte, wo du zeugtest,
+Überfällt dich fremde Fühlung,
+Wenn die stille Kerze leuchtet.</p>
+              <p class="stanza">Nicht mehr bleibest du umfangen
+In der Finsternis Beschattung,
+Und dich reißet neu Verlangen
+Auf zu höherer Begattung.</p>
+              <p class="stanza">Keine Ferne macht dich schwierig,
+Kommst geflogen und gebannt,
+Und zuletzt, des Lichts begierig,
+Bist du, Schmetterling, verbrannt.</p>
+              <p class="stanza">Und so lang du das nicht hast,
+Dieses: Stirb und werde!
+Bist du nur ein trüber Gast
+Auf der dunklen Erde.</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
+        </div>
+
+        <article class="poem-block" id="fetva">
+          <div class="poem-head">
+            <div class="poem-title-wrap">
+              <h2 class="poem-title">Фетва</h2>
+              <span class="poem-sub">Fetwa · 1814</span>
+            </div>
+            <div class="poem-controls">
+              <button type="button" class="icon-btn" data-poem-orig-toggle aria-pressed="false">Оригинал</button>
+              <button type="button" class="icon-btn" data-bookmark-id="b1-fetva" data-bookmark-title="Фетва" data-bookmark-book="I. Книга певца" data-bookmark-url="books/01-moganni-name.html#fetva" data-bookmark-excerpt="Мудрый муфтий взвесил свиток, вздох сдержал и вынес слово…" aria-pressed="false"><span class="bm-label">В закладки</span></button>
+              <button type="button" class="icon-btn" data-copy-target="#fetva .poem-ru">Копия</button>
+            </div>
+          </div>
+          <div class="poem-grid">
+            <div class="poem-ru">
+              <p class="poem-lang-label">Русское переложение</p>
+              <p class="stanza">Хафиза дерзновенный стих
+тревожил строгий суд учёных;
+спросили муфтия: «Как быть —
+предать ли книгу эту пламени?»</p>
+              <p class="stanza">Он, вдумавшись в живую речь,
+ответил сдержанно и ясно:
+«Где яд соединён с целебной
+травой — там не спеши карать.</p>
+              <p class="stanza">Змея несёт в зубах беду,
+но из того же сока лечат.
+Поэта слово многогранно:
+суди не строчку — весь напев!»</p>
+            </div>
+            <div class="poem-orig">
+              <p class="poem-lang-label">Немецкий оригинал (Гёте)</p>
+              <p class="stanza">Hafis’ Dichterzüge, sie bezeichnen
+Ausgemachte Wahrheit unauslöschlich;
+Aber hie und da auch Kleinigkeiten
+Außerhalb der Grenze des Gesetzes.</p>
+              <p class="stanza">Willst du sicher gehn, so mußt du wissen
+Schlangengift und Theriak zu scheiden —
+Doch der reinen Lust, zu fühlen, handeln,
+Wird ein solches Lied niemals verleiden.</p>
+            </div>
+          </div>
+          <p class="poem-epigram-note">
+            Исторический отзвук: после смерти Хафиза противники пытались осудить его стихи,
+            но знаменитый богослов Эбу-ссууд вынес примирительную фетву, защищающую свободу поэзии.
+          </p>
+        </article>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
+        </div>
+
+        <article class="poem-block" id="elementy">
+          <div class="poem-head">
+            <div class="poem-title-wrap">
+              <h2 class="poem-title">Стихии</h2>
+              <span class="poem-sub">Elemente · июль 1814</span>
+            </div>
+            <div class="poem-controls">
+              <button type="button" class="icon-btn" data-poem-orig-toggle aria-pressed="false">Оригинал</button>
+              <button type="button" class="icon-btn" data-bookmark-id="b1-elementy" data-bookmark-title="Стихии" data-bookmark-book="I. Книга певца" data-bookmark-url="books/01-moganni-name.html#elementy" data-bookmark-excerpt="Из четырёх простых стихий сложиться песня хочет…" aria-pressed="false"><span class="bm-label">В закладки</span></button>
+              <button type="button" class="icon-btn" data-copy-target="#elementy .poem-ru">Копия</button>
+            </div>
+          </div>
+          <div class="poem-grid">
+            <div class="poem-ru">
+              <p class="poem-lang-label">Русское переложение</p>
+              <p class="stanza">Из четырёх простых стихий
+сложиться песня хочет,
+чтоб жить, дышать и зажигать,
+пока в ней слово звонко.</p>
+              <p class="stanza">Во-первых, ей нужна любовь —
+её живая сила;
+второй пусть станет сок лозы,
+в котором сердце смело.</p>
+              <p class="stanza">В-третьих — грозный блеск клинка,
+что будит кровь и честь;
+в-четвёртых — ясный гнев на зло,
+с которым песне жить.</p>
+              <p class="stanza">Когда же эти все огни
+в едином сердце вспыхнут —
+поэт, подобно пламени,
+взмывает над землею.</p>
+            </div>
+            <div class="poem-orig">
+              <p class="poem-lang-label">Немецкий оригинал (Гёте)</p>
+              <p class="stanza">Aus wie vielen Elementen
+Soll ein echtes Lied sich nähren,
+Daß es Laien gern empfinden,
+Meister es mit Freuden hören?</p>
+              <p class="stanza">Liebe sei vor allen Dingen
+Unser Thema, wenn wir singen;
+Kann sie gar das Lied durchdringen,
+Wird’s um desto besser klingen.</p>
+              <p class="stanza">Dann zuletzt ist unerläßlich,
+Daß der Dichter manches hasse;
+Was unleidlich ist und häßlich,
+Nicht wie Schönes leben lasse.</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/></svg>
+        </div>
+
+        <article class="poem-block" id="chetyre-blagodati">
+          <div class="poem-head">
+            <div class="poem-title-wrap">
+              <h2 class="poem-title">Четыре благодати</h2>
+              <span class="poem-sub">Vier Gnaden · 1815</span>
+            </div>
+            <div class="poem-controls">
+              <button type="button" class="icon-btn" data-poem-orig-toggle aria-pressed="false">Оригинал</button>
+              <button type="button" class="icon-btn" data-bookmark-id="b1-blagodati" data-bookmark-title="Четыре благодати" data-bookmark-book="I. Книга певца" data-bookmark-url="books/01-moganni-name.html#chetyre-blagodati" data-bookmark-excerpt="Чтоб народы всей пустыни не тужили на пути…" aria-pressed="false"><span class="bm-label">В закладки</span></button>
+              <button type="button" class="icon-btn" data-copy-target="#chetyre-blagodati .poem-ru">Копия</button>
+            </div>
+          </div>
+          <div class="poem-grid">
+            <div class="poem-ru">
+              <p class="poem-lang-label">Русское переложение</p>
+              <p class="stanza">Чтобы племя под шатрами
+знало светлый свой удел,
+четыре милости Аллах
+даровал сынам Востока.</p>
+              <p class="stanza">Первой — стройную чалму,
+что венчает гордость мужа;
+а второй — просторный полог,
+сень от зноя и от бурь.</p>
+              <p class="stanza">Третьей — острый меч дамасский,
+щит правдивого пути;
+и четвёртой — нежный стих,
+что утешит сердце в даль.</p>
+            </div>
+            <div class="poem-orig">
+              <p class="poem-lang-label">Немецкий оригинал (Гёте)</p>
+              <p class="stanza">Daß Araber an ihrem Teil
+Die Weite froh durchziehen,
+Hat Allah zu gemeinem Heil
+Der Gnaden vier verliehen.</p>
+              <p class="stanza">Den Turban erst, der besser schmückt
+Als alle Kaiserkronen;
+Ein Zelt, das man vom Orte rückt,
+Um überall zu wohnen.</p>
+              <p class="stanza">Ein Schwert, das tüchtiger beschützt
+Als Fels und hohe Mauern;
+Ein Liedchen, das gefällt und nützt,
+Worauf die Mädchen lauern.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="footnotes-section" aria-label="Примечания к книге">
+        <h2 class="footnotes-title">Примечания к книге</h2>
+        <ol class="footnotes-list">
+          <li id="fn-1"><strong>Хиджра</strong> — араб. «переселение», «исход». В названии стихотворения Гёте придаёт этому слову поэтический смысл духовного бегства от политических потрясений Европы наполеоновских лет к свежести и ясности Востока. <a class="fn-back" href="#ref-1">↑</a></li>
+          <li id="fn-2"><strong>Источник Хозра (Хызра)</strong> — в восточных преданиях священный родник вечной молодости, который отыскал пророк и путник Хызр (в немецкой транскрипции — Chiser). <a class="fn-back" href="#ref-2">↑</a></li>
+          <li id="fn-3"><strong>Блаженное томление</strong> — одно из вершин поздней лирики Гёте. Формула <em>«Stirb und werde!»</em> («Умри и стань!») выражает мысль о духовном преображении через отказ от прежнего замкнутого существования. <a class="fn-back" href="#ref-3">↑</a></li>
+        </ol>
+      </section>
+
+      <nav class="book-pager" aria-label="Переход между книгами">
+        <a href="index.html#ogl" class="pager-link is-prev">
+          <span class="pager-dir">← К началу</span>
+          <span class="pager-title">Оглавление издания</span>
+        </a>
+        <a href="02-hafiz-name.html" class="pager-link is-next">
+          <span class="pager-dir">Следующая книга →</span>
+          <span class="pager-title">II. Книга Хафиза</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Западно-восточный диван</p>
+        <p class="footer-note">Иоганн Вольфганг Гёте · Книга I из XII. Используйте клавиши ← и → для быстрого перехода между книгами.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Ссылки в подвале">
+        <a href="index.html">Главная</a>
+        <a href="primechaniya.html">Заметки</a>
+        <a href="zakladki.html">Закладки</a>
+        <a href="poisk.html">Поиск</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="settings-drawer" id="settingsDrawer" aria-hidden="true" aria-label="Настройки чтения">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Оформление чтения</h2>
+      <button type="button" class="drawer-close" id="closeSettingsBtn" aria-label="Закрыть настройки">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="setting-group">
+      <span class="setting-label">Фон бумаги</span>
+      <div class="segmented-row" role="group">
+        <button type="button" class="seg-btn" data-set-theme="paper" aria-pressed="true">Пергамент</button>
+        <button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="seg-btn" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <span class="setting-label">Размер шрифта</span>
+      <div class="size-stepper">
+        <button type="button" class="size-btn" id="sizeDecrease">A−</button>
+        <span class="size-readout" id="sizeReadout">19 px</span>
+        <button type="button" class="size-btn" id="sizeIncrease">A+</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <span class="setting-label">Межстрочный интервал</span>
+      <div class="segmented-row" role="group">
+        <button type="button" class="seg-btn" data-set-line="1.6" aria-pressed="false">Плотный</button>
+        <button type="button" class="seg-btn" data-set-line="1.82" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg-btn" data-set-line="2.05" aria-pressed="false">Свободный</button>
+      </div>
+    </div>
+    <div class="setting-group">
+      <span class="setting-label">Ширина строки</span>
+      <div class="segmented-row" role="group">
+        <button type="button" class="seg-btn" data-set-measure="600" aria-pressed="false">Узкая</button>
+        <button type="button" class="seg-btn" data-set-measure="700" aria-pressed="true">Средняя</button>
+        <button type="button" class="seg-btn" data-set-measure="840" aria-pressed="false">Широкая</button>
+      </div>
+    </div>
+    <div class="drawer-toggle-row">
+      <span class="drawer-toggle-text">Немецкий оригинал рядом</span>
+      <button type="button" class="drawer-toggle-btn" data-toggle-originals data-label-on="Включён" data-label-off="Скрыт" aria-pressed="false">Скрыт</button>
+    </div>
+    <div class="drawer-links">
+      <button type="button" class="drawer-reset-btn" id="resetReaderPrefs">Сбросить настройки</button>
+    </div>
+  </aside>
+
+  <script src="js/catalog.js" defer></script>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Поиск по изданию — Западно-восточный диван</title>
+  <meta name="description" content="Поиск по всем двенадцати книгам, стихотворениям, немецким названиям и словарю «Западно-восточного дивана»." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>try{var p=JSON.parse(localStorage.getItem('divan_reader_prefs_v1')||'{}');if(p.theme)document.documentElement.setAttribute('data-theme',p.theme);if(p.size)document.documentElement.style.setProperty('--read-size',p.size+'px');if(p.line)document.documentElement.style.setProperty('--read-line',String(p.line));if(p.measure)document.documentElement.style.setProperty('--read-measure',p.measure+'px');}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#editionSearchInput">Перейти к поиску</a>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="readingProgressFill"></div></div>
+  <header class="site-header"><div class="header-inner">
+    <a href="index.html" class="brand-mark">Западно-восточный диван</a>
+    <nav class="site-nav"><a href="index.html#ogl" class="nav-link">Оглавление</a><a href="primechaniya.html" class="nav-link">Заметки</a><a href="izbrannoe.html" class="nav-link">Хрестоматия</a><a href="zakladki.html" class="nav-link">Закладки<span id="bookmarkCountNav"></span></a><a href="poisk.html" class="nav-link" aria-current="page">Поиск</a></nav>
+    <div class="header-actions"><button type="button" class="btn-reader-settings" data-open-settings aria-label="Настройки чтения"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg><span>Оформление</span></button><button type="button" class="btn-mobile-menu" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavPanel" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button></div>
+  </div></header>
+  <div class="mobile-nav-panel" id="mobileNavPanel"><ul class="mobile-nav-list"><li><a href="index.html#ogl">Оглавление</a></li><li><a href="primechaniya.html">Заметки</a></li><li><a href="izbrannoe.html">Хрестоматия</a></li><li><a href="zakladki.html">Закладки</a></li><li><a href="poisk.html">Поиск</a></li></ul></div>
+
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span>Поиск</span></nav>
+      <h1 class="page-title">Поиск по изданию</h1>
+      <p class="page-lead">Ищите по названию стихотворения, первой строке, немецкому заглавию, теме или восточному термину.</p>
+
+      <div class="search-bar-wrap">
+        <input type="search" id="editionSearchInput" class="search-input" placeholder="Например: Хафиз, гинкго, ветер, жемчужина, рай…" aria-label="Поиск по изданию" autocomplete="off" />
+      </div>
+
+      <div class="filter-tabs" role="group" aria-label="Область поиска">
+        <button type="button" class="filter-tab" data-search-scope="all" aria-pressed="true">Везде</button>
+        <button type="button" class="filter-tab" data-search-scope="poems" aria-pressed="false">Стихотворения</button>
+        <button type="button" class="filter-tab" data-search-scope="glossary" aria-pressed="false">Словарь понятий</button>
+      </div>
+      <p id="searchResultCount" class="edition-kicker" style="margin:0;"></p>
+    </div></section>
+
+    <section class="section" style="padding-top:24px;"><div class="container" style="max-width:860px;">
+      <div id="editionSearchResults"></div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><p class="footer-title">Западно-восточный диван</p><p class="footer-note">Иоганн Вольфганг Гёте · Указатель и поиск.</p></div><nav class="footer-nav"><a href="index.html">Главная</a><a href="primechaniya.html">Заметки</a><a href="izbrannoe.html">Хрестоматия</a><a href="zakladki.html">Закладки</a></nav></div></footer>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="settings-drawer" id="settingsDrawer" aria-hidden="true"><div class="drawer-header"><h2 class="drawer-title">Оформление чтения</h2><button type="button" class="drawer-close" id="closeSettingsBtn" aria-label="Закрыть"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
+    <div class="setting-group"><span class="setting-label">Фон бумаги</span><div class="segmented-row"><button type="button" class="seg-btn" data-set-theme="paper" aria-pressed="true">Пергамент</button><button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button><button type="button" class="seg-btn" data-set-theme="night" aria-pressed="false">Ночь</button></div></div>
+    <div class="setting-group"><span class="setting-label">Размер шрифта</span><div class="size-stepper"><button type="button" class="size-btn" id="sizeDecrease">A−</button><span class="size-readout" id="sizeReadout">19 px</span><button type="button" class="size-btn" id="sizeIncrease">A+</button></div></div>
+    <div class="setting-group"><span class="setting-label">Межстрочный интервал</span><div class="segmented-row"><button type="button" class="seg-btn" data-set-line="1.6" aria-pressed="false">Плотный</button><button type="button" class="seg-btn" data-set-line="1.82" aria-pressed="true">Обычный</button><button type="button" class="seg-btn" data-set-line="2.05" aria-pressed="false">Свободный</button></div></div>
+    <div class="setting-group"><span class="setting-label">Ширина строки</span><div class="segmented-row"><button type="button" class="seg-btn" data-set-measure="600" aria-pressed="false">Узкая</button><button type="button" class="seg-btn" data-set-measure="700" aria-pressed="true">Средняя</button><button type="button" class="seg-btn" data-set-measure="840" aria-pressed="false">Широкая</button></div></div>
+    <div class="drawer-links"><button type="button" class="drawer-reset-btn" id="resetReaderPrefs">Сбросить настройки</button></div>
+  </aside>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>

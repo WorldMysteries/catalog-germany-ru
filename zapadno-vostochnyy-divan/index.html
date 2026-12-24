@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Западно-восточный диван — Иоганн Вольфганг Гёте</title>
+  <meta name="description" content="Литературное издание «Западно-восточного дивана» Иоганна Вольфганга Гёте: двенадцать книг, параллельные немецкие оригиналы, примечания, словарь и удобный режим чтения." />
+  <meta property="og:title" content="Западно-восточный диван — Иоганн Вольфганг Гёте" />
+  <meta property="og:description" content="Литературное издание «Западно-восточного дивана» Иоганна Вольфганга Гёте: двенадцать книг, параллельные немецкие оригиналы и примечания." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    try {
+      var p = JSON.parse(localStorage.getItem('divan_reader_prefs_v1') || '{}');
+      if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
+      if (p.size) document.documentElement.style.setProperty('--read-size', p.size + 'px');
+      if (p.line) document.documentElement.style.setProperty('--read-line', String(p.line));
+      if (p.measure) document.documentElement.style.setProperty('--read-measure', p.measure + 'px');
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress-fill" id="readingProgressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">Западно-восточный диван</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#ogl" class="nav-link" aria-current="page">Оглавление</a>
+        <a href="primechaniya.html" class="nav-link">Заметки</a>
+        <a href="izbrannoe.html" class="nav-link">Хрестоматия</a>
+        <a href="zakladki.html" class="nav-link">Закладки<span id="bookmarkCountNav"></span></a>
+        <a href="poisk.html" class="nav-link">Поиск</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn-reader-settings" data-open-settings aria-label="Настройки чтения">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+          <span>Оформление</span>
+        </button>
+        <button type="button" class="btn-mobile-menu" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavPanel" aria-label="Меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-panel" id="mobileNavPanel">
+    <ul class="mobile-nav-list">
+      <li><a href="#ogl">Оглавление двенадцати книг</a></li>
+      <li><a href="primechaniya.html">Заметки и словарь</a></li>
+      <li><a href="o-knige.html">О книге и истории создания</a></li>
+      <li><a href="izbrannoe.html">Хрестоматия избранных строф</a></li>
+      <li><a href="zakladki.html">Мои закладки</a></li>
+      <li><a href="poisk.html">Поиск по изданию</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="edition-kicker">Иоганн Вольфганг Гёте · Веймар — Шираз · 1814–1827</p>
+            <h1 class="hero-title">Западно-восточный диван</h1>
+            <p class="hero-subtitle">West-östlicher Divan</p>
+            <p class="hero-lead">
+              Двенадцать книг поздней лирики Гёте, рождённых из встречи европейской мысли
+              с персидским поэтом Хафизом. Здесь собраны стихотворения в спокойном русском
+              переложении рядом с немецким оригиналом, историческими примечаниями и словарём
+              восточных образов.
+            </p>
+            <div class="hero-actions">
+              <a href="01-moganni-name.html" class="btn-primary">Начать чтение</a>
+              <a href="#ogl" class="btn-secondary">К оглавлению</a>
+            </div>
+            <p class="continue-banner" id="continueBanner">
+              <span>Вы остановились на книге:</span>
+              <a href="01-moganni-name.html" class="continue-link" id="continueLink">I. Книга певца</a>
+            </p>
+          </div>
+          <figure class="hero-media">
+            <img src="src/assets/images/hero_divan_manuscript_1798118843719.jpg" alt="Раскрытый старинный том с засушенным листом гинкго билоба и латунной чернильницей на каменном столе" referrerpolicy="no-referrer" />
+            <figcaption>Раскрытая рукопись и лист гинкго — знак единства Запада и Востока</figcaption>
+          </figure>
+        </div>
+
+        <div class="edition-facts" aria-label="Сведения об издании">
+          <div class="fact-item">
+            <span class="fact-value">12</span>
+            <span class="fact-label">Поэтических книг цикла</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value">1819</span>
+            <span class="fact-label">Первое издание в Штутгарте</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value">2 языка</span>
+            <span class="fact-label">Параллельный показ оригинала</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value">3 темы</span>
+            <span class="fact-label">Пергамент, сепия и ночь</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="epigraph-band" aria-label="Эпиграф">
+      <div class="container">
+        <blockquote class="epigraph-quote">
+          «Богу принадлежит Восток, Богу принадлежит и Запад;
+          северные и южные земли покоятся в мире Его дланей.»
+        </blockquote>
+        <p class="epigraph-source">Книга певца · «Талисманы»</p>
+      </div>
+    </section>
+
+    <section class="section" id="ogl">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-heading">Оглавление двенадцати книг</h2>
+            <p class="section-desc">Каждая книга открывается отдельной страницей с вступительным очерком, сносками и удобным переключением к немецкому тексту Гёте.</p>
+          </div>
+          <a href="o-knige.html" class="section-link">История создания</a>
+        </div>
+
+        <div class="toc-grid">
+          <a href="01-moganni-name.html" class="toc-item">
+            <span class="toc-num">I</span>
+            <div class="toc-body">
+              <span class="toc-persian">Моганни-наме · Buch des Sängers</span>
+              <h3 class="toc-title">Книга певца</h3>
+              <p class="toc-excerpt">Вступление к циклу: духовный исход на Восток, талисманы веры, «Блаженное томление» и четыре благодати поэта.</p>
+              <span class="toc-meta">6 стихотворений · 5 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="02-hafiz-name.html" class="toc-item">
+            <span class="toc-num">II</span>
+            <div class="toc-body">
+              <span class="toc-persian">Хафиз-наме · Buch Hafis</span>
+              <h3 class="toc-title">Книга Хафиза</h3>
+              <p class="toc-excerpt">Диалог сквозь четыре столетия с великим ширазским лириком — о свободе слова, «открытой тайне» и беспредельности песни.</p>
+              <span class="toc-meta">5 стихотворений · 4 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="03-eshk-name.html" class="toc-item">
+            <span class="toc-num">III</span>
+            <div class="toc-body">
+              <span class="toc-persian">Эшк-наме · Buch der Liebe</span>
+              <h3 class="toc-title">Книга любви</h3>
+              <p class="toc-excerpt">Предания о знаменитых парах Востока, лирические портреты, нежность встречи и предупреждение тем, кто открывает книгу любви.</p>
+              <span class="toc-meta">5 стихотворений · 4 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="04-tefkir-name.html" class="toc-item">
+            <span class="toc-num">IV</span>
+            <div class="toc-body">
+              <span class="toc-persian">Тефкир-наме · Buch der Betrachtungen</span>
+              <h3 class="toc-title">Книга размышлений</h3>
+              <p class="toc-excerpt">Спокойная житейская мудрость, притчи о мере и молчании, советы о времени, дружбе и недолговечности людской молвы.</p>
+              <span class="toc-meta">5 стихотворений · 4 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="05-rendzh-name.html" class="toc-item">
+            <span class="toc-num">V</span>
+            <div class="toc-body">
+              <span class="toc-persian">Рендж-наме · Buch des Unmuts</span>
+              <h3 class="toc-title">Книга недовольства</h3>
+              <p class="toc-excerpt">Ироничный и резкий отклик Гёте на мелочность современников, пустую важность и суету литературного спора.</p>
+              <span class="toc-meta">4 стихотворения · 3 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="06-hikmet-name.html" class="toc-item">
+            <span class="toc-num">VI</span>
+            <div class="toc-body">
+              <span class="toc-persian">Хикмет-наме · Buch der Sprüche</span>
+              <h3 class="toc-title">Книга изречений</h3>
+              <p class="toc-excerpt">Краткие афоризмы, двустишия и максимы в восточном духе — о стойкости, удаче, труде и достоинстве духа.</p>
+              <span class="toc-meta">4 цикла изречений · 3 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="07-timur-name.html" class="toc-item">
+            <span class="toc-num">VII</span>
+            <div class="toc-body">
+              <span class="toc-persian">Тимур-наме · Buch des Timur</span>
+              <h3 class="toc-title">Книга Тимура</h3>
+              <p class="toc-excerpt">Суровая картина власти и стихии: грозная зима против завоевателя и тихая цена, которую платит мир за чужую роскошь.</p>
+              <span class="toc-meta">2 стихотворения · 3 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="08-zuleyka-name.html" class="toc-item">
+            <span class="toc-num">VIII</span>
+            <div class="toc-body">
+              <span class="toc-persian">Зулейка-наме · Buch Suleika</span>
+              <h3 class="toc-title">Книга Зулейки</h3>
+              <p class="toc-excerpt">Сердце всего «Дивана»: поэтическая переписка Хатема и Зулейки, «Гинкго билоба», «Встреча вновь» и песни ветров.</p>
+              <span class="toc-meta">6 стихотворений · 6 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="09-saki-name.html" class="toc-item">
+            <span class="toc-num">IX</span>
+            <div class="toc-body">
+              <span class="toc-persian">Саки-наме · Das Schenkenbuch</span>
+              <h3 class="toc-title">Книга кравчего</h3>
+              <p class="toc-excerpt">Беседы поэта с юным виночерпием о прозрачности вина, истине мудрецов и светлой летней ночи без тьмы.</p>
+              <span class="toc-meta">3 стихотворения · 3 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="10-masal-name.html" class="toc-item">
+            <span class="toc-num">X</span>
+            <div class="toc-body">
+              <span class="toc-persian">Масаль-наме · Buch der Parabeln</span>
+              <h3 class="toc-title">Книга притч</h3>
+              <p class="toc-excerpt">Капля, ставшая жемчужиной, ночная песня соловья, тихие притчи о смирении, чуде и гармонии бытия.</p>
+              <span class="toc-meta">4 притчи · 3 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="11-parsi-name.html" class="toc-item">
+            <span class="toc-num">XI</span>
+            <div class="toc-body">
+              <span class="toc-persian">Парси-наме · Buch des Parsen</span>
+              <h3 class="toc-title">Книга парса</h3>
+              <p class="toc-excerpt">«Завет древнеперсидской веры»: торжественный гимн солнцу, чистоте воды, живому труду и достоинству земли.</p>
+              <span class="toc-meta">1 поэма · 4 мин чтения</span>
+            </div>
+          </a>
+
+          <a href="12-huld-name.html" class="toc-item">
+            <span class="toc-num">XII</span>
+            <div class="toc-body">
+              <span class="toc-persian">Хулд-наме · Buch des Paradieses</span>
+              <h3 class="toc-title">Книга рая</h3>
+              <p class="toc-excerpt">Светлая и лукавая коде всего цикла: вход поэта в небесный сад, разговор с гурией и прощальное «Добрый вечер».</p>
+              <span class="toc-meta">5 стихотворений · 4 мин чтения</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="plate-feature">
+          <figure class="plate-frame">
+            <img src="src/assets/images/shiraz_rose_courtyard_1798118843062.jpg" alt="Акварельный вид персидского сада в Ширазе на закате: кипарисы, бледные розы и зеркальный пруд" referrerpolicy="no-referrer" />
+            <figcaption class="plate-caption">Сад в Ширазе — образ, вдохновивший беседу Гёте с поэзией Хафиза</figcaption>
+          </figure>
+          <div class="plate-text">
+            <h2>Заметки к лучшему уразумению</h2>
+            <p>
+              К первому изданию 1819 года Гёте приложил обширный прозаический труд —
+              размышления о персидских поэтах, путешественниках, библейском Востоке,
+              красоте образов и самом искусстве перевода.
+            </p>
+            <p>
+              В разделе заметок собраны краткий обзор всех эпох и понятий, хронология
+              создания «Дивана» и алфавитный словарь имён и терминов.
+            </p>
+            <div class="hero-actions">
+              <a href="primechaniya.html" class="btn-secondary">Открыть заметки и словарь</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Западно-восточный диван</p>
+        <p class="footer-note">
+          Читательское издание цикла Иоганна Вольфганга Гёте (1819, дополненное издание 1827 года).
+          Русские тексты — литературное поэтическое переложение с немецкого оригинала;
+          сохраняйте закладки и настраивайте шрифт под себя в любое время.
+        </p>
+      </div>
+      <nav class="footer-nav" aria-label="Ссылки в подвале">
+        <a href="01-moganni-name.html">Книга певца</a>
+        <a href="08-zuleyka-name.html">Книга Зулейки</a>
+        <a href="primechaniya.html">Заметки</a>
+        <a href="o-knige.html">О книге</a>
+        <a href="izbrannoe.html">Хрестоматия</a>
+        <a href="poisk.html">Поиск</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="settings-drawer" id="settingsDrawer" aria-hidden="true" aria-label="Настройки чтения">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Оформление чтения</h2>
+      <button type="button" class="drawer-close" id="closeSettingsBtn" aria-label="Закрыть настройки">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Фон бумаги</span>
+      <div class="segmented-row" role="group" aria-label="Выбор темы">
+        <button type="button" class="seg-btn" data-set-theme="paper" aria-pressed="true">Пергамент</button>
+        <button type="button" class="seg-btn" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" class="seg-btn" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Размер шрифта</span>
+      <div class="size-stepper">
+        <button type="button" class="size-btn" id="sizeDecrease" aria-label="Уменьшить шрифт">A−</button>
+        <span class="size-readout" id="sizeReadout">19 px</span>
+        <button type="button" class="size-btn" id="sizeIncrease" aria-label="Увеличить шрифт">A+</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Межстрочный интервал</span>
+      <div class="segmented-row" role="group" aria-label="Межстрочный интервал">
+        <button type="button" class="seg-btn" data-set-line="1.6" aria-pressed="false">Плотный</button>
+        <button type="button" class="seg-btn" data-set-line="1.82" aria-pressed="true">Обычный</button>
+        <button type="button" class="seg-btn" data-set-line="2.05" aria-pressed="false">Свободный</button>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Ширина строки</span>
+      <div class="segmented-row" role="group" aria-label="Ширина строки">
+        <button type="button" class="seg-btn" data-set-measure="600" aria-pressed="false">Узкая</button>
+        <button type="button" class="seg-btn" data-set-measure="700" aria-pressed="true">Средняя</button>
+        <button type="button" class="seg-btn" data-set-measure="840" aria-pressed="false">Широкая</button>
+      </div>
+    </div>
+
+    <div class="drawer-toggle-row">
+      <span class="drawer-toggle-text">Немецкий оригинал рядом</span>
+      <button type="button" class="drawer-toggle-btn" data-toggle-originals data-label-on="Включён" data-label-off="Скрыт" aria-pressed="false">Скрыт</button>
+    </div>
+
+    <div class="drawer-links">
+      <button type="button" class="drawer-reset-btn" id="resetReaderPrefs">Сбросить настройки</button>
+    </div>
+  </aside>
+
+  <script src="js/catalog.js" defer></script>
+  <script src="js/reader.js" defer></script>
+</body>
+</html>
