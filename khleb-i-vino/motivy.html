@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь образов и имён — Хлеб и вино · Фридрих Гёльдерлин</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Хлеб и вино</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="strofa-1.html">Строфы</a>
+        <a href="triady.html">Триады</a>
+        <a href="motivy.html" class="active">Мотивы</a>
+        <a href="istoriya.html">Об элегии</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Оглавление</a>
+          <span>/</span>
+          <span>Мотивы</span>
+        </nav>
+        <p class="chapter-eyebrow">Справочник</p>
+        <h1>Словарь образов и имён</h1>
+        <p class="chapter-lead">
+          Ключевые символы, античные имена и священные места элегии «Хлеб и вино» с поиском и фильтром по группам.
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="motivy.html"
+            data-page-title="Словарь образов и имён"
+            data-page-url="motivy.html">В закладки</button>
+          <span>10 статей</span>
+        </div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по образу, имени или немецкому слову…" aria-label="Поиск по словарю мотивов">
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Категории мотивов">
+        <button type="button" class="tab-btn is-active" data-motif-filter="all">Все (10)</button>
+        <button type="button" class="tab-btn" data-motif-filter="gifts">Дары и знаки</button>
+        <button type="button" class="tab-btn" data-motif-filter="gods">Боги и фигуры</button>
+        <button type="button" class="tab-btn" data-motif-filter="time">Ночь и время</button>
+        <button type="button" class="tab-btn" data-motif-filter="places">Места</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-motif-cat="gifts">
+          <div class="glossary-head">
+            <h3>Хлеб</h3>
+            <span class="glossary-de">Brod ist der Erde Frucht</span>
+          </div>
+          <p>Плод земли, благословлённый солнечным светом. Соединяет античный образ Деметры с христианской трапезой воспоминания — знак незримой близости ушедшего неба.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="gifts">
+          <div class="glossary-head">
+            <h3>Вино</h3>
+            <span class="glossary-de">die Freude des Weins</span>
+          </div>
+          <p>Дар бога-громовержца и Диониса, несущий священное забытьё, хмель и дерзкую правду слова. В финале вино усыпляет даже Цербера в подземном царстве.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="time">
+          <div class="glossary-head">
+            <h3>Ночь</h3>
+            <span class="glossary-de">heilige Nacht</span>
+          </div>
+          <p>Сначала реальная ночь над швабским городком, а затем метафора целой эпохи, когда боги удалились от людей. Ночь не только скрывает свет, но и бережёт память.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="time">
+          <div class="glossary-head">
+            <h3>Скудное время</h3>
+            <span class="glossary-de">dürftige Zeit</span>
+          </div>
+          <p>Промежуток между уже ушедшими богами античности и ещё не вернувшимися небожителями будущего — то историческое пространство, в котором призван говорить поэт.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="gods">
+          <div class="glossary-head">
+            <h3>Дионис (бог вина)</h3>
+            <span class="glossary-de">Weingott</span>
+          </div>
+          <p>Покровитель поэтов и песни, спутник святой ночи. По античному мифу, сошёл в Аид, усыпил Цербера вином и освободил свою мать Семелу.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="gods">
+          <div class="glossary-head">
+            <h3>Поэты</h3>
+            <span class="glossary-de">des Weingotts heilige Priester</span>
+          </div>
+          <p>В седьмой строфе названы святыми жрецами бога вина, идущими из края в край в святой ночи, чтобы хранить память о богах до их возвращения.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="gods">
+          <div class="glossary-head">
+            <h3>Цербер</h3>
+            <span class="glossary-de">Cerberus</span>
+          </div>
+          <p>Страж входа в подземный мир Аида. В девятой строфе он пьёт вино и засыпает, что превращает финал в картину всеобщего примирения и покоя.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="gods">
+          <div class="glossary-head">
+            <h3>Слабый сосуд</h3>
+            <span class="glossary-de">ein schwaches Gefäß</span>
+          </div>
+          <p>Образ человека в седьмой строфе: смертный слишком хрупок, чтобы непрерывно выносить полноту божественного света, и потому боги щадят его.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="places">
+          <div class="glossary-head">
+            <h3>Киферон</h3>
+            <span class="glossary-de">Kithäron</span>
+          </div>
+          <p>Священная горная цепь возле Фив, в античном мифе неразрывно связанная с Дионисом, Кадмом, Семелой, Аполлоном и Артемидой.</p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="places">
+          <div class="glossary-head">
+            <h3>Истм</h3>
+            <span class="glossary-de">Isthmos</span>
+          </div>
+          <p>Коринфский перешеек — символ древней праздничной Греции, куда в третьей строфе устремляется душа поэта, гонимая божественным огнём.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>
+        По этому запросу ничего не найдено. Очистите строку поиска или выберите другую категорию.
+      </div>
+
+      <nav class="chapter-nav" aria-label="Переход между разделами">
+        <a class="nav-card prev" href="triady.html">
+          <div class="nav-dir">← Назад</div>
+          <div class="nav-title">Композиция и триады</div>
+        </a>
+        <a class="nav-card next" href="istoriya.html">
+          <div class="nav-dir">Далее →</div>
+          <div class="nav-title">История создания и наследие</div>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="triady.html">Триады</a>
+        <a href="istoriya.html">Об элегии</a>
+      </div>
+      <p class="footer-note">Издание-путеводитель по элегии Фридриха Гёльдерлина «Хлеб и вино» (Brot und Wein, 1800–1801).</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хлеб и вино — Фридрих Гёльдерлин · Электронное издание</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Хлеб и вино</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="active">Оглавление</a>
+        <a href="strofa-1.html">Читать с начала</a>
+        <a href="triady.html">Триады</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">Об элегии</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-eyebrow">Фридрих Гёльдерлин · Brod und Wein</p>
+      <h1>Хлеб и вино</h1>
+      <p class="hero-subtitle">
+        Многостраничное издание-путеводитель по великой элегии, написанной зимой 1800–1801 годов: девять строф (три триады от ночного города до возвращения богов), схема композиции, словарь образов и имён, а также история замысла и судьбы текста.
+      </p>
+
+      <div class="epigraph">
+        <blockquote>«…и зачем поэты в скудные времена? / Но они, скажешь ты, словно святые жрецы бога вина, / что бродили из края в край в святой ночи.»</blockquote>
+        <p class="epigraph-de">…und wozu Dichter in dürftiger Zeit? / Aber sie sind, sagst du, wie des Weingotts heilige Priester, / Welche von Lande zu Land zogen in heiliger Nacht.</p>
+        <cite>Строфа VII · элегия «Хлеб и вино», 1800–1801</cite>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="strofa-1.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="triady.html">Схема триад</a>
+        <a class="btn" href="motivy.html">Словарь мотивов</a>
+      </div>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <div class="meta-label">Написание</div>
+          <div class="meta-value">Зима 1800–1801</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Форма</div>
+          <div class="meta-value">9 строф · элегический дистих</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Объём оригинала</div>
+          <div class="meta-value">160 стихов</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Страниц чтения</div>
+          <div class="meta-value">12 разделов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bookmarks-panel" id="bookmarksPanel" hidden>
+      <h2>Ваши закладки</h2>
+      <ul class="bookmarks-list" id="bookmarksList"></ul>
+    </section>
+
+    <section id="toc">
+      <div class="section-header">
+        <h2>Оглавление</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+          <button type="button" class="tab-btn is-active" data-toc-filter="all">Всё</button>
+          <button type="button" class="tab-btn" data-toc-filter="triad1">Триада I</button>
+          <button type="button" class="tab-btn" data-toc-filter="triad2">Триада II</button>
+          <button type="button" class="tab-btn" data-toc-filter="triad3">Триада III</button>
+          <button type="button" class="tab-btn" data-toc-filter="ref">Разборы</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-toc-group="triad1">
+        <h3 class="toc-group-title">Триада I — Ночь, вдохновение и зов к Элладе</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="strofa-1.html">
+              <span class="toc-kicker">Строфа I · 18 стихов</span>
+              <h4 class="toc-title">Ночь над городом</h4>
+              <p class="toc-desc">Затихают улицы, меркнут фонари, кончается дневная суета — и в тишине появляется луна, а с нею звуки струн и предчувствие ночи.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="strofa-2.html">
+              <span class="toc-kicker">Строфа II · 18 стихов</span>
+              <h4 class="toc-title">Похвала ночи и памяти</h4>
+              <p class="toc-desc">Мудрецу не постичь замысла ночи: она дарит забвенье, святое вино, бессонную мысль и прочную память посреди темноты.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="strofa-3.html">
+              <span class="toc-kicker">Строфа III · 18 стихов</span>
+              <h4 class="toc-title">Зов к Греции</h4>
+              <p class="toc-desc">Огонь божественного не даёт уснуть: порыв души устремляется на юг, к Истму, к горам и берегам древней Эллады.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="triad2">
+        <h3 class="toc-group-title">Триада II — Полдень богов, мера человека и опустевший мир</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="strofa-4.html">
+              <span class="toc-kicker">Строфа IV · 18 стихов</span>
+              <h4 class="toc-title">Блаженная Греция: день богов</h4>
+              <p class="toc-desc">Явление олимпийцев, шум пиров, горные вершины Фив и Киферона — время, когда небожители обитали рядом с людьми.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="strofa-5.html">
+              <span class="toc-kicker">Строфа V · 18 стихов</span>
+              <h4 class="toc-title">Дар и мера человека</h4>
+              <p class="toc-desc">Сперва небожители приходят незримо; человек принимает их полноту, учится называть святое и благодарить дающий свет.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="strofa-6.html">
+              <span class="toc-kicker">Строфа VI · 18 стихов</span>
+              <h4 class="toc-title">Опустевшие храмы</h4>
+              <p class="toc-desc">Где же ныне оракулы, венки, заветы и радостный хор? Вопрос о том, куда ушла слава античности и почему умолкло небо.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="triad3">
+        <h3 class="toc-group-title">Триада III — Поэт в скудное время, хлеб и вино, возвращение</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="strofa-7.html">
+              <span class="toc-kicker">Строфа VII · 16 стихов</span>
+              <h4 class="toc-title">«Зачем поэты в скудные времена?»</h4>
+              <p class="toc-desc">Единственная укороченная строфа элегии: горькое сомнение, одиночество без спутников и ответ — поэты как жрецы бога вина.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="strofa-8.html">
+              <span class="toc-kicker">Строфа VIII · 18 стихов</span>
+              <h4 class="toc-title">Хлеб и вино как залог</h4>
+              <p class="toc-desc">Плод земли, благословлённый светом, и радость вина от громовержца — знаки ушедших богов, обещающие их возвращение в должный час.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="strofa-9.html">
+              <span class="toc-kicker">Строфа IX · 18 стихов</span>
+              <h4 class="toc-title">Сошествие и примирение</h4>
+              <p class="toc-desc">Античный Дионис и христианская весть сходятся в образе светоча; даже Цербер пьёт вино и засыпает, а ночь обещает покой.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="ref">
+        <h3 class="toc-group-title">Композиция, словарь и судьба элегии</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="triady.html">
+              <span class="toc-kicker">Разбор</span>
+              <h4 class="toc-title">Композиция и триады</h4>
+              <p class="toc-desc">Интерактивная карта архитектуры 3 × 3, роль 16-стишной седьмой строфы, элегический дистих и плавные переносы мысли (анжамбеманы).</p>
+              <span class="toc-meta"><span>интерактивная схема</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="motivy.html">
+              <span class="toc-kicker">Справочник</span>
+              <h4 class="toc-title">Словарь образов и имён</h4>
+              <p class="toc-desc">Хлеб и вино, ночь, Дионис, Христос, Киферон, Фивы, Цербер, скудное время — с поиском и фильтром по категориям.</p>
+              <span class="toc-meta"><span>10 статей</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="istoriya.html">
+              <span class="toc-kicker">Контекст</span>
+              <h4 class="toc-title">История создания и наследие</h4>
+              <p class="toc-desc">Зима 1800–1801 годов, посвящение Вильгельму Хайнзе, редакции и XX век — от Хайдеггера до современных прочтений.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="strofa-1.html">Начать чтение</a>
+        <a href="triady.html">Триады</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">Об элегии</a>
+      </div>
+      <p class="footer-note">
+        Фридрих Гёльдерлин, «Хлеб и вино» (Brod und Wein, 1800–1801). Многостраничное издание-путеводитель: разбор всех девяти строф, ключевые двустишия в оригинале и переводе, схема триад и словарь мотивов. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают без подключения к сети.
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

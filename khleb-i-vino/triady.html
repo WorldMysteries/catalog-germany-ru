@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Композиция и триады — Хлеб и вино · Фридрих Гёльдерлин</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Хлеб и вино</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="strofa-1.html">Строфы</a>
+        <a href="triady.html" class="active">Триады</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">Об элегии</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Оглавление</a>
+          <span>/</span>
+          <span>Триады</span>
+        </nav>
+        <p class="chapter-eyebrow">Архитектура элегии</p>
+        <h1>Композиция и триады</h1>
+        <p class="chapter-lead">
+          «Хлеб и вино» выстроено с редкой геометрической строгостью: 9 строф образуют 3 триады, а почти каждая строфа состоит ровно из 18 стихов (9 элегических дистихов).
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="triady.html"
+            data-page-title="Композиция и триады"
+            data-page-url="triady.html">В закладки</button>
+          <span>Интерактивная карта</span>
+        </div>
+      </header>
+
+      <div class="prose">
+        <p>
+          Числовая симметрия у Гёльдерлина никогда не бывает внешней украшенностью: она удерживает напряжение между историей и вечностью. Выберите одну из триад ниже, чтобы увидеть её место в общем движении элегии.
+        </p>
+      </div>
+
+      <div class="triad-controls" role="group" aria-label="Фильтр триад">
+        <button type="button" class="tab-btn is-active" data-triad-filter="all">Все триады</button>
+        <button type="button" class="tab-btn" data-triad-filter="t1">Триада I (Ночь)</button>
+        <button type="button" class="tab-btn" data-triad-filter="t2">Триада II (Эллада)</button>
+        <button type="button" class="tab-btn" data-triad-filter="t3">Триада III (Возвращение)</button>
+      </div>
+
+      <div class="triad-grid">
+        <div class="triad-card triad-1" data-triad="t1">
+          <span class="triad-badge">Триада I · 54 стиха</span>
+          <h3>Ночь и порыв</h3>
+          <ul>
+            <li><a href="strofa-1.html">Строфа I (18 ст.)</a> — Город засыпает; приход звёздной ночи.</li>
+            <li><a href="strofa-2.html">Строфа II (18 ст.)</a> — Похвала ночи, хмелю и святой памяти.</li>
+            <li><a href="strofa-3.html">Строфа III (18 ст.)</a> — Внутренний огонь и путь духа на юг, к Греции.</li>
+          </ul>
+        </div>
+
+        <div class="triad-card triad-2" data-triad="t2">
+          <span class="triad-badge">Триада II · 54 стиха</span>
+          <h3>Полдень и утрата</h3>
+          <ul>
+            <li><a href="strofa-4.html">Строфа IV (18 ст.)</a> — Блаженная Греция, дом всех небожителей.</li>
+            <li><a href="strofa-5.html">Строфа V (18 ст.)</a> — Человек бережно осваивает божественный дар.</li>
+            <li><a href="strofa-6.html">Строфа VI (18 ст.)</a> — Опустевшие храмы; вопрос, куда ушли боги.</li>
+          </ul>
+        </div>
+
+        <div class="triad-card triad-3" data-triad="t3">
+          <span class="triad-badge">Триада III · 52 стиха</span>
+          <h3>Скудное время и знаки</h3>
+          <ul>
+            <li><a href="strofa-7.html">Строфа VII (16 ст.)</a> — «Зачем поэты?»; жрецы бога вина в ночи.</li>
+            <li><a href="strofa-8.html">Строфа VIII (18 ст.)</a> — Хлеб и вино как залог возвращения.</li>
+            <li><a href="strofa-9.html">Строфа IX (18 ст.)</a> — Сошествие светоча, сон Цербера, покой.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="prose">
+        <h2>Элегический дистих и перенос мысли</h2>
+        <p>
+          Стихотворение написано нерифмованным античным размером — <em>элегическим дистихом</em>, где чередуются гекзаметр и пентаметр. Гёльдерлин часто использует <em>анжамбеманы</em> — переносы фразы из одной строки в следующую. Благодаря этому мысль не останавливается на конце стиха, а течёт широко и ищуще, словно соединяя утраченное прошлое с ещё не наступившим будущим.
+        </p>
+      </div>
+
+      <nav class="chapter-nav" aria-label="Переход между разделами">
+        <a class="nav-card prev" href="strofa-9.html">
+          <div class="nav-dir">← Назад</div>
+          <div class="nav-title">Строфа IX. Сошествие</div>
+        </a>
+        <a class="nav-card next" href="motivy.html">
+          <div class="nav-dir">Далее →</div>
+          <div class="nav-title">Словарь образов и имён</div>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="strofa-1.html">Строфа I</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">Об элегии</a>
+      </div>
+      <p class="footer-note">Издание-путеводитель по элегии Фридриха Гёльдерлина «Хлеб и вино» (Brot und Wein, 1800–1801).</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

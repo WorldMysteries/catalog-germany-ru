@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Строфа V. Дар и мера человека — Хлеб и вино · Фридрих Гёльдерлин</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Хлеб и вино</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="strofa-5.html" class="active">Строфы</a>
+        <a href="triady.html">Триады</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">Об элегии</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Оглавление</a>
+          <span>/</span>
+          <span>Триада II</span>
+          <span>/</span>
+          <span>Строфа V</span>
+        </nav>
+        <p class="chapter-eyebrow">Триада II · Строфа V · 18 стихов</p>
+        <h1>Дар и мера человека</h1>
+        <p class="chapter-lead">
+          Человек не сразу способен выдержать полноту божественного света. Сначала дары приходят незаметно — и только потом обретают имя, меру и благодарный праздник.
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="strofa-5.html"
+            data-page-title="Строфа V. Дар и мера человека"
+            data-page-url="strofa-5.html">В закладки</button>
+          <span>Время чтения: ~3 минуты</span>
+          <span>Клавиши ← / → для перехода</span>
+        </div>
+      </header>
+
+      <div class="prose">
+        <p>
+          Пятая строфа описывает рождение культуры как бережное осваивание божественного дара. Сперва люди едва знают, как обращаться с неземным благом: они творят, расточают, и само несвятое почти становится святым под их благословляющей, простодушной и щедрой рукой.
+        </p>
+
+        <div class="quote-card">
+          <blockquote>«…творит, расточает, и чуть не святым стало ему несвятое, / чего он благословляющей рукой, неразумно и ласково, касается.»</blockquote>
+          <p class="quote-orig">Schafft, verschwendet und fast ward ihm Unheiliges heilig, / Das er mit seegnender Hand thörig und gütig berührt.</p>
+          <div class="quote-footer">
+            <span>Из пятой строфы</span>
+            <button type="button" class="ctrl-btn" data-copy-quote>Копировать</button>
+          </div>
+        </div>
+
+        <p>
+          Небожители щадят хрупкого человека и терпеливо ждут, пока он привыкнет к счастью. Лишь после этого они являются воочию — и в мире наступает согласие, которое позволяет строить города, воздвигать храмы и петь о небе.
+        </p>
+
+        <div class="motif-tags">
+          <span class="tag tag-bread">Благословение</span>
+          <span class="tag">Небожители</span>
+          <span class="tag">Мера</span>
+        </div>
+      </div>
+
+      <nav class="chapter-nav" aria-label="Переход между разделами">
+        <a class="nav-card prev" href="strofa-4.html">
+          <div class="nav-dir">← Назад</div>
+          <div class="nav-title">Строфа IV. Блаженная Греция</div>
+        </a>
+        <a class="nav-card next" href="strofa-6.html">
+          <div class="nav-dir">Далее →</div>
+          <div class="nav-title">Строфа VI. Опустевшие храмы</div>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="strofa-4.html">Строфа IV</a>
+        <a href="strofa-6.html">Строфа VI</a>
+        <a href="triady.html">Триады</a>
+      </div>
+      <p class="footer-note">Издание-путеводитель по элегии Фридриха Гёльдерлина «Хлеб и вино» (Brot und Wein, 1800–1801).</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
