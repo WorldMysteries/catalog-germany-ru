@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Устройство аппарата — В исправительной колонии</title>
+    <meta name="description" content="Интерактивная схема казненного аппарата из повести Франца Кафки «В исправительной колонии»: кровать, чертёжник, стеклянная борона, войлочный обрубок и привод." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem('kafka_theme');
+        if (t === 'sepia' || t === 'night') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="progress-track" aria-hidden="true"><div id="readingProgressBar" class="progress-bar"></div></div>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="brand-link" href="index.html">В исправительной колонии</a>
+        <nav class="header-nav" aria-label="Основная навигация">
+          <a href="index.html">Оглавление</a>
+          <a href="apparatus.html" aria-current="page">Аппарат</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="notes.html">Примечания</a>
+        </nav>
+        <div class="header-action-wrap">
+          <button class="header-search-btn" type="button" data-open-search>
+            <span>Поиск</span>
+            <kbd>/</kbd>
+          </button>
+          <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <nav id="mobileNavPanel" class="mobile-nav-panel" aria-label="Мобильное меню">
+        <a href="index.html">Оглавление</a>
+        <a href="full-text.html">Полный текст</a>
+        <a href="apparatus.html" aria-current="page">Аппарат</a>
+        <a href="characters.html">Персонажи</a>
+        <a href="notes.html">Примечания</a>
+        <a href="chronology.html">История издания</a>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="meta-line">
+            <span>Архивная схема</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Чертёж по описанию части II</span>
+          </p>
+          <h1 class="page-hero-title">Устройство аппарата</h1>
+          <p class="page-hero-lead">
+            Машина прежнего коменданта соединяет принцип печатного станка, измерительного прибора и судебного ритуала. Выберите любой узел на чертеже или в списке справа, чтобы прочесть его описание и соответствующий фрагмент повести.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="apparatus-layout" id="apparatusInspector">
+          <div class="schematic-frame">
+            <svg class="schematic-svg" viewBox="0 0 600 500" role="img" aria-label="Схема аппарата: чертёжник сверху, стеклянная борона посередине, кровать снизу">
+              <!-- Vertical brass rods -->
+              <g stroke="currentColor" stroke-opacity="0.45" stroke-width="4" fill="none">
+                <line x1="125" y1="150" x2="125" y2="340" />
+                <line x1="475" y1="150" x2="475" y2="340" />
+                <line x1="155" y1="150" x2="155" y2="340" stroke-width="2" stroke-dasharray="4 4" />
+                <line x1="445" y1="150" x2="445" y2="340" stroke-width="2" stroke-dasharray="4 4" />
+              </g>
+
+              <!-- Pit outline beneath -->
+              <path d="M 85 430 L 515 430 L 490 470 L 110 470 Z" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 5" />
+              <text x="300" y="455" text-anchor="middle" fill="currentColor" fill-opacity="0.5" font-family="IBM Plex Mono, monospace" font-size="11">ЯМА ДЛЯ ОТВОДА ВОДЫ</text>
+
+              <!-- Designer (Top Box) -->
+              <g class="part-group" data-part-id="designer" tabindex="0" role="button" aria-label="Чертёжник">
+                <rect class="part-shape" x="105" y="48" width="390" height="102" rx="2" fill="var(--surface-elevated)" stroke="currentColor" stroke-width="1.5" />
+                <rect x="120" y="64" width="360" height="70" fill="none" stroke="currentColor" stroke-opacity="0.3" stroke-width="1" />
+                <line x1="120" y1="64" x2="480" y2="134" stroke="currentColor" stroke-opacity="0.12" />
+                <line x1="480" y1="64" x2="120" y2="134" stroke="currentColor" stroke-opacity="0.12" />
+                <text x="300" y="96" text-anchor="middle" fill="currentColor" font-family="Cormorant Garamond, serif" font-size="22" font-weight="600">Чертёжник</text>
+                <text x="300" y="116" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="IBM Plex Mono, monospace" font-size="11">02 · DER ZEICHNER</text>
+              </g>
+
+              <!-- Gears & Drive Belt -->
+              <g class="part-group" data-part-id="gears" tabindex="0" role="button" aria-label="Привод и шестерни">
+                <circle class="part-shape" cx="190" cy="99" r="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" />
+                <circle cx="190" cy="99" r="10" fill="var(--surface)" stroke="currentColor" stroke-width="1.2" />
+                <circle class="part-shape" cx="410" cy="99" r="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" />
+                <circle cx="410" cy="99" r="10" fill="var(--surface)" stroke="currentColor" stroke-width="1.2" />
+                <line class="part-shape" x1="495" y1="100" x2="540" y2="100" stroke="currentColor" stroke-width="2" />
+                <line class="part-shape" x1="540" y1="100" x2="540" y2="380" stroke="currentColor" stroke-width="2" />
+                <line class="part-shape" x1="540" y1="380" x2="495" y2="380" stroke="currentColor" stroke-width="2" />
+                <text x="548" y="245" fill="currentColor" fill-opacity="0.65" font-family="IBM Plex Mono, monospace" font-size="10" transform="rotate(90 548 245)" text-anchor="middle">05 · ПРИВОД И РЕМЕНЬ</text>
+              </g>
+
+              <!-- Suspension Steel Ribbon -->
+              <rect x="295" y="150" width="10" height="78" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.4" />
+
+              <!-- Harrow (Middle Glass Plate with Needles) -->
+              <g class="part-group" data-part-id="harrow" tabindex="0" role="button" aria-label="Стеклянная борона">
+                <rect class="part-shape" x="150" y="228" width="300" height="32" rx="1" fill="var(--surface-elevated)" fill-opacity="0.7" stroke="currentColor" stroke-width="1.6" />
+                <!-- Needles -->
+                <g stroke="currentColor" stroke-width="1.2">
+                  <line x1="175" y1="260" x2="175" y2="288" />
+                  <line x1="190" y1="260" x2="190" y2="278" stroke-opacity="0.6" />
+                  <line x1="210" y1="260" x2="210" y2="290" />
+                  <line x1="225" y1="260" x2="225" y2="278" stroke-opacity="0.6" />
+                  <line x1="245" y1="260" x2="245" y2="290" />
+                  <line x1="260" y1="260" x2="260" y2="278" stroke-opacity="0.6" />
+                  <line x1="280" y1="260" x2="280" y2="290" />
+                  <line x1="295" y1="260" x2="295" y2="278" stroke-opacity="0.6" />
+                  <line x1="315" y1="260" x2="315" y2="290" />
+                  <line x1="330" y1="260" x2="330" y2="278" stroke-opacity="0.6" />
+                  <line x1="350" y1="260" x2="350" y2="290" />
+                  <line x1="365" y1="260" x2="365" y2="278" stroke-opacity="0.6" />
+                  <line x1="385" y1="260" x2="385" y2="290" />
+                  <line x1="400" y1="260" x2="400" y2="278" stroke-opacity="0.6" />
+                  <line x1="420" y1="260" x2="420" y2="288" />
+                </g>
+                <text x="300" y="249" text-anchor="middle" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="11">03 · БОРОНА (СТЕКЛО И ИГЛЫ)</text>
+              </g>
+
+              <!-- Felt Gag -->
+              <g class="part-group" data-part-id="gag" tabindex="0" role="button" aria-label="Войлочный обрубок">
+                <rect class="part-shape" x="62" y="308" width="44" height="32" rx="4" fill="var(--surface-elevated)" stroke="currentColor" stroke-width="1.5" />
+                <line x1="106" y1="324" x2="132" y2="324" stroke="currentColor" stroke-width="2" />
+                <text x="84" y="298" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="IBM Plex Mono, monospace" font-size="10">04 · ВОЙЛОК</text>
+              </g>
+
+              <!-- Bed (Bottom Box) -->
+              <g class="part-group" data-part-id="bed" tabindex="0" role="button" aria-label="Кровать">
+                <!-- Cotton padding wave -->
+                <path d="M 110 340 Q 130 326 150 340 T 190 340 T 230 340 T 270 340 T 310 340 T 350 340 T 390 340 T 430 340 T 470 340 L 490 340" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.4" />
+                <rect class="part-shape" x="105" y="340" width="390" height="82" rx="2" fill="var(--surface-elevated)" stroke="currentColor" stroke-width="1.5" />
+                <text x="300" y="378" text-anchor="middle" fill="currentColor" font-family="Cormorant Garamond, serif" font-size="22" font-weight="600">Кровать</text>
+                <text x="300" y="398" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="IBM Plex Mono, monospace" font-size="11">01 · DAS BETT (СЛОЙ ВАТЫ)</text>
+              </g>
+            </svg>
+            <figcaption class="plate-caption">
+              <span>Интерактивный чертёж — нажмите на любой узел</span>
+              <span>Масштаб условный</span>
+            </figcaption>
+          </div>
+
+          <div>
+            <div class="part-tabs" role="tablist" aria-label="Узлы аппарата">
+              <button class="part-tab-btn is-active" type="button" data-part-id="bed">Кровать</button>
+              <button class="part-tab-btn" type="button" data-part-id="designer">Чертёжник</button>
+              <button class="part-tab-btn" type="button" data-part-id="harrow">Борона</button>
+              <button class="part-tab-btn" type="button" data-part-id="gag">Войлок</button>
+              <button class="part-tab-btn" type="button" data-part-id="gears">Привод</button>
+            </div>
+
+            <div class="inspector-panel">
+              <div id="inspCode" class="inspector-code">Узел 01</div>
+              <h2 id="inspTitle" class="inspector-title">Кровать</h2>
+              <p id="inspOriginal" class="inspector-de">В оригинале: das Bett</p>
+              <p id="inspDesc" class="inspector-text"></p>
+              <blockquote id="inspQuote" class="inspector-quote"></blockquote>
+              <a id="inspLink" class="btn-secondary" href="part-2.html#p2-bed">Читать в тексте →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div>Франц Кафка · «В исправительной колонии»</div>
+        <div class="footer-links">
+          <a href="index.html">Оглавление</a>
+          <a href="full-text.html">Полный текст</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="notes.html">Примечания</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/reader.js" defer></script>
+  </body>
+</html>
