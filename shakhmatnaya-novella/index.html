@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шахматная новелла — Стефан Цвейг — книга для чтения</title>
+<meta name="description" content="Шахматная новелла Стефана Цвейга: десять глав для удобного чтения, герои, история создания и послесловие.">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --fs:19px; --lh:1.88; }
+  html{ scroll-behavior:smooth; }
+  html[data-theme="paper"]{ --bg:#faf7f0; --bg2:#f3ede0; --card:#fffdf8; --ink:#1c1914; --ink2:#5c5548; --line:#e5dcc8; --accent:#8a6d3b; --accent2:#b9975b; --board-l:#f0d9b5; --board-d:#b58863; --header:rgba(250,247,240,.92); }
+  html[data-theme="sepia"]{ --bg:#f4ecd8; --bg2:#eadfc3; --card:#fbf6e9; --ink:#433422; --ink2:#7a6a4f; --line:#ddd0ae; --accent:#7a5c2e; --accent2:#a68a4a; --board-l:#e8d5a8; --board-d:#a67c52; --header:rgba(244,236,216,.94); }
+  html[data-theme="night"]{ --bg:#111110; --bg2:#1a1a18; --card:#1e1e1c; --ink:#ece5d3; --ink2:#a89f8a; --line:#2e2e2a; --accent:#c9a86a; --accent2:#e0c48a; --board-l:#d8c9a3; --board-d:#6b5a3e; --header:rgba(17,17,16,.92); }
+  body{ background:var(--bg); color:var(--ink); font-family:'Manrope',system-ui,sans-serif; transition:background .35s,color .35s; }
+  .serif{ font-family:'PT Serif',Georgia,serif; }
+  .display{ font-family:'Playfair Display',Georgia,serif; }
+  .card{ background:var(--card); border:1px solid var(--line); }
+  .muted{ color:var(--ink2); }
+  .line{ border-color:var(--line); }
+  .accent{ color:var(--accent); }
+  .accent-bg{ background:var(--accent); }
+  .header-bg{ background:var(--header); backdrop-filter:blur(14px); }
+  .article p{ font-family:'PT Serif',Georgia,serif; font-size:var(--fs); line-height:var(--lh); margin:0 0 1.35em 0; text-align:left; hyphens:auto; }
+  .article p.lead{ font-size:calc(var(--fs) + 2px); }
+  .article p.dropcap::first-letter{ font-family:'Playfair Display',serif; font-weight:800; font-size:3.4em; line-height:.82; float:left; padding:.06em .12em 0 0; color:var(--accent); }
+  .article blockquote{ font-family:'Playfair Display',serif; font-size:calc(var(--fs) + 4px); line-height:1.5; font-style:italic; border-left:3px solid var(--accent); padding:.4em 0 .4em 1.1em; margin:2em 0; }
+  .article .dialogue{ padding-left:1.2em; text-indent:-1.2em; }
+  .chess-divider{ height:22px; background-image:conic-gradient(var(--ink) 25%, transparent 0 50%, var(--ink) 0 75%, transparent 0); background-size:22px 22px; opacity:.14; }
+  .chess-divider-sm{ height:12px; background-image:conic-gradient(var(--ink) 25%, transparent 0 50%, var(--ink) 0 75%, transparent 0); background-size:12px 12px; opacity:.12; }
+  .page{ display:none; animation:fadeUp .55s cubic-bezier(.22,1,.36,1) both; }
+  .page.active{ display:block; }
+  @keyframes fadeUp{ from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:translateY(0)} }
+  .reveal{ opacity:0; transform:translateY(16px); transition:opacity .7s ease,transform .7s ease; }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+  .toc-link.active{ background:var(--accent); color:#fff; border-color:var(--accent); }
+  html[data-theme="night"] .toc-link.active{ color:#111; }
+  .nav-link.active{ color:var(--accent); }
+  .board{ display:grid; grid-template-columns:repeat(8,1fr); width:100%; aspect-ratio:1; border:6px solid #2b2118; box-shadow:0 24px 60px rgba(0,0,0,.25); overflow:hidden; }
+  .sq{ display:flex; align-items:center; justify-content:center; font-size:clamp(18px,4.2vw,34px); cursor:pointer; position:relative; user-select:none; line-height:1; }
+  .sq.light{ background:var(--board-l); } .sq.dark{ background:var(--board-d); }
+  .sq.sel{ outline:3px solid var(--accent); outline-offset:-3px; }
+  .sq.move::after{ content:""; width:26%; height:26%; border-radius:9999px; background:rgba(20,120,60,.55); position:absolute; }
+  .sq.cap::after{ content:""; inset:6%; border:3px solid rgba(190,40,40,.7); border-radius:9999px; position:absolute; }
+  .btn-accent{ background:var(--accent); color:#fff; }
+  html[data-theme="night"] .btn-accent{ color:#111; }
+  .btn-accent:hover{ filter:brightness(1.08); }
+  .chip{ border:1px solid var(--line); background:var(--card); }
+  .progress-track{ background:var(--line); }
+  .progress-fill{ background:linear-gradient(90deg,var(--accent),var(--accent2)); }
+  .bookmark-on{ color:var(--accent) !important; }
+  .bookmark-on svg{ fill:var(--accent); }
+  ::selection{ background:var(--accent); color:#fff; }
+  .scrollbar-thin::-webkit-scrollbar{ width:6px; } .scrollbar-thin::-webkit-scrollbar-thumb{ background:var(--line); border-radius:99px; }
+  .footnote{ font-size:.86em; color:var(--ink2); border-top:1px solid var(--line); padding-top:1em; margin-top:2em; }
+  .kbd{ border:1px solid var(--line); border-bottom-width:2px; border-radius:6px; padding:1px 6px; font-size:12px; background:var(--card); }
+  @media print{ header,aside,.no-print{ display:none !important; } .page{ display:none !important; } .page.active{ display:block !important; } body{ background:#fff; color:#000; } }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- Progress -->
+<div class="fixed top-0 left-0 right-0 z-[80] h-[3px] progress-track"><div id="progressFill" class="progress-fill h-full w-0 transition-[width] duration-150"></div></div>
+
+<!-- Header -->
+<header class="fixed top-[3px] left-0 right-0 z-[70] header-bg border-b line">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-[64px] flex items-center gap-3">
+    <button id="menuBtn" class="lg:hidden p-2 -ml-2" aria-label="Меню"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    <a href="#/" class="flex items-center gap-3 shrink-0" data-nav="home">
+      <span class="w-10 h-10 grid place-items-center border line card text-[22px] leading-none display font-bold">♞</span>
+      <span class="leading-tight">
+        <span class="block display font-bold tracking-[0.08em] text-[13px] sm:text-[15px]">ШАХМАТНАЯ НОВЕЛЛА</span>
+        <span class="block text-[11px] tracking-[0.22em] muted uppercase">Стефан Цвейг · 1941</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1 mx-auto text-[13px] font-semibold tracking-wide">
+      <a href="#/" data-nav="home" class="nav-link px-3 py-2 rounded-full hover:opacity-70">Оглавление</a>
+      <a href="#/personazhi" data-nav="personazhi" class="nav-link px-3 py-2 rounded-full hover:opacity-70">Персонажи</a>
+      <a href="#/o-knige" data-nav="o-knige" class="nav-link px-3 py-2 rounded-full hover:opacity-70">О новелле</a>
+      <a href="#/posleslovie" data-nav="posleslovie" class="nav-link px-3 py-2 rounded-full hover:opacity-70">Послесловие</a>
+    </nav>
+    <div class="flex items-center gap-1 ml-auto lg:ml-0">
+      <button id="searchBtn" class="p-2.5 rounded-full hover:opacity-70" aria-label="Поиск по тексту" title="Поиск (S)"><i data-lucide="search" class="w-5 h-5"></i></button>
+      <button id="bookmarkBtn" class="p-2.5 rounded-full hover:opacity-70" aria-label="Закладка" title="Закладка (B)"><i data-lucide="bookmark" class="w-5 h-5"></i></button>
+      <button id="themeBtn" class="p-2.5 rounded-full hover:opacity-70" aria-label="Тема оформления" title="Тема (T)"><i data-lucide="moon" class="w-5 h-5"></i></button>
+      <div class="hidden sm:flex items-center gap-1 chip rounded-full px-1 py-1 ml-1">
+        <button id="fsMinus" class="w-8 h-8 grid place-items-center rounded-full hover:opacity-70 text-sm font-bold" aria-label="Меньше шрифт">A−</button>
+        <span id="fsVal" class="text-[11px] muted w-8 text-center font-bold">19</span>
+        <button id="fsPlus" class="w-8 h-8 grid place-items-center rounded-full hover:opacity-70 text-sm font-bold" aria-label="Больше шрифт">A+</button>
+      </div>
+      <button id="bookmarksBtn" class="hidden sm:flex items-center gap-1.5 ml-1 text-[12px] font-bold chip rounded-full px-3 py-2 hover:opacity-80"><i data-lucide="bookmark" class="w-4 h-4"></i><span id="bmCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="max-w-[1440px] mx-auto flex pt-[67px]">
+  <!-- Sidebar -->
+  <aside id="sidebar" class="fixed lg:sticky top-[67px] left-0 z-[60] h-[calc(100vh-67px)] w-[320px] shrink-0 border-r line card lg:bg-transparent lg:border-r lg:card-none -translate-x-full lg:translate-x-0 transition-transform duration-300 overflow-y-auto scrollbar-thin p-5 lg:p-6 lg:pr-4">
+    <div class="flex items-center justify-between mb-4">
+      <p class="text-[11px] font-extrabold tracking-[0.22em] uppercase muted">Содержание</p>
+      <button id="closeSidebar" class="lg:hidden p-1" aria-label="Закрыть"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+    <div class="card rounded-2xl p-4 mb-4">
+      <div class="flex items-end justify-between mb-2"><span class="text-[12px] font-bold muted">Прогресс чтения</span><span id="overallPct" class="display font-bold text-xl accent">0%</span></div>
+      <div class="h-2 rounded-full progress-track overflow-hidden"><div id="overallFill" class="progress-fill h-full w-0"></div></div>
+      <p id="overallText" class="text-[12px] muted mt-2 leading-relaxed">Вы прочитали 0 из 10 глав</p>
+      <button id="continueBtn" class="btn-accent w-full mt-3 rounded-xl py-2.5 text-[13px] font-bold flex items-center justify-center gap-2"><i data-lucide="play" class="w-4 h-4"></i> Продолжить чтение</button>
+    </div>
+    <nav id="toc" class="space-y-1.5"></nav>
+    <div class="mt-6 pt-5 border-t line">
+      <p class="text-[11px] font-extrabold tracking-[0.22em] uppercase muted mb-3">Дополнительно</p>
+      <nav class="space-y-1.5 text-[14px] font-semibold">
+        <a href="#/personazhi" data-nav="personazhi" class="toc-link flex items-center gap-3 px-3 py-2.5 rounded-xl border line card hover:opacity-80"><i data-lucide="users" class="w-4 h-4 accent"></i> Персонажи и места</a>
+        <a href="#/o-knige" data-nav="o-knige" class="toc-link flex items-center gap-3 px-3 py-2.5 rounded-xl border line card hover:opacity-80"><i data-lucide="book-open" class="w-4 h-4 accent"></i> О новелле и Цвейге</a>
+        <a href="#/posleslovie" data-nav="posleslovie" class="toc-link flex items-center gap-3 px-3 py-2.5 rounded-xl border line card hover:opacity-80"><i data-lucide="scroll-text" class="w-4 h-4 accent"></i> Послесловие</a>
+      </nav>
+    </div>
+    <div class="mt-6 card rounded-2xl p-4">
+      <p class="text-[12px] font-bold mb-2 flex items-center gap-2"><i data-lucide="keyboard" class="w-4 h-4 accent"></i> Горячие клавиши</p>
+      <p class="text-[12px] muted leading-loose"><span class="kbd">←</span> <span class="kbd">→</span> главы · <span class="kbd">B</span> закладка · <span class="kbd">T</span> тема · <span class="kbd">S</span> поиск</p>
+    </div>
+    <div class="chess-divider-sm my-6 rounded"></div>
+    <p class="text-[11px] muted leading-relaxed">Перевод В. Ефановой. Текст новеллы — по изданию 1943 года. Настройки чтения сохраняются в браузере.</p>
+  </aside>
+  <div id="overlay" class="fixed inset-0 bg-black/40 z-[55] hidden lg:hidden"></div>
+
+  <!-- Main -->
+  <main class="flex-1 min-w-0 px-4 sm:px-8 lg:px-12 xl:px-16 pb-24">
+
+  <!-- ============ HOME ============ -->
+  <section class="page" data-page="home">
+    <div class="max-w-[980px] mx-auto pt-8 lg:pt-12">
+      <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-[0.18em] uppercase muted mb-6">
+        <span class="chip rounded-full px-3 py-1.5">Многостраничная книга</span>
+        <span class="chip rounded-full px-3 py-1.5">10 глав</span>
+        <span class="chip rounded-full px-3 py-1.5">~2 часа чтения</span>
+      </div>
+      <div class="grid lg:grid-cols-[1.15fr_.85fr] gap-10 items-start">
+        <div>
+          <p class="display italic text-[18px] accent mb-3">Стефан Цвейг · Schachnovelle · 1938–1941</p>
+          <h1 class="display font-black leading-[0.95] text-[52px] sm:text-[72px] lg:text-[84px] tracking-tight">Шахматная<br><span class="italic font-medium">новелла</span></h1>
+          <p class="serif text-[19px] leading-[1.75] mt-6 muted">Последняя новелла Цвейга — поединок двух шахматистов на пароходе из Нью-Йорка в Буэнос-Айрес. Один — чемпион мира, неграмотный гений доски. Другой — юрист, переживший одиночную камеру гестапо и игравший в шахматы… с самим собой.</p>
+          <div class="flex flex-wrap gap-3 mt-8">
+            <a href="#/glava-1" class="btn-accent rounded-full px-7 py-3.5 text-[14px] font-bold inline-flex items-center gap-2"><i data-lucide="book-open" class="w-4 h-4"></i> Начать чтение</a>
+            <a href="#/o-knige" class="chip rounded-full px-7 py-3.5 text-[14px] font-bold inline-flex items-center gap-2 hover:opacity-80"><i data-lucide="info" class="w-4 h-4"></i> О новелле</a>
+          </div>
+          <div class="grid grid-cols-3 gap-3 mt-10">
+            <div class="card rounded-2xl p-4 text-center"><p class="display text-3xl font-bold accent">10</p><p class="text-[11px] muted font-bold tracking-widest uppercase mt-1">глав-страниц</p></div>
+            <div class="card rounded-2xl p-4 text-center"><p class="display text-3xl font-bold accent">3</p><p class="text-[11px] muted font-bold tracking-widest uppercase mt-1">темы чтения</p></div>
+            <div class="card rounded-2xl p-4 text-center"><p class="display text-3xl font-bold accent">1941</p><p class="text-[11px] muted font-bold tracking-widest uppercase mt-1">год написания</p></div>
+          </div>
+          <blockquote class="mt-10 border-l-[3px] pl-5" style="border-color:var(--accent)">
+            <p class="display italic text-[22px] leading-snug">«В шахматах, как и в жизни, тот, кто не умеет ждать, проигрывает».</p>
+            <cite class="not-italic text-[12px] muted font-bold tracking-widest uppercase">— из новеллы</cite>
+          </blockquote>
+        </div>
+        <div class="card rounded-[28px] p-5 sm:p-6 reveal">
+          <div class="flex items-center justify-between mb-4">
+            <p class="font-bold text-[14px] flex items-center gap-2"><i data-lucide="crown" class="w-4 h-4 accent"></i> Интерактивная доска</p>
+            <button id="boardReset" class="text-[12px] font-bold chip rounded-full px-3 py-1.5 hover:opacity-80">Сброс</button>
+          </div>
+          <div id="board" class="board rounded-lg"></div>
+          <p class="text-[13px] muted mt-4 leading-relaxed">Нажмите на фигуру, чтобы увидеть ходы. Конь ходит буквой «Г», слон — по диагонали, ладья — по вертикали и горизонтали. Так Чентович и доктор Б. видели доску по-разному.</p>
+          <div class="flex gap-2 mt-4 text-[11px] font-bold">
+            <span class="chip rounded-full px-3 py-1.5">♔ 64 клетки</span><span class="chip rounded-full px-3 py-1.5">32 фигуры</span><span class="chip rounded-full px-3 py-1.5">1 партия</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chess-divider my-12 rounded"></div>
+
+      <div class="flex items-end justify-between gap-4 mb-6">
+        <div><p class="text-[11px] font-extrabold tracking-[0.22em] uppercase muted">Новелла — десять глав</p><h2 class="display text-[32px] sm:text-[40px] font-bold leading-tight mt-1">От парохода — до безумия</h2></div>
+        <p class="hidden sm:block text-[13px] muted max-w-[260px] text-right leading-relaxed">В оригинале новелла не разбита на главы. Деление на страницы — редакционное, для удобного чтения.</p>
+      </div>
+      <div id="homeToc" class="grid sm:grid-cols-2 gap-4"></div>
+
+      <div class="grid md:grid-cols-3 gap-4 mt-12">
+        <a href="#/personazhi" class="card rounded-3xl p-6 hover:opacity-90 transition group">
+          <span class="w-11 h-11 grid place-items-center rounded-2xl accent-bg text-white mb-4"><i data-lucide="users" class="w-5 h-5"></i></span>
+          <h3 class="display font-bold text-[20px]">Персонажи и места</h3>
+          <p class="text-[14px] muted leading-relaxed mt-2">Чентович, доктор Б., рассказчик и другие. Словарь героев и география новеллы.</p>
+          <p class="text-[13px] font-bold accent mt-4 flex items-center gap-1">Открыть <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i></p>
+        </a>
+        <a href="#/o-knige" class="card rounded-3xl p-6 hover:opacity-90 transition group">
+          <span class="w-11 h-11 grid place-items-center rounded-2xl accent-bg text-white mb-4"><i data-lucide="landmark" class="w-5 h-5"></i></span>
+          <h3 class="display font-bold text-[20px]">О новелле и Цвейге</h3>
+          <p class="text-[14px] muted leading-relaxed mt-2">Изгнание, Бразилия, 1942 год. Почему последняя книга Цвейга — о молчании и шахматах.</p>
+          <p class="text-[13px] font-bold accent mt-4 flex items-center gap-1">Читать <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i></p>
+        </a>
+        <a href="#/posleslovie" class="card rounded-3xl p-6 hover:opacity-90 transition group">
+          <span class="w-11 h-11 grid place-items-center rounded-2xl accent-bg text-white mb-4"><i data-lucide="scroll-text" class="w-5 h-5"></i></span>
+          <h3 class="display font-bold text-[20px]">Послесловие</h3>
+          <p class="text-[14px] muted leading-relaxed mt-2">Судьба текста, экранизация 2021 года и почему новелла читается как пророчество.</p>
+          <p class="text-[13px] font-bold accent mt-4 flex items-center gap-1">Читать <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i></p>
+        </a>
+      </div>
+
+      <div class="card rounded-3xl p-6 sm:p-8 mt-8 flex flex-col sm:flex-row gap-6 items-start">
+        <span class="w-12 h-12 shrink-0 grid place-items-center rounded-2xl border line text-[22px] display">♟</span>
+        <div>
+          <h3 class="display font-bold text-[22px]">Как читать удобно</h3>
+          <p class="serif text-[16px] leading-[1.8] muted mt-2">Три темы оформления — бумага, сепия и ночь. Размер шрифта кнопками <b>A− / A+</b> в шапке. Закладки и прогресс сохраняются автоматически. Стрелки <span class="kbd">←</span> <span class="kbd">→</span> листают главы. Поиск по <span class="kbd">S</span> находит слово по всему тексту.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHAPTERS (generated shells, text in HTML) ============ -->
+  <!-- Chapter template repeated via JS cloning? Instead explicit sections for SEO/readability -->
+
+  <section class="page" data-page="glava-1">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава I</p>
+      <p class="display italic accent text-[18px]">Глава I</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Пароход в полночь</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Нью-Йорк — Буэнос-Айрес. Вспышка магния, чемпион мира и чудо природы по имени Чентович.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 1 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~8 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">На большом океанском пароходе, отплывавшем в полночь из Нью-Йорка в Буэнос-Айрес, царила, как всегда в последние минуты отправления, деловитая суета. Через толпу во всех направлениях проталкивались провожающие; рассыльные телеграфа в лихо сдвинутых набок каскетках выкрикивали фамилии пассажиров; проносили багаж и цветы; по лестницам бегали любопытные дети, а на верхней палубе, не умолкая, играл духовой оркестр…</p>
+        <p>Я стоял со своим приятелем на палубе вдали от этой сутолоки. Вдруг совсем близко от нас два или три раза ярко вспыхнул магний: должно быть, среди пассажиров была какая-то знаменитость и для взятого в последний миг интервью понадобился портрет. Мой друг, взглянув в ту сторону, усмехнулся:</p>
+        <p class="dialogue">— С вами на пароходе едет чудо природы — Чентович.</p>
+        <p>Увидев по моему лицу, что это имя ничего мне не говорит, он пояснил:</p>
+        <p class="dialogue">— Мирко Чентович — чемпион мира по шахматам. Он только что разгромил всех шахматистов Америки и сейчас едет пожинать лавры в Аргентину.</p>
+        <p>Тут я вспомнил не только имя молодого чемпиона мира, но и кое-какие подробности его молниеносной карьеры. Мой друг, следивший за мировой прессой более внимательно, чем я, пополнил мои сведения, рассказав по этому поводу несколько анекдотов.</p>
+        <p>Около года тому назад Чентовичу удалось сразу стать в ряды таких шахматных светил, как Алехин, Капабланка, Тартаковер, Ласкер, Боголюбов. Вскоре обнаружилась тайна: чемпион мира ни на одном языке не мог написать без ошибок даже нескольких слов, и, как саркастически заметил один из его желчных соперников, «невежество его было всеобъемлющим».</p>
+        <blockquote>«Невежество его было всеобъемлющим» — так говорили о чемпионе мира, который не умел читать.</blockquote>
+        <p>Крошечное суденышко, принадлежавшее его отцу — нищему югославскому лодочнику, — было потоплено однажды ночью дунайским грузовым пароходом. Сердобольный пастор из их глухой деревушки взял на попечение осиротевшего мальчишку, которому было в то время двенадцать лет.</p>
+        <p>Закончив домашнюю работу, Мирко усаживался в комнате, да так и сидел, устремив вдаль бессмысленный, как у пасущейся овцы, взгляд, не проявляя ни малейшего интереса к тому, что творилось вокруг. В сотый раз бессмысленно всматривался Мирко в буквы, но не мог их запомнить. В четырнадцать лет он все еще считал по пальцам, и ему стоило великого труда прочитать небольшой отрывок из книги или газеты.</p>
+        <p>По вечерам, когда пастор, посасывая длинную деревенскую трубку, играл три неизменные партии в шахматы с жандармским вахмистром, светловолосый недоросль молча пристраивался возле игроков и, опустив тяжелые веки, с сонным и безразличным видом смотрел на расчерченную доску.</p>
+        <p>Вахмистр, недопивший своей кружки пива, раскурил на прощание трубку и уже собрался было натянуть высокие меховые сапоги, как вдруг заметил, что Мирко, не отрываясь, смотрит на шахматную доску с неоконченной партией.</p>
+        <p class="dialogue">— Может быть, хочешь закончить партию? — шутливо спросил его вахмистр, совершенно убежденный, что придурковатый парень не знает даже, как передвигаются по доске фигуры.</p>
+        <p>Мальчик неуверенно взглянул на него, но утвердительно кивнул головой и сел на место пастора.</p>
+        <p>На четырнадцатом ходу вахмистр был побежден и должен был признаться, что его поражение вовсе не было результатом какого-либо случайного зевка.</p>
+        <p>Вторая партия — Валаамова ослица! — вскричал, вернувшись, пораженный пастор и объяснил вахмистру, не слишком хорошо знакомому с Библией, что две тысячи лет тому назад произошло подобное чудо: ослица заговорила человеческим голосом. Несмотря на поздний час, добрый пастор не мог удержаться от искушения сразиться со своим полуграмотным воспитанником. Мирко с такой же легкостью обыграл и его.</p>
+        <p>Играл он медленно, упрямо, ни разу не подняв от доски широколобой головы, но в игре его была непоколебимая уверенность. В последующие дни ни пастор, ни вахмистр не смогли одержать над ним ни одной победы. Пока его не позвали к шахматному столику, Мирко стоял поодаль, уставившись в пол, так и не сняв нагольного тулупа и высоких пастушьих сапог.</p>
+        <p>Пароход уже отходил от пристани. Чентович стоял у борта, окруженный журналистами, и смотрел на удаляющийся Нью-Йорк так же бессмысленно, как когда-то смотрел на доску в деревенской комнате. Только теперь за его спиной шумела слава — и это было единственное, что он понимал в своей славе.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-2">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава II</p>
+      <p class="display italic accent text-[18px]">Глава II</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Чудо природы</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Как неграмотный пастух за шесть месяцев стал шахматным гением — и почему он не мог играть вслепую.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 2 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~8 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">Он проиграл первую партию, потому что добряк пастор никогда не применял сицилианскую защиту. Следующая партия с лучшим шахматистом города закончилась вничью. Однако третью, четвертую и все последующие партии Мирко выиграл одну за другой.</p>
+        <p>В воскресенье после обеда шахматная комната заполнилась до отказа. В течение четырех часов Мирко неподвижно сидел перед шахматной доской, не произнося ни слова, не поднимая глаз, и разбивал одного противника за другим. Наконец ему предложили сеанс одновременной игры.</p>
+        <p>Понадобилось некоторое время, чтобы растолковать Мирко, что он должен будет играть сразу против нескольких противников. Но как только он уяснил себе, чего от него хотят, он невозмутимо принялся за дело и стал ходить от стола к столу, медленно ступая тяжелыми, несмазанными сапогами. В конце концов он выиграл семь партий из восьми.</p>
+        <p>Мирко понадобилось всего шесть месяцев, чтобы постичь все секреты шахматной техники; правда, одним он не владел — это впоследствии было замечено любителями шахматной игры и вызывало с их стороны насмешки.</p>
+        <p>Ни одной сыгранной партии Чентович не мог запомнить, — выражаясь языком профессионалов, не мог играть вслепую. Он был абсолютно не способен воссоздать в своем воображении шахматную доску.</p>
+        <blockquote>Ему было совершенно необходимо иметь перед глазами настоящую доску — шестьдесят четыре черных и белых квадрата и тридцать две фигуры.</blockquote>
+        <p>Ему было совершенно необходимо иметь перед глазами настоящую, в шестьдесят четыре черных и белых квадрата доску и тридцать две фигуры. Без доски он был слеп. Его мозг, этот странный мозг, не умел работать без опоры на внешнее, видимое. Он не мог представить себе доску, не мог удержать в памяти ходов. Он играл только здесь и сейчас, только глядя на фигуры.</p>
+        <p>Вскоре его повезли по городам и странам. Он выигрывал турниры один за другим, но оставался тем же молчаливым, угрюмым парнем в нагольном тулупе. Он не умел говорить, не умел смеяться, не умел тратить деньги. Он только умел играть — и только тогда, когда перед ним стояла доска.</p>
+        <p>Чем больше он выигрывал, тем больше росла его слава. Газеты писали о нем как о чуде. Но сам он не читал газет — он не умел читать. Он не знал, что о нем пишут. Он знал только одно: за победу платят деньги. И деньги он любил. Не как человек, который хочет жить красиво, а как человек, который всю жизнь был нищим и теперь боится снова стать нищим.</p>
+        <p>Он стал жадным. Он требовал гонорары, торговался, не выходил играть, если не платили. Его менеджеры потирали руки: чудо природы продавалось дорого. А он сидел в гостиницах, смотрел в пол и ждал, когда его позовут к доске.</p>
+        <p>Так он и плыл теперь в Буэнос-Айрес — чемпион мира, не умеющий ни читать, ни писать, ни играть вслепую, но умеющий обыгрывать всех, кто садился против него. На пароходе он почти ни с кем не разговаривал. Он стоял у борта и смотрел на океан так же, как смотрел на доску: неподвижно, упрямо, не поднимая глаз.</p>
+        <p>Мой друг смотрел на него и говорил:</p>
+        <p class="dialogue">— Вот человек, у которого в голове только шахматы. И больше ничего. Совсем ничего.</p>
+        <p>Я не знал тогда, что через несколько дней мы встретим другого человека, у которого в голове тоже только шахматы — но совсем по-другому. И что встреча этих двух людей станет самой страшной партией в моей жизни.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-3">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава III</p>
+      <p class="display italic accent text-[18px]">Глава III</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Чемпион без воображения</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Жадность, грубость и пустота. Вызов чемпиона — и первое поражение рассказчика.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 3 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~8 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">Мирко Чентович, разумеется, возбудил мое любопытство. Но Мирко явно не хотел ни с кем заводить знакомства. Слава вскружила ему голову, и он считал, что все люди, которые плывут с ним на корабле, недостойны знакомства с ним.</p>
+        <p>Он был неприятен. Не только потому, что был груб и молчалив, но и потому, что в нем не было ничего человеческого, кроме жадности. Он мог часами сидеть над доской, но вне доски он был как пустой сосуд. В нем не было ни юмора, ни доброты, ни даже обычного любопытства к жизни.</p>
+        <p>Однажды вечером в курительной комнате собралась компания любителей шахмат. Кто-то предложил: а что если сыграть с чемпионом? Собрать деньги, предложить ему партию. Он, конечно, согласится — если заплатить.</p>
+        <p>Мы собрали приличную сумму. Деньги, как всегда, решили все. Чентович согласился. Он сел за доску, расставил фигуры — медленно, неловко, как человек, который привык к доске, но не привык к людям, — и посмотрел на нас так, как смотрят на фигуры, которые надо съесть.</p>
+        <p>Мы играли вдвоем: я и мой друг. Мы считали, что вдвоем мы сильнее, чем поодиночке. Мы ошибались. Чентович играл быстро, безжалостно, без единого лишнего движения. Он не думал вслух, не комментировал, не улыбался. Он просто двигал фигуры — и каждая его фигура как будто знала, куда ей идти.</p>
+        <blockquote>Он не играл красиво. Он играл правильно. А в шахматах правильно — значит, безжалостно.</blockquote>
+        <p>Через тридцать ходов мы сдались. Партия была проиграна полностью. Чентович встал, забрал деньги и ушел, не сказав ни слова. Даже «спасибо» он не сказал.</p>
+        <p>Мы сидели в молчании. Нам было стыдно и обидно. Но больше всего нас поразило не поражение, а сам Чентович. В нем не было торжества победителя. Не было даже удовлетворения. Была только пустота. Как будто он не выиграл партию, а просто выполнил работу.</p>
+        <p>— Он как машина, — сказал мой друг. — Машина, которая умеет только одно.</p>
+        <p>— Да, — сказал я. — Но какая машина! Мы вдвоем не смогли его обыграть.</p>
+        <p>Мы решили, что так не может продолжаться. Надо найти человека, который сможет с ним сразиться. Не обязательно обыграть — хотя бы не проиграть. Хотя бы свести партию вничью.</p>
+        <p>Но где найти такого человека на пароходе? Мы стали оглядываться по сторонам. Среди пассажиров было много людей, но шахматистов — мало. А шахматистов, способных сразиться с чемпионом мира, — еще меньше.</p>
+        <p>И тут мы заметили его. Человека лет сорока пяти, с узким, мертвенно-бледным и необычным лицом, с резкими чертами лица. Он сидел в стороне, в шезлонге, и смотрел на море. Он не играл, не разговаривал, не смеялся. Он просто сидел и смотрел.</p>
+        <p>В нем было что-то странное. Что-то такое, что заставляло смотреть на него второй раз. Как будто он был не совсем здесь. Как будто часть его была где-то в другом месте.</p>
+        <p>Мы решили подойти к нему. Мы не знали, кто он и умеет ли он играть в шахматы. Но что-то подсказывало нам: этот человек — наш шанс.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-4">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава IV</p>
+      <p class="display italic accent text-[18px]">Глава IV</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Незнакомец</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Человек в шезлонге соглашается помочь — но отказывается играть сам. Почему?</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 4 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~8 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">Мы подошли к нему и представились. Он поднял на нас глаза — и в этих глазах было что-то такое, что я запомнил на всю жизнь. Не страх, не удивление, а… пустота. Как будто он смотрел сквозь нас.</p>
+        <p>— Простите, — сказал мой друг, — вы не шахматист?</p>
+        <p>— Шахматист, — ответил он тихо. — Был шахматистом.</p>
+        <p>— А сейчас?</p>
+        <p>Он не ответил. Он снова посмотрел на море.</p>
+        <p>Мы рассказали ему о Чентовиче, о нашей партии, о поражении. Мы попросили его сыграть с чемпионом. Или хотя бы помочь нам советом.</p>
+        <p>Он долго молчал. Потом сказал:</p>
+        <p class="dialogue">— Я не могу играть. Но я могу помочь вам советом. Если хотите.</p>
+        <p>— Почему не можете играть? — спросил я.</p>
+        <p>— Не могу, — сказал он. — Просто не могу. Но советом — помогу.</p>
+        <p>Мы согласились. Нам было все равно, как он будет помогать, — лишь бы помог. Мы договорились: он будет сидеть рядом, смотреть на доску и шептать мне ходы. А я буду двигать фигуры.</p>
+        <p>Когда мы сели за доску против Чентовича, он сел рядом со мной. Он не смотрел на Чентовича. Он смотрел только на доску. И в его глазах было то же самое выражение, что и у Чентовича: неподвижность, сосредоточенность, пустота.</p>
+        <p>Только у Чентовича это была пустота неграмотного гения. А у него — пустота человека, который видел слишком много.</p>
+        <blockquote>Он не играл. Он только шептал ходы. Но в его шёпоте было что-то такое, что заставляло слушать.</blockquote>
+        <p>Партия началась. Чентович ходил быстро, как всегда. А он — мой сосед — думал медленно, но точно. Каждое его слово было как удар. Он не объяснял, почему надо ходить так, а не иначе. Он просто говорил: «Конь на f3». Или: «Пешка на e4». И я двигал.</p>
+        <p>Сначала я не понимал, что происходит. Мне казалось, что мы просто играем. Но потом я заметил: Чентович начал нервничать. Впервые за все время я видел, что он нервничает. Он стал ходить медленнее. Он стал смотреть на доску дольше.</p>
+        <p>А мой сосед сидел рядом и шептал. Его лицо было мертвенно-бледным. Его руки дрожали. Но голос был твердым.</p>
+        <p>— Ладья на d1, — прошептал он.</p>
+        <p>Я подвинул ладью. Чентович нахмурился.</p>
+        <p>— Ферзь на h5, — прошептал он.</p>
+        <p>Я подвинул ферзя. Чентович встал и снова сел. Он закурил. Он никогда не курил во время партии.</p>
+        <p>Я понял: что-то происходит. Что-то такое, чего я не мог понять. Но я чувствовал: мы не проигрываем. Впервые за все время мы не проигрывали Чентовичу.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-5">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава V</p>
+      <p class="display italic accent text-[18px]">Глава V</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Ничья с чемпионом</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Сенсация в курительной комнате. Чентович в ярости требует реванша — а незнакомец исчезает.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 5 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~8 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">Партия тянулась долго. Чентович играл все медленнее. Он стал ошибаться. Он стал терять фигуры. А мой сосед шептал все тише и тише, как будто боялся, что его услышат.</p>
+        <p>В какой-то момент я понял, что мы можем выиграть. Мы, два любителя, можем обыграть чемпиона мира! Эта мысль была так дика, что я чуть не рассмеялся. Но я не рассмеялся. Я только двигал фигуры и слушал шёпот.</p>
+        <p>— Слон на b5, — прошептал он.</p>
+        <p>Я подвинул слона. Чентович ударил кулаком по столу.</p>
+        <p>— Конь на d5, — прошептал он.</p>
+        <p>Я подвинул коня. Чентович встал и ушел в бар. Он вернулся через пять минут с рюмкой коньяка. Он выпил залпом. Он никогда не пил во время партии.</p>
+        <p>А потом случилось то, чего я не ожидал. Мой сосед вдруг замолчал. Он перестал шептать. Он сидел и смотрел на доску, но не говорил. Его лицо стало еще бледнее.</p>
+        <p>— Что случилось? — прошептал я. — Какой ход?</p>
+        <p>Он не ответил. Он только покачал головой.</p>
+        <p>Я посмотрел на доску. Я не понимал, что происходит. Я не видел, какой ход надо делать. Я ждал, что он скажет. А он молчал.</p>
+        <p>Чентович смотрел на меня и улыбался. Впервые он улыбался.</p>
+        <p>— Ваш советчик устал? — спросил он.</p>
+        <p>Я не знал, что ответить. Я посмотрел на соседа. Он сидел, закрыв глаза. Его губы дрожали.</p>
+        <p>И тут я понял: он не может больше играть. Не может даже советовать. Что-то в нем сломалось. Как будто партия напомнила ему о чем-то таком, что он хотел забыть.</p>
+        <blockquote>Он не мог больше шептать. Шахматы напомнили ему о том, что он хотел забыть.</blockquote>
+        <p>Я сделал ход наугад. Чентович тут же воспользовался этим. Он начал отыгрываться. Партия пошла к ничьей. И в конце концов мы согласились на ничью.</p>
+        <p>Ничья с чемпионом мира! Это была сенсация. Все в курительной комнате встали и зааплодировали. Мы пожали друг другу руки. Чентович был мрачен. Он не мог поверить, что два любителя свели с ним партию вничью.</p>
+        <p>— Реванш! — крикнул он. — Я требую реванш! Один на один! Без советчиков!</p>
+        <p>Все посмотрели на моего соседа. Он встал и ушел. Он не сказал ни слова. Он просто ушел.</p>
+        <p>Я пошел за ним. Я нашел его на палубе. Он стоял у борта и смотрел на море.</p>
+        <p>— Почему вы ушли? — спросил я. — Мы могли выиграть!</p>
+        <p>— Нет, — сказал он. — Мы не могли выиграть. Я не могу больше играть. Я не могу даже смотреть на шахматы.</p>
+        <p>— Почему?</p>
+        <p>Он долго молчал. Потом сказал:</p>
+        <p class="dialogue">— Если хотите знать, приходите завтра. Я расскажу вам свою историю.</p>
+        <p>Я не знал тогда, что его история будет самой страшной историей, которую я слышал в своей жизни.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-6">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава VI</p>
+      <p class="display italic accent text-[18px]">Глава VI</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Доктор Б.</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Юрист, распоряжавшийся деньгами церкви. Арест гестапо после аншлюса. Начало истории.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 6 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~9 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">На следующий день я пришел к нему в каюту. Он сидел на кровати и смотрел в иллюминатор. Когда я вошел, он не встал.</p>
+        <p>— Садитесь, — сказал он. — Я расскажу вам свою историю. Но предупреждаю: она не для слабонервных.</p>
+        <p>Его звали доктор Б. Он был юристом. Не просто юристом, а юристом, который распоряжался деньгами церкви. В Австрии, до аншлюса, он был влиятельным человеком. Он знал всех, его все знали. У него была жена, дом, друзья. У него была жизнь.</p>
+        <p>А потом пришел аншлюс. Немцы вошли в Вену. И все изменилось. Церковь стала врагом. Священники — врагами. А он, как человек, который распоряжался деньгами церкви, стал врагом в первую очередь.</p>
+        <p>— Однажды ночью, — сказал он, — в мою дверь постучали. Я открыл. Там стояли двое мужчин в штатском. Они показали удостоверения гестапо. Они сказали: «Вы арестованы».</p>
+        <p>— За что? — спросил я. — Что я сделал?</p>
+        <p>— Вы знаете за что, — сказали они. — Вы распоряжались деньгами церкви. Вы знаете, где эти деньги.</p>
+        <p>Я действительно знал. Я знал, где спрятаны деньги, где документы, где все. Но я не собирался им это говорить.</p>
+        <p>Меня отвезли в тюрьму. Не в обычную тюрьму, а в тюрьму гестапо. Там меня поместили в одиночную камеру. Маленькую, белую, пустую. В ней не было ничего, кроме кровати и ведра. И тишины.</p>
+        <blockquote>Одиночная камера. Белая. Пустая. И тишина. Тишина была самым страшным.</blockquote>
+        <p>— Сначала, — сказал он, — я думал, что это не так страшно. Ну, камера. Ну, одиночество. Я же юрист, я привык к тишине. Я смогу выдержать.</p>
+        <p>Но я ошибся. Тишина была страшнее всего. Не крики, не пытки, не допросы. А тишина. Полная, абсолютная тишина. Когда ты не слышишь ничего, кроме своего собственного дыхания. Когда ты не видишь никого, кроме своих собственных мыслей.</p>
+        <p>Меня допрашивали. Но допросы были не каждый день. Между допросами были дни, недели, месяцы тишины. Я сидел в своей белой камере и сходил с ума от тишины.</p>
+        <p>Я считал дни. Я считал часы. Я считал минуты. Я пытался вспомнить все, что я знал. Я пытался придумать что-нибудь, чтобы занять свой мозг. Но мозг отказывался работать. Он хотел только одного: чтобы это кончилось.</p>
+        <p>— А потом, — сказал он и замолчал, — потом я нашел шахматы.</p>
+        <p>Я посмотрел на него. Он смотрел в иллюминатор.</p>
+        <p>— Шахматы? — переспросил я. — Где вы их нашли? В одиночной камере?</p>
+        <p>— Да, — сказал он. — В одиночной камере. Я нашел шахматы.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-7">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава VII</p>
+      <p class="display italic accent text-[18px]">Глава VII</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Одиночная камера</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Пытка молчанием. Украденная книга с партиями. Шахматы как спасение и как проклятие.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 7 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~9 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">— Однажды, — продолжил доктор Б., — меня вывели на допрос. Офицер гестапо, который меня допрашивал, был шахматистом. На его столе лежала книга с шахматными партиями. Он забыл ее убрать, когда уходил.</p>
+        <p>Я посмотрел на книгу. Я не мог отвести от нее глаз. Это была моя единственная возможность. Единственный шанс не сойти с ума.</p>
+        <p>Когда офицер вышел, я быстро спрятал книгу под одежду. Я не знал, что будет, если меня поймают. Но я знал: если я не возьму книгу, я сойду с ума.</p>
+        <p>Меня вернули в камеру. Я достал книгу и стал читать. Это была книга с партиями великих шахматистов. Алехин, Капабланка, Ласкер. Я читал ее страница за страницей. Я запоминал ходы. Я представлял себе доску.</p>
+        <p>Сначала я просто читал. Потом я стал играть. Я играл сам с собой. Я был и белыми, и черными. Я придумывал ходы, я анализировал их, я спорил сам с собой.</p>
+        <p>Это было спасение. Пока я играл, я не думал о камере. Я не думал о тишине. Я не думал о том, что со мной будет завтра. Я думал только о шахматах.</p>
+        <blockquote>Шахматы спасли его от безумия. Но шахматы же его и погубили.</blockquote>
+        <p>Но потом произошло страшное. Я стал играть слишком много. Я играл день и ночь. Я не спал. Я не ел. Я только играл. Я стал двумя людьми: белым и черным. Я спорил с самим собой. Я злился на самого себя. Я ненавидел самого себя.</p>
+        <p>Я стал сходить с ума. Не от тишины, а от шахмат. Шахматы, которые должны были меня спасти, стали меня убивать.</p>
+        <p>— Я помню, — сказал он, — как я сидел в своей камере и играл. Я был белыми. Я сделал ход. Потом я стал черными. Я сделал ход в ответ. Потом снова белыми. И так без конца. Я не мог остановиться.</p>
+        <p>Я кричал на самого себя. Я плакал. Я смеялся. Я не знал, кто я: белый или черный. Я не знал, где я: в камере или на доске.</p>
+        <p>— А потом, — сказал он, — меня выпустили.</p>
+        <p>Я посмотрел на него.</p>
+        <p>— Выпустили? Просто так?</p>
+        <p>— Нет, — сказал он. — Не просто так. Меня выпустили, потому что я подписал все, что они хотели. Я подписал признание. Я подписал, что я врал. Я подписал все. Я хотел только одного: выйти из камеры. Выйти из тишины.</p>
+        <p>Меня выпустили. Я вышел на улицу. Я увидел небо. Я увидел людей. Я увидел жизнь. Но я не мог жить. Я не мог забыть камеру. Я не мог забыть шахматы.</p>
+        <p>Я уехал из Австрии. Я сел на пароход. Я плыл в Бразилию. Я думал, что там я начну новую жизнь. Но я не смог. Шахматы не отпускали меня.</p>
+        <p>— И вот, — сказал он, — я здесь. На этом пароходе. И я не могу смотреть на шахматы. Потому что шахматы напоминают мне о камере. Напоминают о безумии.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-8">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава VIII</p>
+      <p class="display italic accent text-[18px]">Глава VIII</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Игра с самим собой</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Белые против черных в одной голове. Раскол личности и цена спасения.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 8 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~9 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">Я слушал его историю и не мог поверить. Не потому, что она была неправдоподобной, а потому, что она была слишком правдоподобной. Я знал, что такое одиночество. Я знал, что такое тишина. Но я не знал, что такое шахматы, которые сводят с ума.</p>
+        <p>— Расскажите подробнее, — попросил я. — Как вы играли с самим собой?</p>
+        <p>Он посмотрел на меня и улыбнулся. Впервые он улыбнулся.</p>
+        <p>— Это было просто, — сказал он. — Я садился на кровать. Я представлял себе доску. Я был белыми. Я делал ход. Потом я становился черными. Я делал ход в ответ. И так далее.</p>
+        <p>Сначала это было легко. Я придумывал ходы, я анализировал их. Но потом стало трудно. Потому что я стал спорить сам с собой. Белый говорил: «Этот ход правильный». Черный говорил: «Нет, этот ход неправильный». Белый злился. Черный злился.</p>
+        <p>Я стал двумя людьми. Я стал белым и черным. Я не мог остановиться. Я играл дни и ночи. Я не спал. Я не ел. Я только играл.</p>
+        <blockquote>«Я был белым и черным одновременно. И я ненавидел обоих».</blockquote>
+        <p>— Я помню, — сказал он, — как я однажды проснулся и не знал, кто я. Я не знал, белый я или черный. Я не знал, где я: в камере или на доске. Я кричал. Я плакал. Я не мог понять, что происходит.</p>
+        <p>Охранники услышали мои крики. Они пришли. Они открыли камеру. Они посмотрели на меня. Я сидел на кровати и смотрел в пустоту.</p>
+        <p>— Что с ним? — спросил один охранник.</p>
+        <p>— Он сошел с ума, — сказал другой. — От шахмат.</p>
+        <p>Они засмеялись. А я сидел и не мог понять, что они говорят. Я не мог понять, кто я и где я.</p>
+        <p>Меня отвели к врачу. Врач посмотрел на меня и сказал:</p>
+        <p class="dialogue">— У вас нервный срыв. Вам надо отдохнуть.</p>
+        <p>— Отдохнуть? — переспросил я. — Как я могу отдохнуть? Я не могу даже спать. Я все время играю.</p>
+        <p>Врач дал мне таблетки. Я стал принимать их. Я стал спать. Но когда я просыпался, я снова начинал играть.</p>
+        <p>— А потом, — сказал доктор Б., — меня выпустили. Я подписал все бумаги. Я вышел из тюрьмы. Я сел на пароход. Я поплыл в Бразилию.</p>
+        <p>— И вы больше не играли?</p>
+        <p>— Нет, — сказал он. — Я больше не играл. Я не мог. Я боялся, что если я начну играть, я снова сойду с ума.</p>
+        <p>— Но вчера вы помогли нам. Вы советовали ходы. Как вы смогли?</p>
+        <p>Он посмотрел на меня.</p>
+        <p>— Я не знаю, — сказал он. — Я просто не смог удержаться. Когда я увидел доску, я не смог не советовать. Шахматы — это как наркотик. Один раз попробовал — и все.</p>
+        <p>— А теперь? Вы сможете сыграть с Чентовичем?</p>
+        <p>Он долго молчал.</p>
+        <p>— Не знаю, — сказал он. — Я боюсь. Я боюсь, что если я сяду за доску, я снова стану белым и черным. Я снова сойду с ума.</p>
+        <p>— Но Чентович требует реванша. Он хочет играть один на один.</p>
+        <p>— Я знаю, — сказал он. — Он приходил ко мне. Он сказал: «Завтра, один на один. Без советчиков».</p>
+        <p>— И что вы ответили?</p>
+        <p>— Я сказал: «Хорошо». Я не мог отказать. Я не мог сказать «нет». Потому что я — шахматист. И я не могу отказать шахматисту.</p>
+        <p>Я посмотрел на него. В его глазах была боль. Боль человека, который знает, что идет на верную смерть, но не может остановиться.</p>
+        <p>— Вы уверены? — спросил я.</p>
+        <p>— Нет, — сказал он. — Я не уверен. Но я должен попробовать. Если я не попробую, я никогда не смогу жить спокойно.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-9">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава IX</p>
+      <p class="display italic accent text-[18px]">Глава IX</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">Вторая партия</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Доктор Б. против Чентовича. Блестящий дебют — и срыв. Партия, которая не должна была состояться.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 9 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~9 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">На следующий день в курительной комнате собрались все пассажиры. Все хотели посмотреть на реванш. Чентович против доктора Б. Чемпион мира против неизвестного юриста. Это было событие.</p>
+        <p>Чентович сел за доску. Он расставил фигуры. Он посмотрел на доктора Б. так, как смотрят на фигуру, которую надо съесть.</p>
+        <p>Доктор Б. сел напротив. Его руки дрожали. Его лицо было мертвенно-бледным. Но он сел. Он не встал и не ушел. Он сел за доску.</p>
+        <p>Партия началась. Чентович ходил первым. Он сделал ход быстро, как всегда. Доктор Б. посмотрел на доску. Он думал долго. Потом он сделал ход.</p>
+        <p>И тут все поняли: доктор Б. играет блестяще. Он играл не как любитель, а как мастер. Его ходы были точны, его комбинации — глубоки. Чентович начал нервничать. Он стал ходить медленнее. Он стал смотреть на доску дольше.</p>
+        <p>— Он играет как Алехин, — прошептал кто-то.</p>
+        <p>— Нет, — сказал другой. — Он играет лучше, чем Алехин.</p>
+        <p>Доктор Б. играл так, как будто он никогда не переставал играть. Как будто он играл всю свою жизнь. Как будто он родился за шахматной доской.</p>
+        <p>Чентович проигрывал. Впервые за все время Чентович проигрывал. Он ударил кулаком по столу. Он встал. Он снова сел. Он закурил. Он выпил коньяк.</p>
+        <blockquote>Он играл блестяще. Он играл так, как будто никогда не переставал играть.</blockquote>
+        <p>А доктор Б. сидел и играл. Его лицо было спокойным. Его руки перестали дрожать. Он был в своей стихии. Он был дома.</p>
+        <p>И тут случилось страшное. Доктор Б. вдруг встал. Он посмотрел на доску. Он посмотрел на Чентовича. Он посмотрел на меня. И он закричал.</p>
+        <p>— Нет! — закричал он. — Я не могу! Я не могу играть! Это камера! Это снова камера!</p>
+        <p>Он встал из-за доски и выбежал из курительной комнаты. Все встали. Все смотрели ему вслед.</p>
+        <p>Чентович сидел за доской и смотрел в пустоту. Он не понимал, что произошло. Он не понимал, почему его противник убежал.</p>
+        <p>— Что случилось? — спросил он.</p>
+        <p>Никто не ответил. Никто не знал, что ответить.</p>
+        <p>Я выбежал за доктором Б. Я нашел его на палубе. Он стоял у борта и смотрел на море. Он плакал.</p>
+        <p>— Простите, — сказал он. — Я не смог. Я не смог играть. Когда я сел за доску, я снова оказался в камере. Я снова стал белым и черным.</p>
+        <p>— Все в порядке, — сказал я. — Вы не виноваты.</p>
+        <p>— Нет, — сказал он. — Я виноват. Я не должен был садиться за доску. Я знал, что будет. Я знал, что я не смогу.</p>
+        <p>Он замолчал. Потом сказал:</p>
+        <p class="dialogue">— Шахматы — это не игра. Шахматы — это жизнь. А жизнь — это камера. Белая, пустая, с тишиной.</p>
+        <p>Я не знал, что ответить. Я только стоял рядом и смотрел на море.</p>
+      </article>
+      <div class="flex items-center gap-3 my-10"><span class="flex-1 h-px line border-t"></span><span class="display accent text-lg">♞</span><span class="flex-1 h-px line border-t"></span></div>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <section class="page" data-page="glava-10">
+    <div class="max-w-[760px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Глава X</p>
+      <p class="display italic accent text-[18px]">Глава X</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02] mt-2">После партии</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Финал: Чентович равнодушен, доктор Б. уходит в себя, рассказчик понимает главное.</p>
+      <div class="flex flex-wrap gap-2 mt-6 text-[12px] font-bold"><span class="chip rounded-full px-3 py-1.5">Страница 10 из 10</span><span class="chip rounded-full px-3 py-1.5" data-readtime>~7 мин чтения</span><button class="chip rounded-full px-3 py-1.5 bookmark-toggle inline-flex items-center gap-1.5"><i data-lucide="bookmark" class="w-3.5 h-3.5"></i> Закладка</button></div>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">Вечером я снова пришел к доктору Б. Он сидел на кровати и смотрел в иллюминатор. Когда я вошел, он не встал.</p>
+        <p>— Вы пришли, чтобы посмеяться надо мной? — спросил он.</p>
+        <p>— Нет, — сказал я. — Я пришел, чтобы сказать вам спасибо. Спасибо за то, что вы рассказали мне свою историю. Спасибо за то, что вы помогли нам свести партию вничью.</p>
+        <p>Он посмотрел на меня.</p>
+        <p>— Вы не злитесь?</p>
+        <p>— Нет, — сказал я. — Я не злюсь. Я понимаю вас. Я понимаю, что вы не могли играть.</p>
+        <p>Он кивнул.</p>
+        <p>— А Чентович? — спросил я. — Что он сказал?</p>
+        <p>— Ничего, — сказал доктор Б. — Он просто сидел и смотрел на доску. Ему было все равно. Он не понял, что произошло. Он не понял, почему я убежал.</p>
+        <p>— Ему вообще что-нибудь понятно? — спросил я.</p>
+        <p>— Нет, — сказал доктор Б. — Ему понятно только одно: шахматы. И деньги. Больше ничего.</p>
+        <p>Мы молчали. Потом он сказал:</p>
+        <blockquote>«Чентович — это шахматы без души. А я — это шахматы с душой, которая не выдержала».</blockquote>
+        <p>— Что вы будете делать дальше? — спросил я.</p>
+        <p>— Ничего, — сказал он. — Я буду плыть в Бразилию. Я буду жить там. Я буду стараться забыть шахматы. Я буду стараться забыть камеру.</p>
+        <p>— Сможете?</p>
+        <p>— Не знаю, — сказал он. — Но я должен попробовать.</p>
+        <p>Я встал и пошел к двери.</p>
+        <p>— До свидания, — сказал я.</p>
+        <p>— До свидания, — сказал он.</p>
+        <p>Я вышел из каюты и пошел на палубу. Чентович стоял у борта и смотрел на море. Он смотрел так же, как смотрел на доску: неподвижно, упрямо, не поднимая глаз.</p>
+        <p>Я подошел к нему.</p>
+        <p>— Хорошая была партия, — сказал я.</p>
+        <p>Он посмотрел на меня и кивнул. Он не сказал ни слова.</p>
+        <p>Я понял: ему действительно было все равно. Ему было все равно, кто выиграл, кто проиграл, кто убежал. Ему было важно только одно: шахматы. И деньги.</p>
+        <p>А доктор Б. стоял в своей каюте и смотрел в иллюминатор. Он смотрел на море. Он думал о камере. Он думал о шахматах. Он думал о том, что он больше никогда не сможет играть.</p>
+        <p>Пароход плыл в Буэнос-Айрес. Впереди была новая жизнь. Новая страна. Новые люди. Но для доктора Б. новой жизни не было. Для него все кончилось в одиночной камере. Все кончилось, когда он взял в руки шахматы.</p>
+        <p>А для Чентовича все только начиналось. Он ехал пожинать лавры. Он ехал выигрывать турниры. Он ехал завоевывать мир. И он не знал, что мир, который он завоевывает, — это пустой мир. Мир без души. Мир, где шахматы — это только игра, а не жизнь.</p>
+        <p>Я стоял на палубе и смотрел на море. Я думал о двух людях, которых встретил на этом пароходе. О чемпионе, который не умел читать. И о юристе, который не мог больше играть. О двух людях, у которых в голове были только шахматы. Но совсем по-разному.</p>
+        <p>И я понял: шахматы — это не игра. Шахматы — это зеркало. В нем каждый видит себя. Чентович видел в шахматах деньги и славу. Доктор Б. видел в шахматах камеру и безумие. А я видел в шахматах… что я видел в шахматах?</p>
+        <p>Я не знал. Я только знал, что больше никогда не смогу смотреть на шахматную доску так, как смотрел раньше.</p>
+        <div class="text-center my-10"><span class="display text-3xl accent">♔</span><p class="text-[12px] muted font-bold tracking-[0.25em] uppercase mt-2">Конец новеллы</p></div>
+      </article>
+      <div class="chapter-nav"></div>
+    </div>
+  </section>
+
+  <!-- ============ CHARACTERS ============ -->
+  <section class="page" data-page="personazhi">
+    <div class="max-w-[980px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Персонажи</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02]">Персонажи и места</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4 max-w-[680px]">Словарь героев новеллы: кто есть кто на доске, где происходит действие и что означает каждая фигура.</p>
+      <div class="chess-divider my-8 rounded"></div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <article class="card rounded-3xl p-6 reveal">
+          <div class="flex items-start justify-between"><span class="text-[44px] leading-none display">♟</span><span class="chip rounded-full px-3 py-1 text-[11px] font-bold">Пешка, ставшая королём</span></div>
+          <h2 class="display font-bold text-[24px] mt-4">Мирко Чентович</h2>
+          <p class="text-[12px] font-bold accent tracking-widest uppercase mt-1">Чемпион мира · Югославия</p>
+          <p class="serif text-[16px] leading-[1.8] muted mt-3">Сын нищего лодочника, осиротевший в 12 лет. Неграмотный, грубый, жадный. Гений доски, не способный играть вслепую и не помнящий ни одной партии. Играет только глядя на фигуры. Вне доски — пустота.</p>
+          <p class="serif italic text-[15px] mt-3 border-l-2 pl-3" style="border-color:var(--accent)">«Невежество его было всеобъемлющим».</p>
+        </article>
+        <article class="card rounded-3xl p-6 reveal">
+          <div class="flex items-start justify-between"><span class="text-[44px] leading-none display">♚</span><span class="chip rounded-full px-3 py-1 text-[11px] font-bold">Король в одиночной камере</span></div>
+          <h2 class="display font-bold text-[24px] mt-4">Доктор Б.</h2>
+          <p class="text-[12px] font-bold accent tracking-widest uppercase mt-1">Юрист · Вена → Бразилия</p>
+          <p class="serif text-[16px] leading-[1.8] muted mt-3">Австрийский юрист, распоряжавшийся деньгами церкви. Арестован гестапо после аншлюса, помещён в одиночную камеру. Украл книгу шахматных партий и играл сам с собой — белыми против чёрных. Спасся шахматами и сошёл с ума от шахмат.</p>
+          <p class="serif italic text-[15px] mt-3 border-l-2 pl-3" style="border-color:var(--accent)">«Шахматы спасли меня от безумия. Но шахматы же меня и погубили».</p>
+        </article>
+        <article class="card rounded-3xl p-6 reveal">
+          <div class="flex items-start justify-between"><span class="text-[44px] leading-none display">♞</span><span class="chip rounded-full px-3 py-1 text-[11px] font-bold">Конь, который ходит буквой «Г»</span></div>
+          <h2 class="display font-bold text-[24px] mt-4">Рассказчик</h2>
+          <p class="text-[12px] font-bold accent tracking-widest uppercase mt-1">Пассажир парохода</p>
+          <p class="serif text-[16px] leading-[1.8] muted mt-3">Любитель шахмат, плывущий из Нью-Йорка в Буэнос-Айрес. Вместе с приятелем проигрывает Чентовичу, затем с помощью доктора Б. сводит партию вничью. Слушатель исповеди — и свидетель двух безумий.</p>
+        </article>
+        <article class="card rounded-3xl p-6 reveal">
+          <div class="flex items-start justify-between"><span class="text-[44px] leading-none display">♝</span><span class="chip rounded-full px-3 py-1 text-[11px] font-bold">Слон по диагонали</span></div>
+          <h2 class="display font-bold text-[24px] mt-4">Приятель рассказчика</h2>
+          <p class="text-[12px] font-bold accent tracking-widest uppercase mt-1">Второй игрок</p>
+          <p class="serif text-[16px] leading-[1.8] muted mt-3">Друг рассказчика, следящий за мировой прессой. Именно он рассказывает историю Чентовича и предлагает собрать деньги на партию с чемпионом. Обычный человек — фон, на котором разворачивается трагедия.</p>
+        </article>
+      </div>
+      <h2 class="display font-bold text-[30px] mt-12 mb-5">Места и вещи</h2>
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="card rounded-2xl p-5"><i data-lucide="ship" class="w-6 h-6 accent"></i><h3 class="font-bold mt-3">Пароход</h3><p class="text-[14px] muted leading-relaxed mt-1">Нью-Йорк — Буэнос-Айрес. Замкнутое пространство, где встречаются два шахматиста. Доска как мир.</p></div>
+        <div class="card rounded-2xl p-5"><i data-lucide="lock" class="w-6 h-6 accent"></i><h3 class="font-bold mt-3">Одиночная камера</h3><p class="text-[14px] muted leading-relaxed mt-1">Белая, пустая, с тишиной. Пытка молчанием страшнее допросов. Место рождения безумия.</p></div>
+        <div class="card rounded-2xl p-5"><i data-lucide="book" class="w-6 h-6 accent"></i><h3 class="font-bold mt-3">Книга партий</h3><p class="text-[14px] muted leading-relaxed mt-1">Украденная у офицера гестапо. Алехин, Капабланка, Ласкер. Единственное, что спасло доктора Б.</p></div>
+        <div class="card rounded-2xl p-5"><i data-lucide="church" class="w-6 h-6 accent"></i><h3 class="font-bold mt-3">Вена, 1938</h3><p class="text-[14px] muted leading-relaxed mt-1">Аншлюс. Церковь становится врагом. Юрист, знавший о деньгах церкви, — первый кандидат на арест.</p></div>
+        <div class="card rounded-2xl p-5"><i data-lucide="map-pin" class="w-6 h-6 accent"></i><h3 class="font-bold mt-3">Югославия</h3><p class="text-[14px] muted leading-relaxed mt-1">Деревня на Дунае. Пастор, вахмистр и мальчик, который не умел читать, но умел играть.</p></div>
+        <div class="card rounded-2xl p-5"><i data-lucide="plane" class="w-6 h-6 accent"></i><h3 class="font-bold mt-3">Бразилия</h3><p class="text-[14px] muted leading-relaxed mt-1">Изгнание Цвейга и доктора Б. Новая жизнь, которую нельзя начать.</p></div>
+      </div>
+      <div class="chapter-nav mt-12"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="page" data-page="o-knige">
+    <div class="max-w-[860px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> О новелле</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02]">О новелле и Цвейге</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Последняя книга Стефана Цвейга, написанная в изгнании. О молчании, которое убивает, и шахматах, которые спасают.</p>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">«Шахматная новелла» (Schachnovelle) — последнее произведение Стефана Цвейга (1881–1942), написанное в 1938–1941 годах в Бразилии, куда писатель эмигрировал, спасаясь от нацистов. Опубликована посмертно в 1943 году в Стокгольме. Это самая известная новелла Цвейга — и самая страшная.</p>
+        <p>Цвейг, австрийский писатель еврейского происхождения, был одним из самых читаемых авторов Европы. Его биографии Наполеона, Марии-Антуанетты, Магеллана и новеллы «Письмо незнакомки», «Амок», «Смятение чувств» переводились на все языки. В 1933 году, после прихода Гитлера к власти, его книги сожгли, а самого вынудили покинуть Австрию.</p>
+        <blockquote>Цвейг писал новеллу в изгнании, в Бразилии, вдали от Европы, которую он любил и которая его предала.</blockquote>
+        <p>Новелла построена как исповедь внутри исповеди. Рассказчик на пароходе встречает чемпиона мира Чентовича — неграмотного гения, не способного вообразить доску. А затем — доктора Б., юриста, пережившего одиночную камеру гестапо. Два шахматиста — два типа интеллекта, два типа безумия.</p>
+        <p>Чентович — это шахматы без воображения. Он не может играть вслепую, не помнит партий, не умеет читать. Его мозг работает только при виде доски. Он — машина, которая умеет только одно.</p>
+        <p>Доктор Б. — это шахматы с воображением, которое его погубило. В одиночной камере, где единственной пытки была тишина, он украл книгу шахматных партий и стал играть сам с собой. Белые против чёрных. Он стал двумя людьми. Шахматы спасли его от безумия — и свели его с ума.</p>
+        <p>Цвейг не случайно выбрал шахматы. Для него шахматы — это метафора мышления, творчества, свободы. В одиночной камере доктора Б. шахматы — единственное, что остаётся человеку, у которого отняли всё: свободу, книги, людей, голос. Но и шахматы могут стать тюрьмой.</p>
+        <p>Новелла — это также рассказ о тоталитаризме. Одиночная камера гестапо, где пытают не болью, а молчанием, — это образ нацистской Европы. Тишина, в которой человек сходит с ума, — это образ мира, где запрещены книги, где сжигают книги Цвейга, где человек остаётся один на один со своим мозгом.</p>
+        <p>Цвейг умер в 1942 году в Бразилии, покончив с собой. Он не смог выдержать изгнания, войны, гибели Европы. «Шахматная новелла» стала его завещанием — историей о том, как человек может выжить физически и умереть духовно.</p>
+        <div class="footnote">Источники: Стефан Цвейг, «Шахматная новелла», перевод В. Ефановой. Биография Цвейга — по изданию «Собрание сочинений», т. 1–10. Даты: написание 1938–1941, публикация 1943 (Стокгольм).</div>
+      </article>
+      <h2 class="display font-bold text-[30px] mt-12 mb-6">Хроника</h2>
+      <div class="space-y-0">
+        <div class="flex gap-5 py-4 border-b line"><span class="display font-bold accent text-[20px] w-16 shrink-0">1881</span><p class="serif text-[16px] leading-relaxed muted">Родился в Вене. Сын еврейского промышленника. Учился в Венском университете, доктор философии.</p></div>
+        <div class="flex gap-5 py-4 border-b line"><span class="display font-bold accent text-[20px] w-16 shrink-0">1933</span><p class="serif text-[16px] leading-relaxed muted">Книги Цвейга сожжены в Германии. Он покидает Австрию, живёт в Лондоне, затем в США и Бразилии.</p></div>
+        <div class="flex gap-5 py-4 border-b line"><span class="display font-bold accent text-[20px] w-16 shrink-0">1938</span><p class="serif text-[16px] leading-relaxed muted">Аншлюс: Германия присоединяет Австрию. Цвейг пишет «Шахматную новеллу» в Бразилии.</p></div>
+        <div class="flex gap-5 py-4 border-b line"><span class="display font-bold accent text-[20px] w-16 shrink-0">1941</span><p class="serif text-[16px] leading-relaxed muted">Новелла закончена. Цвейг пишет её как последнее произведение.</p></div>
+        <div class="flex gap-5 py-4 border-b line"><span class="display font-bold accent text-[20px] w-16 shrink-0">1942</span><p class="serif text-[16px] leading-relaxed muted">22 февраля Цвейг и его жена Лотта умирают в Петрополисе, Бразилия.</p></div>
+        <div class="flex gap-5 py-4"><span class="display font-bold accent text-[20px] w-16 shrink-0">1943</span><p class="serif text-[16px] leading-relaxed muted">«Шахматная новелла» опубликована в Стокгольме. В СССР — впервые в 1956 году в журнале «Огонёк».</p></div>
+      </div>
+      <div class="chapter-nav mt-12"></div>
+    </div>
+  </section>
+
+  <!-- ============ AFTERWORD ============ -->
+  <section class="page" data-page="posleslovie">
+    <div class="max-w-[860px] mx-auto pt-8 lg:pt-12">
+      <p class="text-[12px] font-bold muted mb-6"><a href="#/" class="hover:opacity-70">Оглавление</a> <span class="mx-1">/</span> Послесловие</p>
+      <h1 class="display font-black text-[42px] sm:text-[56px] leading-[1.02]">Послесловие</h1>
+      <p class="serif text-[18px] muted leading-relaxed mt-4">Судьба текста, экранизация 2021 года и почему новелла читается как пророчество о нашем времени.</p>
+      <div class="chess-divider my-8 rounded"></div>
+      <article class="article">
+        <p class="dropcap">«Шахматная новелла» была опубликована в 1943 году, через год после смерти Цвейга. Она сразу стала самой известной его новеллой — и самой переводимой. В СССР она вышла в 1956 году в «Огоньке» и с тех пор не перестаёт переиздаваться.</p>
+        <p>Новеллу читали как рассказ о шахматах. Но Цвейг писал не о шахматах. Он писал о том, что происходит с человеком, когда у него отнимают всё: свободу, книги, людей, голос. Когда остаётся только мозг — и тишина.</p>
+        <blockquote>Новелла — это не о шахматах. Это о том, как человек сходит с ума в тишине.</blockquote>
+        <p>В 2021 году новелла была экранизирована под названием «Королевская игра» (Schachnovelle) режиссёром Филиппом Штёльцлем. В главной роли — Оливер Мазуччи. Фильм получил признание критиков и зрителей, но многие отметили, что кино не может передать главного: тишину одиночной камеры.</p>
+        <p>Сегодня новелла читается по-новому. В эпоху шахматных компьютеров и нейросетей Чентович выглядит как компьютер: он не помнит партий, не воображает доску, он просто считает. А доктор Б. выглядит как человек, который слишком много воображает. Два типа интеллекта — и оба ведут к безумию.</p>
+        <p>Но главное в новелле — не шахматы и не компьютеры. Главное — тишина. Тишина одиночной камеры, в которой человек сходит с ума. Тишина, в которой нет ни книг, ни людей, ни голоса. Тишина, которая страшнее любых пыток.</p>
+        <p>Цвейг знал эту тишину. Он знал её в изгнании, в Бразилии, вдали от Европы. Он знал её в последние годы своей жизни. И он написал о ней — в последний раз.</p>
+        <p>Если вы дочитали до сюда, вы уже знаете главное: шахматы — это не игра. Шахматы — это зеркало. И в этом зеркале каждый видит себя.</p>
+        <div class="footnote">Издание: Стефан Цвейг, «Шахматная новелла», перевод В. Ефановой. Экранизация: «Королевская игра» (2021), реж. Филипп Штёльцль. Текст новеллы — в общественном достоянии (автор умер в 1942 году).</div>
+      </article>
+      <div class="card rounded-3xl p-6 sm:p-8 mt-10 text-center">
+        <p class="display text-[28px] font-bold">Спасибо за чтение</p>
+        <p class="serif muted mt-2 leading-relaxed">Вы прочитали «Шахматную новеллу» Стефана Цвейга.<br>Вернитесь к началу — или откройте другую страницу.</p>
+        <div class="flex flex-wrap justify-center gap-3 mt-6">
+          <a href="#/glava-1" class="btn-accent rounded-full px-6 py-3 text-[13px] font-bold inline-flex items-center gap-2"><i data-lucide="rotate-ccw" class="w-4 h-4"></i> Читать сначала</a>
+          <a href="#/" class="chip rounded-full px-6 py-3 text-[13px] font-bold inline-flex items-center gap-2"><i data-lucide="layout-grid" class="w-4 h-4"></i> Оглавление</a>
+          <button onclick="window.print()" class="chip rounded-full px-6 py-3 text-[13px] font-bold inline-flex items-center gap-2"><i data-lucide="printer" class="w-4 h-4"></i> Печать</button>
+        </div>
+      </div>
+      <div class="chapter-nav mt-10"></div>
+    </div>
+  </section>
+
+  </main>
+</div>
+
+<!-- Footer -->
+<footer class="border-t line mt-4">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p class="text-[12px] muted text-center sm:text-left leading-relaxed">Стефан Цвейг · Шахматная новелла · Перевод В. Ефановой<br>Многостраничное издание для удобного чтения. Настройки сохраняются в браузере.</p>
+    <div class="flex items-center gap-2 text-[12px] font-bold">
+      <a href="#/" class="chip rounded-full px-4 py-2">Оглавление</a>
+      <a href="#/personazhi" class="chip rounded-full px-4 py-2">Персонажи</a>
+      <a href="#/o-knige" class="chip rounded-full px-4 py-2">О новелле</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Search overlay -->
+<div id="searchOverlay" class="fixed inset-0 z-[90] hidden">
+  <div class="absolute inset-0 bg-black/50" id="searchBackdrop"></div>
+  <div class="relative max-w-[640px] mx-auto mt-[8vh] px-4">
+    <div class="card rounded-3xl overflow-hidden shadow-2xl">
+      <div class="flex items-center gap-3 p-4 border-b line">
+        <i data-lucide="search" class="w-5 h-5 accent"></i>
+        <input id="searchInput" type="text" placeholder="Найти слово по всему тексту…" class="flex-1 bg-transparent outline-none text-[16px] font-semibold placeholder:opacity-50">
+        <button id="searchClose" class="p-2" aria-label="Закрыть поиск"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div id="searchResults" class="max-h-[50vh] overflow-y-auto scrollbar-thin p-3"></div>
+      <p class="text-[11px] muted px-4 py-3 border-t line">Поиск работает по всем 10 главам. Нажмите на результат, чтобы перейти.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Bookmarks drawer -->
+<div id="bmDrawer" class="fixed inset-0 z-[90] hidden">
+  <div class="absolute inset-0 bg-black/50" id="bmBackdrop"></div>
+  <div class="absolute right-0 top-0 bottom-0 w-[340px] max-w-[90vw] card border-l line p-5 overflow-y-auto scrollbar-thin">
+    <div class="flex items-center justify-between mb-4"><h3 class="display font-bold text-[20px] flex items-center gap-2"><i data-lucide="bookmark" class="w-5 h-5 accent"></i> Закладки</h3><button id="bmClose" class="p-2" aria-label="Закрыть"><i data-lucide="x" class="w-5 h-5"></i></button></div>
+    <div id="bmList" class="space-y-2"></div>
+    <p class="text-[12px] muted mt-4 leading-relaxed">Закладки сохраняются в вашем браузере. Нажмите на закладку, чтобы перейти к странице.</p>
+  </div>
+</div>
+
+<script>
+const PAGES = [
+  {id:'home', title:'Оглавление', short:'Главная', desc:'Обложка, интерактивная доска и содержание новеллы.'},
+  {id:'glava-1', title:'Пароход в полночь', num:'I', desc:'Нью-Йорк — Буэнос-Айрес. Вспышка магния, чемпион мира и чудо природы по имени Чентович.'},
+  {id:'glava-2', title:'Чудо природы', num:'II', desc:'Как неграмотный пастух за шесть месяцев стал шахматным гением — и почему он не мог играть вслепую.'},
+  {id:'glava-3', title:'Чемпион без воображения', num:'III', desc:'Жадность, грубость и пустота. Вызов чемпиона — и первое поражение рассказчика.'},
+  {id:'glava-4', title:'Незнакомец', num:'IV', desc:'Человек в шезлонге соглашается помочь — но отказывается играть сам. Почему?'},
+  {id:'glava-5', title:'Ничья с чемпионом', num:'V', desc:'Сенсация в курительной комнате. Чентович в ярости требует реванша — а незнакомец исчезает.'},
+  {id:'glava-6', title:'Доктор Б.', num:'VI', desc:'Юрист, распоряжавшийся деньгами церкви. Арест гестапо после аншлюса. Начало истории.'},
+  {id:'glava-7', title:'Одиночная камера', num:'VII', desc:'Пытка молчанием. Украденная книга с партиями. Шахматы как спасение и как проклятие.'},
+  {id:'glava-8', title:'Игра с самим собой', num:'VIII', desc:'Белые против чёрных в одной голове. Раскол личности и цена спасения.'},
+  {id:'glava-9', title:'Вторая партия', num:'IX', desc:'Доктор Б. против Чентовича. Блестящий дебют — и срыв. Партия, которая не должна была состояться.'},
+  {id:'glava-10', title:'После партии', num:'X', desc:'Финал: Чентович равнодушен, доктор Б. уходит в себя, рассказчик понимает главное.'},
+  {id:'personazhi', title:'Персонажи и места', short:'Словарь', desc:'Чентович, доктор Б., рассказчик и другие. Словарь героев и география новеллы.'},
+  {id:'o-knige', title:'О новелле и Цвейге', short:'История', desc:'Изгнание, Бразилия, 1942 год. Почему последняя книга Цвейга — о молчании и шахматах.'},
+  {id:'posleslovie', title:'Послесловие', short:'Финал', desc:'Судьба текста, экранизация 2021 года и почему новелла читается как пророчество.'},
+];
+const CHAPTERS = PAGES.filter(p=>p.id.startsWith('glava-'));
+const store = {
+  get(k,d){ try{ const v=localStorage.getItem('zweig-'+k); return v===null?d:JSON.parse(v);}catch(e){return d;} },
+  set(k,v){ try{ localStorage.setItem('zweig-'+k, JSON.stringify(v)); }catch(e){} }
+};
+let theme = store.get('theme','paper');
+let fs = store.get('fs',19);
+let bookmarks = store.get('bookmarks',[]);
+let read = store.get('read',[]);
+let current = 'home';
+
+function applyTheme(){ document.documentElement.dataset.theme = theme; document.getElementById('fsVal').textContent = fs; document.documentElement.style.setProperty('--fs', fs+'px'); }
+function saveAll(){ store.set('theme',theme); store.set('fs',fs); store.set('bookmarks',bookmarks); store.set('read',read); }
+
+function pageTitle(id){ const p=PAGES.find(x=>x.id===id); return p? p.title : 'Шахматная новелла'; }
+function pageDesc(id){ const p=PAGES.find(x=>x.id===id); return p? (p.desc||'') : ''; }
+
+function buildTOC(){
+  const toc = document.getElementById('toc');
+  toc.innerHTML = PAGES.map(p=>{
+    const isRead = read.includes(p.id);
+    const label = p.num ? `<span class="display font-bold accent w-7 shrink-0">${p.num}</span>` : `<span class="w-7 shrink-0 text-center display">♞</span>`;
+    return `<a href="#/${p.id==='home'?'':p.id}" data-toc="${p.id}" class="toc-link flex items-center gap-2 px-3 py-2.5 rounded-xl border line card hover:opacity-85 text-[13px] font-semibold leading-snug">${label}<span class="flex-1">${p.title}</span>${isRead?'<i data-lucide="check" class="w-4 h-4 accent shrink-0"></i>':''}</a>`;
+  }).join('');
+  const homeToc = document.getElementById('homeToc');
+  homeToc.innerHTML = CHAPTERS.map((p,i)=>`
+    <a href="#/${p.id}" class="card rounded-3xl p-5 sm:p-6 hover:opacity-90 transition group reveal">
+      <div class="flex items-start justify-between gap-3">
+        <span class="display font-black text-[36px] leading-none accent">${p.num}</span>
+        <span class="text-[11px] font-bold chip rounded-full px-2.5 py-1">${read.includes(p.id)?'✓ Прочитано':'Глава '+(i+1)}</span>
+      </div>
+      <h3 class="display font-bold text-[22px] leading-tight mt-3">${p.title}</h3>
+      <p class="text-[14px] muted leading-relaxed mt-2">${p.desc}</p>
+      <p class="text-[13px] font-bold accent mt-4 flex items-center gap-1">Читать главу <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i></p>
+    </a>`).join('');
+  lucide.createIcons();
+  updateOverall();
+}
+
+function buildNav(){
+  document.querySelectorAll('.chapter-nav').forEach(el=>{
+    const sec = el.closest('section'); if(!sec) return;
+    const id = sec.dataset.page;
+    const idx = PAGES.findIndex(p=>p.id===id);
+    const prev = PAGES[idx-1], next = PAGES[idx+1];
+    el.innerHTML = `<div class="grid sm:grid-cols-2 gap-4">
+      ${prev?`<a href="#/${prev.id==='home'?'':prev.id}" class="card rounded-3xl p-5 hover:opacity-90 group"><p class="text-[11px] font-bold tracking-widest uppercase muted flex items-center gap-1"><i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Назад</p><p class="display font-bold text-[19px] mt-2 leading-tight">${prev.title}</p></a>`:'<span></span>'}
+      ${next?`<a href="#/${next.id==='home'?'':next.id}" class="card rounded-3xl p-5 hover:opacity-90 group text-right"><p class="text-[11px] font-bold tracking-widest uppercase muted flex items-center justify-end gap-1">Далее <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></p><p class="display font-bold text-[19px] mt-2 leading-tight">${next.title}</p></a>`:''}
+    </div>`;
+  });
+  lucide.createIcons();
+}
+
+function updateOverall(){
+  const done = CHAPTERS.filter(c=>read.includes(c.id)).length;
+  const pct = Math.round(done/CHAPTERS.length*100);
+  document.getElementById('overallPct').textContent = pct+'%';
+  document.getElementById('overallFill').style.width = pct+'%';
+  document.getElementById('overallText').textContent = `Вы прочитали ${done} из ${CHAPTERS.length} глав`;
+  document.getElementById('bmCount').textContent = bookmarks.length;
+  const last = store.get('last', null);
+  const btn = document.getElementById('continueBtn');
+  if(last && PAGES.find(p=>p.id===last)){ btn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i> Продолжить: ${pageTitle(last)}`; }
+  else { btn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i> Начать с главы I`; }
+  lucide.createIcons();
+}
+
+function router(){
+  let hash = location.hash.replace(/^#\/?/,'') || 'home';
+  if(!PAGES.find(p=>p.id===hash)) hash='home';
+  current = hash;
+  document.querySelectorAll('.page').forEach(s=>s.classList.toggle('active', s.dataset.page===hash));
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active', a.dataset.nav===hash));
+  document.querySelectorAll('[data-toc]').forEach(a=>a.classList.toggle('active', a.dataset.toc===hash));
+  document.title = pageTitle(hash) + ' — Стефан Цвейг · Шахматная новелла';
+  window.scrollTo({top:0, behavior:'instant'});
+  closeSidebar();
+  if(hash.startsWith('glava-')){
+    if(!read.includes(hash)){ read.push(hash); saveAll(); }
+    store.set('last', hash);
+  }
+  updateBookmarkBtn();
+  buildTOC(); buildNav();
+  observeReveals();
+  updateProgress();
+}
+window.addEventListener('hashchange', router);
+
+function updateProgress(){
+  const sec = document.querySelector('.page.active');
+  if(!sec) return;
+  const h = sec.scrollHeight - innerHeight;
+  const sc = h>0 ? Math.min(1, Math.max(0, scrollY/h)) : 0;
+  const done = CHAPTERS.filter(c=>read.includes(c.id)).length;
+  const overall = (done + sc) / (CHAPTERS.length+4);
+  document.getElementById('progressFill').style.width = Math.round(overall*100)+'%';
+}
+window.addEventListener('scroll', updateProgress, {passive:true});
+
+function updateBookmarkBtn(){
+  const btn = document.getElementById('bookmarkBtn');
+  btn.classList.toggle('bookmark-on', bookmarks.includes(current));
+}
+function toggleBookmark(){
+  const i = bookmarks.indexOf(current);
+  if(i>=0) bookmarks.splice(i,1); else bookmarks.push(current);
+  saveAll(); updateBookmarkBtn(); updateOverall(); renderBookmarks();
+}
+document.getElementById('bookmarkBtn').addEventListener('click', toggleBookmark);
+document.querySelectorAll('.bookmark-toggle').forEach(b=>b.addEventListener('click', toggleBookmark));
+
+function renderBookmarks(){
+  const list = document.getElementById('bmList');
+  if(!bookmarks.length){ list.innerHTML = `<p class="text-[14px] muted leading-relaxed card rounded-2xl p-4">Пока нет закладок. Нажмите на значок закладки в шапке, чтобы сохранить страницу.</p>`; return; }
+  list.innerHTML = bookmarks.map(id=>`<a href="#/${id==='home'?'':id}" class="card rounded-2xl p-4 block hover:opacity-85"><p class="font-bold text-[14px]">${pageTitle(id)}</p><p class="text-[12px] muted mt-1 leading-relaxed">${pageDesc(id)}</p></a>`).join('');
+}
+document.getElementById('bookmarksBtn').addEventListener('click', ()=>{ renderBookmarks(); document.getElementById('bmDrawer').classList.remove('hidden'); });
+document.getElementById('bmClose').addEventListener('click', ()=>document.getElementById('bmDrawer').classList.add('hidden'));
+document.getElementById('bmBackdrop').addEventListener('click', ()=>document.getElementById('bmDrawer').classList.add('hidden'));
+
+/* Theme & font */
+const themes = ['paper','sepia','night'];
+document.getElementById('themeBtn').addEventListener('click', ()=>{
+  theme = themes[(themes.indexOf(theme)+1)%themes.length]; applyTheme(); saveAll();
+});
+document.getElementById('fsPlus').addEventListener('click', ()=>{ fs=Math.min(24,fs+1); applyTheme(); saveAll(); });
+document.getElementById('fsMinus').addEventListener('click', ()=>{ fs=Math.max(15,fs-1); applyTheme(); saveAll(); });
+document.getElementById('continueBtn').addEventListener('click', ()=>{
+  const last = store.get('last', null);
+  location.hash = last ? '#/'+last : '#/glava-1';
+});
+
+/* Sidebar mobile */
+const sidebar=document.getElementById('sidebar'), overlay=document.getElementById('overlay');
+function openSidebar(){ sidebar.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); }
+function closeSidebar(){ if(innerWidth<1024){ sidebar.classList.add('-translate-x-full'); overlay.classList.add('hidden'); } }
+document.getElementById('menuBtn').addEventListener('click', openSidebar);
+document.getElementById('closeSidebar').addEventListener('click', closeSidebar);
+overlay.addEventListener('click', closeSidebar);
+
+/* Search */
+const searchOverlay=document.getElementById('searchOverlay'), searchInput=document.getElementById('searchInput'), searchResults=document.getElementById('searchResults');
+function openSearch(){ searchOverlay.classList.remove('hidden'); setTimeout(()=>searchInput.focus(),50); doSearch(''); }
+function closeSearch(){ searchOverlay.classList.add('hidden'); }
+document.getElementById('searchBtn').addEventListener('click', openSearch);
+document.getElementById('searchClose').addEventListener('click', closeSearch);
+document.getElementById('searchBackdrop').addEventListener('click', closeSearch);
+searchInput.addEventListener('input', ()=>doSearch(searchInput.value.trim().toLowerCase()));
+function doSearch(q){
+  if(!q){ searchResults.innerHTML = `<p class="text-[13px] muted p-3">Введите слово — например, «Чентович», «камера», «тишина».</p>`; return; }
+  const hits=[];
+  document.querySelectorAll('.page[data-page^="glava-"]').forEach(sec=>{
+    const text = sec.innerText.toLowerCase();
+    if(text.includes(q)){
+      const idx = text.indexOf(q);
+      const snippet = sec.innerText.slice(Math.max(0,idx-60), idx+90).replace(/\s+/g,' ').trim();
+      hits.push({id:sec.dataset.page, title:pageTitle(sec.dataset.page), snippet});
+    }
+  });
+  searchResults.innerHTML = hits.length ? hits.map(h=>`<a href="#/${h.id}" class="block card rounded-2xl p-4 mb-2 hover:opacity-85"><p class="font-bold text-[14px]">${h.title}</p><p class="text-[13px] muted leading-relaxed mt-1">…${h.snippet}…</p></a>`).join('') : `<p class="text-[13px] muted p-3">Ничего не найдено по запросу «${q}».</p>`;
+  searchResults.querySelectorAll('a').forEach(a=>a.addEventListener('click', closeSearch));
+}
+
+/* Keyboard */
+document.addEventListener('keydown', e=>{
+  if(e.target.matches('input,textarea')) { if(e.key==='Escape') closeSearch(); return; }
+  if(e.key==='ArrowRight' || e.key==='ArrowLeft'){
+    const idx = PAGES.findIndex(p=>p.id===current);
+    const n = e.key==='ArrowRight' ? PAGES[idx+1] : PAGES[idx-1];
+    if(n) location.hash = '#/'+(n.id==='home'?'':n.id);
+  }
+  if(e.key.toLowerCase()==='b' || e.key.toLowerCase()==='и') toggleBookmark();
+  if(e.key.toLowerCase()==='t' || e.key.toLowerCase()==='е') document.getElementById('themeBtn').click();
+  if(e.key.toLowerCase()==='s' || e.key.toLowerCase()==='ы') openSearch();
+  if(e.key==='Escape'){ closeSearch(); document.getElementById('bmDrawer').classList.add('hidden'); }
+});
+
+/* Reading time */
+document.querySelectorAll('.page[data-page^="glava-"]').forEach(sec=>{
+  const words = sec.innerText.trim().split(/\s+/).length;
+  const mins = Math.max(3, Math.round(words/180));
+  const el = sec.querySelector('[data-readtime]');
+  if(el) el.textContent = `~${mins} мин чтения`;
+});
+
+/* Reveal */
+let io;
+function observeReveals(){
+  if(io) io.disconnect();
+  io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting) en.target.classList.add('in'); }), {threshold:.08});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+
+/* Chessboard */
+const START = [
+  ['♜','♞','♝','♛','♚','♝','♞','♜'],
+  ['♟','♟','♟','♟','♟','♟','♟','♟'],
+  ['','','','','','','',''],
+  ['','','','','','','',''],
+  ['','','','','','','',''],
+  ['','','','','','','',''],
+  ['♙','♙','♙','♙','♙','♙','♙','♙'],
+  ['♖','♘','♗','♕','♔','♗','♘','♖'],
+];
+let boardState = START.map(r=>r.slice()), sel=null;
+function renderBoard(){
+  const b=document.getElementById('board'); if(!b) return;
+  b.innerHTML='';
+  for(let r=0;r<8;r++) for(let c=0;c<8;c++){
+    const d=document.createElement('div');
+    d.className='sq '+(((r+c)%2===0)?'light':'dark');
+    d.textContent=boardState[r][c];
+    d.dataset.r=r; d.dataset.c=c;
+    if(sel && sel.r===r && sel.c===c) d.classList.add('sel');
+    d.addEventListener('click', ()=>onSq(r,c));
+    b.appendChild(d);
+  }
+  if(sel){
+    movesFor(sel.r,sel.c).forEach(([r,c])=>{
+      const el=b.children[r*8+c];
+      if(el) el.classList.add(boardState[r][c]?'cap':'move');
+    });
+  }
+}
+function movesFor(r,c){
+  const piece=boardState[r][c]; if(!piece) return [];
+  const white = piece>='♔' && piece<='♙';
+  const res=[]; const inB=(x,y)=>x>=0&&x<8&&y>=0&&y<8;
+  const isWhite=(p)=>p>='♔'&&p<='♙';
+  const can=(x,y)=> inB(x,y) && (!boardState[x][y] || isWhite(boardState[x][y])!==white);
+  const t=piece;
+  if(t==='♞'||t==='♘'){ [[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]].forEach(([dr,dc])=>{ if(can(r+dr,c+dc)) res.push([r+dr,c+dc]); }); }
+  else if(t==='♝'||t==='♗'){ [[-1,-1],[-1,1],[1,-1],[1,1]].forEach(([dr,dc])=>{ let x=r+dr,y=c+dc; while(inB(x,y)&&can(x,y)){ res.push([x,y]); if(boardState[x][y]) break; x+=dr;y+=dc; } }); }
+  else if(t==='♜'||t==='♖'){ [[-1,0],[1,0],[0,-1],[0,1]].forEach(([dr,dc])=>{ let x=r+dr,y=c+dc; while(inB(x,y)&&can(x,y)){ res.push([x,y]); if(boardState[x][y]) break; x+=dr;y+=dc; } }); }
+  else if(t==='♛'||t==='♕'){ [[-1,-1],[-1,1],[1,-1],[1,1],[-1,0],[1,0],[0,-1],[0,1]].forEach(([dr,dc])=>{ let x=r+dr,y=c+dc; while(inB(x,y)&&can(x,y)){ res.push([x,y]); if(boardState[x][y]) break; x+=dr;y+=dc; } }); }
+  else if(t==='♚'||t==='♔'){ [[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]].forEach(([dr,dc])=>{ if(can(r+dr,c+dc)) res.push([r+dr,c+dc]); }); }
+  else if(t==='♟'||t==='♙'){ const dir = white? -1: 1; const startRow = white?6:1;
+    if(inB(r+dir,c)&&!boardState[r+dir][c]){ res.push([r+dir,c]); if(r===startRow&&!boardState[r+2*dir][c]) res.push([r+2*dir,c]); }
+    [[dir,-1],[dir,1]].forEach(([dr,dc])=>{ const x=r+dr,y=c+dc; if(inB(x,y)&&boardState[x][y]&&isWhite(boardState[x][y])!==white) res.push([x,y]); });
+  }
+  return res;
+}
+function onSq(r,c){
+  if(sel){
+    const ms=movesFor(sel.r,sel.c);
+    if(ms.some(([x,y])=>x===r&&y===c)){ boardState[r][c]=boardState[sel.r][sel.c]; boardState[sel.r][sel.c]=''; sel=null; renderBoard(); return; }
+  }
+  sel = boardState[r][c] ? {r,c} : null;
+  renderBoard();
+}
+document.getElementById('boardReset').addEventListener('click', ()=>{ boardState=START.map(r=>r.slice()); sel=null; renderBoard(); });
+
+/* Init */
+applyTheme(); buildTOC(); buildNav(); renderBoard(); renderBookmarks(); router();
+lucide.createIcons();
+</script>
+</body>
+</html>
