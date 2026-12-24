@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Действующие лица — Натан Мудрый · Лессинг</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Натан Мудрый</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="akt-1.html">Действия</a><a href="pritcha.html">Притча</a><a href="geroi.html" class="active">Герои</a><a href="istoriya.html">История</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Герои</span></nav>
+        <p class="chapter-eyebrow">Словарь персонажей</p>
+        <h1>Действующие лица</h1>
+        <p class="chapter-lead">Жители Иерусалима, представляющие три веры и один общий человеческий дом — с поиском и фильтрами.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="geroi.html" data-page-title="Действующие лица" data-page-url="geroi.html">В закладки</button><span>9 персонажей</span></div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по имени или роли героя…" aria-label="Поиск по персонажам">
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Круги действующих лиц">
+        <button type="button" class="tab-btn is-active" data-role-filter="all">Все (9)</button>
+        <button type="button" class="tab-btn" data-role-filter="nathan">Дом Натана (3)</button>
+        <button type="button" class="tab-btn" data-role-filter="palace">Дворец Саладина (3)</button>
+        <button type="button" class="tab-btn" data-role-filter="order">Орден и церковь (3)</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-role-cat="nathan">
+          <div class="glossary-head"><h3>Натан Мудрый</h3><span class="glossary-role">Богатый купец · Отец Рэхи</span></div>
+          <p>Пережив гибель жены и семерых сыновей от рук крестоносцев, он не ожесточился, а воспитал чужую осиротевшую девочку как родную дочь. Рассказчик притчи о трёх кольцах и главный голос разума в драме.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="nathan">
+          <div class="glossary-head"><h3>Рэха</h3><span class="glossary-role">Приёмная дочь Натана</span></div>
+          <p>Живая, пытливая девушка, спасённая из пожара храмовником. Под влиянием Натана преодолевает веру в сказочные чудеса и остаётся глубоко преданной человеку, вырастившему её.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="nathan">
+          <div class="glossary-head"><h3>Дайя</h3><span class="glossary-role">Воспитательница Рэхи</span></div>
+          <p>Преданная, но суеверная и тревожная христианка в доме Натана. Из лучших побуждений пытается «спасти» душу Рэхи и открывает храмовнику тайну её происхождения.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="palace">
+          <div class="glossary-head"><h3>Султан Саладин</h3><span class="glossary-role">Правитель Иерусалима</span></div>
+          <p>Великодушный, прямодушный и щедрый до разорения властелин. Помиловав храмовника и выслушав притчу Натана, становится их искренним другом и защитником.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="palace">
+          <div class="glossary-head"><h3>Зитта</h3><span class="glossary-role">Сестра Саладина</span></div>
+          <p>Умная и проницательная союзница султана. Именно она помогает ему искать выход из финансовых трудностей и вместе с ним обретает потерянных племянников в финале.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="palace">
+          <div class="glossary-head"><h3>Аль-Хафи</h3><span class="glossary-role">Дервиш · Казначей</span></div>
+          <p>Друг Натана по шахматам, поневоле ставший казначеем щедрого султана. Мечтает о свободе и простой жизни без дворцовых интриг.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="order">
+          <div class="glossary-head"><h3>Храмовник</h3><span class="glossary-role">Курт фон Штауффен</span></div>
+          <p>Молодой и гордый рыцарь, спасший Рэху из огня. Постепенно освобождается от предрассудков своего ордена и в пятом акте обретает сестру и новую семью.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="order">
+          <div class="glossary-head"><h3>Послушник</h3><span class="glossary-role">Монах-посыльный</span></div>
+          <p>Простодушный и добрый человек, который отказывается участвовать в злодействе, хранит память о старых событиях и приносит Натану книгу, раскрывающую родство героев.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="order">
+          <div class="glossary-head"><h3>Патриарх Иерусалима</h3><span class="glossary-role">Глава церкви</span></div>
+          <p>Сатирически очерченный образ фанатизма и властолюбия. Не слушает доводов рассудка и твердит лишь о костре для всякого иноверца.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По вашему запросу герои не найдены. Попробуйте изменить слова поиска или вкладку.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="pritcha.html"><div class="nav-dir">← Назад</div><div class="nav-title">Притча о трёх кольцах</div></a>
+        <a class="nav-card next" href="istoriya.html"><div class="nav-dir">Далее →</div><div class="nav-title">История создания</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="pritcha.html">Притча</a><a href="istoriya.html">История</a></div><p class="footer-note">Издание-путеводитель по драме Лессинга «Натан Мудрый».</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
