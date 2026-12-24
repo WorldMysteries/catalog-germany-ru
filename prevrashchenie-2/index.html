@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Превращение — Франц Кафка</title>
+<script>(function(){try{var k='prevraschenie:';var t=localStorage.getItem(k+'theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem(k+'fs');if(f!==null)document.documentElement.setAttribute('data-fs',f);var w=localStorage.getItem(k+'wide');if(w==='1')document.documentElement.setAttribute('data-wide','1');}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home" data-page-file="home">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Превращение<span>Франц Кафка</span></a>
+  <nav class="links" aria-label="Разделы издания">
+    <a href="index.html" aria-current="page">Оглавление</a>
+    <a href="probuzhdenie.html">Читать с начала</a>
+    <a href="personazhi.html">Герои и символы</a>
+    <a href="o-knige.html">О повести</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта и ширина строки">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт" title="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт" title="Увеличить шрифт">А+</button>
+      <button type="button" id="wide-btn" aria-pressed="false" title="Переключить ширину колонки">Поля</button>
+    </div>
+  </div>
+</header>
+<div id="page-slot">
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Франц Кафка</p>
+      <h1>Превращение</h1>
+      <p class="lead">Повесть в трёх частях (1915): двенадцать глав для вдумчивого чтения — от дождливого утра за запертыми дверями до мартовской поездки за город, — послесловие о художественном устройстве книги, справочник героев и символов и история создания текста.</p>
+      <blockquote class="epi">
+        <p>Проснувшись однажды утром после беспокойного сна, Грегор Замза обнаружил, что он у себя в постели превратился в страшное насекомое.</p>
+        <footer>первая строка повести · Прага, осень 1912 — Лейпциг, 1915</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="probuzhdenie.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и символы</a>
+        <a class="btn" href="o-knige.html">О повести</a>
+      </div>
+      <div id="resume" class="resume-card" hidden></div>
+    </div>
+    <svg class="room-art" viewBox="0 0 420 280" role="img" aria-label="Комната Грегора Замзы дождливым утром: высокое окно с видом на серый фасад, двустворчатая дверь, будильник на комоде и рама на стене">
+  <rect class="wall" x="0" y="0" width="420" height="222"/>
+  <rect class="panel" x="0" y="222" width="420" height="58"/>
+  <line class="stroke-line" x1="0" y1="222" x2="420" y2="222" stroke-width="1.5"/>
+  <!-- Wallpaper subtle vertical stripes -->
+  <g class="stroke-line" stroke-width="0.6" opacity="0.35">
+    <line x1="36" y1="0" x2="36" y2="222"/>
+    <line x1="176" y1="0" x2="176" y2="222"/>
+    <line x1="216" y1="0" x2="216" y2="222"/>
+    <line x1="392" y1="0" x2="392" y2="222"/>
+  </g>
+  <!-- Tall Prague window onto Charlottenstrasse -->
+  <rect class="wood" x="48" y="28" width="108" height="148" rx="2"/>
+  <rect class="glass" x="55" y="35" width="44" height="64"/>
+  <rect class="glass" x="105" y="35" width="44" height="64"/>
+  <rect class="glass" x="55" y="105" width="44" height="63"/>
+  <rect class="glass" x="105" y="105" width="44" height="63"/>
+  <!-- Hospital facade silhouettes across the street -->
+  <g class="shadow" opacity="0.24">
+    <rect x="57" y="54" width="40" height="45"/>
+    <rect x="107" y="54" width="40" height="45"/>
+    <rect x="57" y="105" width="40" height="63"/>
+    <rect x="107" y="105" width="40" height="63"/>
+  </g>
+  <!-- Distant streetlamp glow -->
+  <circle class="lamp" cx="127" cy="134" r="11" opacity="0.35"/>
+  <circle class="lamp" cx="127" cy="134" r="4.5" opacity="0.9"/>
+  <!-- Raindrops slanting across panes -->
+  <g class="rain" stroke-width="1.2" stroke-linecap="round">
+    <line x1="68" y1="44" x2="61" y2="62"/>
+    <line x1="86" y1="52" x2="79" y2="70"/>
+    <line x1="122" y1="42" x2="115" y2="60"/>
+    <line x1="140" y1="64" x2="133" y2="82"/>
+    <line x1="74" y1="114" x2="67" y2="134"/>
+    <line x1="91" y1="132" x2="84" y2="152"/>
+    <line x1="118" y1="118" x2="111" y2="138"/>
+  </g>
+  <!-- Zinc windowsill -->
+  <rect class="wood" x="42" y="175" width="120" height="7" rx="1"/>
+  <!-- Framed portrait on the wallpaper -->
+  <rect class="wood" x="184" y="54" width="44" height="56" rx="2"/>
+  <rect class="wall" x="189" y="59" width="34" height="46"/>
+  <path class="shadow" opacity="0.55" d="M196 98 C197 83 215 83 216 98 Z"/>
+  <circle class="shadow" opacity="0.55" cx="206" cy="75" r="6"/>
+  <ellipse class="wood" cx="206" cy="89" rx="10" ry="5.5"/>
+  <!-- Chest of drawers & alarm clock -->
+  <rect class="wood" x="168" y="158" width="68" height="64" rx="2"/>
+  <rect class="panel" x="174" y="165" width="56" height="15" opacity="0.45"/>
+  <rect class="panel" x="174" y="184" width="56" height="15" opacity="0.45"/>
+  <rect class="panel" x="174" y="203" width="56" height="14" opacity="0.45"/>
+  <!-- Alarm clock at quarter to seven -->
+  <circle class="wood" cx="202" cy="144" r="12"/>
+  <circle class="wall" cx="202" cy="144" r="9.5"/>
+  <line class="stroke-line" x1="202" y1="144" x2="202" y2="138" stroke-width="1.5"/>
+  <line class="stroke-line" x1="202" y1="144" x2="196" y2="144" stroke-width="1.3"/>
+  <circle class="lamp" cx="195" cy="132" r="2.5"/>
+  <circle class="lamp" cx="209" cy="132" r="2.5"/>
+  <!-- Tall double paneled doors to the living room, one slightly ajar -->
+  <rect class="wood" x="256" y="30" width="118" height="192" rx="2"/>
+  <rect class="panel" x="263" y="37" width="50" height="185"/>
+  <!-- Left wing panels -->
+  <rect class="wall" x="270" y="46" width="36" height="68" opacity="0.65"/>
+  <rect class="wall" x="270" y="124" width="36" height="78" opacity="0.65"/>
+  <!-- Right wing ajar showing dark threshold & sliver of warm light -->
+  <polygon class="shadow" points="315,37 367,37 367,222 315,222" opacity="0.82"/>
+  <polygon class="panel" points="315,37 354,43 354,217 315,222"/>
+  <rect class="wall" x="322" y="50" width="25" height="64" opacity="0.55"/>
+  <rect class="wall" x="322" y="126" width="25" height="74" opacity="0.55"/>
+  <!-- Brass door handle & keyhole -->
+  <circle class="lamp" cx="307" cy="120" r="2.6"/>
+  <rect class="shadow" x="306" y="125" width="2" height="5"/>
+  <!-- Wedge of light across floorboards -->
+  <polygon class="lamp" points="315,222 367,222 396,280 288,280" opacity="0.2"/>
+</svg>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <div class="mine-head">
+      <h2>Ваши закладки</h2>
+    </div>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <div class="toc-title-wrap">
+        <h2>Оглавление (13 страниц чтения)</h2>
+        <span id="toc-stats" class="toc-stats"></span>
+      </div>
+      <div class="chips" role="group" aria-label="Фильтр по частям повести">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="p1" aria-pressed="false">Часть I</button>
+        <button type="button" class="chip" data-filter="p2" aria-pressed="false">Часть II</button>
+        <button type="button" class="chip" data-filter="p3" aria-pressed="false">Часть III</button>
+        <button type="button" class="chip" data-filter="fin" aria-pressed="false">Послесловие</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="p1">
+      <h3>Часть первая — Утро за запертыми дверями</h3>
+      <ol>
+<li>
+        <a href="probuzhdenie.html" data-toc-slug="probuzhdenie">
+          <span class="t">Глава 1. Беспокойное пробуждение</span>
+          <span class="s">Дождливое утро в маленькой комнате меж четырёх знакомых стен: панцирная спина, портрет дамы в мехах, пропущенный пятичасовой поезд и три тихих голоса у запертых дверей.</span>
+          <span class="meta-row">
+            <span class="k">Часть I · 6 мин чтения</span>
+            <span class="read-badge" data-badge-for="probuzhdenie"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="prokurist.html" data-toc-slug="prokurist">
+          <span class="t">Глава 2. Приход управляющего</span>
+          <span class="s">Падение с постели на ковёр, утренний звонок у входной двери и холодная речь поверенного фирмы сквозь закрытую створку: неразобранный голос из комнаты пугает семью.</span>
+          <span class="meta-row">
+            <span class="k">Часть I · 6 мин чтения</span>
+            <span class="read-badge" data-badge-for="prokurist"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="dver.html" data-toc-slug="dver">
+          <span class="t">Глава 3. Поворот ключа</span>
+          <span class="s">Мучительное усилие челюстей вокруг железной бородки, распахнувшаяся створка и первый утренний выход: серое небо над больницей, лейтенантский портрет и застывшая гостиная.</span>
+          <span class="meta-row">
+            <span class="k">Часть I · 5 мин чтения</span>
+            <span class="read-badge" data-badge-for="dver"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="izgnanie.html" data-toc-slug="izgnanie">
+          <span class="t">Глава 4. Осада в гостиной</span>
+          <span class="s">Поспешное бегство управляющего без трости и шляпы, топот отца с газетой наперевес, застрявшее в узком проёме тело и захлопнутая дверь.</span>
+          <span class="meta-row">
+            <span class="k">Часть I · 5 мин чтения</span>
+            <span class="read-badge" data-badge-for="izgnanie"></span>
+          </span>
+        </a>
+      </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="p2">
+      <h3>Часть вторая — Жизнь в сумерках</h3>
+      <ol>
+<li>
+        <a href="sumerki.html" data-toc-slug="sumerki">
+          <span class="t">Глава 5. Миска у порога и тишина дома</span>
+          <span class="s">Пробуждение в глубоких сумерках, нетронутое сладкое молоко, ночь под низким диваном и первое осторожное испытание вкуса, устроенное Гретой на старой газете.</span>
+          <span class="meta-row">
+            <span class="k">Часть II · 6 мин чтения</span>
+            <span class="read-badge" data-badge-for="sumerki"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="slukhi.html" data-toc-slug="slukhi">
+          <span class="t">Глава 6. Семья за стеной и старые сбережения</span>
+          <span class="s">Разговоры за столом, услышанные сквозь стену: слёзы уходящей прислуги, пересчёт уцелевшего от старого краха отцовского капитала и тайная мечта Грегора о консерватории для сестры.</span>
+          <span class="meta-row">
+            <span class="k">Часть II · 6 мин чтения</span>
+            <span class="read-badge" data-badge-for="slukhi"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="komnata.html" data-toc-slug="komnata">
+          <span class="t">Глава 7. Свободные стены и покрывало</span>
+          <span class="s">Тускнеющее окно над серой улицей, простыня на кресле ради покоя Греты, прогулки по потолку — и затея женщин освободить комнату от старой мебели.</span>
+          <span class="meta-row">
+            <span class="k">Часть II · 6 мин чтения</span>
+            <span class="read-badge" data-badge-for="komnata"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="yabloko.html" data-toc-slug="yabloko">
+          <span class="t">Глава 8. Дама в мехах и отцовские яблоки</span>
+          <span class="s">Вылазка из-под укрытия ради последней картинки на обоях, обморок матери, синий мундир отца с золотыми пуговицами — и красные яблоки, одно из которых остаётся в плоти.</span>
+          <span class="meta-row">
+            <span class="k">Часть II · 7 мин чтения</span>
+            <span class="read-badge" data-badge-for="yabloko"></span>
+          </span>
+        </a>
+      </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="p3">
+      <h3>Часть третья — Скрипка и весна</h3>
+      <ol>
+<li>
+        <a href="ustalost.html" data-toc-slug="ustalost">
+          <span class="t">Глава 9. Вечера при открытой двери</span>
+          <span class="s">Гниющее яблоко в спине как немое напоминание семье, дремлющий в засаленном мундире отец, ночное шитьё матери и появление бесстрашной старухи-уборщицы.</span>
+          <span class="meta-row">
+            <span class="k">Часть III · 6 мин чтения</span>
+            <span class="read-badge" data-badge-for="ustalost"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="zhilcy.html" data-toc-slug="zhilcy">
+          <span class="t">Глава 10. Трое жильцов и кладовая</span>
+          <span class="s">Три бородатых постояльца, ревниво следящих за порядком: лишние стулья, сундук с золой и мусорный ящик перекочёвывают в комнату Грегора.</span>
+          <span class="meta-row">
+            <span class="k">Часть III · 5 мин чтения</span>
+            <span class="read-badge" data-badge-for="zhilcy"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="skripka.html" data-toc-slug="skripka">
+          <span class="t">Глава 11. Скрипка Греты и приговор</span>
+          <span class="s">Вечерняя музыка из кухни, выход покрытого пылью Грегора на свет ради сестры, отказ жильцов от квартиры — и ожесточённый приговор Греты за столом.</span>
+          <span class="meta-row">
+            <span class="k">Часть III · 7 мин чтения</span>
+            <span class="read-badge" data-badge-for="skripka"></span>
+          </span>
+        </a>
+      </li>
+<li>
+        <a href="vesna.html" data-toc-slug="vesna">
+          <span class="t">Глава 12. Три часа ночи и мартовский трамвай</span>
+          <span class="s">Последний путь в тёмную комнату под торопливый поворот ключа, бой башенных часов перед рассветом, утро облегчения и тёплое солнце за городом.</span>
+          <span class="meta-row">
+            <span class="k">Часть III · 7 мин чтения</span>
+            <span class="read-badge" data-badge-for="vesna"></span>
+          </span>
+        </a>
+      </li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="fin">
+      <h3>Послесловие</h3>
+      <ol>
+<li>
+        <a href="posleslovie.html" data-toc-slug="posleslovie">
+          <span class="t">Послесловие. Не показывать насекомое: как устроено «Превращение»</span>
+          <span class="s">Запрет Кафки рисовать жука на обложке 1915 года, зеркальная симметрия трёх выходов Грегора из комнаты, разбор Владимира Набокова и второе превращение семьи Замза.</span>
+          <span class="meta-row">
+            <span class="k">Послесловие · 5 мин чтения</span>
+            <span class="read-badge" data-badge-for="posleslovie"></span>
+          </span>
+        </a>
+      </li>
+      </ol>
+    </section>
+    <p class="note-about">Деление внутри трёх авторских частей на двенадцать глав выполнено для удобства чтения: в прижизненном издании 1915 года повесть разделена только на три большие части. В конце каждой главы приведены ссылки на действующих лиц и ключевые образы сцены.</p>
+  </section>
+</main>
+</div>
+<footer class="foot">
+  <p>Франц Кафка. «Превращение» (Die Verwandlung, Прага, 1912 — Лейпциг, 1915). Повесть в трёх частях с послесловием и путеводителем по тексту.</p>
+  <p>Темы оформления, размер шрифта и закладки сохраняются автоматически. Разделы: <a href="index.html">оглавление</a>, <a href="probuzhdenie.html">начало чтения</a>, <a href="personazhi.html">герои и символы</a>, <a href="o-knige.html">о повести</a>.</p>
+</footer>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
