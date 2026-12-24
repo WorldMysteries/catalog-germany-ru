@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Томас Манн — Тонио Крёгер · Издание для чтения</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Тонио Крёгер</span></a><nav class="main-nav"><a href="index.html" class="active">Оглавление</a><a href="glava-1.html">Главы</a><a href="geroi.html">Герои</a><a href="motivy.html">Два начала</a><a href="istoriya.html">История</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-eyebrow">Томас Манн · Новелла (1903)</p>
+      <h1>Тонио Крёгер</h1>
+      <p class="hero-subtitle">История юноши с Севера, выросшего между миром добропорядочных бюргеров и холодной свободой искусства. Девять глав, проходящих сквозь шестнадцать лет жизни — от школьной прогулки до письма из Дании.</p>
+      <div class="epigraph">
+        <blockquote>«В ней есть и тоска, и печальная зависть, и капля презрения, и целое целомудренное блаженство.»</blockquote>
+        <cite>Томас Манн, «Тонио Крёгер» (Tonio Kröger)</cite>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="glava-1.html">Начать чтение</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+      </div>
+    </section>
+
+    <section class="meta-strip" aria-label="Сведения об издании">
+      <div class="meta-item"><div class="meta-label">Автор</div><div class="meta-value">Томас Манн</div></div>
+      <div class="meta-item"><div class="meta-label">Первое издание</div><div class="meta-value">1903 год</div></div>
+      <div class="meta-item"><div class="meta-label">Композиция</div><div class="meta-value">9 глав</div></div>
+      <div class="meta-item"><div class="meta-label">Время действия</div><div class="meta-value">Около 16 лет</div></div>
+    </section>
+
+    <section class="bookmarks-panel" id="bookmarksPanel" hidden>
+      <h2>Ваши закладки</h2>
+      <ul class="bookmarks-list" id="bookmarksList"></ul>
+    </section>
+
+    <section id="toc">
+      <div class="section-header">
+        <h2>Оглавление</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Разделы оглавления">
+          <button type="button" class="tab-btn is-active" data-toc-filter="all">Все (12)</button>
+          <button type="button" class="tab-btn" data-toc-filter="chapters">Главы (9)</button>
+          <button type="button" class="tab-btn" data-toc-filter="guide">Путеводитель (3)</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-toc-group="chapters">
+        <h3 class="toc-group-title">Главы новеллы</h3>
+        <ul class="toc-grid">
+          <li class="toc-card"><a href="glava-1.html"><span class="toc-kicker">Глава I</span><h4 class="toc-title">Ганс Гансен и «Дон Карлос»</h4><p class="toc-desc">Школьная прогулка четырнадцатилетнего Тонио и первое столкновение мечты с обыкновенным миром.</p><div class="toc-meta"><span>Север · Детство</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-2.html"><span class="toc-kicker">Глава II</span><h4 class="toc-title">Ингеборге Хольм и кадриль</h4><p class="toc-desc">Урок танцев у господина Кнаака, неловкая ошибка в фигуре и первая сердечная боль.</p><div class="toc-meta"><span>16 лет · Бал</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-3.html"><span class="toc-kicker">Глава III</span><h4 class="toc-title">Путь на юг и цена искусства</h4><p class="toc-desc">Распад отцовского дома, переезд в южную Германию и открытие пропасти между талантом и жизнью.</p><div class="toc-meta"><span>Мюнхен · Юность</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-4.html"><span class="toc-kicker">Глава IV</span><h4 class="toc-title">Спор с Лизаветой Ивановной</h4><p class="toc-desc">Монолог об искусстве в мастерской художницы и приговор: «заблудший бюргер».</p><div class="toc-meta"><span>Ключевая беседа</span><span>~5 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-5.html"><span class="toc-kicker">Глава V</span><h4 class="toc-title">Возвращение в родной город</h4><p class="toc-desc">Библиотека в стенах отчего дома, подозрение полиции и корректура романа вместо паспорта.</p><div class="toc-meta"><span>Север · Память</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-6.html"><span class="toc-kicker">Глава VI</span><h4 class="toc-title">Море и путь в Данию</h4><p class="toc-desc">Ночное плавание к Копенгагену, разговор с купцом и возвращение живого чувства.</p><div class="toc-meta"><span>Балтика · Ночь</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-7.html"><span class="toc-kicker">Глава VII</span><h4 class="toc-title">Гости в Ольсгоре</h4><p class="toc-desc">Тихий датский курорт и неожиданное появление двойников Ганса и Инге.</p><div class="toc-meta"><span>Дания · Берег</span><span>~3 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-8.html"><span class="toc-kicker">Глава VIII</span><h4 class="toc-title">Танцевальный вечер</h4><p class="toc-desc">Вечер у стеклянной двери и тихий шаг из тени навстречу упавшей девушке.</p><div class="toc-meta"><span>Кульминация</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="glava-9.html"><span class="toc-kicker">Глава IX</span><h4 class="toc-title">Письмо Лизавете Ивановне</h4><p class="toc-desc">Итоговое признание: любовь к живым и обыкновенным как истинный источник поэзии.</p><div class="toc-meta"><span>Финал</span><span>~4 мин</span></div></a></li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="guide">
+        <h3 class="toc-group-title">Путеводитель по произведению</h3>
+        <ul class="toc-grid">
+          <li class="toc-card"><a href="geroi.html"><span class="toc-kicker">Словарь</span><h4 class="toc-title">Действующие лица</h4><p class="toc-desc">Все герои новеллы с быстрым поиском и делением на Север, мир искусства и двойников.</p><div class="toc-meta"><span>9 портретов</span><span>Справочник</span></div></a></li>
+          <li class="toc-card"><a href="motivy.html"><span class="toc-kicker">Разбор</span><h4 class="toc-title">Два начала: дух и жизнь</h4><p class="toc-desc">Север и Юг, бюргер и художник, холодное знание и целомудренная любовь к обыденности.</p><div class="toc-meta"><span>Таблица</span><span>~4 мин</span></div></a></li>
+          <li class="toc-card"><a href="istoriya.html"><span class="toc-kicker">Контекст</span><h4 class="toc-title">История создания (1901–1903)</h4><p class="toc-desc">Как автобиографическая повесть стала «любимым литературным детищем» Томаса Манна.</p><div class="toc-meta"><span>Хронология</span><span>~4 мин</span></div></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="glava-1.html">Глава I</a><a href="glava-4.html">Спор с Лизаветой</a><a href="glava-9.html">Письмо в финале</a><a href="geroi.html">Герои</a><a href="motivy.html">Два начала</a><a href="istoriya.html">История</a></div><p class="footer-note">Издание-путеводитель по новелле Томаса Манна «Тонио Крёгер» (1903). Для перелистывания разделов используйте клавиши ← и →.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
