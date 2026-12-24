@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мои закладки и цитаты — Иммензее | Теодор Шторм</title>
+    <meta name="description" content="Личные закладки на главы и сохранённые цитаты из новеллы Теодора Шторма «Иммензее»." />
+    <script>
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('immensee_prefs_v1') || '{}');
+          if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
+          if (p.lineHeight) document.documentElement.setAttribute('data-line', p.lineHeight);
+          if (p.measure) document.documentElement.setAttribute('data-measure', p.measure);
+          if (p.align) document.documentElement.setAttribute('data-align', p.align);
+          if (p.notes) document.documentElement.setAttribute('data-notes', p.notes);
+          if (p.fontSize) document.documentElement.style.setProperty('--reader-font-size', p.fontSize + 'px');
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/reader.css" />
+  </head>
+  <body data-page="bookmarks">
+    <a class="skip-link" href="#main-content">Перейти к закладкам</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand-mark" href="index.html">Иммензее</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a class="nav-link" href="index.html">Оглавление</a>
+          <a class="nav-link" href="stihi-i-pesni.html">Стихи</a>
+          <a class="nav-link" href="personazhi.html">Персонажи</a>
+          <a class="nav-link" href="o-proizvedenii.html">О повести</a>
+          <a class="nav-link" href="zakladki.html" aria-current="page">Закладки</a>
+        </nav>
+        <button type="button" class="header-action" id="settings-toggle-btn" aria-expanded="false" aria-controls="settings-popover">
+          Настройки
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-nav-bar" aria-label="Разделы">
+      <a href="index.html">Оглавление</a>
+      <a href="stihi-i-pesni.html">Стихи</a>
+      <a href="personazhi.html">Персонажи</a>
+      <a href="o-proizvedenii.html">О повести</a>
+      <a href="zakladki.html" aria-current="page">Закладки</a>
+    </nav>
+
+    <main id="main-content" class="page-shell page-shell--narrow">
+      <header class="editorial-header">
+        <p class="editorial-kicker">Личная библиотека</p>
+        <h1 class="editorial-title">Закладки и цитаты</h1>
+        <p class="editorial-lead">
+          Здесь бережно хранятся отмеченные вами главы и выделенные во время чтения отрывки. Все записи сохраняются прямо в этом браузере.
+        </p>
+      </header>
+
+      <div class="bookmarks-toolbar">
+        <a class="btn-text" href="index.html">Вернуться к оглавлению</a>
+        <div class="saved-row-actions">
+          <button type="button" class="inline-action-btn" id="export-quotes-btn">Скачать цитаты (.txt)</button>
+          <button type="button" class="inline-action-btn" id="clear-all-btn">Очистить всё</button>
+        </div>
+      </div>
+
+      <section class="bookmarks-section" aria-labelledby="saved-chapters-heading">
+        <h2 id="saved-chapters-heading">Отмеченные главы</h2>
+        <div id="saved-chapters-container"></div>
+      </section>
+
+      <section class="bookmarks-section" aria-labelledby="saved-quotes-heading">
+        <h2 id="saved-quotes-heading">Сохранённые цитаты</h2>
+        <div id="saved-quotes-container"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Теодор Шторм · «Иммензее» · Личные закладки</span>
+        <div class="footer-links">
+          <a href="index.html">Оглавление</a>
+          <a href="stihi-i-pesni.html">Стихи</a>
+          <a href="o-proizvedenii.html">О повести</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/reader.js"></script>
+  </body>
+</html>
