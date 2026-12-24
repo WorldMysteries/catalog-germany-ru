@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Действующие лица — Разбитый кувшин · Клейст</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Разбитый кувшин</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="yavlenie-1-3.html">Ход суда</a><a href="geroi.html" class="active">Герои</a><a href="komediya.html">Разбор</a><a href="istoriya.html">История</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Герои</span></nav>
+        <p class="chapter-eyebrow">Словарь персонажей</p>
+        <h1>Действующие лица</h1>
+        <p class="chapter-lead">От изворотливого судьи до упрямой Марты и суеверной Бригитты — все главные лица деревни Гуйзум.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="geroi.html" data-page-title="Действующие лица" data-page-url="geroi.html">В закладки</button><span>8 персонажей</span></div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по имени или роли героя…" aria-label="Поиск по персонажам">
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Группы персонажей">
+        <button type="button" class="tab-btn is-active" data-role-filter="all">Все (8)</button>
+        <button type="button" class="tab-btn" data-role-filter="court">Суд (3)</button>
+        <button type="button" class="tab-btn" data-role-filter="rull">Семья Рулль (2)</button>
+        <button type="button" class="tab-btn" data-role-filter="village">Деревня (3)</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-role-cat="court">
+          <div class="glossary-head"><h3>Адам</h3><span class="glossary-role">Сельский судья</span></div>
+          <p>Изворотливый, плутоватый и самоуверенный судья Гуйзума. Пытается свалить собственную ночную вину на жениха Евы, придумывает нелепые оправдания о печке и кошке, пока не оказывается разоблачён.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="court">
+          <div class="glossary-head"><h3>Лихт</h3><span class="glossary-role">Писарь суда</span></div>
+          <p>Наблюдательный, язвительный помощник Адама, который быстро понимает подоплёку дела и подталкивает разоблачение начальника. В финале занимает место судьи.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="court">
+          <div class="glossary-head"><h3>Вальтер</h3><span class="glossary-role">Судебный советник</span></div>
+          <p>Ревизор из Утрехта, стремящийся сохранить порядок и честь суда. Своей настойчивостью и язвительной иронией вынуждает Адама разоблачить самого себя.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="rull">
+          <div class="glossary-head"><h3>Марта Рулль</h3><span class="glossary-role">Истица · Мать Евы</span></div>
+          <p>Энергичная и неуступчивая крестьянка, которая дорожит старинным кувшином и честью семьи больше всего на свете. До самого конца требует «правосудия для кувшина».</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="rull">
+          <div class="glossary-head"><h3>Ева Рулль</h3><span class="glossary-role">Дочь Марты</span></div>
+          <p>Оказалась между шантажом судьи и ревностью жениха. Её смелое признание в одиннадцатом явлении становится решающим поворотом всего дела.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="village">
+          <div class="glossary-head"><h3>Рупрехт Тюмпель</h3><span class="glossary-role">Жених Евы</span></div>
+          <p>Прямолинейный, вспыльчивый парень, который верит только тому, что «может пощупать руками». Выбивает дверь в гневе ревности и оказывается главным подозреваемым.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="village">
+          <div class="glossary-head"><h3>Вейт Тюмпель</h3><span class="glossary-role">Отец Рупрехта</span></div>
+          <p>Сдержанный и здравомыслящий крестьянин, пытающийся умерить ссору между семьями и защитить сына от несправедливого приговора.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="village">
+          <div class="glossary-head"><h3>Бригитта</h3><span class="glossary-role">Свидетельница · Тётка Рупрехта</span></div>
+          <p>Суеверная деревенская женщина, уверенная, что ночью видела самого дьявола. Именно она приносит решающую улику — потерянный судьёй парик.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По вашему запросу герои не найдены. Попробуйте изменить слова поиска или вкладку.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="yavlenie-11-12.html"><div class="nav-dir">← Назад</div><div class="nav-title">Явления 11–12. Развязка</div></a>
+        <a class="nav-card next" href="komediya.html"><div class="nav-dir">Далее →</div><div class="nav-title">Аналитическая комедия</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="yavlenie-11-12.html">Финал</a><a href="komediya.html">Разбор</a></div><p class="footer-note">Издание-путеводитель по комедии Клейста «Разбитый кувшин».</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
