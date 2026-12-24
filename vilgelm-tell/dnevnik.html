@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дневник читателя · Вильгельм Телль — Фридрих Шиллер</title>
+<meta name="description" content="Личная полка издания: прогресс чтения по сценам, закладки, заметки к актам — всё хранится только в вашем браузере.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Manrope:wght@400;500;700;800&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="mpage" data-page="dnevnik" data-title="Дневник читателя">
+<div class="t-main">
+
+<header class="acthead">
+  <div class="kicker">Lesebuch · личная полка</div>
+  <div class="acthead__grid">
+    <div class="numeral">✎</div>
+    <div>
+      <h1>Дневник читателя</h1>
+      <p class="dek">Всё, что вы отметили и написали, хранится в этом браузере — без аккаунтов, серверов и писем. Ничего не уходит никуда.</p>
+      <div class="facts">
+        <div><span>Всего сцен</span>15</div>
+        <div><span>Сохраняется</span>закладки · отметки · заметки · место прокрутки</div>
+        <div><span>Очистка</span>одна кнопка внизу</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="diary">
+  <div class="panel">
+    <h3>Прогресс</h3>
+    <p class="ui small muted" style="margin-top:0">Отмечайте сцены галочкой внизу каждой сцены — шкала заполнится сама.</p>
+    <div style="display:flex;align-items:baseline;gap:.8rem"><span id="dg-pct" style="font-family:var(--font-display);font-size:3.4rem;line-height:1;color:var(--uri)">0%</span><span class="ui small muted">прочитано</span></div>
+    <div class="meter" id="dg-meter"><i></i></div>
+    <ul class="list">
+      <li><b>Акт I · Буря на озере</b><a href="akt-1.html">4 сцены →</a></li>
+      <li><b>Акт II · Клятва на Рютли</b><a href="akt-2.html">2 сцены →</a></li>
+      <li><b>Акт III · Яблоко</b><a href="akt-3.html">3 сцены →</a></li>
+      <li><b>Акт IV · Пустая улица</b><a href="akt-4.html">3 сцены →</a></li>
+      <li><b>Акт V · Свобода</b><a href="akt-5.html">3 сцены →</a></li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h3>Закладки</h3>
+    <p class="ui small muted" style="margin-top:0">Звёздочка в конце сцены. Возвращайтесь к месту, не ища его заново.</p>
+    <div class="list" id="dg-marks"><p class="empty">Пока пусто.</p></div>
+    <h3 style="margin-top:2rem">Прочитанные сцены</h3>
+    <div class="list" id="dg-done"><p class="empty">Пока пусто.</p></div>
+  </div>
+
+  <div class="panel" style="grid-column:1/-1">
+    <h3>Заметки к актам</h3>
+    <div style="display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:.9rem">
+      <label class="ui small muted" for="dg-actsel">Акту</label>
+      <select id="dg-actsel" style="font-family:var(--font-ui);font-size:.78rem;padding:.45rem .6rem;border:1px solid var(--line);background:var(--paper-2);color:var(--ink)">
+        <option value="akt-1">I · Буря на озере</option>
+        <option value="akt-2">II · Клятва на Рютли</option>
+        <option value="akt-3">III · Яблоко</option>
+        <option value="akt-4">IV · Пустая улица</option>
+        <option value="akt-5">V · Свобода</option>
+      </select>
+      <span id="dg-saved" class="ui small muted"></span>
+    </div>
+    <textarea id="dg-notes" placeholder="Куда смотреть, что спорить, что перечитать…"></textarea>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem">
+      <button class="btn ghost" id="dg-clear">Стереть всё: закладки, отметки, заметки</button>
+      <a class="btn ghost" href="pesa.html">Заметки издателей → «О пьесе»</a>
+    </div>
+  </div>
+</div>
+
+<section class="sec">
+  <div class="sec__head"><h2>Как это устроено</h2><span class="rule"></span><span class="no">Technik</span></div>
+  <div class="split">
+    <article class="text">
+      <p>Четыре ключа в локальном хранилище браузера: настройки чтения (тема, кегль, ширина строки, гарнитура), отметки о прочитанном, закладки и заметки. Пятый — место прокрутки каждой страницы: вернувшись к акту, вы увидите предложение продолжить с того же места.</p>
+      <p>Ничего не отправляется на сервер: страница не делает сетевых запросов, кроме шрифтов. Если открыть издание в другом браузере или в режиме инкогнито — полка будет пустой; это сознательное ограничение, из-за которого дневник остаётся вашим.</p>
+      <p>Горячие клавиши работают на всех страницах: <b>/</b> — поиск, <b>T</b> — тема, <b>←</b> и <b>→</b> — листать акты, <b>Esc</b> — закрыть окно поиска или панель настроек.</p>
+    </article>
+    <aside>
+      <div class="aside moss"><span class="tag">Совет</span><h4>Метод трёх прочтений</h4><p style="margin:0 0 .5rem"><b>1.</b> Пробежать оглавлением всех актов — 15 названий, 4 минуты.</p><p style="margin:0 0 .5rem"><b>2.</b> Прочитать акты III и IV подряд: яблоко и ущелье.</p><p style="margin:0"><b>3.</b> Вернуться к акту II и прочитать речь Штауффахера как политический текст, а не как подготовку к выстрелу.</p></div>
+    </aside>
+  </div>
+</section>
+
+<nav class="pager">
+  <a href="akt-5.html"><small>К тексту</small><strong>← Акт V. Свобода</strong></a>
+  <a class="next" href="home.html"><small>Начало</small><strong>Титул издания →</strong></a>
+</nav>
+
+</div>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
