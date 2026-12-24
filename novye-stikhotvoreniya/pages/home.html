@@ -1,0 +1,300 @@
+<!doctype html>
+<!--@title:Новые стихотворения — Райнер Мария Рильке, двуязычное издание-->
+<!--@desc:Райнер Мария Рильке, «Новые стихотворения» (Neue Gedichte, 1907/1908): немецкие подлинники, новые русские переводы, хроника, комментарий, поиск и полка читателя.-->
+<!--@head-->
+<body data-page="index" data-depth="0">
+<!--@header-->
+
+<style>
+  .rose-wrap { position: relative; display: grid; place-items: center; min-height: 240px }
+  .rose { width: min(340px, 74vw); height: min(340px, 74vw); animation: spin 220s linear infinite }
+  .rose circle, .rose path, .rose line { fill: none; stroke: var(--brass); stroke-width: .8; opacity: .75 }
+  .rose .r2 { stroke: var(--verdigris); opacity: .6 }
+  .rose .petal { fill: rgba(156,122,36,.06); stroke: var(--brass); }
+  @keyframes spin { to { transform: rotate(360deg) } }
+  .plate-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 26px }
+  .btn.big {
+    font-family: var(--mono); text-transform: uppercase; letter-spacing: .16em; font-size: 11px;
+    padding: 15px 22px; text-decoration: none; display: inline-flex; gap: 10px; align-items: center;
+    border: 1px solid var(--ink); background: var(--ink); color: var(--paper-hi); transition: .3s cubic-bezier(.2,.7,.2,1);
+  }
+  .btn.big.alt { background: transparent; color: var(--ink); border-color: var(--rule-strong) }
+  .btn.big:hover { transform: translateY(-2px); box-shadow: var(--shadow-1); background: var(--brass); border-color: var(--brass); color: #fffdf7 }
+  .quote-slide { display: grid; grid-template-columns: 96px minmax(0,1fr); gap: 28px; align-items: start; border-top: 1px solid var(--rule); padding-top: 30px }
+  .quote-slide .avatar { font-family: var(--display); font-size: 74px; line-height: .8; color: var(--brass) }
+  .feature { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,.9fr); gap: 28px }
+  .feature-main {
+    position: relative; text-decoration: none; color: inherit; padding: 34px clamp(20px,3vw,40px);
+    border: 1px solid var(--rule); background:
+      radial-gradient(120% 120% at 100% 0%, rgba(47,95,87,.14), transparent 60%), color-mix(in srgb, var(--card) 76%, transparent);
+    overflow: hidden; transition: .4s cubic-bezier(.2,.7,.2,1);
+  }
+  .feature-main:hover { transform: translateY(-5px); box-shadow: var(--shadow-2); border-color: var(--verdigris) }
+  .feature-main h3 { font-size: clamp(1.9rem,4vw,2.9rem) }
+  .feature-main .excerpt { font-family: var(--display); font-style: italic; font-size: clamp(1.05rem,1.8vw,1.4rem); color: var(--ink-2); line-height: 1.55; margin: 22px 0 0; max-width: 42ch }
+  .feature-side { display: grid; gap: 28px; grid-template-rows: 1fr 1fr }
+  .mini {
+    text-decoration: none; color: inherit; border: 1px solid var(--rule); padding: 22px;
+    background: color-mix(in srgb, var(--card) 60%, transparent); display: grid; gap: 6px; align-content: center;
+    transition: .35s cubic-bezier(.2,.7,.2,1);
+  }
+  .mini:hover { transform: translateX(6px); border-color: var(--brass) }
+  .mini b { font-family: var(--display); font-size: 27px; color: var(--ink); font-weight: 600 }
+  .mini i { font-family: var(--display); font-style: italic; color: var(--ink-faint); font-size: 15px }
+  .mini p { margin: 6px 0 0; font-size: 14.5px; color: var(--ink-soft) }
+  .strip { display: grid; grid-template-columns: repeat(12,1fr); gap: 14px; align-items: end }
+  .strip figure { margin: 0; overflow: hidden; border: 1px solid var(--rule); background: var(--night) }
+  .strip img { transition: transform 1.4s cubic-bezier(.2,.7,.2,1); filter: saturate(.9) }
+  .strip figure:hover img { transform: scale(1.06) }
+  .s-a { grid-column: span 5; aspect-ratio: 3/4 } .s-b { grid-column: span 4; aspect-ratio: 1/1; margin-bottom: 34px }
+  .s-c { grid-column: span 3; aspect-ratio: 3/4 }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit,minmax(158px,1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule) }
+  .fact { background: var(--paper); padding: 18px 16px }
+  .fact b { display: block; font-family: var(--display); font-size: 34px; color: var(--ink); font-weight: 600; line-height: 1 }
+  .fact span { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint) }
+  @media (max-width: 860px) { .feature { grid-template-columns: minmax(0,1fr) } .strip { grid-template-columns: repeat(2,1fr) } .strip > * { grid-column: span 1 !important } }
+  .ded { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(22px,4vw,60px) }
+  .ded > div { border-top: 2px solid var(--brass); padding-top: 22px }
+  .ded > div + div { border-top-color: var(--verdigris) }
+  .ded-line { font-family: var(--display); font-size: clamp(1.5rem,3.2vw,2.5rem); line-height: 1.05; color: var(--ink); margin: 12px 0 14px; letter-spacing: .01em }
+  .ded-small { font-size: 15px; color: var(--ink-soft); max-width: 46ch; margin: 0 }
+  @media (max-width: 760px) { .ded { grid-template-columns: minmax(0,1fr) } }
+</style>
+
+<main>
+  <section class="title-plate">
+    <div class="wrap">
+      <div class="plate">
+        <div class="plate-title">
+          <div class="over"><span class="mono">Rainer Maria Rilke</span><i></i><span class="mono">Insel-Verlag, Leipzig</span></div>
+          <h1 class="mega">Новые<em>стихотворения</em><span class="l2">Neue Gedichte</span></h1>
+          <div class="deute">Париж · Мёдон · Капри · Рим &nbsp;/&nbsp; 1902—1908</div>
+          <div class="plate-actions">
+            <a class="btn big" href="gedichte/der-panther.html">Начать чтение <span aria-hidden="true">→</span></a>
+            <a class="btn big alt" href="inhalt.html">Содержание · 33 текста</a>
+          </div>
+        </div>
+
+        <div class="plate-side">
+          <div class="rose-wrap" data-parallax="-0.05" aria-hidden="true">
+            <svg class="rose" viewBox="0 0 200 200" role="img">
+              <circle cx="100" cy="100" r="94"/>
+              <circle class="r2" cx="100" cy="100" r="70"/>
+              <circle cx="100" cy="100" r="44"/>
+              <circle class="r2" cx="100" cy="100" r="20"/>
+              <g id="petals"></g>
+              <g id="spokes"></g>
+              <circle cx="100" cy="100" r="3" style="fill:var(--brass);stroke:none"/>
+            </svg>
+          </div>
+          <div class="plate-note">
+            <p class="lead">Двухтомник, в котором Рильке перестал описывать себя и начал описывать вещи: фонтан, пантеру, торс, чашу роз. Это читальное издание даёт подлинник и новый перевод строка против строки.</p>
+            <p class="small">Немецкий текст сверен с первым изданием; переводы и комментарий выполнены для настоящего издания.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="incipit" id="incipit">
+        <div class="who">
+          Первая строка<br><button class="btn sm ghost" data-act="next-line" style="margin-top:6px">другая строка</button>
+        </div>
+        <div>
+          <div class="line"></div>
+          <div class="ru"></div>
+        </div>
+      </div>
+
+      <div class="meridian">
+        <svg id="meridian-clock" viewBox="0 0 132 132" role="img" aria-label="Часы меридиана">
+          <circle class="dial-c" cx="66" cy="66" r="58"/>
+          <circle class="dial-c" cx="66" cy="66" r="46" style="opacity:.5"/>
+          <g id="ticks"></g>
+          <line class="hand h" x1="66" y1="66" x2="66" y2="34"/>
+          <line class="hand m" x1="66" y1="66" x2="66" y2="22"/>
+          <line class="hand s" x1="66" y1="66" x2="66" y2="16"/>
+          <circle class="center" cx="66" cy="66" r="2.2"/>
+        </svg>
+        <div class="meridian-txt">
+          <b>Часы меридиана</b>
+          <span class="mono" id="meridian-time">--:--:--</span>
+          <p class="small" style="margin-top:12px;max-width:52ch">«L’Ange du Méridien» — ангел, начерченный на парижской церкви Сен-Сульпис, — стоит на меридиане и размахивает рукой, будто отгоняя нас от себя. Рильке поставил его в один ряд с соборами и розами: тень от его указательного пальца падает на год, на месяц, на час.</p>
+        </div>
+      </div>
+
+      <div class="facts" data-reveal>
+        <div class="fact"><b data-count="33">0</b><span>текста в издании</span></div>
+        <div class="fact"><b data-count="2">0</b><span>тома: 1907 и 1908</span></div>
+        <div class="fact"><b data-count="6">0</b><span>разделов-композиций</span></div>
+        <div class="fact"><b data-count="638">0</b><span>строк подлинника</span></div>
+        <div class="fact"><b data-count="8">0</b><span>текстов обоих томов — с Капри</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="mono">Композиция издания</span>
+          <h2>Шесть разделов,<br>которых у Рильке не было</h2>
+        </div>
+        <p>Ни первый том 1907 года, ни второй 1908-го не делятся на отделы: 73 текста идут единым списком. Здесь они пересобраны по шести темам — чтобы можно было войти сбоку, а не с начала.</p>
+      </div>
+      <div class="cycles">
+        <a class="cycle c-a" href="inhalt.html" style="--accent:#9c7a24">
+          <span class="cnt">07</span><span class="cnum">Раздел I</span>
+          <h3>Вещество</h3><div class="cde">Dinge und Gesichte</div>
+          <ul><li>Римский фонтан</li><li>Карусель</li><li>Мяч</li><li>Будда · Будда в славе</li></ul>
+        </a>
+        <a class="cycle c-b" href="inhalt.html" style="--accent:#8e2f45">
+          <span class="cnt">04</span><span class="cnum">Раздел II</span>
+          <h3>Звери</h3><div class="cde">Die Tiere</div>
+          <ul><li>Пантера</li><li>Газель</li><li>Чёрная кошка</li><li>Леда</li></ul>
+        </a>
+        <a class="cycle c-c" href="inhalt.html" style="--accent:#2f5f57">
+          <span class="cnt">04</span><span class="cnum">Раздел III</span>
+          <h3>Мрамор и предание</h3><div class="cde">Antike und Mythos</div>
+          <ul><li>Ранний Аполлон</li><li>Архаический торс Аполлона</li><li>Критская Артемида</li><li>Орфей. Эвридика. Гермес</li></ul>
+        </a>
+        <a class="cycle c-d" href="inhalt.html" style="--accent:#3c2b46">
+          <span class="cnt">08</span><span class="cnum">Раздел IV</span>
+          <h3>Бедные, святые, мёртвые</h3><div class="cde">Arme, Heilige, Tote</div>
+          <ul><li>Морг</li><li>Святой Себастиан</li><li>Гефсиманский сад</li><li>Иеремия · Алхимик · Слепой</li></ul>
+        </a>
+        <a class="cycle c-e" href="inhalt.html" style="--accent:#b25a2b">
+          <span class="cnt">04</span><span class="cnum">Раздел V</span>
+          <h3>Любящие</h3><div class="cde">Die Liebenden</div>
+          <ul><li>Песня любви</li><li>Детство</li><li>Слепнеющая</li><li>Смерть возлюбленной</li></ul>
+        </a>
+        <a class="cycle c-f" href="inhalt.html" style="--accent:#4b6b2f">
+          <span class="cnt">06</span><span class="cnum">Раздел VI</span>
+          <h3>Сады и страны</h3><div class="cde">Gärten und Länder</div>
+          <ul><li>Чаша роз</li><li>Синяя гортензия</li><li>В чужом парке</li><li>Римская кампанья · Песня о море</li></ul>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="mono">Три входа</span><h2>С чего обычно начинают</h2></div>
+        <p>Пантера — про границу зрения. Торс — про то, что видит в ответ. Орфей — про невозможность обернуться.</p>
+      </div>
+      <div class="feature">
+        <a class="feature-main" href="gedichte/archaischer-torso-apollos.html">
+          <span class="mono">Том II · 1908 · Архаический торс Аполлона</span>
+          <h3>«Du mußt dein Leben ändern»</h3>
+          <p class="excerpt">Мы не знали его неслыханной головы,<br>где зрели, как плоды, две глазные яблки. Но<br>торс его светит ещё, как канделябр…<br><br>ибо нет в нём ни одного места,<br>которое тебя не видит. Ты должен изменить свою жизнь.</p>
+          <span class="mono" style="display:block;margin-top:24px;color:var(--brass)">открыть полностью →</span>
+        </a>
+        <div class="feature-side">
+          <a class="mini" href="gedichte/der-panther.html">
+            <b>Пантера</b><i>Der Panther</i>
+            <p>Ему кажется, что прутьев есть тысячи / и за тысячей прутьев — мира нет.</p>
+          </a>
+          <a class="mini" href="gedichte/orpheus-eurydike-hermes.html">
+            <b>Орфей. Эвридика. Гермес</b><i>Orpheus. Eurydike. Hermes</i>
+            <p>Она была уже корень. — И когда вдруг, неожиданно, бог остановил её…</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="quote-slide" data-reveal>
+        <div class="avatar">«</div>
+        <div>
+          <p class="lead">Я хотел бы просить Вас: не рассуждайте слишком много о вещах, которые должны случиться; самое главное — творить. Всё остальное — дело рук.</p>
+          <p class="small">Из письма Витте Велсбах, Ворпсведе, 1903 — написанного в тот год, когда «Пантера» уже была готова, но ещё не попала в книгу.</p>
+          <div style="margin-top:22px"><a class="btn" href="poetik.html">Что такое вещественная поэзия →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="mono">Widmung</span><h2>Двум людям, без которых книги не было бы</h2></div>
+        <p>Первый том посвящён меценатам, которые выкупили Рильке из долгов и из России; второй — скульптору, который научил его смотреть.</p>
+      </div>
+      <div class="ded">
+        <div>
+          <span class="mono">Neue Gedichte, 1907</span>
+          <p class="ded-line">KARL UND ELISABETH<br>VON DER HEYDT</p>
+          <p class="ded-small">«IN FREUNDSCHAFT» — Карл фон дер Хейдт, вуппертальский текстильный фабрикант и собиратель, платил Рильке ежемесячное содержание с 1902 года; без этого письма-контракта оба тома остались бы в черновиках.</p>
+        </div>
+        <div>
+          <span class="mono">Der Neuen Gedichte anderer Teil, 1908</span>
+          <p class="ded-line">A MON GRAND AMI<br>AUGUSTE RODIN</p>
+          <p class="ded-small">Посвящение сделано в год, когда они разошлись навсегда. Рильке всё равно поставил имя Родена на обложке — единственное имя, которое он признал своим учителем.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="mono">Галерея</span><h2>То, на что это похоже</h2></div>
+        <p>Мрамор, витраж, вода, шерсть, розы — пять материалов, из которых собраны «Новые стихотворения».</p>
+      </div>
+      <div class="strip">
+        <figure class="s-a"><img src="https://images.pexels.com/photos/1202161/pexels-photo-1202161.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800" alt="Мраморный торс античной статуи"></figure>
+        <figure class="s-b"><img src="https://images.pexels.com/photos/14621208/pexels-photo-14621208.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=900" alt="Витраж-розетка собора"></figure>
+        <figure class="s-c"><img src="https://images.pexels.com/photos/39472032/pexels-photo-39472032.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800" alt="Пантера в тени"></figure>
+      </div>
+      <div style="margin-top:24px"><a class="btn ghost" href="galerie.html">Открыть галерею образов →</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="mono">Вы читали</span><h2>Продолжить</h2></div>
+        <p>Издание запоминает, на какой странице вы остановились, — только на этом устройстве, без аккаунтов и серверов.</p>
+      </div>
+      <div class="related" id="recent"></div>
+    </div>
+  </section>
+</main>
+
+<!--@footer-->
+<!--@scripts-->
+<script>
+/* Роза-орнамент: лепестки и спицы генерируются при загрузке */
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  var petals=document.getElementById('petals'), spokes=document.getElementById('spokes'), ticks=document.getElementById('ticks');
+  if(!petals) return;
+  for(var i=0;i<12;i++){
+    var a=i*30*Math.PI/180;
+    var p=document.createElementNS(NS,'path');
+    var x1=100+Math.cos(a)*20, y1=100+Math.sin(a)*20;
+    var x2=100+Math.cos(a)*70, y2=100+Math.sin(a)*70;
+    var c1x=100+Math.cos(a-0.32)*52, c1y=100+Math.sin(a-0.32)*52;
+    var c2x=100+Math.cos(a+0.32)*52, c2y=100+Math.sin(a+0.32)*52;
+    p.setAttribute('d','M'+x1+' '+y1+' Q'+c1x+' '+c1y+' '+x2+' '+y2+' Q'+c2x+' '+c2y+' '+x1+' '+y1);
+    p.setAttribute('class','petal');
+    petals.appendChild(p);
+    var l=document.createElementNS(NS,'line');
+    l.setAttribute('x1',100+Math.cos(a)*70);l.setAttribute('y1',100+Math.sin(a)*70);
+    l.setAttribute('x2',100+Math.cos(a)*94);l.setAttribute('y2',100+Math.sin(a)*94);
+    spokes.appendChild(l);
+  }
+  if(ticks) for(var k=0;k<12;k++){
+    var ang=k*30*Math.PI/180;
+    var t=document.createElementNS(NS,'line');
+    t.setAttribute('x1',66+Math.cos(ang)*52);t.setAttribute('y1',66+Math.sin(ang)*52);
+    t.setAttribute('x2',66+Math.cos(ang)*58);t.setAttribute('y2',66+Math.sin(ang)*58);
+    t.setAttribute('class','tick');
+    ticks.appendChild(t);
+  }
+})();
+</script>
+</body>
+</html>

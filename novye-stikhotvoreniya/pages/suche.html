@@ -1,0 +1,52 @@
+<!doctype html>
+<!--@title:Поиск по «Новым стихотворениям» — Рильке-->
+<!--@desc:Полнотекстовый поиск по немецким подлинникам, русским переводам, комментариям, местам и годам написания.«Новые стихотворения» Рильке.-->
+<!--@head-->
+<body data-page="suche" data-depth="0">
+<!--@header-->
+<main>
+  <section class="wrap">
+    <div class="plate-2">
+      <div>
+        <span class="mono">Два языка · тридцать три текста</span>
+        <h1>Поиск</h1>
+        <p class="sub">Ищет по подлиннику и переводу одновременно.</p>
+      </div>
+      <p class="lead" style="margin:0">Слово можно набрать по-немецки или по-русски: «Pupille», «зрачок», «канделябр», «мрамор», «1907». Результат — строка, в которой слово стоит, и переход к стихотворению.</p>
+    </div>
+
+    <label class="field" style="max-width:none;font-size:19px;padding:16px 20px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="введите слово…" autocomplete="off" autofocus>
+    </label>
+    <div class="filters" style="margin-top:14px">
+      <span class="mono" id="search-info"></span>
+      <span style="flex:1"></span>
+      <button class="chip" data-quick="Auge">Auge · глаз</button>
+      <button class="chip" data-quick="Rose">Rose · роза</button>
+      <button class="chip" data-quick="Dunkel">Dunkel · тьма</button>
+      <button class="chip" data-quick="Париж">Париж</button>
+      <button class="chip" data-quick="Капри">Капри</button>
+      <button class="chip" data-quick="Blick">Blick · взгляд</button>
+    </div>
+
+    <div class="results" id="results"></div>
+
+    <div class="aside-box" style="margin-top:60px">
+      <span class="k">Как это устроено</span>
+      <p style="margin:0">Поиск идёт по встроенной в каждую страницу копии текстов — без сервера и без обращений вовне. Совпадения ищутся построчно: сначала в немецком подлиннике, затем в переводе, потом в комментарии и в датировке.</p>
+    </div>
+  </section>
+</main>
+<!--@footer-->
+<!--@scripts-->
+<script>
+document.querySelectorAll('[data-quick]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var q=document.getElementById('q'); q.value=b.getAttribute('data-quick');
+    q.dispatchEvent(new Event('input')); q.focus();
+  });
+});
+</script>
+</body>
+</html>

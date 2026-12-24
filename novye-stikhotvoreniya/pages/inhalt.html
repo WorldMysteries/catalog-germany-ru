@@ -1,0 +1,55 @@
+<!doctype html>
+<!--@title:Содержание — Новые стихотворения Рильке-->
+<!--@desc:Полное содержание двуязычного издания «Новых стихотворений» Рильке: 33 текста, фильтры по томам и разделам, сортировка по годам и длине.-->
+<!--@head-->
+<body data-page="inhalt" data-depth="0">
+<!--@header-->
+<main>
+  <section class="wrap">
+    <div class="plate-2">
+      <div>
+        <span class="mono">Neue Gedichte 1907 · Der Neuen Gedichte anderer Teil 1908</span>
+        <h1>Содержание</h1>
+        <p class="sub">Тридцать три текста из двух томов — с датой, местом и первой строкой подлинника.</p>
+      </div>
+      <p class="lead" style="margin:0">В книге Рильке порядок строится по годам и по месту написания, а не по темам: за «Ранним Аполлоном» идёт «Песня любви», за нею — библейские переработки, потом соборы, потом звери. Здесь список можно переставить как угодно.</p>
+    </div>
+
+    <div class="filters">
+      <label class="field">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="toc-q" type="search" placeholder="Фильтр: роза, глаз, Париж, marmor…" autocomplete="off">
+      </label>
+      <button class="chip on" data-filter="cycle" data-val="all">Все разделы</button>
+      <button class="chip" data-filter="cycle" data-val="dinge">Вещество</button>
+      <button class="chip" data-filter="cycle" data-val="tiere">Звери</button>
+      <button class="chip" data-filter="cycle" data-val="antike">Мрамор и предание</button>
+      <button class="chip" data-filter="cycle" data-val="heilige">Бедные и мёртвые</button>
+      <button class="chip" data-filter="cycle" data-val="lieben">Любящие</button>
+      <button class="chip" data-filter="cycle" data-val="gaerten">Сады и страны</button>
+      <button class="chip on" data-filter="vol" data-val="all">Оба тома</button>
+      <button class="chip" data-filter="vol" data-val="1">1907</button>
+      <button class="chip" data-filter="vol" data-val="2">1908</button>
+      <span style="flex:1"></span>
+      <label class="mono" for="toc-sort" style="font-size:10px">порядок</label>
+      <select id="toc-sort" class="btn ghost" style="font-family:var(--mono)">
+        <option value="book">как в книге</option>
+        <option value="title">по алфавиту</option>
+        <option value="date">по году написания</option>
+        <option value="short">от коротких к длинным</option>
+      </select>
+      <span class="mono" id="toc-count"></span>
+    </div>
+
+    <div class="plist" id="toc-list"><!--@toc--></div>
+
+    <div class="aside-box" style="margin-top:56px">
+      <span class="k">О порядке</span>
+      <p style="margin:0">Том 1907 года открывается «Früher Apollo» и закрывается «Die Rosenschale»; том 1908 года — «Der Neuen Gedichte anderer Teil», посвящённый Огюсту Родену, — открывается «Archaïscher Torso Apollos», а кончается «Buddha in der Glorie». Оба тома вышли в Insel-Verlag в Лейпциге; печатались в мастерской В. Другулина.</p>
+    </div>
+  </section>
+</main>
+<!--@footer-->
+<!--@scripts-->
+</body>
+</html>

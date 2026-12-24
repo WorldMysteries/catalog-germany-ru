@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="ru" data-theme="paper" data-mode="para">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Святой Себастиан / Sankt Sebastian — Новые стихотворения</title>
+<meta name="description" content="Святой Себастиан (Sankt Sebastian) Райнера Марии Рильке в двуязычном издании: подлинник, новый перевод, дата и место написания, комментарий.">
+<meta name="theme-color" content="#ebe8e1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316191d'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23c8a24a' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23c8a24a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,300;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ng.theme')||'"paper"');if(t==='night')document.documentElement.setAttribute('data-theme','night');var s=JSON.parse(localStorage.getItem('ng.size')||'20');document.documentElement.style.setProperty('--read-size',s+'px');var m=JSON.parse(localStorage.getItem('ng.mode')||'"para"');document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
+<style>
+/* ============================================================
+   НОВЫЕ СТИХОТВОРЕНИЯ — издание Р. М. Рильке
+   Дизайн-система: бумага, чернила, латунь, патина
+   ============================================================ */
+
+:root {
+  --paper: #ebe8e1;
+  --paper-hi: #f7f5f0;
+  --paper-lo: #dedad1;
+  --card: #f4f2ec;
+  --ink: #16191d;
+  --ink-2: #2c3238;
+  --ink-soft: #5b6269;
+  --ink-faint: #8b9197;
+  --rule: rgba(22, 25, 29, 0.14);
+  --rule-strong: rgba(22, 25, 29, 0.3);
+  --brass: #9c7a24;
+  --brass-hi: #c8a24a;
+  --verdigris: #2f5f57;
+  --rose: #8e2f45;
+  --plum: #3c2b46;
+  --night: #11151b;
+
+  --shadow-1: 0 1px 2px rgba(20, 22, 26, 0.06), 0 8px 24px rgba(20, 22, 26, 0.07);
+  --shadow-2: 0 2px 6px rgba(20, 22, 26, 0.1), 0 22px 60px rgba(20, 22, 26, 0.16);
+
+  --display: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+  --read: "Literata", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --read-size: 20px;
+  --measure: 64ch;
+  --gut: clamp(18px, 4vw, 64px);
+  --maxw: 1240px;
+  --hdr-h: 62px;
+}
+
+html[data-theme="night"] {
+  --paper: #101419;
+  --paper-hi: #161b22;
+  --paper-lo: #0b0e12;
+  --card: #171c23;
+  --ink: #e6e2d8;
+  --ink-2: #cbc7bd;
+  --ink-soft: #9aa1a9;
+  --ink-faint: #6d757e;
+  --rule: rgba(230, 226, 216, 0.16);
+  --rule-strong: rgba(230, 226, 216, 0.34);
+  --brass: #c9a24c;
+  --brass-hi: #e0bd6b;
+  --verdigris: #7fc0b2;
+  --rose: #d588a0;
+  --night: #0b0e12;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5), 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-2: 0 2px 8px rgba(0, 0, 0, 0.6), 0 26px 70px rgba(0, 0, 0, 0.55);
+}
+
+* { box-sizing: border-box }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  *, *::before, *::after { animation-duration: .001s !important; transition-duration: .001s !important }
+}
+
+body {
+  margin: 0;
+  font-family: var(--read);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-2);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(120% 90% at 82% -10%, rgba(200, 162, 74, 0.16), transparent 58%),
+    radial-gradient(90% 70% at 8% 4%, rgba(47, 95, 87, 0.12), transparent 62%),
+    linear-gradient(178deg, var(--paper-hi) 0%, var(--paper) 46%, var(--paper-lo) 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+  transition: background-color .5s ease, color .5s ease;
+}
+
+/* зерно бумаги */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.32'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+html[data-theme="night"] body::before { mix-blend-mode: screen; opacity: .22 }
+main { position: relative; z-index: 1 }
+
+::selection { background: rgba(156, 122, 36, .28) }
+img { max-width: 100%; display: block }
+a { color: inherit }
+
+/* ---------- каркас ---------- */
+.wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gut) }
+.narrow { max-width: 880px }
+.rule { height: 1px; background: var(--rule); border: 0; margin: 0 }
+.skip {
+  position: absolute; left: -9999px; top: 0; z-index: 99;
+  background: var(--ink); color: var(--paper-hi); padding: 10px 16px; font-family: var(--mono); font-size: 12px
+}
+.skip:focus { left: 8px; top: 8px }
+
+/* ---------- типографика ---------- */
+.kicker, .mono, .meta {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+h1, h2, h3, h4, .display {
+  font-family: var(--display);
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.03;
+  letter-spacing: -0.012em;
+  margin: 0;
+}
+h1 { font-size: clamp(2.6rem, 6.4vw, 5.2rem); font-weight: 500 }
+h2 { font-size: clamp(1.9rem, 3.6vw, 3rem) }
+h3 { font-size: clamp(1.4rem, 2.2vw, 2rem) }
+.italic { font-style: italic }
+.lead { font-size: clamp(1.05rem, 1.5vw, 1.3rem); line-height: 1.66; color: var(--ink-2) }
+.small { font-size: 14px; color: var(--ink-soft) }
+.de-line { font-family: var(--display); font-style: italic }
+.drop {
+  font-family: var(--display); font-size: 3.4em; line-height: .72; float: left;
+  padding: .06em .12em 0 0; color: var(--brass); font-weight: 600;
+}
+.pull {
+  font-family: var(--display); font-size: clamp(1.5rem, 3.2vw, 2.5rem); line-height: 1.18;
+  font-style: italic; color: var(--ink); border-left: 2px solid var(--brass);
+  padding: .1em 0 .1em 1em; margin: 1.6em 0;
+}
+.pull cite { display: block; font-size: 11px; font-family: var(--mono); font-style: normal;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint); margin-top: .9em }
+
+/* ---------- верхняяprogress ---------- */
+#progress {
+  position: fixed; inset: 0 auto auto 0; height: 2px; width: 0%; z-index: 60;
+  background: linear-gradient(90deg, var(--verdigris), var(--brass) 60%, var(--rose));
+  transition: width .12s linear;
+}
+
+/* ---------- шапка ---------- */
+.site-head {
+  position: sticky; top: 0; z-index: 50;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  transition: background .35s ease, border-color .35s ease, backdrop-filter .35s;
+}
+.site-head.stuck { background: color-mix(in srgb, var(--paper-hi) 88%, transparent); backdrop-filter: blur(9px) saturate(1.2); border-bottom-color: var(--rule) }
+.head-in { display: flex; align-items: center; gap: 22px; height: var(--hdr-h) }
+.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; margin-right: auto }
+.brand b { font-family: var(--display); font-weight: 600; font-size: 19px; letter-spacing: .01em; color: var(--ink) }
+.brand span { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-faint) }
+.nav { display: flex; align-items: center; gap: 2px; flex-wrap: wrap }
+.nav a {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .13em; text-transform: uppercase;
+  text-decoration: none; color: var(--ink-soft); padding: 8px 10px; border-radius: 2px; position: relative;
+  transition: color .25s, background .25s;
+}
+.nav a::after {
+  content: ""; position: absolute; left: 10px; right: 10px; bottom: 4px; height: 1px;
+  background: var(--brass); transform: scaleX(0); transform-origin: left; transition: transform .3s ease;
+}
+.nav a:hover { color: var(--ink) }
+.nav a:hover::after, .nav a[aria-current]::after { transform: scaleX(1) }
+.nav a[aria-current] { color: var(--ink) }
+.head-tools { display: flex; gap: 6px; align-items: center }
+
+.btn {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+  background: transparent; color: var(--ink-2); border: 1px solid var(--rule-strong);
+  padding: 7px 11px; border-radius: 2px; cursor: pointer;
+  transition: background .22s, color .22s, border-color .22s, transform .22s;
+}
+.btn:hover { background: var(--ink); color: var(--paper-hi); border-color: var(--ink); transform: translateY(-1px) }
+.btn:active { transform: translateY(0) }
+.btn[aria-pressed="true"], .btn.on { background: var(--brass); border-color: var(--brass); color: #fffdf6 }
+html[data-theme="night"] .btn:hover { background: var(--ink); color: var(--night) }
+.btn.ghost { border-color: var(--rule) }
+.btn.sm { padding: 5px 8px; font-size: 10px }
+:where(a, button, [tabindex]):focus-visible { outline: 2px solid var(--brass); outline-offset: 3px }
+
+/* сегментированный переключатель */
+.seg { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 2px; overflow: hidden }
+.seg button {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
+  border: 0; background: transparent; color: var(--ink-soft); padding: 7px 10px; cursor: pointer;
+  transition: background .22s, color .22s;
+}
+.seg button + button { border-left: 1px solid var(--rule) }
+.seg button:hover { color: var(--ink); background: rgba(156, 122, 36, .1) }
+.seg button.on { background: var(--ink); color: var(--paper-hi) }
+
+/* ---------- подвал ---------- */
+.site-foot { border-top: 1px solid var(--rule); margin-top: 110px; padding: 44px 0 60px }
+.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 34px }
+.foot-grid h4 { font-size: 15px; letter-spacing: .01em; margin-bottom: 12px }
+.foot-links { display: grid; gap: 7px }
+.foot-links a { text-decoration: none; font-size: 15px; color: var(--ink-soft); transition: color .2s, padding-left .2s }
+.foot-links a:hover { color: var(--brass); padding-left: 6px }
+.colophon { font-family: var(--mono); font-size: 10.5px; line-height: 2; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-faint) }
+
+/* ---------- заглавный разворот ---------- */
+.title-plate { position: relative; padding: 4vh 0 2vh }
+.plate {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(24px, 5vw, 70px); align-items: end;
+}
+.plate-title { position: relative }
+.plate-title .over { display: flex; align-items: center; gap: 14px; margin-bottom: 26px }
+.plate-title .over i { flex: 1; height: 1px; background: var(--rule-strong); display: block }
+.mega {
+  font-family: var(--display); font-weight: 500; font-size: clamp(3rem, 8.6vw, 7.4rem);
+  line-height: .92; letter-spacing: -.025em; color: var(--ink); margin: 0;
+}
+.mega em { font-style: italic; color: var(--brass); display: block; font-size: .42em; letter-spacing: .02em; margin-top: .5em; line-height: 1.1 }
+.mega .l2 { display: block; padding-left: .8em; color: var(--verdigris) }
+.deute { font-family: var(--mono); font-size: clamp(10px, 1.1vw, 12px); letter-spacing: .42em; text-transform: uppercase; color: var(--ink-faint); margin-top: 26px }
+.plate-side { padding-bottom: 10px }
+.plate-note { border-left: 2px solid var(--brass); padding-left: 18px }
+.plate-note p { margin: 0 0 14px }
+.plate-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin-top: 28px }
+.stat { padding: 14px 12px; background: color-mix(in srgb, var(--card) 70%, transparent); border: 1px solid var(--rule) }
+.stat b { display: block; font-family: var(--display); font-size: 30px; color: var(--ink); font-weight: 600; line-height: 1 }
+.stat span { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint) }
+
+/* инципит-рулетка */
+.incipit {
+  margin-top: clamp(38px, 7vh, 82px); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  padding: 30px 0; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 26px; align-items: center;
+}
+.incipit .who { font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint) }
+.incipit .who a { color: var(--brass); text-decoration: none; display: inline-block; margin-top: 8px; font-size: 11px }
+.incipit .who a:hover { text-decoration: underline }
+.incipit .line {
+  font-family: var(--display); font-size: clamp(1.5rem, 3.4vw, 2.6rem); line-height: 1.14; font-style: italic; color: var(--ink);
+  min-height: 1.14em;
+}
+.incipit .line span { display: block; animation: lineIn .75s cubic-bezier(.2,.7,.2,1) both }
+.incipit .ru { font-family: var(--read); font-size: 15px; color: var(--ink-soft); margin-top: 10px; font-style: normal }
+@keyframes lineIn { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+
+/* меридиан (живые часы) */
+.meridian { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 24px; align-items: center; margin-top: 40px }
+.meridian svg { width: 132px; height: 132px; overflow: visible }
+.meridian .dial-c { fill: none; stroke: var(--rule-strong); stroke-width: 1 }
+.meridian .tick { stroke: var(--ink-faint); stroke-width: 1 }
+.meridian .hand { stroke: var(--brass); stroke-width: 1.6; transform-origin: 66px 66px }
+.meridian .hand.s { stroke: var(--verdigris); stroke-width: 1; opacity: .8 }
+.meridian .center { fill: var(--ink) }
+.meridian-txt b { font-family: var(--display); font-size: 22px; display: block; color: var(--ink); font-weight: 600 }
+
+/* ---------- секции ---------- */
+.section { padding-top: clamp(64px, 10vh, 128px) }
+.sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--rule); padding-bottom: 16px; margin-bottom: 34px; flex-wrap: wrap }
+.sec-head h2 { max-width: 22ch }
+.sec-head .num { font-family: var(--display); font-size: clamp(2.4rem, 5vw, 4rem); color: color-mix(in srgb, var(--brass) 55%, transparent); line-height: .8 }
+.sec-head p { max-width: 46ch; margin: 0; font-size: 15.5px; color: var(--ink-soft) }
+
+/* cycle cards (асимметричные, не «3 в ряд») */
+.cycles { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px }
+.cycle {
+  position: relative; display: block; text-decoration: none; color: inherit;
+  border: 1px solid var(--rule); background: color-mix(in srgb, var(--card) 78%, transparent);
+  padding: 22px 22px 26px; overflow: hidden;
+  transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s, border-color .4s;
+}
+.cycle::after {
+  content: ""; position: absolute; inset: auto 0 0 0; height: 2px; background: var(--accent, var(--brass));
+  transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+.cycle:hover { transform: translateY(-4px); box-shadow: var(--shadow-1); border-color: var(--rule-strong) }
+.cycle:hover::after { transform: scaleX(1) }
+.cycle .cnum { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; color: var(--accent, var(--brass)); text-transform: uppercase }
+.cycle h3 { margin: 10px 0 4px; font-size: 27px }
+.cycle .cde { font-family: var(--display); font-style: italic; color: var(--ink-faint); font-size: 15px; margin-bottom: 12px }
+.cycle ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px }
+.cycle li { font-size: 14.5px; color: var(--ink-soft); display: flex; gap: 8px }
+.cycle li::before { content: "·"; color: var(--accent, var(--brass)) }
+.cycle .cnt { position: absolute; top: 18px; right: 20px; font-family: var(--display); font-size: 40px; color: color-mix(in srgb, var(--accent, var(--brass)) 34%, transparent); line-height: 1 }
+.c-a { grid-column: span 7 } .c-b { grid-column: span 5 } .c-c { grid-column: span 5 }
+.c-d { grid-column: span 7 } .c-e { grid-column: span 6 } .c-f { grid-column: span 6 }
+@media (max-width: 860px) { .cycles > * { grid-column: span 12 !important } }
+
+/* ---------- список стихотворений ---------- */
+.plist { border-top: 1px solid var(--rule) }
+.prow {
+  display: grid; grid-template-columns: 54px minmax(0, 2.1fr) minmax(0, 1.5fr) minmax(0, 1fr) 96px;
+  gap: 16px; align-items: baseline; padding: 16px 6px; border-bottom: 1px solid var(--rule);
+  text-decoration: none; color: inherit; position: relative;
+  transition: background .28s ease, padding-left .28s ease;
+}
+.prow:hover { background: color-mix(in srgb, var(--brass) 8%, transparent); padding-left: 16px }
+.prow .n { font-family: var(--mono); font-size: 11px; color: var(--ink-faint); letter-spacing: .1em }
+.prow .t { font-family: var(--display); font-size: 24px; color: var(--ink); line-height: 1.1 }
+.prow .t em { display: block; font-family: var(--display); font-style: italic; font-size: 14px; color: var(--ink-faint); letter-spacing: .01em }
+.prow .i { font-size: 14px; color: var(--ink-soft); font-style: italic; font-family: var(--display); font-size: 17px }
+.prow .d { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint) }
+.prow .go { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); text-align: right; opacity: 0; transform: translateX(-6px); transition: .28s }
+.prow:hover .go { opacity: 1; transform: none }
+.prow.read { background: color-mix(in srgb, var(--verdigris) 9%, transparent) }
+@media (max-width: 900px) {
+  .prow { grid-template-columns: 40px minmax(0, 1fr); gap: 6px }
+  .prow .i, .prow .go { grid-column: 2 } .prow .d { grid-column: 2 }
+}
+
+/* фильтры */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 26px }
+.field { display: flex; align-items: center; gap: 10px; border: 1px solid var(--rule-strong); padding: 8px 12px; background: var(--paper-hi); flex: 1 1 260px; max-width: 420px }
+.field svg { flex: none; opacity: .5 }
+.field input { border: 0; background: transparent; font-family: var(--read); font-size: 16px; width: 100%; color: var(--ink); outline: none }
+.field input::placeholder { color: var(--ink-faint); font-style: italic }
+.chip {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .13em; text-transform: uppercase; cursor: pointer;
+  border: 1px solid var(--rule); background: transparent; color: var(--ink-soft); padding: 7px 11px; border-radius: 999px;
+  transition: .24s;
+}
+.chip:hover { border-color: var(--ink-soft); color: var(--ink) }
+.chip.on { background: var(--ink); border-color: var(--ink); color: var(--paper-hi) }
+.chip i { font-style: normal; opacity: .55; margin-left: 6px }
+
+/* ---------- страница стихотворения ---------- */
+.poem-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr) 240px; gap: clamp(22px, 4vw, 56px); padding-top: 30px }
+@media (max-width: 1080px) { .poem-layout { grid-template-columns: minmax(0, 1fr) 220px } .rail-l { display: none } }
+@media (max-width: 780px) { .poem-layout { grid-template-columns: minmax(0, 1fr) } .rail-r { position: static; margin-top: 44px; border-top: 1px solid var(--rule); padding-top: 22px } .rail-r dl { grid-template-columns: 1fr; gap: 22px } }
+.rail-l, .rail-r { position: sticky; top: calc(var(--hdr-h) + 26px); align-self: start }
+.rail-l dl, .rail-r dl { margin: 0; display: grid; gap: 16px }
+.rail-l dt, .rail-r dt { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 3px }
+.rail-l dd, .rail-r dd { margin: 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5 }
+.rail-r .note { font-size: 14px; line-height: 1.62; color: var(--ink-soft); border-top: 1px solid var(--rule); padding-top: 14px }
+
+.poem-bar {
+  position: sticky; top: var(--hdr-h); z-index: 30;
+  display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+  padding: 10px 0; border-bottom: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px);
+}
+.poem-bar .grow { flex: 1 }
+.stepper { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft) }
+
+.poem-head { padding: 46px 0 8px }
+.poem-head .num-line { display: flex; align-items: center; gap: 14px; margin-bottom: 18px }
+.poem-head .num-line .big { font-family: var(--display); font-size: 15px; color: var(--brass) }
+.poem-head h1 { font-size: clamp(2.2rem, 5.4vw, 4.2rem); font-weight: 500 }
+.poem-head .de { font-family: var(--display); font-style: italic; font-size: clamp(1.1rem, 2.2vw, 1.6rem); color: var(--ink-soft); margin-top: 8px }
+.poem-head .sub { font-family: var(--mono); font-size: 10.5px; letter-spacing: .17em; text-transform: uppercase; color: var(--ink-faint); margin-top: 14px }
+
+.reading { max-width: var(--measure); padding: 30px 0 20px }
+.stanza { margin: 0 0 1.7em; position: relative }
+.bi { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(14px, 3vw, 40px) }
+html[data-mode="ru"] .bi { grid-template-columns: minmax(0, 1fr) }
+html[data-mode="ru"] .de-col { display: none }
+html[data-mode="de"] .ru-col { display: none }
+html[data-mode="de"] .bi { grid-template-columns: minmax(0, .9fr) }
+@media (max-width: 700px) {
+  html:not([data-mode="ru"]):not([data-mode="de"]) .bi { grid-template-columns: minmax(0, 1fr) }
+  html:not([data-mode="ru"]):not([data-mode="de"]) .de-col { order: 2; border-left: 1px solid var(--rule); padding-left: 14px }
+}
+.de-col p, .ru-col p { margin: 0 0 1.4em }
+.de-col p:last-child, .ru-col p:last-child { margin-bottom: 0 }
+.de-col { font-family: var(--display); font-size: calc(var(--read-size) * .82); line-height: 1.5; color: var(--ink-faint); font-style: normal; border-left: 1px solid var(--rule); padding-left: clamp(10px, 2vw, 18px) }
+.ru-col { font-family: var(--read); font-size: var(--read-size); line-height: 1.78; color: var(--ink); font-variant-numeric: oldstyle-nums }
+.ru-col p > span.line { display: block; cursor: pointer; border-radius: 2px; padding: 0 4px; margin: 0 -4px; transition: background .2s, color .2s }
+.ru-col p > span.line:hover { background: rgba(156, 122, 36, .12) }
+.ru-col p > span.line.marked { background: rgba(142, 47, 69, .12); box-shadow: inset 2px 0 0 var(--rose) }
+.de-col p > span.line:hover { color: var(--ink-2) }
+.numbers .stanza::before {
+  content: attr(data-n); position: absolute; left: -3.4em; top: .15em;
+  font-family: var(--mono); font-size: 9.5px; color: var(--ink-faint); letter-spacing: .06em;
+}
+@media (max-width: 1080px) { .numbers .stanza::before { display: none } }
+
+.poem-foot { border-top: 1px solid var(--rule); margin-top: 48px; padding: 26px 0 8px }
+.prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 20px }
+.pn {
+  text-decoration: none; border: 1px solid var(--rule); padding: 18px 20px; display: grid; gap: 6px;
+  background: color-mix(in srgb, var(--card) 60%, transparent); transition: .35s cubic-bezier(.2,.7,.2,1);
+}
+.pn:hover { transform: translateY(-3px); box-shadow: var(--shadow-1); border-color: var(--brass) }
+.pn .k { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-faint) }
+.pn .v { font-family: var(--display); font-size: 22px; color: var(--ink); line-height: 1.15 }
+.pn.next { text-align: right }
+.pn.empty { opacity: .35; pointer-events: none }
+
+.related { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 26px }
+.rel {
+  text-decoration: none; border-top: 2px solid var(--brass); padding: 12px 2px 0; display: block;
+  transition: transform .3s ease;
+}
+.rel:hover { transform: translateY(-3px) }
+.rel b { display: block; font-family: var(--display); font-size: 19px; color: var(--ink); font-weight: 600 }
+.rel span { font-family: var(--display); font-style: italic; font-size: 14px; color: var(--ink-faint); display: block; margin-top: 3px }
+
+/* ---------- эссе / читальный текст ---------- */
+.article { max-width: 700px; font-size: 18px; line-height: 1.78 }
+.article.wide { max-width: 780px }
+.article p { margin: 0 0 1.35em }
+.article h2 { margin: 2.2em 0 .5em }
+.article h3 { margin: 2em 0 .4em }
+.article a { color: var(--brass); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--brass) 40%, transparent) }
+.article a:hover { color: var(--ink); border-color: var(--ink) }
+.article ul { padding-left: 1.2em }
+.article li { margin-bottom: .5em }
+.aside-box {
+  border: 1px solid var(--rule); background: color-mix(in srgb, var(--card) 72%, transparent);
+  padding: 20px 22px; margin: 2em 0; font-size: 15.5px; line-height: 1.66; color: var(--ink-soft);
+}
+.aside-box .k { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--brass); display: block; margin-bottom: 8px }
+.cols2 { columns: 2; column-gap: 40px; max-width: 860px }
+@media (max-width: 760px) { .cols2 { columns: 1 } }
+
+/* ---------- анатомия сонета ---------- */
+.anatomy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 50px); align-items: start }
+@media (max-width: 860px) { .anatomy { grid-template-columns: minmax(0, 1fr) } }
+.ana-line { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; padding: 7px 8px; cursor: default; border-radius: 2px; transition: background .25s }
+.ana-line:hover, .ana-line.on { background: color-mix(in srgb, var(--brass) 15%, transparent) }
+.ana-line .rn { font-family: var(--mono); font-size: 10px; color: var(--ink-faint); padding-top: 5px }
+.ana-line .tx { font-family: var(--display); font-style: italic; font-size: 19px; color: var(--ink); line-height: 1.3 }
+.ana-line .rl { font-size: 13px; color: var(--ink-soft); max-height: 0; overflow: hidden; opacity: 0; transition: max-height .4s ease, opacity .4s, margin .4s }
+.ana-line.on .rl { max-height: 200px; opacity: 1; margin-top: 8px }
+.ana-info { border-left: 2px solid var(--brass); padding-left: 20px; position: sticky; top: 110px }
+.ana-info h4 { font-size: 21px; margin-bottom: 8px }
+.rhyme { display: flex; gap: 8px; margin-top: 14px; font-family: var(--mono); font-size: 12px; letter-spacing: .1em }
+.rhyme b { color: var(--brass) }
+
+/* ---------- хроника ---------- */
+.tl { position: relative; padding-left: 34px }
+.tl::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 1px; background: var(--rule-strong) }
+.tl-year { position: relative; margin-bottom: 46px }
+.tl-year::before {
+  content: ""; position: absolute; left: -31px; top: 12px; width: 11px; height: 11px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--brass); transition: .4s;
+}
+.tl-year:hover::before { background: var(--brass); transform: scale(1.25) }
+.tl-year > .y { font-family: var(--display); font-size: clamp(2rem, 4vw, 3.2rem); color: var(--ink); line-height: 1; font-weight: 600 }
+.tl-year > .place { font-family: var(--mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--verdigris); margin: 6px 0 12px }
+.tl-year p { max-width: 62ch; margin: 0 0 12px; font-size: 15.5px; color: var(--ink-soft) }
+.tl-events { display: grid; gap: 8px; margin-top: 10px }
+.tl-event { display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 14px; border-top: 1px solid var(--rule); padding-top: 8px }
+.tl-event .dd { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; color: var(--ink-faint); padding-top: 3px }
+.tl-event .ev { font-size: 15px; color: var(--ink-2) }
+.tl-event .ev a { color: var(--brass); text-decoration: none }
+.tl-event .ev a:hover { text-decoration: underline }
+.bars { display: grid; gap: 12px; margin: 20px 0 4px }
+.bar { display: grid; grid-template-columns: 118px minmax(0, 1fr) 44px; gap: 12px; align-items: center; font-family: var(--mono); font-size: 11px; color: var(--ink-soft) }
+.bar .track { height: 12px; background: color-mix(in srgb, var(--ink) 7%, transparent); position: relative; overflow: hidden }
+.bar .fill { position: absolute; inset: 0 auto 0 0; width: 0; background: linear-gradient(90deg, var(--verdigris), var(--brass)); transition: width 1.1s cubic-bezier(.2,.7,.2,1) }
+.bar.in .fill { width: var(--w) }
+
+/* ---------- галерея ---------- */
+.gal { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px }
+.gitem { position: relative; overflow: hidden; border: 1px solid var(--rule); background: var(--night); cursor: zoom-in; display: block; padding: 0; text-align: left; width: 100% }
+.gitem img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.2,.7,.2,1), opacity .8s, filter .6s; opacity: .92 }
+.gitem:hover img { transform: scale(1.05); opacity: 1; filter: saturate(1.08) }
+.gitem figcaption {
+  position: absolute; inset: auto 0 0 0; padding: 44px 16px 14px; color: #f4f1ea;
+  background: linear-gradient(to top, rgba(9,11,14,.86), transparent);
+  font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase;
+}
+.gitem figcaption b { display: block; font-family: var(--display); font-size: 19px; letter-spacing: 0; text-transform: none; margin-bottom: 4px; font-weight: 600 }
+.g1 { grid-column: span 7; aspect-ratio: 4/3 } .g2 { grid-column: span 5; aspect-ratio: 3/4 }
+.g3 { grid-column: span 4; aspect-ratio: 1/1 } .g4 { grid-column: span 4; aspect-ratio: 1/1 }
+.g5 { grid-column: span 4; aspect-ratio: 1/1 } .g6 { grid-column: span 6; aspect-ratio: 3/2 }
+.g7 { grid-column: span 6; aspect-ratio: 3/2 } .g8 { grid-column: span 5; aspect-ratio: 4/3 }
+.g9 { grid-column: span 7; aspect-ratio: 16/10 }
+@media (max-width: 800px) { .gal > * { grid-column: span 12 !important; aspect-ratio: 3/2 !important } }
+.lightbox {
+  position: fixed; inset: 0; z-index: 90; background: rgba(8, 10, 13, .94); display: none;
+  place-items: center; padding: 4vh 4vw; cursor: zoom-out;
+}
+.lightbox.open { display: grid }
+.lightbox img { max-height: 82vh; width: auto; box-shadow: var(--shadow-2) }
+.lightbox .cap { color: #e9e5da; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; margin-top: 14px; text-align: center }
+
+/* ---------- полка ---------- */
+.shelf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 16px }
+.book {
+  position: relative; border: 1px solid var(--rule); background: color-mix(in srgb, var(--card) 74%, transparent);
+  padding: 18px 18px 16px; display: grid; gap: 8px; text-decoration: none; color: inherit; transition: .35s cubic-bezier(.2,.7,.2,1);
+}
+.book:hover { transform: translateY(-4px); box-shadow: var(--shadow-1); border-color: var(--brass) }
+.book b { font-family: var(--display); font-size: 22px; color: var(--ink); font-weight: 600; line-height: 1.1 }
+.book em { font-family: var(--display); font-style: italic; font-size: 14px; color: var(--ink-faint) }
+.book .prog { height: 3px; background: color-mix(in srgb, var(--ink) 10%, transparent) }
+.book .prog i { display: block; height: 100%; background: var(--verdigris); width: var(--p, 0%) }
+.book .x { position: absolute; top: 8px; right: 8px; border: 0; background: transparent; color: var(--ink-faint); cursor: pointer; font-size: 15px; font-family: var(--mono) }
+.book .x:hover { color: var(--rose) }
+.quotes { display: grid; gap: 12px }
+.quote { border-left: 2px solid var(--rose); padding-left: 16px }
+.quote p { margin: 0 0 4px; font-family: var(--display); font-style: italic; font-size: 20px; color: var(--ink) }
+.quote span { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint) }
+.empty-state { border: 1px dashed var(--rule-strong); padding: 40px 24px; text-align: center; color: var(--ink-soft) }
+.empty-state b { font-family: var(--display); font-size: 26px; color: var(--ink); display: block; margin-bottom: 8px; font-weight: 500 }
+
+/* ---------- поиск ---------- */
+.results { display: grid; gap: 14px; margin-top: 8px }
+.res { border: 1px solid var(--rule); padding: 16px 18px; text-decoration: none; color: inherit; display: grid; gap: 6px; transition: .3s }
+.res:hover { border-color: var(--brass); background: color-mix(in srgb, var(--brass) 7%, transparent); transform: translateY(-2px) }
+.res b { font-family: var(--display); font-size: 22px; color: var(--ink); font-weight: 600 }
+.res .hit { font-size: 15px; color: var(--ink-soft) }
+.res mark { background: rgba(156, 122, 36, .3); color: inherit; padding: 0 2px }
+.res .where { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint) }
+
+/* ---------- заставка страницы ---------- */
+.plate-2 { padding: clamp(40px, 8vh, 90px) 0 10px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: clamp(20px, 5vw, 60px); align-items: end }
+@media (max-width: 900px) { .plate-2 { grid-template-columns: minmax(0, 1fr) } }
+.plate-2 h1 { font-size: clamp(2.4rem, 6vw, 4.6rem) }
+.plate-2 .sub { font-family: var(--display); font-style: italic; font-size: clamp(1.1rem, 2vw, 1.5rem); color: var(--ink-soft); margin-top: 10px }
+
+/* ---------- появления ---------- */
+[data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1) }
+[data-reveal].in { opacity: 1; transform: none }
+[data-reveal][data-d="1"] { transition-delay: .09s } [data-reveal][data-d="2"] { transition-delay: .18s }
+[data-reveal][data-d="3"] { transition-delay: .27s } [data-reveal][data-d="4"] { transition-delay: .36s }
+[data-reveal][data-d="5"] { transition-delay: .45s } [data-reveal][data-d="6"] { transition-delay: .54s }
+
+/* ---------- уведомления ---------- */
+#toast {
+  position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); z-index: 80;
+  background: var(--ink); color: var(--paper-hi); font-family: var(--mono); font-size: 11px;
+  letter-spacing: .14em; text-transform: uppercase; padding: 12px 18px; border-radius: 2px;
+  opacity: 0; pointer-events: none; transition: .35s cubic-bezier(.2,.7,.2,1); box-shadow: var(--shadow-2);
+}
+#toast.on { opacity: 1; transform: translate(-50%, 0) }
+
+/* ---------- адаптив ---------- */
+@media (max-width: 780px) {
+  .plate { grid-template-columns: minmax(0, 1fr) }
+  .foot-grid { grid-template-columns: 1fr }
+  .incipit { grid-template-columns: minmax(0, 1fr) }
+  .meridian { grid-template-columns: 100px minmax(0, 1fr) }
+  .meridian svg { width: 100px; height: 100px }
+  .nav { display: none }
+  .nav.open { display: flex; position: absolute; top: var(--hdr-h); left: 0; right: 0; flex-direction: column; align-items: stretch;
+    background: var(--paper-hi); border-bottom: 1px solid var(--rule); padding: 10px var(--gut) 18px; gap: 0 }
+  .nav.open a { padding: 12px 0; border-bottom: 1px solid var(--rule) }
+  .burger { display: inline-flex !important }
+}
+.burger { display: none; border: 1px solid var(--rule-strong); background: transparent; padding: 8px 10px; cursor: pointer; color: var(--ink) }
+
+@media print {
+  body::before, .site-head, .site-foot, .poem-bar, .rail-r, #toast, #progress { display: none !important }
+  .poem-layout { display: block }
+  .ru-col { font-size: 12pt }
+  body { background: #fff; color: #000 }
+}
+
+/* плавное появление строф при прокрутке (только если работает JS) */
+.js-anim .reading .vs { opacity: 0; transform: translateY(14px); transition: opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1) }
+.js-anim .reading .vs.in { opacity: 1; transform: none }
+@media (prefers-reduced-motion: reduce) { .js-anim .reading .vs { opacity: 1; transform: none } }
+
+</style>
+</head>
+<body data-page="sankt-sebastian" data-depth="1">
+<a class="skip" href="#text">К тексту стихотворения</a>
+<div id="progress"></div>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html"><b>Neue Gedichte</b><span>R. M. Rilke · 1907/1908</span></a>
+    <nav class="nav" aria-label="Разделы издания">
+      <a href="../">Титул</a>
+      <a href="../inhalt.html" aria-current="page">Содержание</a>
+      <a href="../poetik.html">Вещество стиха</a>
+      <a href="../chronik.html">Хроника</a>
+      <a href="../galerie.html">Галерея</a>
+      <a href="../suche.html">Поиск</a>
+      <a href="../regal.html">Полка</a>
+      <a href="../quellen.html">Издание</a>
+    </nav>
+    <div class="head-tools">
+      <button class="btn ghost sm" data-act="theme" aria-pressed="false"><span>Бумага</span></button>
+      <button class="btn sm" data-act="shelf-toggle" onclick="location.href='../regal.html'">Полка · <b data-shelf-count>00</b></button>
+      <button class="burger" data-act="burger" aria-label="Меню">≡</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="wrap">
+  <div class="poem-bar">
+    <span class="mono">IV. Бедные, святые, мёртвые</span>
+    <span class="seg" role="group" aria-label="Режим отображения">
+      <button data-mode-btn="para" class="on">Параллельно</button>
+      <button data-mode-btn="ru">Только перевод</button>
+      <button data-mode-btn="de">Только подлинник</button>
+    </span>
+    <span class="stepper">
+      <button class="btn sm size" data-d="-1" aria-label="Мельче">−</button>
+      <span data-size-out>20</span>
+      <button class="btn sm size" data-d="1" aria-label="Крупнее">+</button>
+    </span>
+    <button class="btn sm" data-act="theme" aria-pressed="false"><span>Бумага</span></button>
+    <span class="grow"></span>
+    <button class="btn sm" data-act="shelf" data-slug="sankt-sebastian" aria-pressed="false"><span class="lab">В полку</span></button>
+    <button class="btn sm ghost" onclick="window.print()">Печать</button>
+  </div>
+
+  <div class="poem-layout">
+    <aside class="rail-l">
+      <dl>
+        <div><dt>Том</dt><dd>Neue Gedichte, 1907</dd></div>
+        <div><dt>Раздел издания</dt><dd>IV. Бедные, святые, мёртвые<br><span class="mono" style="font-size:9.5px">Arme, Heilige, Tote</span></dd></div>
+        <div><dt>Написано</dt><dd>Мёдон, зима 1905/1906</dd></div>
+        
+        <div><dt>Строк</dt><dd>13 · ~1 мин чтения</dd></div>
+      </dl>
+    </aside>
+
+    <article id="text" data-slug="sankt-sebastian">
+      <div class="poem-head">
+        <div class="num-line"><span class="mono">Том I · 1907</span><i style="flex:1;height:1px;background:var(--rule-strong);display:block"></i><span class="big">08 / 33</span></div>
+        <h1>Святой Себастиан</h1>
+        <div class="de" lang="de">Sankt Sebastian</div>
+        
+        <div class="sub">Мёдон, зима 1905/1906 · строфы 4/4/5; образ, держимый волей</div>
+        <button id="resume" class="btn sm" hidden>Продолжить с места</button>
+      </div>
+      <div class="reading"><div class="bi"><div class="de-col" lang="de"><p class="vs" style="transition-delay:0ms"><span class="line">Wie ein Liegender so steht er; ganz</span><br><span class="line">hingehalten von dem großen Willen.</span><br><span class="line">Weitentrückt wie Mütter wenn sie stillen</span><br><span class="line">und in sich gebunden wie ein Kranz.</span><br><span class="line">Und die Pfeile kommen: jetzt und jetzt</span><br><span class="line">und als sprängen sie aus seinen Lenden,</span><br><span class="line">eisern bebend mit den freien Enden.</span><br><span class="line">Doch er lächelt dunkel, unverletzt.</span><br><span class="line">Einmal nur wird eine Trauer groß,</span><br><span class="line">und die Augen liegen schmerzlich bloß</span><br><span class="line">bis sie etwas leugnen, wie Geringes,</span><br><span class="line">und als ließen sie verächtlich los</span><br><span class="line">die Vernichter eines schönen Dinges.</span></p></div><div class="ru-col" lang="ru"><p class="vs" style="transition-delay:0ms"><span class="line">Как лежащий, так стоит он; весь</span><br><span class="line">поддерживаемый большим желанием.</span><br><span class="line">Далеко ушедший, как матери, когда кормят,</span><br><span class="line">и в себе связанный, как венок.</span></p><p class="vs" style="transition-delay:70ms"><span class="line">И стрелы приходят: теперь и теперь,</span><br><span class="line">и будто выпрыгивают из его чресел,</span><br><span class="line">ледяно дрожа свободными концами.</span><br><span class="line">Но он улыбается темно, невредим.</span></p><p class="vs" style="transition-delay:140ms"><span class="line">Только раз печаль становится велика,</span><br><span class="line">и глаза лежат болезненно открыто,</span><br><span class="line">пока не отрицая нечто, вроде малости,</span></p><p class="vs" style="transition-delay:210ms"><span class="line">и будто с презрением отпускают</span><br><span class="line">разрушителей прекрасной вещи.</span></p></div></div></div>
+
+      <div class="poem-foot">
+        <div class="prevnext">
+          <a class="pn" href="../gedichte/die-gazelle.html"><span class="k">← назад (клавиша ←)</span><span class="v">Газель</span><span class="mono" style="font-size:10px">Die Gazelle</span></a>
+          <a class="pn next" href="../gedichte/kindheit.html"><span class="k">вперёд (клавиша →)</span><span class="v">Детство</span><span class="mono" style="font-size:10px">Kindheit</span></a>
+        </div>
+        <h3 class="display" style="margin-top:54px;font-size:26px">Читать рядом</h3>
+        <div class="related">
+          <a class="rel" href="../gedichte/morgue.html"><b>Морг</b><span>Morgue</span><span class="mono" style="font-size:9.5px;display:block;margin-top:6px;color:var(--ink-faint)">Париж, начало июля 1906</span></a><a class="rel" href="../gedichte/der-oelbaum-garten.html"><b>Гефсиманский сад</b><span>Der Ölbaum-Garten</span><span class="mono" style="font-size:9.5px;display:block;margin-top:6px;color:var(--ink-faint)">Париж, май/июнь 1906</span></a><a class="rel" href="../gedichte/pieta.html"><b>Пьета</b><span>Pietà</span><span class="mono" style="font-size:9.5px;display:block;margin-top:6px;color:var(--ink-faint)">Париж, май/июнь 1906 (от лица Марии Магдалины)</span></a><a class="rel" href="../gedichte/frueher-apollo.html"><b>Ранний Аполлон</b><span>Früher Apollo</span><span class="mono" style="font-size:9.5px;display:block;margin-top:6px;color:var(--ink-faint)">Париж, 11 июля 1906</span></a>
+        </div>
+      </div>
+    </article>
+
+    <aside class="rail-r">
+      <dl>
+        <div>
+          <dt>Комментарий</dt>
+          <dd class="note">Себастиан у Рильке не мученик, а удержание: тело стоит, потому что большой акт воли его поддерживает. Стрелы словно выпрыгивают из его собственных чресел — жестокость перенесена внутрь фигуры. В финале глаза с презрением отпускают разрушителей прекрасной вещи.</dd>
+        </div>
+        <div>
+          <dt>Строка</dt>
+          <dd class="note" lang="de" style="font-family:var(--display);font-style:italic;font-size:19px;color:var(--ink);border:0;padding:0">«Wie ein Liegender so steht er; ganz»</dd>
+        </div>
+        <div>
+          <dt>Подсказка</dt>
+          <dd class="note">Клик по строке перевода добавляет её в вашу полку. Клавиши ← и → листают книгу, <b>t</b> меняет бумагу на ночь, <b>m</b> переключает режим текста.</dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h4 class="display">Новые стихотворения</h4>
+      <p class="small" style="max-width:44ch">Двухтомник Райнера Марии Рильке: «Neue Gedichte» (Insel Verlag, Лейпциг, 1907) и «Der Neuen Gedichte anderer Teil» (Insel Verlag, 1908). Немецкие тексты сверены с первым изданием по Wikisource; русские переводы и комментарии выполнены для настоящего издания.</p>
+      <p class="colophon">Собрано как читальное издание · 33 текста · Париж — Мёдон — Капри — Рим</p>
+    </div>
+    <div>
+      <h4 class="display">Читать</h4>
+      <div class="foot-links">
+        <a href="../inhalt.html">Полное содержание</a>
+        <a href="../gedichte/der-panther.html">Пантера</a>
+        <a href="../gedichte/archaischer-torso-apollos.html">Архаический торс Аполлона</a>
+        <a href="../gedichte/orpheus-eurydike-hermes.html">Орфей. Эвридика. Гермес</a>
+        <a href="../gedichte/die-rosenschale.html">Чаша роз</a>
+      </div>
+    </div>
+    <div>
+      <h4 class="display">Служебное</h4>
+      <div class="foot-links">
+        <a href="../poetik.html">О вещественной поэзии</a>
+        <a href="../chronik.html">Хроника 1902—1908</a>
+        <a href="../galerie.html">Галерея образов</a>
+        <a href="../suche.html">Поиск по тексту</a>
+        <a href="../quellen.html">Правила текста и источники</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>window.__EDITION__={"poems":[{"slug":"frueher-apollo","ru":"Ранний Аполлон","de":"Früher Apollo","volume":1,"cycle":"antike","href":"../gedichte/frueher-apollo.html","when":"Париж, 11 июля 1906","year":1906,"place":"Париж","dateISO":"1906-07-11","order":0,"incipit":"Wie manches Mal durch das noch unbelaubte","incipitRu":"Как не однажды сквозь ещё безлистье","note":"Сборник открывается стихотворением о скульптуре: бог, который ещё не сказал ни слова, только готовится стать поэтом. Рильке берёт не Аполлона Бельведерского, а ступень до него — лицо до слова, где взгляд ещё не отделён от тени. Синтаксис перебивает строфу так, что само чтение становится всхождением розового сада.","deLines":["Wie manches Mal durch das noch unbelaubte","Gezweig ein Morgen durchsieht, der schon ganz","im Frühling ist: so ist in seinem Haupte","nichts was verhindern könnte, daß der Glanz","aller Gedichte uns fast tödlich träfe;","denn noch kein Schatten ist in seinem Schaun,","zu kühl für Lorbeer sind noch seine Schläfe","und später erst wird aus den Augenbraun","hochstämmig sich der Rosengarten heben,","aus welchem Blätter, einzeln, ausgelöst","hintreiben werden auf des Mundes Beben,","der jetzt noch still ist, niegebraucht und blinkend","und nur mit seinem Lächeln etwas trinkend","als würde ihm sein Singen eingeflößt."],"ruLines":["Как не однажды сквозь ещё безлистье","проглядывает утро, то, что всё","уже в весне: так в челе его нет свойства,","чтоб помешало блеску — и его","стихи почти насмерть нас поражают;","ещё нет тени в этом взгляде, виски","ещё для лавра холодны; лишь позже","из бровей, высокоствольно, поднимется","розарий, с которого лист за листом,","оторванный, будет нестись к дрожанию","рта — того, что молчит ещё, нетронутым блещет","и лишь улыбкой пьёт что-то, как будто","ему вливают в горло будущую песню,","а он ещё не пел и потому светел."],"lines":14},{"slug":"liebes-lied","ru":"Песня любви","de":"Liebes-Lied","volume":1,"cycle":"lieben","href":"../gedichte/liebes-lied.html","when":"Капри, середина марта 1907","year":1907,"place":"Капри","dateISO":"1907-03-15","order":1,"incipit":"Wie soll ich meine Seele halten, daß","incipitRu":"Как мне удержать мою душу, чтоб","note":"Душу нужно удержать от прикосновения — и невозможно. Два последних вопроса превращают пару в натянутые струны, а любовь — в звук, для которого нужен третий, невидимый игрок. Рильке писал это на Капри, в ту же зиму, что и «Чашу роз».","deLines":["Wie soll ich meine Seele halten, daß","sie nicht an deine rührt? Wie soll ich sie","hinheben über dich zu andern Dingen?","Ach gerne möcht ich sie bei irgendwas","Verlorenem im Dunkel unterbringen","an einer fremden stillen Stelle, die","nicht weiterschwingt wenn deine Tiefen schwingen.","Doch alles was uns anrührt, dich und mich,","nimmt uns zusammen wie ein Bogenstrich,","der aus zwei Saiten eine Stimme zieht.","Auf welches Instrument sind wir gespannt?","Und welcher Spieler hat uns in der Hand?","O süßes Lied."],"ruLines":["Как мне удержать мою душу, чтоб","она не касалась твоей? Как мне","поднять её над тобой — к иным вещам?","Охотно спрятал бы её при чём-нибудь","забытом, во тьме, в чьём-нибудь тихом месте,","которое не качнётся, когда качаются глубины твои.","Но всё, что касается нас, — тебя и меня, —","берёт нас вместе, как удар смычка,","который из двух струн тянет один голос.","На каком инструменте мы натянуты?","И кто играющий — у нас в руке?","О песня, сладость."],"lines":13},{"slug":"buddha","ru":"Будда","de":"Buddha","volume":1,"cycle":"dinge","href":"../gedichte/buddha.html","when":"Мёдон, конец 1905","year":1905,"place":"Мёдон","dateISO":"1905-12-31","order":2,"incipit":"Als ob er horchte. Stille: eine Ferne ...","incipitRu":"Как будто прислушивается. Тишина: даль…","note":"Первый из двух Будд сборника. Рильке смотрит на статую в саду Мюдона и описывает не покой, а слух: фигура словно прислушивается, и от этого тишина становится далью. Падение ниц бесполезно — то, что рвёт нас к его стопам, в нём кружит уже миллионы лет.","deLines":["Als ob er horchte. Stille: eine Ferne ...","Wir halten ein und hören sie nicht mehr.","Und er ist Stern. Und andre große Sterne","die wir nicht sehen, stehen um ihn her.","O er ist alles. Wirklich, warten wir,","daß er uns sähe? Sollte er bedürfen?","Und wenn wir hier uns vor ihm niederwürfen,","er bliebe tief und träge wie ein Tier.","Denn das was uns zu seinen Füßen reißt,","das kreist in ihm seit Millionen Jahren.","Er, der vergißt was wir erfahren","und der erfährt, was uns verweist."],"ruLines":["Как будто прислушивается. Тишина: даль…","Мы задерживаем воздух — и её не слышим.","И он — звезда. И другие, большие звёзды,","которых мы не видим, стоят вокруг него.","О, он есть всё. В самом деле, ждём ли мы,","чтоб он увидел нас? Нуждался бы он?","И если б здесь мы пали ниц пред ним,","он остался бы глубок и томим, как зверь.","Ведь то, что к его стопам нас рвёт,","в нём кружит уже миллионы лет.","Он, кто забывает то, что мы познаём,","и познаёт то, что нам — лишь указание."],"lines":12},{"slug":"die-fensterrose","ru":"Окно-роза","de":"Die Fensterrose","volume":1,"cycle":"dinge","href":"../gedichte/die-fensterrose.html","when":"Париж, незадолго до 8 июля 1906","year":1906,"place":"Париж","dateISO":"1906-07-06","order":3,"incipit":"Da drin: das träge Treten ihrer Tatzen","incipitRu":"Там, за стеклом: неторопкий шаг её лап","note":"Сонет построен на тройном «так же, как»: лев в витраже — кошка; взгляд зрителя — щепка, схваченная водоворотом; розетта собора — рука, которая хватает сердце и тащит его в Бога. Рильке ни разу не описывает витраж напрямую: он описывает действие, производимое поверхностью.","deLines":["Da drin: das träge Treten ihrer Tatzen","macht eine Stille, die dich fast verwirrt;","und wie dann plötzlich eine von den Katzen","den Blick an ihr, der hin und wieder irrt,","gewaltsam in ihr großes Auge nimmt, —","den Blick, der wie von eines Wirbels Kreis","ergriffen, eine kleine Weile schwimmt","und dann versinkt und nichts mehr von sich weiß,","wenn dieses Auge, welches scheinbar ruht,","sich auftut und zusammenschlägt mit Tosen","und ihn hineinreißt bis ins rote Blut —:","So griffen einstmals aus dem Dunkelsein","der Kathedralen große Fensterrosen","ein Herz und rissen es in Gott hinein."],"ruLines":["Там, за стеклом: неторопкий шаг её лап","делает тишину, от которой почти что мутится ум;","и как внезапно одна из кошек","взгляд — тот, что блуждал над ней, —","насильно втянет в своё большое око, —","взгляд, словно схваченный кругом хребта,","плавает малое время","и тонет, и ничего о себе не знает,","когда это око, якобы покойное,","распахнётся и сомкнётся с грохотом","и ввергнет его вплоть до красной крови —:","так некогда из тёмного бытия","соборов огромные окна-розы","вхватили сердце и втащили в Бога."],"lines":14},{"slug":"morgue","ru":"Морг","de":"Morgue","volume":1,"cycle":"heilige","href":"../gedichte/morgue.html","when":"Париж, начало июля 1906","year":1906,"place":"Париж","dateISO":"1906-07-05","order":4,"incipit":"Da liegen sie bereit als ob es gälte","incipitRu":"Вот лежат они, готовые, будто речь","note":"Парижский морг на острове Сите был для Рильке материалом наравне с мрамором: он описывает тела как вещи, с которых смыто всё, кроме выражения. Третья строфа переворачивает стихотворение: глаза за закрытыми веками развернулись — и смотрят в смотрящего.","deLines":["Da liegen sie bereit als ob es gälte","nachträglich eine Handlung zu erfinden,","die miteinander und mit dieser Kälte","sie zu versöhnen weiß und zu verbinden;","denn das ist alles noch wie ohne Schluß.","Was für ein Name hätte in den Taschen","sich finden sollen? An dem Überdruß","um ihren Mund hat man herumgewaschen;","er ging nicht ab; er wurde nur ganz rein.","Die Bärte stehen, noch ein wenig härter","doch ordentlicher im Geschmack der Wärter","nur um die Gaffenden nicht anzuwidern.","Die Augen haben hinter ihren Lidern","sich umgewandt und schauen jetzt hinein."],"ruLines":["Вот лежат они, готовые, будто речь","идёт о том, чтобы придумать после","поступок, который бы их примирил и связал","с этим холодом, — всё ещё без развязки.","Какое имя должно было найтись","у них в карманах? Ту скуку","у их ртов отмыли; она","не сошла — только стала чистой.","Бороды торчат, ещё немного жёстче,","но приличнее на вкус надзирателя,","лишь бы зевак не воротило. Глаза","за их веками развернулись — и глядят теперь внутрь."],"lines":14},{"slug":"der-panther","ru":"Пантера","de":"Der Panther","volume":1,"cycle":"tiere","href":"../gedichte/der-panther.html","when":"Париж, 1903 (возможно, уже 1902)","year":1903,"place":"Париж","dateISO":"1903-01-01","order":5,"incipit":"Sein Blick ist vom Vorübergehn der Stäbe","incipitRu":"Его взгляд от хождения вдоль прутьев","note":"Самое известное «вещественное стихотворение» Рильке — результат работы рядом с Роденом: перестать рассуждать и начать смотреть. В Менажери Jardin des Plantes была одна старая пантера в тесной клетке. Три строфы двигаются от взгляда к походке и, наконец, к зрачку: образ входит, проходит сквозь напряжённую тишину членов — и в сердце перестаёт быть.","deLines":["Sein Blick ist vom Vorübergehn der Stäbe","so müd geworden, daß er nichts mehr hält.","Ihm ist, als ob es tausend Stäbe gäbe","und hinter tausend Stäben keine Welt.","Der weiche Gang geschmeidig starker Schritte,","der sich im allerkleinsten Kreise dreht,","ist wie ein Tanz von Kraft um eine Mitte,","in der betäubt ein großer Wille steht.","Nur manchmal schiebt der Vorhang der Pupille","sich lautlos auf –. Dann geht ein Bild hinein,","geht durch der Glieder angespannte Stille –","und hört im Herzen auf zu sein."],"ruLines":["Его взгляд от хождения вдоль прутьев","устал настолько, что ничего не держит.","Ему кажется, что прутьев есть тысячи","и за тысячей прутьев — мира нет.","Мягкий ход гибких сильных шагов,","что кружится в самом малом круге,","словно танец силы вокруг центра,","в котором, оглушённая, стоит большая воля.","Лишь иногда занавес зрачка","бесшумно сдвинется. — Тогда входит образ,","идёт сквозь напряжённую тишину членов —","и перестаёт быть в сердце."],"lines":12},{"slug":"die-gazelle","ru":"Газель","de":"Die Gazelle","volume":1,"cycle":"tiere","href":"../gedichte/die-gazelle.html","when":"Париж, 17 июля 1907","year":1907,"place":"Париж","dateISO":"1907-07-17","order":6,"incipit":"Verzauberte: wie kann der Einklang zweier","incipitRu":"Зачарованная: как может согласие","note":"Газель (Gazella dorcas) из того же зоосада — противоположность пантеру: существо, которое всёцело есть движение. Рильке сравнивает её с верлибром: согласие двух избранных слов не достигает рифмы, потому что рифма пришла бы извне. Единственный жест, который её задерживает, — шея, держащая голову в прислушивании.","deLines":["Verzauberte: wie kann der Einklang zweier","erwählter Worte je den Reim erreichen,","der in dir kommt und geht, wie auf ein Zeichen.","Aus deiner Stirne steigen Laub und Leier,","und alles Deine geht schon im Vergleich","durch Liebeslieder, deren Worte, weich","wie Rosenblätter, dem der nicht mehr liest","sich auf die Augen legen, die er schließt,","um dich zu sehen: hingetragen, als","wäre mit Sprüngen jeder Lauf geladen","und schösse nur nicht ab, solang der Hals","das Haupt ins Horchen hält: wie wenn beim Baden","im Wald die Badende sich unterbricht,","den Waldsee im gewendeten Gesicht."],"ruLines":["Зачарованная: как может согласие","двух избранных слов когда-нибудь достигнуть той рифмы,","что в тебе приходит и уходит, словно по знаку.","Из твоего лба растут листья и лира,","и всё твоё уже, проходя сквозь песни","любви, чьи слова, мягкие,","как лепестки роз, ложатся тому, кто не читает,","на глаза, которые он закрывает,","чтобы видеть тебя: несомую, словно","каждый бег был каждым прыжком нагружен","и лишь не выстреливает, пока шея","голову в прислушивании держит: как когда при купанье","в лесу купальщица прервётся —","лесное озеро в повернутом лице."],"lines":14},{"slug":"sankt-sebastian","ru":"Святой Себастиан","de":"Sankt Sebastian","volume":1,"cycle":"heilige","href":"../gedichte/sankt-sebastian.html","when":"Мёдон, зима 1905/1906","year":1906,"place":"Мёдон","dateISO":"1906-02-01","order":7,"incipit":"Wie ein Liegender so steht er; ganz","incipitRu":"Как лежащий, так стоит он; весь","note":"Себастиан у Рильке не мученик, а удержание: тело стоит, потому что большой акт воли его поддерживает. Стрелы словно выпрыгивают из его собственных чресел — жестокость перенесена внутрь фигуры. В финале глаза с презрением отпускают разрушителей прекрасной вещи.","deLines":["Wie ein Liegender so steht er; ganz","hingehalten von dem großen Willen.","Weitentrückt wie Mütter wenn sie stillen","und in sich gebunden wie ein Kranz.","Und die Pfeile kommen: jetzt und jetzt","und als sprängen sie aus seinen Lenden,","eisern bebend mit den freien Enden.","Doch er lächelt dunkel, unverletzt.","Einmal nur wird eine Trauer groß,","und die Augen liegen schmerzlich bloß","bis sie etwas leugnen, wie Geringes,","und als ließen sie verächtlich los","die Vernichter eines schönen Dinges."],"ruLines":["Как лежащий, так стоит он; весь","поддерживаемый большим желанием.","Далеко ушедший, как матери, когда кормят,","и в себе связанный, как венок.","И стрелы приходят: теперь и теперь,","и будто выпрыгивают из его чресел,","ледяно дрожа свободными концами.","Но он улыбается темно, невредим.","Только раз печаль становится велика,","и глаза лежат болезненно открыто,","пока не отрицая нечто, вроде малости,","и будто с презрением отпускают","разрушителей прекрасной вещи."],"lines":13},{"slug":"kindheit","ru":"Детство","de":"Kindheit","volume":1,"cycle":"lieben","href":"../gedichte/kindheit.html","when":"Париж, около 1 июля 1906","year":1906,"place":"Париж","dateISO":"1906-07-01","order":8,"incipit":"Es wäre gut viel nachzudenken, um","incipitRu":"Было бы хорошо много думать, чтобы","note":"Детство здесь не ностальгия, а прежнее знание: ребёнок жил так, как живёт вещь, — без различения себя и предмета. Рильке сохраняет это состояние для животных и статуй; детям он даёт пастушеское одиночество и «далёкое призвание», как у своих ангелов.","deLines":["Es wäre gut viel nachzudenken, um","von so Verlornem etwas auszusagen,","von jenen langen Kindheit-Nachmittagen,","die so nie wiederkamen — und warum?","Noch mahnt es uns —: vielleicht in einem Regnen,","aber wir wissen nicht mehr was das soll;","nie wieder war das Leben von Begegnen","von Wiedersehn und Weitergehn so voll","wie damals, da uns nichts geschah als nur","was einem Ding geschieht und einem Tiere:","da lebten wir, wie Menschliches, das Ihre","und wurden bis zum Rande voll Figur.","Und wurden so vereinsamt wie ein Hirt","und so mit großen Fernen überladen","und wie von weit berufen und berührt","und langsam wie ein langer neuer Faden","in jene Bilder-Folgen eingeführt,","in welchen nun zu dauern uns verwirrt."],"ruLines":["Было бы хорошо много думать, чтобы","о таком потерянном что-то сказать,","о тех долгих послеполуденьях детства,","что так не вернулись — и почему?","Ещё напоминает — быть может, в дожде,","но мы не знаем уже, что это значит;","никогда жизнь не была так полна","встреч, узнаваний и ходьбы дальше,","как тогда, когда с нами не случалось ничего, кроме","того, что случается с вещью и со зверем:","мы жили тогда, как человеческого — ихнее,","и были до края наполнены формой.","И были одиноки, как пастух,","и так перегружены далями,","и как бы издалека призваны и тронуты,","и медленно, как новая длинная нить,","введены в те ряды образов,","в которых теперь длиться — наш сумбур."],"lines":18},{"slug":"die-erblindende","ru":"Слепнеющая","de":"Die Erblindende","volume":1,"cycle":"lieben","href":"../gedichte/die-erblindende.html","when":"Париж, конец июня 1906","year":1906,"place":"Париж","dateISO":"1906-06-25","order":9,"incipit":"Sie saß so wie die anderen beim Tee.","incipitRu":"Она сидела, как другие, за чаем.","note":"Женщина, которая теряет зрение, на приёме с чаем. Рильке наблюдает не горе, а компенсацию: походка та же, что у той, кому скоро петь перед многими; свет на её светлых глазах — снаружи, как на пруду. Финал не утешение, а гипотеза: она перестанет идти — и полетит.","deLines":["Sie saß so wie die anderen beim Tee.","Mir war zuerst, als ob sie ihre Tasse","ein wenig anders als die andern fasse.","Sie lächelte einmal. Es tat fast weh.","Und als man schließlich sich erhob und sprach","und langsam und wie es der Zufall brachte","durch viele Zimmer ging, (man sprach und lachte),","da sah ich sie. Sie ging den andern nach,","verhalten, so wie eine, welche gleich","wird singen müssen und vor vielen Leuten;","auf ihren hellen Augen die sich freuten","war Licht von außen wie auf einem Teich.","Sie folgte langsam, und sie brauchte lang","als wäre etwas noch nicht überstiegen;","und doch: als ob, nach einem Übergang,","sie nicht mehr gehen würde, sondern fliegen."],"ruLines":["Она сидела, как другие, за чаем.","Мне сперва подумалось, что чашку","она берёт чуть иначе, чем остальные.","Она улыбнулась раз. Это почти болело.","И когда наконец встали, говорили","и медленно, как случается,","шли через много комнат (говорили и смеялись), —","я видел её: она шла за другими,","сдержанно, так, как та, кому скоро","петь придётся и перед многими;","на её светлых глазах, что радовались,","был свет снаружи, как на пруду.","Она шла медленно, и ей нужно было долго,","словно ещё не всё перейдено;","и всё же — будто, перейдя, она","уже не пошла бы, а полетела."],"lines":16},{"slug":"blaue-hortensie","ru":"Синяя гортензия","de":"Blaue Hortensie","volume":1,"cycle":"gaerten","href":"../gedichte/blaue-hortensie.html","when":"Париж, лето 1906","year":1906,"place":"Париж","dateISO":"1906-06-30","order":10,"incipit":"So wie das letzte Grün in Farbentiegeln","incipitRu":"Как последняя зелень в банках красок,","note":"Стихотворение-акварель: сухой лист, синий не окрашенный, а отражённый, «жёлтое, фиолетовое и серое, как на старых синих писчих бумагах». Цвет у Рильке — восприятие, которое вот-вот исчезнет; в предпоследнем такте синее обновляется и радуется, что снова есть зелёное.","deLines":["So wie das letzte Grün in Farbentiegeln","sind diese Blätter, trocken, stumpf und rauh,","hinter den Blütendolden, die ein Blau","nicht auf sich tragen, nur von ferne spiegeln.","Sie spiegeln es verweint und ungenau","als wollten sie es wiederum verlieren,","und wie in alten blauen Briefpapieren","ist gelb in ihnen violett und grau;","Verwaschnes wie an einer Kinderschürze,","Nichtmehrgetragnes dem nichts mehr geschieht:","wie fühlt man eines kleinen Lebens Kürze.","Doch plötzlich scheint das Blau sich zu verneuen","in einer von den Dolden, und man sieht","ein rührend Blaues sich vor Grünem freuen."],"ruLines":["Как последняя зелень в банках красок,","таковы эти листья, сухи, тупы и шершавы,","за соцветиями, которые синий","несут в себе — только издалека отражают.","Отражают заплаканный, неясный,","как будто хотят его снова потерять;","и как на старых синих писчих бумагах,","в них жёлтое, фиолетовое и серое;","полинявшее, как на детском фартуке,","неносимое, с которым уже ничего не случается:","как чувствуешь короткость маленькой жизни.","Но вдруг синее как будто обновляется","в одном из соцветий — и видно, как","трогательное-синее радуется зелёному."],"lines":14},{"slug":"in-einem-fremden-park","ru":"В чужом парке","de":"In einem fremden Park","volume":1,"cycle":"gaerten","href":"../gedichte/in-einem-fremden-park.html","when":"Париж, середина июля 1906 (об усадьбе Боргеби-Горд)","year":1906,"place":"Париж","dateISO":"1906-07-15","order":11,"incipit":"Zwei Wege sind’s. Sie führen keinen hin.","incipitRu":"Две дороги. Ни одна не ведёт никуда.","note":"Подзаголовок указывает на имение Боргеби-Горд под Лундом, которое Рильке видел у Каролины Виденманн. Две дороги, из которых ни одна не ведёт; табличка на камне и дата, которую палец считывает сквозь распад, — прогулка превращается в сцену узнавания, которое не происходит.","deLines":["Zwei Wege sind’s. Sie führen keinen hin.","Doch manchmal, in Gedanken, läßt der eine","dich weitergehn. Es ist, als gingst du fehl;","aber auf einmal bist du im Rondel","alleingelassen wieder mit dem Steine","und wieder auf ihm lesend: Freiherrin","Brite Sophie — und wieder mit dem Finger","abfühlend die zerfallne Jahreszahl —.","Warum wird dieses Finden nicht geringer?","Was zögerst du ganz wie zum erstenmal","erwartungsvoll auf diesem Ulmenplatz,","der feucht und dunkel ist und niebetreten?","Und was verlockt dich für ein Gegensatz","etwas zu suchen in den sonnigen Beeten","als wär’s der Name eines Rosenstocks?","Was stehst du oft? Was hören deine Ohren?","Und warum siehst du schließlich, wie verloren,","die Falter flimmern um den hohen Phlox?"],"ruLines":["Две дороги. Ни одна не ведёт никуда.","Но иногда, в размышлении, одна","унесёт дальше. Словно ты сбился;","но вдруг ты в круге, оставленный снова","с камнем, и снова читаешь на нём:","«баронесса Брита Софи» — и снова пальцем","обводишь рассыпавшуюся цифру года —.","Отчего это найденное не убывает?","Чего ты ждёшь, как впервые, на этой","вязовой площади, влажной, тёмной,","никогда не топтанной? Что соблазняет","тебя искать в солнечных клумбах","противоположность — будто это имя","куста роз? Часто ли ты стоишь? Что слушают уши?","И почему наконец ты смотришь, как потерянно,","на бабочек, что мечутся у высокого флокса?"],"lines":18},{"slug":"der-oelbaum-garten","ru":"Гефсиманский сад","de":"Der Ölbaum-Garten","volume":1,"cycle":"heilige","href":"../gedichte/der-oelbaum-garten.html","when":"Париж, май/июнь 1906","year":1906,"place":"Париж","dateISO":"1906-06-01","order":12,"incipit":"Er ging hinauf unter dem grauen Laub","incipitRu":"Он шёл вверх под серой листвой,","note":"Молитва в Гефсимании как дело об оставленности: «Я не найду тебя. Больше не в себе, нет. Ни в других. Ни в этом камне». Рильке снимает событие с пьедестала и возвращает ему природную безразличность: «зачем ангел? — о, пришла ночь и равнодушно листала в деревьях», ученики спали.","deLines":["Er ging hinauf unter dem grauen Laub","ganz grau und aufgelöst im Ölgelände","und legte seine Stirne voller Staub","tief in das Staubigsein der heißen Hände.","Nach allem dies. Und dieses war der Schluß.","Jetzt soll ich gehen während ich erblinde,","und warum willst Du, daß ich sagen muß","Du seist, wenn ich Dich selber nicht mehr finde.","Ich finde Dich nicht mehr. Nicht in mir, nein.","Nicht in den andern. Nicht in diesem Stein.","Ich finde Dich nicht mehr. Ich bin allein.","Ich bin allein mit aller Menschen Gram,","den ich durch Dich zu lindern unternahm,","der Du nicht bist. O namenlose Scham ...","Später erzählte man: ein Engel kam —.","Warum ein Engel? Ach es kam die Nacht","und blätterte gleichgültig in den Bäumen.","Die Jünger rührten sich in ihren Träumen.","Warum ein Engel? Ach es kam die Nacht.","so gehen hunderte vorbei.","Da schlafen Hunde und da liegen Steine.","Ach eine traurige, ach irgendeine,","die wartet, bis es wieder Morgen sei.","Denn Engel kommen nicht zu solchen Betern,","und Nächte werden nicht um solche groß.","Die Sich-Verlierenden läßt alles los,","und sie sind preisgegeben von den Vätern","und ausgeschlossen aus der Mütter Schoß."],"ruLines":["Он шёл вверх под серой листвой,","весь серый, растаявший в маслянистой роще,","и положил свой лоб, полный пыли,","глубоко в запылённость горячих рук.","После всего — это. И это было концом.","Теперь мне идти, тогда как я слепну,","и зачем ты хочешь, чтоб я сказал,","что ты есть, если я сам тебя не найду.","Я не найду тебя. Больше не в себе, нет.","Не в других. Не в этом камне.","Я не найду тебя больше. Я один.","Я один со всей человеческой тоской,","которую облегчить я начал через тебя,","о тебя, которого нет. Неименованный стыд…","Позже рассказывали: пришёл ангел —.","Зачем ангел? О, пришла ночь","и равнодушно листала в деревьях.","Ученики шевелились во снах.","Зачем ангел? О, пришла ночь.","Так проходят сотни.","Там спят собаки, там лежат камни.","О печальная, о какая-нибудь,","которая ждёт, пока снова станет утро."],"lines":28},{"slug":"pieta","ru":"Пьета","de":"Pietà","volume":1,"cycle":"heilige","href":"../gedichte/pieta.html","when":"Париж, май/июнь 1906 (от лица Марии Магдалины)","year":1906,"place":"Париж","dateISO":"1906-05-31","order":13,"incipit":"So seh ich, Jesus, deine Füße wieder,","incipitRu":"Так вижу я, Иисус, твои ноги снова,","note":"Рильке даёт голос Марии Магдалине и смешивает благовоние с погребением: ноги, которые она мыла, теперь — «никогда не любимые члены». Последняя строфа упрёк в том, что страсть опоздала: «как странно мы оба идём ко дну».","deLines":["So seh ich, Jesus, deine Füße wieder,","die damals eines Jünglings Füße waren,","da ich sie bang entkleidete und wusch;","wie standen sie verwirrt in meinen Haaren","und wie ein weißes Wild im Dornenbusch.","So seh ich deine niegeliebten Glieder","zum erstenmal in dieser Liebesnacht.","Wir legten uns noch nie zusammen nieder,","und nun wird nur bewundert und gewacht.","Doch, siehe, deine Hände sind zerrissen —:","Geliebter, nicht von mir, von meinen Bissen.","Dein Herz steht offen und man kann hinein:","das hätte dürfen nur mein Eingang sein.","Nun bist du müde, und dein müder Mund","hat keine Lust zu meinem wehen Munde —.","O Jesus, Jesus, wann war unsre Stunde?","Wie gehn wir beide wunderlich zugrund."],"ruLines":["Так вижу я, Иисус, твои ноги снова,","те, что были ногами юноши тогда,","когда я, страшась, их раздевала и мыла;","как стояли они растерянны в моих волосах","и как белая лань в кусте терновом.","Так вижу я члены твои, никем не любимые,","впервые в эту ночь любви.","Мы ещё никогда не ложились вместе,","и теперь лишь восхищаются и стерегут.","Но, смотри, твои руки разорваны —","любимый, не мной, от моих укусов.","Твоё сердце открыто, и можно внутрь:","это должно было быть входом моим.","Теперь ты устал, и твой усталый рот","не хочет моего усталого рта. —","О Иисус, Иисус, когда был наш час?","Как странно мы оба идём ко дну."],"lines":17},{"slug":"der-tod-des-dichters","ru":"Смерть поэта","de":"Der Tod des Dichters","volume":1,"cycle":"heilige","href":"../gedichte/der-tod-des-dichters.html","when":"Париж, май/июнь 1906","year":1906,"place":"Париж","dateISO":"1906-06-01","order":14,"incipit":"Er lag. Sein aufgestelltes Antlitz war","incipitRu":"Он лежал. Его подпертое лицо","note":"О мёртвом поэте Рильке пишет без траура: мир, который он знал, оторвался от его чувств и «упал обратно к безучастному году». Главная находка — сравнение посмертной маски с кожурой фрукта: нежна и открыта именно потому, что портится на воздухе.","deLines":["Er lag. Sein aufgestelltes Antlitz war","bleich und verweigernd in den steilen Kissen,","seitdem die Welt und dieses von ihr Wissen,","von seinen Sinnen abgerissen,","zurückfiel an das teilnahmslose Jahr.","Die, so ihn leben sahen, wußten nicht,","wie sehr er eines war mit allem diesen,","denn dieses: diese Tiefen, diese Wiesen","und diese Wasser waren sein Gesicht.","O sein Gesicht war diese ganze Weite,","die jetzt noch zu ihm will und um ihn wirbt;","und seine Maske, die nun bang verstirbt,","ist zart und offen wie die Innenseite","von einer Frucht, die an der Luft verdirbt."],"ruLines":["Он лежал. Его подпертое лицо","было бледно и отказывало в крутых подушках,","поскольку мир и знанье о нём, оторванные","от его чувств, падали обратно","к безучастному году. Те, кто видели его живым,","не знали, как он был одно со всем этим,","ведь эти глубины, эти луга,","эта вода — были его лицом.","О его лицо было эта целая ширь,","которая теперь ещё хочет к нему и просит вокруг;","а маска его, умирающая в страхе,","нежна и открыта, как внутренняя сторона","фрукта, который на воздухе портится."],"lines":14},{"slug":"roemische-fontane","ru":"Римский фонтан","de":"Römische Fontäne","volume":1,"cycle":"dinge","href":"../gedichte/roemische-fontane.html","when":"Париж, 8 июля 1906 (фонтан виллы Боргезе)","year":1906,"place":"Париж","dateISO":"1906-07-08","order":15,"incipit":"Zwei Becken, eins das andre übersteigend","incipitRu":"Два бассейна, один переступая другой","note":"Два бассейна, один переступает через другой, и вся грамматика стихотворения — уступчивость: «тихо говорящему» отвечает молчание, вода показывает в пололой ладони небо за зеленью и тьмой. Зритель убран: у фонтана есть только собственный молчаливый диалог с водой.","deLines":["Zwei Becken, eins das andre übersteigend","aus einem alten runden Marmorrand,","und aus dem oberen Wasser leis sich neigend","zum Wasser, welches unten wartend stand,","dem leise redenden entgegenschweigend","und heimlich, gleichsam in der hohlen Hand","ihm Himmel hinter Grün und Dunkel zeigend","wie einen unbekannten Gegenstand;","sich selber ruhig in der schönen Schale","verbreitend ohne Heimweh, Kreis aus Kreis,","nur manchmal träumerisch und tropfenweis","sich niederlassend an den Moosbehängen","zum letzten Spiegel, der sein Becken leis","von unten lächeln macht mit Übergängen."],"ruLines":["Два бассейна, один переступая другой","из старого круглого мраморного края,","и из верхнего вода тихо склоняется","к воде, что внизу ожидала,","тихо говорящему отвечая молчаньем","и тайно, как бы в пололой ладони,","показывая ей небо за зеленью и тьмою,","как неизвестный предмет;","себе спокойно в прекрасной чаше","распространяясь, без тоски по дому, круг за кругом,","лишь иногда мечтательно и каплями","спускаясь на моховые свесы","к последнему зеркалу, который её бассейн","тихо снизу улыбкой делает, с переходами."],"lines":14},{"slug":"das-karussell","ru":"Карусель","de":"Das Karussell","volume":1,"cycle":"dinge","href":"../gedichte/das-karussell.html","when":"Париж, июнь 1906 (сад Люксембург)","year":1906,"place":"Париж","dateISO":"1906-06-01","order":16,"incipit":"Mit einem Dach und seinem Schatten dreht","incipitRu":"С навесом и с его тенью кружится","note":"Карусель в саду Люксембург — машина, которая «кружит и вертится только, и цели не имеет». Рефрен и кольцевая рифма повторяют механический круг; единственное, что из него выходит, — «маленький едва начатый профиль» и улыбка, растраченная на «бездыханную слепую игру».","deLines":["Mit einem Dach und seinem Schatten dreht","sich eine kleine Weile der Bestand","von bunten Pferden, alle aus dem Land","das lange zögert eh es untergeht.","Zwar manche sind an Wagen angespannt,","doch alle haben Mut in ihren Mienen;","ein böser roter Löwe geht mit ihnen","und dann und wann ein weißer Elefant.","Sogar ein Hirsch ist da ganz wie im Wald,","nur daß er einen Sattel trägt und drüber","ein kleines blaues Mädchen aufgeschnallt.","Und auf dem Löwen reitet weiß ein Junge","und hält sich mit der kleinen heißen Hand","dieweil der Löwe Zähne zeigt und Zunge.","Und dann und wann ein weißer Elefant.","Und auf den Pferden kommen sie vorüber","auch Mädchen, helle, diesem Pferdesprunge","fast schon entwachsen; mitten in dem Schwunge","schauen sie auf, irgendwohin, herüber —","Und dann und wann ein weißer Elefant.","und kreist und dreht sich nur und hat kein Ziel.","Ein Rot, ein Grün, ein Grau vorbeigesendet,","ein kleines kaum begonnenes Profil.","Und manchesmal ein Lächeln, hergewendet,","ein seliges, das blendet und verschwendet","an dieses atemlose blinde Spiel."],"ruLines":["С навесом и с его тенью кружится","немногое время собрание","пёстрых коней, все из той земли,","что долго медлит, прежде чем зайдёт.","Некоторые запряжены в повозки,","но у всех есть храбрость в их лицах;","злой красный лев идёт среди них,","и временами белый слон.","И даже олень есть, совсем как в лесу,","только что несёт седло, и поверх","маленькая синяя девочка пристёгнута.","И на льве белый мальчик сидит верхом","и держится маленькой жаркой рукой,","пока лев показывает зубы и язык.","И временами белый слон.","И на конях проезжают мимо","и девушки, светлые, этому прыжку","коней почти что уже выросшие; посреди замаха","смотрят вверх, куда-то, сюда —","и временами белый слон.","и кружит, и вертится только, и цели не имеет.","Красное, зелёное, серое, посланное мимо,","маленький едва начатый профиль.","И иногда — улыбка, обращённая сюда,","блаженная, которая слепит и растрачивает","себя об эту бездыханную слепую игру."],"lines":26},{"slug":"orpheus-eurydike-hermes","ru":"Орфей. Эвридика. Гермес","de":"Orpheus. Eurydike. Hermes","volume":1,"cycle":"antike","href":"../gedichte/orpheus-eurydike-hermes.html","when":"Рим, начало 1904","year":1904,"place":"Рим","dateISO":"1904-02-01","order":17,"incipit":"Das war der Seelen wunderliches Bergwerk.","incipitRu":"То было чудное рудник душ.","note":"Рильке пересказывает миф не как историю любви, а как историю двух разных пространств: Орфей идёт вверх желанием, Эвридика — «в себе, как в высокой надежде», уже вернувшаяся в растительность. Знаменитый поворот — «Он обернулся» — разрушает не только возвращение, но и саму ткань «работы», которая совершалась.","deLines":["Das war der Seelen wunderliches Bergwerk.","Wie stille Silbererze gingen sie","als Adern durch sein Dunkel. Zwischen Wurzeln","entsprang das Blut, das fortgeht zu den Menschen,","und schwer wie Porphyr sah es aus im Dunkel.","Sonst war nichts Rotes.","Felsen war da","und wesenlose Wälder. Brücken über Leeres","und jener große graue, blinde Teich,","der über seinem fernen Grunde hing","wie Regenhimmel über einer Landschaft.","Und zwischen Wiesen, sanft und voller Langmut","erschien des einen Weges blasser Streifen","wie eine lange Bleiche hingelegt.","Und dieses einen Weges kamen sie.","Voran der schlanke Mann im blauen Mantel,","der stumm und ungeduldig vor sich aussah.","Ohne zu kauen fraß sein Schritt den Weg","in großen Bissen; seine Hände hingen","schwer und verschlossen aus dem Fall der Falten","und wußten nicht mehr von der leichten Leier,","wie Rosenranken in den Ast des Ölbaums.","Und seine Sinne waren wie entzweit:","indes der Blick ihm wie ein Hund vorauslief,","umkehrte, kam und immer wieder weit","und wartend an der nächsten Wendung stand, —","blieb sein Gehör wie ein Geruch zurück.","Manchmal erschien es ihm, als reichte es","bis an das Gehen jener beiden andern,","die folgen sollten diesen ganzen Aufstieg.","Dann wieder war’s nur seines Steigens Nachklang","und seines Mantels Wind was hinter ihm war.","Er aber sagte sich, sie kämen doch;","sagte es laut und hörte sich verhallen.","Sie kämen doch, nur wären’s zwei","die furchtbar leise gingen. Dürfte er","sich einmal wenden (wäre das Zurückschaun","nicht die Zersetzung dieses ganzen Werkes,","das erst vollbracht wird), müßte er sie sehen,","die beiden Leisen, die ihm schweigend nachgehn:","Den Gott des Ganges und der weiten Botschaft,","die Reisehaube über hellen Augen,","den schlanken Stab hertragend vor dem Leibe","und flügelschlagend an den Fußgelenken;","und seiner linken Hand gegeben: sie.","mehr Klage kam als je aus Klagefrauen;","daß eine Welt aus Klage ward, in der","alles noch einmal da war: Wald und Tal","und Weg und Ortschaft, Feld und Fluß und Tier;","und daß um diese Klage-Welt ganz so","wie um die andre Erde eine Sonne","und ein gestirnter stiller Himmel ging,","ein Klagehimmel mit entstellten Sternen —:","Diese So-geliebte.","Sie aber ging an jenes Gottes Hand,","den Schritt beschränkt von langen Leichenbändern,","unsicher, sanft und ohne Ungeduld.","Sie war in sich wie Eine hoher Hoffnung","und dachte nicht des Mannes der voranging","und nicht des Weges, der ins Leben aufstieg.","Sie war in sich. Und ihr Gestorbensein","erfüllte sie wie Fülle.","Wie eine Frucht von Süßigkeit und Dunkel,","so war sie voll von ihrem großen Tode,","der also neu war, daß sie nichts begriff.","Sie war in einem neuen Mädchentum","und unberührbar; ihr Geschlecht war zu","wie eine junge Blume gegen Abend,","und ihre Hände waren der Vermählung","unendlich leise leitende Berührung","sie kränkte wie zu sehr Vertraulichkeit.","Sie war schon nicht mehr diese blonde Frau,","die in des Dichters Liedern manchmal anklang,","nicht mehr des breiten Bettes Duft und Eiland","und jenes Mannes Eigentum nicht mehr.","Sie war schon aufgelöst wie langes Haar","und hingegeben wie gefallner Regen","und ausgeteilt wie hundertfacher Vorrat.","Sie war schon Wurzel.","Und als plötzlich jäh","der Gott sie anhielt und mit Schmerz im Ausruf","die Worte sprach: Er hat sich umgewendet —,","begriff sie nichts und sagte leise: Wer?","Fern aber, dunkel vor dem klaren Ausgang,","stand irgend jemand, dessen Angesicht","nicht zu erkennen war. Er stand und sah,","wie auf dem Streifen eines Wiesenpfades","mit trauervollem Blick der Gott der Botschaft","sich schweigend wandte, der Gestalt zu folgen,","die schon zurückging dieses selben Weges,","den Schritt beschränkt von langen Leichenbändern,","unsicher, sanft und ohne Ungeduld."],"ruLines":["То было чудное рудник душ.","Как тихие серебряные руды, шли они","жилами сквозь его тьму. Из-под корней","била кровь, идущая к людям,","и тяжёлая, как порфир, выглядела во мраке.","Прежде ничего красного не было.","Скалы были","и бестелесные леса. Мосты над пустым,","и тот большой серый слепой пруд,","что висел над далёким дном,","как дождливое небо над страною.","И меж лугов, нежных и полных долготы,","появлялась бледная полоса единственной дороги,","словно длинный отбельный луг, положенный туда.","И по этой единственной дороге шли они.","Впереди — тонкий муж в синем плаще,","немой и нетерпеливый, он смотрел пред собою.","Не жуя, его шаг пожирал дорогу","большими кусами; руки его висели","тяжело, сомкнутые из падения складок,","и не знали больше лёгкой лиры,","как розовые плети — в ветвь оливы.","И чувства его были как рассечённые:","пока взгляд, будто пёс, бежал вперёд,","поворачивал, возвращался и всегда снова далеко","и ждал у следующего поворота, —","слух его оставался, как запах.","Иногда ему казалось, что он дотягивает","до ходьбы тех двоих других,","которым должно было следовать этим целым подъёмом.","То снова был только отзвук его собственного восхождения","и ветер его плаща — то, что было позади.","Но он говорил себе: они придут;","говорил вслух и слышал, как эхо.","Они придут, только это двое,","которые страшно тихо идут. Если б он мог","хоть раз обернуться (быть может, оборот —","не есть разложение всего целого этого труда,","который совершится только теперь), — он должен бы увидеть","тех двух тихих, идущих молча за ним:","бога ходьбы и широкой вести,","дорожный колпак над светлыми глазами,","несущего тонкий жезл перед телом","и машущего крыльями у щиколоток;","и в его левой руке — её.","Больше плача не шло, чем когда-либо, из плакальщиц;","чтоб целый мир из плача стал, в котором","снова всё было: лес и долина,","и дорога, и селение, поле, река и зверь;","и что вокруг этого плач-мира совсем так же,","как вокруг другой земли, шло солнце","и звёздное тихое небо,","небо плача с искажёнными звёздами —:","эта так-любимая.","Она же шла у того бога в руке,","её шаг сдержан длинными погребальными повязками,","неверный, нежный и без нетерпенья.","Она была в себе, как одна высокого упования,","и не думала о муже, который шёл впереди,","и не думала о дороге, которая поднималась в жизнь.","Она была в себе. И её умерщвлённость","наполняло её, как полнота.","Как плод от сладости и тьмы,","так она была полна своей большой смерти,","которая была так нова, что она ничего не понимала.","Она была уже в новом девичестве","и неприкосновенна; её лоно созрело,","как молодой цветок к вечеру,","и её руки были бесконечно тихой","направляющей прикосновенностью брака,","её оскорбляло излишне знакомое.","Она была уже не та светловолосая женщина,","которая в песнях поэта иногда отзывалась,","уже не широкой постели запах и остров,","уже не того мужа собственность.","Она была уже растаявшая, как длинные волосы,","и преданная, как дождь, который упал,","и розданная, как стократный запас.","Она была уже корень.","И когда вдруг, неожиданно, бог","остановил её и со скорбью в возгласе","сказал слова: «Он обернулся —»,","она ничего не поняла и тихо сказала: «Кто?»","Но далеко, темно пред ясным выходом,","стоял кто-то, чьего лица","нельзя было узнать. Он стоял и видел,","как на полосе луговой тропы","с скорбным взором бог вести","молча повернулся, чтобы следовать фигуре,","которая уже возвращалась этою же дорогой,","её шаг сдержан длинными погребальными повязками,","неверный, нежный и без нетерпенья."],"lines":92},{"slug":"die-rosenschale","ru":"Чаша роз","de":"Die Rosenschale","volume":1,"cycle":"gaerten","href":"../gedichte/die-rosenschale.html","when":"Капри, около Нового года 1907","year":1907,"place":"Капри","dateISO":"1907-01-01","order":18,"incipit":"Zornige sahst du flackern, sahst zwei Knaben","incipitRu":"Сердящихся ты видел, как мечутся, видел двух мальчиков,","note":"Финал первого тома. Рильке противопоставляет две скорости: истерику внешнего мира (мальчишки, кони, актёры) и «жесты с таким малым углом отклонения, что они остались бы невидимыми, не расходись их лучи в мироздание». Чаша роз — модель того, как вещь вмещает мир: «только себя содержа».","deLines":["Zornige sahst du flackern, sahst zwei Knaben","zu einem Etwas sich zusammenballen,","das Haß war und sich auf der Erde wälzte","wie ein von Bienen überfallnes Tier;","Schauspieler, aufgetürmte Übertreiber,","rasende Pferde, die zusammenbrachen,","den Blick wegwerfend, bläkend das Gebiß","als schälte sich der Schädel aus dem Maule.","Nun aber weißt du, wie sich das vergißt:","denn vor dir steht die volle Rosenschale,","die unvergeßlich ist und angefüllt","mit jenem Äußersten von Sein und Neigen,","Hinhalten, Niemals-Gebenkönnen, Dastehn,","das unser sein mag: Äußerstes auch uns.","Lautloses Leben, Aufgehn ohne Ende,","Raum-brauchen ohne Raum von jenem Raum","zu nehmen, den die Dinge rings verringern,","fast nicht Umrissen-sein wie Ausgespartes","und lauter Inneres, viel seltsam Zartes","und Sich-bescheinendes bis an den Rand:","ist irgend etwas uns bekannt wie dies?","Und dann wie dies: daß ein Gefühl entsteht,","weil Blütenblätter Blütenblätter rühren?","und drunter liegen lauter Augenlider,","geschlossene, als ob sie zehnfach schlafend","zu dämpfen hätten eines Innern Sehkraft.","Und dies vor allem: daß durch diese Blätter","das Licht hindurch muß. Aus den tausend Himmeln","filtern sie langsam jenen Tropfen Dunkel,","in dessen Feuerschein das wirre Bündel","der Staubgefäße sich erregt und aufbäumt.","Und die Bewegung in den Rosen, sieh:","Gebärden von so kleinem Ausschlagswinkel,","daß sie unsichtbar blieben, liefen ihre","Strahlen nicht auseinander in das Weltall.","Sieh jene weiße, die sich selig aufschlug","und dasteht in den großen offnen Blättern","wie eine Venus aufrecht in der Muschel;","und die errötende, die wie verwirrt","nach einer kühlen sich hinüberwendet,","und wie die kühle fühllos sich zurückzieht,","und wie die kalte steht, in sich gehüllt,","unter den offenen, die alles abtun.","Und was sie abtun, wie das leicht und schwer,","wie es ein Mantel, eine Last, ein Flügel","und eine Maske sein kann, je nach dem,","und wie sie’s abtun: wie vor dem Geliebten.","die hohl und offen daliegt, nicht die Schale","von einer Frucht, darin dasselbe Gelb,","gesammelter, orangeröter, Saft war?","Und war’s für diese schon zu viel, das Aufgehn,","weil an der Luft ihr namenloses Rosa","den bittern Nachgeschmack des Lila annahm?","Und die batistene ist sie kein Kleid,","in dem noch zart und atemwarm das Hemd steckt,","mit dem zugleich es abgeworfen wurde","im Morgenschatten an dem alten Waldbad?","Und diese hier, opalnes Porzellan,","zerbrechlich, eine flache Chinatasse","und angefüllt mit kleinen hellen Faltern, —","und jene da, die nichts enthält als sich.","Und sind nicht alle so, nur sich enthaltend,","wenn Sich-enthalten heißt: die Welt da draußen","und Wind und Regen und Geduld des Frühlings","und Schuld und Unruh und vermummtes Schicksal","und Dunkelheit der abendlichen Erde","bis auf der Wolken Wandel, Flucht und Anflug,","bis auf den vagen Einfluß ferner Sterne","in eine Hand voll Innres zu verwandeln.","Nun liegt es sorglos in den offnen Rosen."],"ruLines":["Сердящихся ты видел, как мечутся, видел двух мальчиков,","сбившихся во что-то,","что было злобой и каталось по земле,","как животное, закиданное пчёлами;","актёров, вздыбленных, перегруженных,","бешеных коней, которые рушились вместе,","отбрасывая взгляд, скаля зубы,","словно череп вылущивается из пасти.","Теперь же знаешь, как это забывается: потому что","перед тобою стоит полная чаша роз,","которая незабываема и наполнена","тем крайним бытия и наклона,","протягивания, никогда-не-могущего-дать, вот-так-стояния,","что может быть нашим: крайнее и для нас тоже.","Бесшумная жизнь, восхождение без конца,","занимание места, не беря того места","у окружающего, которое вещи умаляют,","почти не-очерченность, как сохранённого,","и сплошная внутренность, много странной нежности,","и само-доказывающейся до самого края:","известно ли нам что-нибудь, как это?","И потом вот это: что возникает чувство","оттого, что лепесток лепесток шевелит?","А под ними лежат сплошь веки,","закрытые, словно им, десятикратно спящим,","надлежало глушить внутреннюю силу зрения.","И это прежде всего: что сквозь эти листья","свет должен пройти. Из тысячи небес","они медленно цедят ту каплю мрака,","в зареве которой спутанный пучок","тычинок возбуждается и встаёт на дыбы.","И движение в розах, смотри:","жесты с таким малым углом отклонения,","что остались бы невидимы, не расходись их лучи","в мироздание.","Видишь ту белую, которая блаженно раскрылась","и стоит в больших открытых листьях,","как Венера, стоящая в раковине;","и ту, робеющую, которая как будто смущённо","склоняется к прохладной;","и как прохладная бесчувственно отступает,","и как холодная стоит, завёрнутая в себя,","под открытыми, которые всё сбрасывают.","И что они сбрасывают — как оно легко и тяжело,","как это может быть плащом, ношей, крылом","и маской — в зависимости от того,","и как они это сбрасывают: как перед любимым.","А та, что лежит полая и открытая, — не чаша ли","плода, в котором та же желтизна,","собраннее, оранжево-краснее, была соком?","И было ли для этой уже слишком — раскрывание,","раз на воздухе её безымянное розовое","принимало горькое послевкусие сиреневого?","А та, батистовая, — не платье ли, в котором ещё нежно","и тепло от дыхания лежит сорочка,","сброшенная вместе с нею","в утренней тени у старого лесного омывальни?","А эта вот, опаловый фарфор,","ломкая, плоская чайная чашка,","наполненная маленькими светлыми бабочками, —","и та вон, которая ничего не содержит, кроме себя.","И все ли не так: только себя содержащие,","если «себя содержать» значит: внешний мир","и ветер, и дождь, и терпенье весны,","и вину, и неспокойство, и закутанную судьбу,","и темноту вечерней земли —","до облаков перемены, бег и подлёт,","до смутного влияния далёких звёзд —","превратить в горсть внутренности.","Теперь это лежит беззаботно в раскрытых розах."],"lines":70},{"slug":"archaischer-torso-apollos","ru":"Архаический торс Аполлона","de":"Archaïscher Torso Apollos","volume":2,"cycle":"antike","href":"../gedichte/archaischer-torso-apollos.html","when":"Париж, раннее лето 1908","year":1908,"place":"Париж","dateISO":"1908-06-01","order":19,"incipit":"Wir kannten nicht sein unerhörtes Haupt,","incipitRu":"Мы не знали его неслыханной головы,","note":"Стихотворение открывает второй том, посвящённый Родену. Торс в Ватикане — мрамор без головы; Рильке строит сонет как доказательство от противного: не осталось бы следа взгляда — грудь не слепила бы, камень не трепетал бы по лопаткам. Последняя строка переносит действие с предмета на зрителя: на торсе нет места, которое тебя не видит.","deLines":["Wir kannten nicht sein unerhörtes Haupt,","darin die Augenäpfel reiften. Aber","sein Torso glüht noch wie ein Kandelaber,","in dem sein Schauen, nur zurückgeschraubt,","sich hält und glänzt. Sonst könnte nicht der Bug","der Brust dich blenden, und im leisen Drehen","der Lenden könnte nicht ein Lächeln gehen","zu jener Mitte, die die Zeugung trug.","Sonst stünde dieser Stein entstellt und kurz","unter der Schultern durchsichtigem Sturz","und flimmerte nicht so wie Raubtierfelle;","und bräche nicht aus allen seinen Rändern","aus wie ein Stern: denn da ist keine Stelle,","die dich nicht sieht. Du mußt dein Leben ändern."],"ruLines":["Мы не знали его неслыханной головы,","где зрели, как плоды, две глазные яблки. Но","торс его светит ещё, как канделябр, в котором","его зренье, лишь отвёрнутое,","держится и блещет. Иначе не могла бы","дуга груди тебя ослепить, и в тихом повороте","бёдер не могло бы идти улыбаясь","к той середине, что несла зачатие.","Иначе стоял бы этот камень искажён и короток","под прозрачным обвалом плеч","и не трепетал бы так, как шкура хищника;","и не вырывался бы из всех своих краёв,","как звезда: ибо нет в нём ни одного места,","которое тебя не видит. Ты должен изменить свою жизнь."],"lines":14},{"slug":"kretische-artemis","ru":"Критская Артемида","de":"Kretische Artemis","volume":2,"cycle":"antike","href":"../gedichte/kretische-artemis.html","when":"Париж, раннее лето 1908","year":1908,"place":"Париж","dateISO":"1908-06-01","order":20,"incipit":"Wind der Vorgebirge: war nicht ihre","incipitRu":"Ветер мысов: разве её лоб","note":"Обращение не к Артемиде, а к встречному ветру мысов: «ты лепил её одежду». Богиня у Рильке — функция ветра и формы; последняя строфа возвращает её на землю: её зовут из чужих поселений и яростно побеждает крик о рождении.","deLines":["Wind der Vorgebirge: war nicht ihre","Stirne wie ein lichter Gegenstand?","Glatter Gegenwind der leichten Tiere,","formtest du sie: ihr Gewand","bildend an die unbewußten Brüste","wie ein wechselvolles Vorgefühl?","Während sie, als ob sie alles wüßte,","auf das Fernste zu, geschürzt und kühl,","stürmte mit den Nymphen und den Hunden,","ihren Bogen probend, eingebunden","in den harten hohen Gurt;","manchmal nur aus fremden Siedelungen","angerufen und erzürnt bezwungen","von dem Schreien um Geburt."],"ruLines":["Ветер мысов: разве её лоб","не был, как светлый предмет?","Гладкий встречный ветер лёгких","животных, лепил ли ты его, формируя","одежду на бессознательных груди","как переменчивое предчувствие?","Пока она, будто зная всё,","к самому дальнему, подвязанная, холодная,","мчалась с нимфами и с псами,","пробуя свой лук, заправленная","в твёрдый высокий пояс;","лишь иногда из чужих поселений","позванная и в ярости усмирённая","криком о рождении."],"lines":14},{"slug":"leda","ru":"Леда","de":"Leda","volume":2,"cycle":"tiere","href":"../gedichte/leda.html","when":"Париж, осень 1907 (или Капри, весна 1908)","year":1907,"place":"Париж","dateISO":"1907-12-31","order":21,"incipit":"Als ihn der Gott in seiner Not betrat,","incipitRu":"Когда бог, в своей нужде, вошёл в него,","note":"Миф рассказан со стороны птицы, и Рильке сохраняет его замешательство: бог, «в своей нужде», почти ужасается, найдя лебедя прекрасным, и позволяет себе в нём исчезнуть. Обман становится плотью, а бог «делается настоящим лебедем» в лоне любимой.","deLines":["Als ihn der Gott in seiner Not betrat,","erschrak er fast, den Schwan so schön zu finden;","er ließ sich ganz verwirrt in ihm verschwinden.","Schon aber trug ihn sein Betrug zur Tat,","bevor er noch des unerprobten Seins","Gefühle prüfte. Und die Aufgetane","erkannte schon den Kommenden im Schwane","und wußte schon: er bat um eins,","das sie, verwirrt in ihrem Widerstand,","nicht mehr verbergen konnte. Er kam nieder,","und halsend durch die immer schwächre Hand","ließ sich der Gott in die Geliebte los.","Dann erst empfand er glücklich sein Gefieder","und wurde wirklich Schwan in ihrem Schoß."],"ruLines":["Когда бог, в своей нужде, вошёл в него,","он почти ужаснулся, найдя лебедя прекрасным;","он дал себе совсем смущённо в нём исчезнуть.","Но уже его хитрость несла его к делу,","прежде чем он попробовал чувства","нового, неиспытанного бытия. И распахнутая","уже узнала грядущего в лебеде","и знала уже: он просит об одном,","которое она, смущённая в своём сопротивлении,","уже не могла скрыть. Он опускался,","и, обнимая, сквозь всё слабеющую руку","бог в любимую дал себе опуститься.","Только тогда он счастливо почуял своё оперение","и стал настоящим лебедем в её лоне."],"lines":14},{"slug":"der-tod-der-geliebten","ru":"Смерть возлюбленной","de":"Der Tod der Geliebten","volume":2,"cycle":"lieben","href":"../gedichte/der-tod-der-geliebten.html","when":"Париж, между 22 августа и 5 сентября 1907","year":1907,"place":"Париж","dateISO":"1907-09-01","order":22,"incipit":"Er wußte nur vom Tod, was alle wissen:","incipitRu":"Он знал о смерти только то, что все знают:","note":"Смерть приходит не как насильник, а как извлечение: её «тихо вынимают из его глаз». Мёртвые становятся ему знакомы, будто он через них приходится родней каждому; финальный жест — не вера, а топография любви: он ощупью измеряет ту страну для её ног.","deLines":["Er wußte nur vom Tod, was alle wissen:","daß er uns nimmt und in das Stumme stößt.","Als aber sie, nicht von ihm fortgerissen,","nein, leis aus seinen Augen ausgelöst,","hinüberglitt zu unbekannten Schatten,","und als er fühlte, daß sie drüben nun","wie einen Mond ihr Mädchenlächeln hatten","und ihre Weise wohlzutun:","da wurden ihm die Toten so bekannt,","als wäre er durch sie mit einem jeden","ganz nah verwandt; er ließ die andern reden","und glaubte nicht und nannte jenes Land","das gutgelegene, das immersüße —.","Und tastete es ab für ihre Füße."],"ruLines":["Он знал о смерти только то, что все знают:","что она берёт нас и толкает в немое.","Когда же она, не вырванная им,","нет, тихо из его глаз вынутая,","перельзнула к неизвестным теням,","и когда он почувствовал, что там теперь","они имеют её девичью улыбку — как луну —","и её манеру делать приятное:","тогда мёртвые стали ему так знакомы,","как будто он через них с каждою из них","был в близком родстве; он оставлял других говорить","и не верил, и называл ту страну","хорошо лежащей, всегда-сладкой —.","И ощупью измерял её для её ног."],"lines":14},{"slug":"jeremia","ru":"Иеремия","de":"Jeremia","volume":2,"cycle":"heilige","href":"../gedichte/jeremia.html","when":"Париж, середина августа 1907","year":1907,"place":"Париж","dateISO":"1907-08-15","order":23,"incipit":"Einmal war ich weich wie früher Weizen,","incipitRu":"Один раз был я мягок, как прежняя пшеница,","note":"Рильке даёт слово не голосу Бога, а возражению пророка: «Один раз я был мягок, как прежняя пшеница». Говорение здесь — рана, из которой кровоточит «один год бедствия за годом». Финал — требование, чтобы всевышний сам заткнул ему рот, и признание: его голос с самого начала был воем.","deLines":["Einmal war ich weich wie früher Weizen,","doch, du Rasender, du hast vermocht,","mir das hingehaltne Herz zu reizen,","daß es jetzt wie eines Löwen kocht.","Welchen Mund hast du mir zugemutet,","damals, da ich fast ein Knabe war:","eine Wunde wurde er: nun blutet","aus ihm Unglücksjahr um Unglücksjahr.","Täglich tönte ich von neuen Nöten,","die du, Unersättlicher, ersannst,","und sie konnten mir den Mund nicht töten;","sieh du zu, wie du ihn stillen kannst,","wenn, die wir zerstoßen und zerstören,","erst verloren sind und fernverlaufen","und vergangen sind in der Gefahr:","denn dann will ich in den Trümmerhaufen","endlich meine Stimme wiederhören,","die von Anfang an ein Heulen war."],"ruLines":["Один раз был я мягок, как прежняя пшеница,","но, безумствующий, ты сумел","моё протянутое сердце раздрожить,","чтоб оно теперь кипело, как у льва.","Какой рот ты мне вынес,","тогда, когда я был почти ещё мальчишкой:","рана стала им — и вот кровоточит","из него несчастный год за годом.","Каждый день гудел я о новых бедах,","которые ты, ненасытный, выдумывал,","и они не могли заглушить мне рот;","смотри же, как ты его сможешь унять,","когда те, кого мы крошим и губим,","будут сначала потеряны и убегут далеко,","и пройдут в опасности: ибо тогда","я среди обломков хочу наконец","снова услышать мой голос,","который с самого начала был воем."],"lines":18},{"slug":"der-alchimist","ru":"Алхимик","de":"Der Alchimist","volume":2,"cycle":"heilige","href":"../gedichte/der-alchimist.html","when":"Париж, 22 августа 1907","year":1907,"place":"Париж","dateISO":"1907-08-22","order":24,"incipit":"Seltsam verlächelnd schob der Laborant","incipitRu":"Странно усмехаясь, лаборант подвинул","note":"Алхимик — предшественник художника: ему нужны «тысячелетия для себя и для этой груши, в которой кипит», в голове светила, а в сознании — по меньшей мере море. То огромное, чего он хотел, он отпустил, и оно вернулось к Богу в свою прежнюю меру; он остаётся бормотать над тайником, желая кусочка золота, который уже имеет.","deLines":["Seltsam verlächelnd schob der Laborant","den Kolben fort, der halbberuhigt rauchte.","Er wußte jetzt, was er noch brauchte,","damit der sehr erlauchte Gegenstand","da drin entstände. Zeiten brauchte er.","Jahrtausende für sich und diese Birne,","in der es brodelte; im Hirn Gestirne","und im Bewußtsein mindestens das Meer.","Das Ungeheuere, das er gewollt,","er ließ es los in dieser Nacht. Es kehrte","zurück zu Gott und in sein altes Maß;","er aber, lallend wie ein Trunkenbold,","lag über dem Geheimfach und begehrte","den Brocken Gold, den er besaß."],"ruLines":["Странно усмехаясь, лаборант подвинул","колбу, что дымилась, полупокоившаяся.","Он знал теперь, что ему нужно ещё,","чтоб тот очень знаменитый предмет","возник внутри. Времен ему было нужно,","тысячелетия — для себя и для этой груши,","в которой кипело; в голове — светила,","и в сознании — по меньшей мере море.","То огромное, чего он хотел,","он отпустил в эту ночь. Оно вернулось","к Богу и в свою старую меру;","он же, бормоча, как пьяный,","лежал над тайником и жадно хотел","тот кусок золота, который имел."],"lines":14},{"slug":"der-blinde","ru":"Слепой","de":"Der Blinde","volume":2,"cycle":"heilige","href":"../gedichte/der-blinde.html","when":"Париж, 21 августа 1907","year":1907,"place":"Париж","dateISO":"1907-08-21","order":25,"incipit":"Sieh, er geht und unterbricht die Stadt,","incipitRu":"Смотри: он идёт и прерывает город,","note":"Набросок к «Мальте»: слепой на парижской улице прерывает город, как тёмное пятно сквозь светлую чашку. Отражение вещей нарисовано на нём, но он его не впускает; мир ловится его ощущением, будто мелкими волнами. Последнее движение — рука поднята «почти торжественно, будто для обручения».","deLines":["Sieh, er geht und unterbricht die Stadt,","die nicht ist auf seiner dunkeln Stelle,","wie ein dunkler Sprung durch eine helle","Tasse geht. Und wie auf einem Blatt","ist auf ihm der Widerschein der Dinge","aufgemalt; er nimmt ihn nicht hinein.","Nur sein Fühlen rührt sich, so als finge","es die Welt in kleinen Wellen ein:","eine Stille, einen Widerstand —,","und dann scheint er wartend wen zu wählen:","hingegeben hebt er seine Hand,","festlich fast, wie um sich zu vermählen."],"ruLines":["Смотри: он идёт и прерывает город,","которого на его тёмном месте нет,","как тёмное пятно сквозь светлую","чашку идёт. И будто на листе","на нём отраженье вещей нарисовано;","он его не впускает в себя.","Только его ощущенье шевелится, так, будто ловит","мир мелкими волнами:","тишину, сопротивление —,","и тогда он будто, ожидая, выбирает кого-то:","отданно поднимает он руку,","почти торжественно, будто чтобы обручиться."],"lines":12},{"slug":"schwarze-katze","ru":"Чёрная кошка","de":"Schwarze Katze","volume":2,"cycle":"tiere","href":"../gedichte/schwarze-katze.html","when":"Париж, лето 1908 (до 2 августа)","year":1908,"place":"Париж","dateISO":"1908-07-15","order":26,"incipit":"Ein Gespenst ist noch wie eine Stelle,","incipitRu":"Привидение — ещё вроде места,","note":"Рильке доводит до предела тему невозможного взгляда: чёрная шерсть гасит «сильнейшее зренье», как крик упирается в мягкую обивку камеры. Единственное, что возвращается зрителю, — его собственный взгляд, застывший в янтаре глаза, «как вымершее насекомое».","deLines":["Ein Gespenst ist noch wie eine Stelle,","dran dein Blick mit einem Klange stößt;","aber da an diesem schwarzen Felle","wird dein stärkstes Schauen aufgelöst:","wie ein Tobender, wenn er in vollster","Raserei ins Schwarze stampft,","jählings am benehmenden Gepolster","einer Zelle aufhört und verdampft.","Alle Blicke, die sie jemals trafen,","scheint sie also an sich zu verhehlen,","um darüber drohend und verdrossen","zuzuschauern und damit zu schlafen.","Doch auf einmal kehrt sie, wie geweckt,","ihr Gesicht und mitten in das deine:","und da triffst du deinen Blick im geelen","Amber ihrer runden Augensteine","unerwartet wieder: eingeschlossen","wie ein ausgestorbenes Insekt."],"ruLines":["Привидение — ещё вроде места,","о которое твой взгляд звучно ударяется;","но на этой чёрной шерсти","твоё сильнейшее зренье растворяется:","как бешеный, когда в полнейшем","неистовстве топнет во тьму,","внезапно о вежливую обивку","камеры замирает и испаряется.","Все взгляды, которые когда-либо её задели,","она, похоже, хранит в себе,","чтобы сверху, угрожающе и сердито,","подглядывать — и тем спать.","Но вдруг она, как разбуженная,","поворачивает морду и прямо в твой:","и ты находишь свой взгляд в желтоватом","янтарь её круглых глазных камней","невиданно снова: заключённый,","как вымершее насекомое."],"lines":18},{"slug":"roemische-campagna","ru":"Римская кампанья","de":"Römische Campagna","volume":2,"cycle":"gaerten","href":"../gedichte/roemische-campagna.html","when":"Париж, раннее лето 1908 (Неаполь)","year":1908,"place":"Париж","dateISO":"1908-06-01","order":27,"incipit":"Aus der vollgestellten Stadt, die lieber","incipitRu":"Из переполненного города, который охотней","note":"Дорога гробниц выводит из «переполненного города» в лихорадку равнины; окна последних ферм смотрят ему вослед «дурным глазом». Водопроводы и небо обмениваются пустотой: небо даёт ему взамен свою — ту, что его переживёт. Ранний эскиз той пустоты, которую Мальте назовёт римской.","deLines":["Aus der vollgestellten Stadt, die lieber","schliefe, träumend von den hohen Thermen,","geht der grade Gräberweg ins Fieber;","und die Fenster in den letzten Fermen","sehn ihm nach mit einem bösen Blick.","Und er hat sie immer im Genick,","wenn er hingeht, rechts und links zerstörend,","bis er draußen atemlos beschwörend","seine Leere zu den Himmeln hebt,","hastig um sich schauend, ob ihn keine","Fenster treffen. Während er den weiten","Aquädukten zuwinkt herzuschreiten,","geben ihm die Himmel für die seine","ihre Leere, die ihn überlebt."],"ruLines":["Из переполненного города, который охотней","спал бы, грезя о высоких термах,","прямая дорога гробниц идёт в лихорадку;","окна последних ферм","смотрят ему вослед дурным глазом.","И он их всегда на затылке,","когда идёт, направо и налево разрушая,","пока вне, задыхаясь, заклинательно","свою пустоту не подымет к небесам,","торопливо озираясь, не заденет ли его окно.","Пока водопроводам широким","манит подойти, небеса дают ему за его —","свою пустоту, которая его переживёт."],"lines":14},{"slug":"lied-vom-meer","ru":"Песня о море","de":"Lied vom Meer","volume":2,"cycle":"gaerten","href":"../gedichte/lied-vom-meer.html","when":"Капри, конец января 1907 (Пиккола Марина)","year":1907,"place":"Капри","dateISO":"1907-01-25","order":28,"incipit":"Uraltes Wehn vom Meer,","incipitRu":"Древнее веянье моря,","note":"Написано на Капри, где Рильке зимой 1906/07 лечился от бронхита. Море здесь — не пейзаж, а древнее дуновение, которое «не приходит ни к кому»; единственный возможный ответ — выдержать его. Финал снимает человека с первого плана: чувствует не он, а уносимое фиговое дерево в лунном свете.","deLines":["Uraltes Wehn vom Meer,","Meerwind bei Nacht:","du kommst zu keinem her;","wenn einer wacht,","so muß er sehn, wie er","dich übersteht:","uraltes Wehn vom Meer,","welches weht","nur wie für Urgestein,","lauter Raum","reißend von weit herein.","O wie fühlt dich ein","treibender Feigenbaum","oben im Mondschein."],"ruLines":["Древнее веянье моря,","морской ветер ночью:","ты не приходишь ни к кому;","если кто не спит,","тот должен видеть, как он","тебя переносит:","древнее веянье моря,","которое веет","только как для первозданной скалы,","чистым пространством","разрывая издалека внутрь.","О как чувствует тебя","уносимое фиговое дерево","вверху, в лунном свете."],"lines":14},{"slug":"der-ball","ru":"Мяч","de":"Der Ball","volume":2,"cycle":"dinge","href":"../gedichte/der-ball.html","when":"Париж, 31 июля 1907","year":1907,"place":"Париж","dateISO":"1907-07-31","order":29,"incipit":"Du Runder, der das Warme aus zwei Händen","incipitRu":"Ты, круглый, который тепло двух рук","note":"Мяч — образцовая рилькевская вещь: он ещё не вполне предмет, слишком лёгкий для предметов, и всё же предмет достаточно, чтобы не скользнуть в нас незаметно. Рильке ловит его в паузе наивысшей точки, где игра на секунду становится танцевальной фигурой, а играющим сверху показывается «новое место».","deLines":["Du Runder, der das Warme aus zwei Händen","im Fliegen oben fortgibt, sorglos wie","sein Eigenes; was in den Gegenständen","nicht bleiben kann, zu unbeschwert für sie,","zu wenig Ding und doch noch Ding genug,","um nicht aus allem draußen Aufgereihten","unsichtbar plötzlich in uns einzugleiten:","das glitt in dich, du zwischen Fall und Flug","noch Unentschlossener, der, wenn er steigt,","als hätte er ihn mit hinaufgehoben,","den Wurf entführt und freiläßt —, und sich neigt","und einhält und den Spielenden von oben","auf einmal eine neue Stelle zeigt,","sie ordnend wie zu einer Tanzfigur,","um dann, erwartet und erwünscht von allen,","rasch, einfach, kunstlos, ganz Natur,","dem Becher hoher Hände zuzufallen."],"ruLines":["Ты, круглый, который тепло двух рук","отдаёт в полёте наверху, беспечно, как","своё; что в предметах","остаться не может, слишком беспечное для них,","слишком мало вещь и всё же вещь довольно,","чтоб из наружного ряда","незримо в нас не скользнуть:","то скользнуло в тебя, ты, между паденьем и полётом","ещё нерешительный, который, когда поднимается,","как будто унёс его с собой наверх,","бросок — и отпускает; — и наклоняется,","и задерживается, и играющим сверху","вдруг показывает новое место,","расставляя их, как танцевальную фигуру,","чтобы тогда, ожидаемый всеми и желанный,","быстро, просто, без искусства, вся природа,","в чашу высоких рук упасть."],"lines":17},{"slug":"buddha-in-der-glorie","ru":"Будда в славе","de":"Buddha in der Glorie","volume":2,"cycle":"dinge","href":"../gedichte/buddha-in-der-glorie.html","when":"Париж, лето 1908 (до 15 июля)","year":1908,"place":"Париж","dateISO":"1908-07-10","order":30,"incipit":"Mitte aller Mitten, Kern der Kerne,","incipitRu":"Середина всех середин, ядро ядер,","note":"Второй «Будда» закрывает второй том тем же жестом, каким первый открывался статуей. Образ меняется: из прислушивающегося — в плод, ядро которого замыкается и сладеет. «Это всё до всякой звезды — твоя мякоть» — пантеизм, выверенный по анатомии семени.","deLines":["Mitte aller Mitten, Kern der Kerne,","Mandel, die sich einschließt und versüßt, —","dieses alles bis an alle Sterne","ist dein Fruchtfleisch: Sei gegrüßt.","Sieh, du fühlst, wie nichts mehr an dir hängt;","im Unendlichen ist deine Schale,","und dort steht der starke Saft und drängt.","Und von außen hilft ihm ein Gestrahle,","denn ganz oben werden deine Sonnen","voll und glühend umgedreht.","Doch in dir ist schon begonnen,","was die Sonnen übersteht."],"ruLines":["Середина всех середин, ядро ядер,","миндаль, что замыкается в себе и сладеет, —","всё это до всякой звезды —","твоя мякоть: будь приветствован.","Смотри, ты чувствуешь, что к тебе ничего не пристало;","в беспредельном — твоя скорлупа,","и там стоит крепкий сок и напирать.","И снаружи помогает ему излучение,","ибо совсем наверху твои солнца","полные и раскалённые перевёрнуты.","Но в тебе уже начато то,","что солнца переживёт."],"lines":12},{"slug":"venezianischer-morgen","ru":"Венецианское утро","de":"Venezianischer Morgen","volume":2,"cycle":"gaerten","href":"../gedichte/venezianischer-morgen.html","when":"Париж, раннее лето 1908 (Рихарду Бир-Хофману)","year":1908,"place":"Париж","dateISO":"1908-06-01","order":31,"incipit":"Fürstlich verwöhnte Fenster sehen immer,","incipitRu":"Княжески избалованные окна всегда видят","note":"Венеция у Рильке не вид, а событие, которое должно случиться заново каждое утро: город лепит себя там, где блеск неба встречается с чувством воды, — «не будучи никогда». Опалы, которые утро обязано ей снова показать, — формула обязательности красоты.","deLines":["Fürstlich verwöhnte Fenster sehen immer,","was manchesmal uns zu bemühn geruht:","die Stadt, die immer wieder, wo ein Schimmer","von Himmel trifft auf ein Gefühl von Flut,","sich bildet, ohne irgendwann zu sein.","Ein jeder Morgen muß ihr die Opale","erst zeigen, die sie gestern trug, und Reihn","von Spiegelbildern ziehn aus dem Kanale","und sie erinnern an die andern Male:","dann gibt sie sich erst zu und fällt sich ein","wie eine Nymphe, die den Zeus empfing.","Das Ohrgehäng erklingt an ihrem Ohre;","sie aber hebt San Giorgio Maggiore","und lächelt lässig in das schöne Ding."],"ruLines":["Княжески избалованные окна всегда видят","то, что нас порой понудить трудится:","город, который всякий раз, где блеск","неба встречает чувство воды,","лепит себя, не будучи никогда.","Каждое утро должно ей сначала","показать опалы, которые она носила вчера, и вереницы","зеркальных теней тянуть из канала,","и ей напоминать о прочих временах:","только тогда она сдаётся и входит в себя,","как нимфа, принявшая Зевса. Серьги звенят","на её ухе; но она поднимает Сан-Джорджо Маджоре","и лениво улыбается в прекрасную вещь."],"lines":14},{"slug":"persisches-heliotrop","ru":"Персидский гелиотроп","de":"Persisches Heliotrop","volume":2,"cycle":"dinge","href":"../gedichte/persisches-heliotrop.html","when":"Париж, раннее лето 1908","year":1908,"place":"Париж","dateISO":"1908-06-01","order":32,"incipit":"Es könnte sein, daß dir der Rose Lob","incipitRu":"Может быть, тебе похвала розы","note":"Стихотворение-возражение розе: «Похвала розе кажется тебе слишком громкой для твоей подруги — возьми это красиво вышитое растение и перекричь соловья, который её крича прославляет и не знает». Финальная строфа — формула поэтики запаха: тишина, смешанная с ванилью и корицей, так, что от этого почти уплываешь.","deLines":["Es könnte sein, daß dir der Rose Lob","zu laut erscheint für deine Freundin: Nimm","das schön gestickte Kraut und überstimm","mit dringend flüsterndem Heliotrop","den Bülbül, der an ihren Lieblingsplätzen","sie schreiend preist und sie nicht kennt.","Denn sieh: wie süße Worte nachts in Sätzen","beisammenstehn ganz dicht, durch nichts getrennt,","aus der Vokale wachem Violett","hindüftend durch das stille Himmelbett —:","so schließen sich vor dem gesteppten Laube","deutliche Sterne zu der seidnen Traube","und mischen, daß sie fast davon verschwimmt,","die Stille mit Vanille und mit Zimt."],"ruLines":["Может быть, тебе похвала розы","кажется слишком громкой для твоей подруги: возьми","красиво вышитое растение и перекричь","настойчиво шепчущим гелиотропом","бульбуля, который на её любимых местах","её крича прославляет и не знает её.","Ибо смотри: как сладкие слова ночью в предложениях","стоят вместе совсем близко, ничем не разделённые,","сквозь бодрое фиолетовое гласных,","продушая сквозь тихую брачную постель —:","так под стёганой листвой","отчётливые звёзды сходятся в шелковистую кисть","и мешают, так что от этого почти уплывает,","тишину с ванилью и с корицей."],"lines":14}],"cycles":[{"id":"dinge","n":"I","ru":"Вещество","de":"Dinge und Gesichte","accent":"#9c7a24","epigraph":"Du Runder, der das Warme aus zwei Händen / im Fliegen oben fortgibt…","text":"Стихотворения, в которых описываемое существовало бы без описывающего: фонтан, карусель, мяч, витраж, семя."},{"id":"tiere","n":"II","ru":"Звери","de":"Die Tiere","accent":"#8e2f45","epigraph":"und hinter tausend Stäben keine Welt.","text":"Зоосад Jardin des Plantes как мастерская: от животного к способу видеть, от взгляда к границе."},{"id":"antike","n":"III","ru":"Мрамор и предание","de":"Antike und Mythos","accent":"#2f5f57","epigraph":"denn da ist keine Stelle, die dich nicht sieht.","text":"Камины, торсы, дороги подземного мира. Древность у Рильке — не музей, а действующая сила."},{"id":"heilige","n":"IV","ru":"Бедные, святые, мёртвые","de":"Arme, Heilige, Tote","accent":"#3c2b46","epigraph":"Sieh, er geht und unterbricht die Stadt…","text":"Пророки, алхимики, морг, слепой на парижской улице: фигура, у которой отнято право быть украшением."},{"id":"lieben","n":"V","ru":"Любящие","de":"Die Liebenden","accent":"#b25a2b","epigraph":"Wie soll ich meine Seele halten, daß / sie nicht an deine rührt?","text":"Любовь, детство, утрата. Редкое в этих книгахFirst-Person, которое всё равно ищет вещи, чтобы опереться."},{"id":"gaerten","n":"VI","ru":"Сады и страны","de":"Gärten und Länder","accent":"#4b6b2f","epigraph":"Nun liegt es sorglos in den offnen Rosen.","text":"Роза, гортензия, парк, кампанья, море: пространство, которое пускает внутрь себя на несколько минут."}],"prefix":"../","edition":{"count":33}};</script>
+<script>/* НОВЫЕ СТИХОТВОРЕНИЯ — клиентская логика издания (чистый JS, без зависимостей) */
+(function () {
+  'use strict';
+
+  var D = window.__EDITION__ || { poems: [], cycles: [] };
+  var byId = {};
+  D.poems.forEach(function (p) { byId[p.slug] = p; });
+
+  var LS = {
+    get: function (k, f) {
+      try { var v = localStorage.getItem(k); return v === null ? f : JSON.parse(v); } catch (e) { return f; }
+    },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+
+  var root = document.documentElement;
+  root.classList.add('js-anim');
+  var store = {
+    theme: LS.get('ng.theme', 'paper'),
+    size: LS.get('ng.size', 20),
+    mode: LS.get('ng.mode', 'para'),
+    shelf: LS.get('ng.shelf', {}),
+    marks: LS.get('ng.marks', []),
+    pos: LS.get('ng.pos', {})
+  };
+
+  /* ---------- установка предпочтений ---------- */
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t === 'night' ? 'night' : 'paper');
+    store.theme = t; LS.set('ng.theme', t);
+    document.querySelectorAll('[data-act="theme"]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(t === 'night'));
+      b.querySelector('span') && (b.querySelector('span').textContent = t === 'night' ? 'Ночь' : 'Бумага');
+    });
+  }
+  function applySize(s) {
+    s = Math.max(15, Math.min(30, s));
+    root.style.setProperty('--read-size', s + 'px');
+    store.size = s; LS.set('ng.size', s);
+    document.querySelectorAll('[data-size-out]').forEach(function (o) { o.textContent = s; });
+  }
+  function applyMode(m) {
+    root.setAttribute('data-mode', m);
+    store.mode = m; LS.set('ng.mode', m);
+    document.querySelectorAll('[data-mode-btn]').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-mode-btn') === m);
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-mode-btn') === m));
+    });
+  }
+
+  applyTheme(store.theme); applySize(store.size); applyMode(store.mode);
+
+  function toast(msg) {
+    var t = document.getElementById('toast');
+    if (!t) { t = document.createElement('div'); t.id = 'toast'; document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove('on'); }, 2100);
+  }
+
+  /* ---------- шапка, меню, прогресс ---------- */
+  var head = document.querySelector('.site-head');
+  var prog = document.getElementById('progress');
+  var ticking = false;
+
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.pageYOffset || document.documentElement.scrollTop;
+      if (head) head.classList.toggle('stuck', y > 24);
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      if (prog) prog.style.width = (h > 0 ? Math.min(100, (y / h) * 100) : 0) + '%';
+      var art = document.querySelector('.reading');
+      if (art && D.current) {
+        var r = art.getBoundingClientRect();
+        var total = r.height - window.innerHeight * 0.6;
+        var done = Math.max(0, Math.min(1, (-r.top + window.innerHeight * 0.4) / (total > 40 ? total : 1)));
+        store.pos[D.current] = Math.round(done * 100);
+        LS.set('ng.pos', store.pos);
+      }
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  document.addEventListener('click', function (e) {
+    var burger = e.target.closest('[data-act="burger"]');
+    if (burger) { var n = document.querySelector('.nav'); n && n.classList.toggle('open'); return; }
+    var th = e.target.closest('[data-act="theme"]');
+    if (th) { applyTheme(store.theme === 'night' ? 'paper' : 'night'); return; }
+    var sz = e.target.closest('.size');
+    if (sz) { applySize(store.size + parseInt(sz.getAttribute('data-d'), 10)); return; }
+    var md = e.target.closest('[data-mode-btn]');
+    if (md) { applyMode(md.getAttribute('data-mode-btn')); return; }
+    var sh = e.target.closest('[data-act="shelf"]');
+    if (sh) { toggleShelf(sh.getAttribute('data-slug')); return; }
+    var line = e.target.closest('.ru-col .line, .de-col .line');
+    if (line) { markLine(line); return; }
+  });
+
+  /* ---------- полка ---------- */
+  function shelfCount() { return Object.keys(store.shelf).length; }
+  function syncShelfUI() {
+    var n = shelfCount();
+    document.querySelectorAll('[data-shelf-count]').forEach(function (el) { el.textContent = n < 10 ? '0' + n : String(n); });
+    document.querySelectorAll('[data-act="shelf"]').forEach(function (b) {
+      var on = !!store.shelf[b.getAttribute('data-slug')];
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', String(on));
+      var lab = b.querySelector('.lab');
+      if (lab) lab.textContent = on ? 'В полке' : 'В полку';
+    });
+  }
+  function toggleShelf(slug) {
+    var p = byId[slug]; if (!p) return;
+    if (store.shelf[slug]) { delete store.shelf[slug]; toast('Убрано из полки'); }
+    else { store.shelf[slug] = { t: p.ru, d: p.de, c: p.cycle, ts: Date.now() }; toast('Добавлено в полку'); }
+    LS.set('ng.shelf', store.shelf); syncShelfUI(); renderShelf();
+  }
+  function markLine(el) {
+    var slug = el.closest('[data-slug]') ? el.closest('[data-slug]').getAttribute('data-slug') : D.current;
+    var text = el.textContent.trim();
+    var lang = el.closest('.de-col') ? 'de' : 'ru';
+    var idx = store.marks.findIndex(function (m) { return m.s === slug && m.x === text; });
+    if (idx > -1) { store.marks.splice(idx, 1); el.classList.remove('marked'); toast('Строка снята'); }
+    else {
+      store.marks.push({ s: slug, x: text, l: lang, ts: Date.now() });
+      el.classList.add('marked'); toast('Строка отмечена');
+    }
+    LS.set('ng.marks', store.marks); renderShelf();
+  }
+
+  /* ---------- появления при прокрутке ---------- */
+  var io = null;
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    document.querySelectorAll('[data-reveal]').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('[data-reveal]').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- инципит-рулетка ---------- */
+  var roll = document.getElementById('incipit');
+  if (roll && D.poems.length) {
+    var order = D.poems.map(function (_, i) { i });
+    for (var i = order.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var q = order[i]; order[i] = order[j]; order[j] = q; }
+    var k = 0;
+    var lineBox = roll.querySelector('.line');
+    var ruBox = roll.querySelector('.ru');
+    var link = roll.querySelector('.who a');
+    function show() {
+      var p = D.poems[order[k % order.length]];
+      lineBox.innerHTML = '';
+      var s = document.createElement('span');
+      s.textContent = '«' + p.incipit + '»';
+      lineBox.appendChild(s);
+      if (ruBox) ruBox.textContent = p.incipitRu ? '«' + p.incipitRu + '» — ' + p.ru : p.ru;
+      if (link) { link.href = D.prefix + 'gedichte/' + p.slug + '.html'; link.textContent = p.ru + ' →'; }
+      k++;
+    }
+    show();
+    var timer = setInterval(show, 5200);
+    roll.addEventListener('mouseenter', function () { clearInterval(timer); });
+    roll.addEventListener('mouseleave', function () { timer = setInterval(show, 5200); });
+    var nxt = roll.querySelector('[data-act="next-line"]');
+    if (nxt) nxt.addEventListener('click', function () { show(); });
+  }
+
+  /* ---------- меридиан: живые часы ---------- */
+  var clock = document.getElementById('meridian-clock');
+  if (clock) {
+    var hh = clock.querySelector('.hand.h'), mm = clock.querySelector('.hand.m'), ss = clock.querySelector('.hand.s');
+    var label = document.getElementById('meridian-time');
+    function tick() {
+      var d = new Date();
+      var s = d.getSeconds(), m = d.getMinutes() + s / 60, h = (d.getHours() % 12) + m / 60;
+      if (ss) ss.setAttribute('transform', 'rotate(' + s * 6 + ' 66 66)');
+      if (mm) mm.setAttribute('transform', 'rotate(' + m * 6 + ' 66 66)');
+      if (hh) hh.setAttribute('transform', 'rotate(' + h * 30 + ' 66 66)');
+      if (label) label.textContent = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + ':' + ('0' + d.getSeconds()).slice(-2);
+    }
+    tick(); setInterval(tick, 1000);
+  }
+
+  /* ---------- параллакс-сдвиг ---------- */
+  var px = document.querySelectorAll('[data-parallax]');
+  if (px.length) {
+    window.addEventListener('scroll', function () {
+      requestAnimationFrame(function () {
+        px.forEach(function (el) {
+          var sp = parseFloat(el.getAttribute('data-parallax')) || 0.06;
+          el.style.transform = 'translateY(' + (window.pageYOffset * sp).toFixed(1) + 'px)';
+        });
+      });
+    }, { passive: true });
+  }
+
+  /* ---------- появление строф ---------- */
+  var verses = document.querySelectorAll('.reading .vs');
+  if (verses.length && 'IntersectionObserver' in window) {
+    var vo = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); vo.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.12 });
+    verses.forEach(function (v) { vo.observe(v); });
+  } else {
+    verses.forEach(function (v) { v.classList.add('in'); });
+  }
+
+  /* ---------- страница стихотворения ---------- */
+  var poemRoot = document.querySelector('[data-slug]');
+  if (poemRoot) {
+    var slug = poemRoot.getAttribute('data-slug');
+    D.current = slug;
+    var idx = D.poems.findIndex(function (p) { return p.slug === slug; });
+    document.querySelectorAll('[data-slug] .ru-col .line').forEach(function (el) {
+      var t = el.textContent.trim();
+      if (store.marks.some(function (m) { return m.s === slug && m.x === t; })) el.classList.add('marked');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.target.matches('input, textarea')) return;
+      if (e.key === 'ArrowRight' && idx < D.poems.length - 1) location.href = D.poems[idx + 1].href;
+      if (e.key === 'ArrowLeft' && idx > 0) location.href = D.poems[idx - 1].href;
+      if (e.key === 't' || e.key === 'е') applyTheme(store.theme === 'night' ? 'paper' : 'night');
+      if (e.key === 'm' || e.key === 'ь') {
+        var seq = ['para', 'ru', 'de'];
+        applyMode(seq[(seq.indexOf(store.mode) + 1) % 3]);
+      }
+    });
+    var back = store.pos[slug];
+    if (back && back > 6 && back < 96 && window.pageYOffset < 40) {
+      var go = document.getElementById('resume');
+      if (go) {
+        go.hidden = false;
+        go.addEventListener('click', function () {
+          var r = document.querySelector('.reading');
+          var y = r.getBoundingClientRect().top + window.pageYOffset + (r.offsetHeight * back) / 100;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        });
+      }
+    }
+  }
+
+  /* ---------- оглавление ---------- */
+  var toc = document.getElementById('toc-list');
+  if (toc) {
+    var state = { q: '', cycle: 'all', vol: 'all', sort: 'book' };
+    var listEl = document.getElementById('toc-count');
+    function cmp(a, b) {
+      if (state.sort === 'title') return a.ru.localeCompare(b.ru, 'ru');
+      if (state.sort === 'date') return (a.dateISO || '9999').localeCompare(b.dateISO || '9999');
+      if (state.sort === 'short') return a.lines - b.lines;
+      return (a.volume - b.volume) || (a.order - b.order);
+    }
+    function norm(s) { return (s || '').toLowerCase().replace(/ё/g, 'е'); }
+    function render() {
+      var q = norm(state.q).trim();
+      var items = D.poems.filter(function (p) {
+        if (state.cycle !== 'all' && p.cycle !== state.cycle) return false;
+        if (state.vol !== 'all' && String(p.volume) !== state.vol) return false;
+        if (!q) return true;
+        return norm(p.ru).indexOf(q) > -1 || norm(p.de).indexOf(q) > -1 ||
+          norm(p.incipit).indexOf(q) > -1 || norm(p.incipitRu).indexOf(q) > -1 ||
+          norm(p.place).indexOf(q) > -1 || norm(p.note).indexOf(q) > -1;
+      }).sort(cmp);
+      toc.innerHTML = items.map(function (p, n) {
+        return '<a class="prow' + (store.shelf[p.slug] ? ' read' : '') + '" href="' + p.href + '">' +
+          '<span class="n">' + ('0' + (n + 1)).slice(-2) + '</span>' +
+          '<span class="t">' + p.ru + '<em>' + p.de + '</em></span>' +
+          '<span class="i">' + p.incipitRu + '</span>' +
+          '<span class="d">' + p.when + '</span>' +
+          '<span class="go">читать →</span></a>';
+      }).join('') || '<p class="small">Ничего не найдено. Попробуйте короче: «роза», «Париж», «глаз».</p>';
+      if (listEl) listEl.textContent = items.length + ' из ' + D.poems.length;
+    }
+    document.getElementById('toc-q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
+    document.querySelectorAll('[data-filter]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var key = b.getAttribute('data-filter');
+        state[key] = b.getAttribute('data-val');
+        document.querySelectorAll('[data-filter="' + key + '"]').forEach(function (x) { x.classList.toggle('on', x === b); });
+        render();
+      });
+    });
+    var sel = document.getElementById('toc-sort');
+    if (sel) sel.addEventListener('change', function () { state.sort = sel.value; render(); });
+    render();
+  }
+
+  /* ---------- поиск ---------- */
+  var sInput = document.getElementById('q');
+  if (sInput) {
+    var out = document.getElementById('results');
+    var info = document.getElementById('search-info');
+    function norm2(s) { return (s || '').toLowerCase().replace(/ё/g, 'е'); }
+    function hl(text, q) {
+      var i = norm2(text).indexOf(norm2(q));
+      if (i < 0) return text;
+      return text.slice(0, i) + '<mark>' + text.slice(i, i + q.length) + '</mark>' + text.slice(i + q.length);
+    }
+    function search(q) {
+      if (!q || q.length < 2) { out.innerHTML = '<p class="small">Введите слово: «фонтан», « Auge», «мрамор», «1907»…</p>'; info.textContent = ''; return; }
+      var words = norm2(q).split(/\s+/);
+      var hits = [];
+      D.poems.forEach(function (p) {
+        var score = 0, where = '', snippet = '';
+        (p.deLines || []).forEach(function (l) {
+          var nl = norm2(l);
+          if (words.every(function (w) { return nl.indexOf(w) > -1; })) { score += 6; where = 'подлинник'; snippet = l; }
+        });
+        (p.ruLines || []).forEach(function (l) {
+          var nl = norm2(l);
+          if (words.every(function (w) { return nl.indexOf(w) > -1; })) { score += 6; where = where || 'перевод'; snippet = snippet || l; }
+        });
+        if (norm2(p.ru).indexOf(norm2(q)) > -1 || norm2(p.de).indexOf(norm2(q)) > -1) score += 4;
+        if (norm2(p.note).indexOf(norm2(q)) > -1) { score += 2; where = where || 'комментарий'; }
+        if (norm2(p.place).indexOf(norm2(q)) > -1 || String(p.year).indexOf(q) > -1) { score += 3; where = where || 'место и дата'; snippet = snippet || p.when; }
+        if (score) hits.push({ p: p, score: score, where: where, snippet: snippet || p.incipit });
+      });
+      hits.sort(function (a, b) { return b.score - a.score; });
+      info.textContent = hits.length + ' ' + (hits.length === 1 ? 'текст' : hits.length < 5 ? 'текста' : 'текстов');
+      out.innerHTML = hits.map(function (h) {
+        return '<a class="res" href="' + h.p.href + '"><b>' + h.p.ru + ' <span style="font-family:var(--display);font-style:italic;font-size:15px;color:var(--ink-faint)">' + h.p.de + '</span></b>' +
+          '<span class="hit">' + hl(h.snippet, q) + '</span>' +
+          '<span class="where">' + h.where + ' · ' + h.p.when + '</span></a>';
+      }).join('') || '<div class="empty-state"><b>Слово не найдено</b><p class="small">Ищите по обеим половинам страницы — и по немецкому, и по русскому.</p></div>';
+    }
+    sInput.addEventListener('input', function () { search(sInput.value.trim()); });
+    if (location.hash.length > 3) { sInput.value = decodeURIComponent(location.hash.slice(1)); }
+    search(sInput.value.trim());
+  }
+
+  /* ---------- полка читателя ---------- */
+  function renderShelf() {
+    var box = document.getElementById('shelf');
+    if (!box) return;
+    var keys = Object.keys(store.shelf).sort(function (a, b) { return store.shelf[b].ts - store.shelf[a].ts; });
+    box.innerHTML = keys.length ? keys.map(function (s) {
+      var p = byId[s]; if (!p) return '';
+      var pr = store.pos[s] || 0;
+      return '<div class="book"><button class="x" data-act="shelf" data-slug="' + s + '" title="убрать">✕</button>' +
+        '<a href="' + p.href + '" style="text-decoration:none;color:inherit"><b>' + p.ru + '</b><em>' + p.de + '</em>' +
+        '<span class="mono" style="font-size:9.5px">' + p.when + '</span></a>' +
+        '<span class="prog"><i style="--p:' + pr + '%"></i></span>' +
+        '<span class="mono" style="font-size:9.5px">прочитано ' + pr + '%</span></div>';
+    }).join('') : '<div class="empty-state"><b>Полка пуста</b><p class="small">Откройте любое стихотворение и нажмите «В полку» — книга запомнит место на этом устройстве.</p></div>';
+    var qb = document.getElementById('quotes');
+    if (qb) {
+      qb.innerHTML = store.marks.length ? store.marks.slice().reverse().map(function (m) {
+        var p = byId[m.s];
+        return '<div class="quote"><p>' + m.x + '</p><span>' + (p ? p.ru + ' · ' + p.de : '') +
+          (p ? ' · <a href="' + p.href + '" style="color:var(--brass)">открыть</a>' : '') + '</span></div>';
+      }).join('') : '<div class="empty-state"><b>Строк не отмечено</b><p class="small">Кликните любую строку перевода — она попадёт сюда.</p></div>';
+    }
+    var sc = document.getElementById('shelf-stats');
+    if (sc) {
+      var read = Object.keys(store.pos).filter(function (k) { return (store.pos[k] || 0) > 80; }).length;
+      sc.innerHTML = '<span><b>' + keys.length + '</b> в полке</span><span><b>' + store.marks.length + '</b> отмеченных строк</span>' +
+        '<span><b>' + read + '</b> прочитано до конца</span><span><b>' + D.poems.length + '</b> текстов в издании</span>';
+    }
+  }
+  renderShelf();
+  syncShelfUI();
+
+  /* ---------- галерея ---------- */
+  var lb = document.getElementById('lightbox');
+  if (lb) {
+    var img = lb.querySelector('img'), cap = lb.querySelector('.cap');
+    document.querySelectorAll('.gitem').forEach(function (g) {
+      g.addEventListener('click', function () {
+        var i = g.querySelector('img');
+        img.src = i.getAttribute('data-full') || i.src;
+        cap.textContent = g.getAttribute('data-cap') || '';
+        lb.classList.add('open');
+      });
+    });
+    lb.addEventListener('click', function () { lb.classList.remove('open'); img.src = ''; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('open'); });
+  }
+
+  /* ---------- столбцы годов ---------- */
+  var bars = document.querySelectorAll('.bar');
+  if (bars.length && 'IntersectionObserver' in window) {
+    var bo = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); bo.unobserve(en.target); } });
+    }, { threshold: 0.4 });
+    bars.forEach(function (b) { bo.observe(b); });
+  } else {
+    bars.forEach(function (b) { b.classList.add('in'); });
+  }
+
+  /* ---------- диаграмма (Chart.js, если доступен) ---------- */
+  var cv = document.getElementById('chart-year');
+  if (cv && window.Chart) {
+    var years = {}, places = {};
+    D.poems.forEach(function (p) {
+      years[p.year] = (years[p.year] || 0) + 1;
+      var pl = (p.place || '—').split(',')[0].trim();
+      places[pl] = (places[pl] || 0) + 1;
+    });
+    var ys = Object.keys(years).sort();
+    var css = getComputedStyle(document.body);
+    new window.Chart(cv.getContext('2d'), {
+      type: 'bar',
+      data: {
+        labels: ys,
+        datasets: [{
+          label: 'стихотворений настоящего издания',
+          data: ys.map(function (y) { return years[y]; }),
+          backgroundColor: 'rgba(156,122,36,.62)',
+          hoverBackgroundColor: css.getPropertyValue('--verdigris').trim() || '#2f5f57',
+          borderWidth: 0, barPercentage: 0.72
+        }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        animation: { duration: 900, easing: 'easeOutQuart' },
+        plugins: { legend: { display: false }, tooltip: {
+          backgroundColor: '#16191d', titleFont: { family: 'IBM Plex Mono', size: 11 },
+          bodyFont: { family: 'Literata', size: 13 }, padding: 10, displayColors: false } },
+        scales: {
+          x: { grid: { display: false }, ticks: { font: { family: 'IBM Plex Mono', size: 11 }, color: css.getPropertyValue('--ink-soft').trim() } },
+          y: { beginAtZero: true, ticks: { stepSize: 1, font: { family: 'IBM Plex Mono', size: 10 }, color: css.getPropertyValue('--ink-faint').trim() }, grid: { color: 'rgba(120,120,120,.16)' } }
+        }
+      }
+    });
+  }
+
+  /* ---------- «читали недавно» на главной ---------- */
+  var recent = document.getElementById('recent');
+  if (recent) {
+    var ks = Object.keys(store.pos).filter(function (k) { return byId[k] && store.pos[k] > 4; })
+      .sort(function (a, b) { return store.pos[b] - store.pos[a]; }).slice(0, 4);
+    if (ks.length) {
+      recent.innerHTML = ks.map(function (k) {
+        var p = byId[k];
+        return '<a class="rel" href="' + p.href + '" style="border-top-color:var(--verdigris)"><span class="mono" style="font-size:9.5px">continue · ' + store.pos[k] + '%</span>' +
+          '<b>' + p.ru + '</b><span>' + p.de + '</span></a>';
+      }).join('');
+    } else {
+      recent.innerHTML = '<p class="small">Здесь появятся тексты, которые вы открыли. Издание запоминает место чтения на этом устройстве.</p>';
+    }
+  }
+
+  /* ---------- «продолжить с места» в полке ---------- */
+  var cont = document.getElementById('continue');
+  if (cont) {
+    var list = Object.keys(store.pos).filter(function (k) { return byId[k] && store.pos[k] > 4 && store.pos[k] < 97; }).slice(0, 3);
+    cont.innerHTML = list.length ? list.map(function (k) {
+      var p = byId[k];
+      return '<a class="res" href="' + p.href + '"><b>' + p.ru + '</b><span class="where">вы остановились на ' + store.pos[k] + '% страницы</span></a>';
+    }).join('') : '<p class="small">Издание ещё не помнит, на чём вы остановились. Начните с <a href="' + D.prefix + 'gedichte/der-panther.html" style="color:var(--brass)">«Пантеры»</a>.</p>';
+  }
+
+  /* ---------- счётчики ---------- */
+  document.querySelectorAll('[data-count]').forEach(function (el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var n = 0;
+    var step = Math.max(1, Math.round(target / 42));
+    var iv = setInterval(function () {
+      n += step;
+      if (n >= target) { n = target; clearInterval(iv); }
+      el.textContent = n;
+    }, 26);
+  });
+})();
+</script>
+</body>
+</html>
