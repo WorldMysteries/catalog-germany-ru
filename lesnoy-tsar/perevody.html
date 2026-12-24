@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Другие голоса — Фет, Цветаева и сопоставление переводов · Глава IV</title>
+  <meta name="description" content="«Лесной царь» в переводе Афанасия Фета, подстрочник и эссе Марины Цветаевой «Два „Лесных царя“», а также сопоставление Гёте, Жуковского и Фета.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2c24'/%3E%3Cpath d='M13 46V21l13 11 6-14 6 14 13-11v25z' fill='none' stroke='%23eadfca' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='26' cy='21' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='32' cy='18' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='38' cy='21' r='3' fill='%23c9a46b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..500&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('lesnoy-car:v1') || '{}');
+      var theme = saved.theme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+      document.documentElement.dataset.theme = theme;
+      if (saved.fontStep != null) document.documentElement.style.setProperty('--fs', String([0.9, 1, 1.08, 1.16, 1.24][saved.fontStep] || 1));
+    } catch (e) {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body class="is-article" data-page="perevody">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Лесной царь — к оглавлению">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M5 23V10l6 5 5-8 5 8 6-5v13z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M8 27h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="11" cy="10" r="1.15" fill="currentColor"/><circle cx="16" cy="7" r="1.15" fill="currentColor"/><circle cx="21" cy="10" r="1.15" fill="currentColor"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">Лесной царь</span>
+        <span class="brand__sub">И. В. Гёте</span>
+      </span>
+    </a>
+    <p class="topbar__place">Глава IV · Другие голоса</p>
+    <div class="topbar__tools">
+      <div class="reader-settings" data-reader-settings>
+        <button class="tool-btn settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="settingsPanel" aria-label="Оформление и размер текста">Aa</button>
+        <div class="settings-panel" id="settingsPanel">
+          <div class="setting-row">
+            <span class="setting-label">Оформление</span>
+            <div class="theme-switch" role="group" aria-label="Тема оформления">
+              <button class="theme-btn" type="button" data-theme-btn="day" aria-pressed="true" aria-label="Дневное оформление" title="День"><span class="theme-dot theme-dot--day" aria-hidden="true"></span><span class="theme-btn__label">День</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="sepia" aria-pressed="false" aria-label="Оформление сепия" title="Сепия"><span class="theme-dot theme-dot--sepia" aria-hidden="true"></span><span class="theme-btn__label">Сепия</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="night" aria-pressed="false" aria-label="Ночное оформление" title="Ночь"><span class="theme-dot theme-dot--night" aria-hidden="true"></span><span class="theme-btn__label">Ночь</span></button>
+            </div>
+          </div>
+          <div class="setting-row setting-row--font">
+            <span class="setting-label">Размер текста</span>
+            <div class="font-controls" role="group" aria-label="Размер шрифта">
+              <button class="font-btn" type="button" data-font="down" aria-label="Уменьшить шрифт">A−</button>
+              <span class="font-size" data-font-label>100%</span>
+              <button class="font-btn" type="button" data-font="up" aria-label="Увеличить шрифт">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="tool-btn bookmark-btn" type="button" data-bookmark-toggle aria-pressed="false" aria-label="Добавить страницу в закладки" title="В закладки">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.7-5.5 3.7z"/></svg>
+      </button>
+      <button class="tool-btn menu-btn" type="button" data-menu-toggle aria-controls="sidebar" aria-expanded="false" aria-label="Открыть содержание">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="menu-btn__text">Содержание</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Содержание и закладки">
+      <div class="sidebar__inner">
+        <div class="sidebar__head">
+          <p class="sidebar__eyebrow">Иоганн Вольфганг Гёте</p>
+          <a class="sidebar__title" href="index.html">Лесной царь</a>
+          <p class="sidebar__sub">Erlkönig · 1782</p>
+          <button class="sidebar__close" type="button" data-menu-close aria-label="Закрыть содержание">×</button>
+        </div>
+        <div class="sidebar__progress">
+          <div class="meter" aria-hidden="true"><span data-progress-meter></span></div>
+          <p><b data-read-count>0</b> из <span data-read-total>8</span> страниц прочитано</p>
+        </div>
+        <div id="chapterNav" data-chapter-nav></div>
+        <section class="sidebar__bookmarks" aria-label="Закладки">
+          <p class="sidebar__heading">Закладки</p>
+          <div data-bookmarks-list></div>
+        </section>
+        <a class="sidebar__home-link" href="index.html">Оглавление издания <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+    <div class="scrim" data-scrim aria-hidden="true"></div>
+
+    <main class="main" id="main">
+      <article class="article article--wide">
+        <header class="article__head">
+          <p class="eyebrow">Глава IV · Другие голоса</p>
+          <h1 class="article__title">Другие голоса</h1>
+          <p class="article__lead">У Жуковского есть предшественники и соперники. Два самых интересных собеседника — Афанасий Фет, попробовавший сохранить странности оригинала, и Марина Цветаева, которая в 1933 году сравнила Гёте с Жуковским и дала собственный подстрочник.</p>
+          <ul class="article__meta">
+            <li>Афанасий Фет</li>
+            <li>Марина Цветаева</li>
+            <li>1933</li>
+            <li><span data-readtime>≈ 11 минут</span></li>
+          </ul>
+        </header>
+
+        <div class="article__body js-reading">
+          <div class="prose">
+            <p>Спорить с Жуковским трудно: его «Лесной царь» давно воспринимается как самостоятельное русское стихотворение. Но рядом с ним существуют другие версии — и по ним видно, что именно Жуковский выбрал, а что отбросил.</p>
+          </div>
+
+          <div class="tabs" data-tabs>
+            <div class="tabs__list" role="tablist" aria-label="Другие переводы и сопоставление">
+              <button class="tab" type="button" role="tab" id="tab-fet" aria-controls="panel-fet" aria-selected="true" data-tab="fet">Афанасий Фет</button>
+              <button class="tab" type="button" role="tab" id="tab-tsvetaeva" aria-controls="panel-tsvetaeva" aria-selected="false" data-tab="tsvetaeva">Марина Цветаева</button>
+              <button class="tab" type="button" role="tab" id="tab-sopostavlenie" aria-controls="panel-sopostavlenie" aria-selected="false" data-tab="sopostavlenie">Сопоставление</button>
+            </div>
+
+            <section class="tabpanel" id="panel-fet" role="tabpanel" aria-labelledby="tab-fet" data-panel="fet">
+              <p class="tab-intro">Фет переводит почти слово в слово и не боится ни «верхового», ни «хвоста». Там, где Жуковский сглаживает и очеловечивает, Фет сохраняет шероховатость подлинника — и даже его странный синтаксис.</p>
+
+              <div class="poem poem--fet" role="group" aria-label="Лесной царь. Перевод Афанасия Фета">
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Кто поздний верховый под ветром ночным?</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">То едет отец с малюткой своим.</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Он мальчика верною обнял рукой,</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Его прижимает и греет собой.</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Сынок мой, что жмёшься ты, взоры вперя?</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Отец, иль не видишь ночного царя?</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Лесного царя, что в короне, с хвостом?</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Сынок, то полоска в тумане густом.</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">«Ребёнок милый, пойдём за мной:</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Мы чудные игры затеем с тобой.</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Долина цветами пестро́ поросла,</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Одежд золотых моя мать припасла».</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Отец мой, отец, или ты не слыхал,</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Что́ шопотом царь мне лесной обещал?</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Не бойся, мой мальчик, покоен будь ты:</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">То ветер сухие тревожит листы.</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">«Иди же, прелестный малютка, скорей:</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Я дам тебе в няньки моих дочерей, —</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Мои дочери станут ночною порой</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Плясать и, баюкая, петь над тобой».</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Отец мой, отец, иль не видишь и сам</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Лесного царя дочерей ты вот там?</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Сынок мой, сынок, я давно разглядел:</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">То ряд старых ветел во мраке так бел.</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">«Люблю тебя, сердцу ты мил моему;</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Коль сам не пойдёшь, я насильно возьму».</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">— Отец мой, отец, вот меня он схватил, —</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Лесной царь, я чувствую, мне повредил!</span></p>
+                </div>
+                <div class="stanza">
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Отцу стало страшно, он гонит коня,</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Он мальчика держит, что дышит, стеня, —</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Насилу достиг он двора своего…</span></p>
+                  <p class="line"><span class="line__no" aria-hidden="true"></span><span class="voice" aria-hidden="true"></span><span class="line__text">Ребёнок был мёртв на руках у него.</span></p>
+                </div>
+              </div>
+
+              <p class="poem-source">Афанасий Фет · из Гёте</p>
+
+              <div class="prose">
+                <p>Фет не боится ни «верхового», ни «хвоста». Его царь остаётся существом с хвостом, его мать — с золотыми одеждами, а финал звучит почти протокольно: «Ребёнок был мёртв на руках у него». Жуковский в тех же местах выбирает величие и мелодию; Фет — букву. Именно поэтому Фет полезен: он показывает, что именно Жуковский прибавил от себя.</p>
+              </div>
+
+              <p class="toc-note">Печатается по: Полное собрание стихотворений А. А. Фета. СПб., 1912. Т. 2. Нумерация строк — редакционная. В источнике сохранены старые написания («шопотом», «ветел»).</p>
+            </section>
+
+            <section class="tabpanel" id="panel-tsvetaeva" role="tabpanel" aria-labelledby="tab-tsvetaeva" data-panel="tsvetaeva">
+              <span id="tsvetaeva" aria-hidden="true"></span>
+              <p class="tab-intro">В ноябре 1933 года Марина Цветаева написала статью «Два „Лесных царя“» — пристрастный и очень точный разбор перевода Жуковского рядом с её собственным дословным подстрочником. Это не поэтическое соревнование: Цветаевой важно показать, из какого материала сделан «Лесной царь» и что именно выбрал Жуковский.</p>
+
+              <h3>Дословный перевод «Лесного Царя» Гёте</h3>
+
+              <div class="tsv" lang="ru">
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">1</span><p class="tsv__text">Кто так поздно скачет сквозь ветер и ночь? Это отец с ребенком. Он крепко прижал к себе мальчика, ребенку у отца покойно, ребенку у отца тепло.</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">2</span><p class="tsv__text">– Мой сын, что ты так робко прячешь лицо? – Отец, ты не видишь Лесного Царя? Лесного Царя в короне и с хвостом? – Мой сын, это полоска тумана!</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">3</span><p class="tsv__text">– Милое дитя, иди ко мне, иди со мной! Я буду играть с тобой в чудные игры. На побережье моем – много пестрых цветов, у моей матери – много золотых одежд!</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">4</span><p class="tsv__text">– Отец, отец, неужели ты не слышишь, что Лесной Царь мне шепотом обещает? – Успокойся, мой сын, не бойся, мой сын, в сухой листве – ветер шуршит.</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">5</span><p class="tsv__text">– Хочешь, нежный мальчик, идти со мной? Мои дочери чудно тебя будут нянчить, мои дочери ведут ночной хоровод, – убаюкают, упляшут, упоют тебя.</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">6</span><p class="tsv__text">– Отец, отец, неужели ты не видишь – там, там, в этой сумрачной тьме, Лесного Царя дочерей? – Мой сын, мой сын, я в точности вижу: то старые ивы так серо светятся...</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">7</span><p class="tsv__text">– я люблю тебя, меня уязвляет твоя красота! Не хочешь охотой – силой возьму! – Отец, отец, вот он меня схватил! Лесной Царь мне сделал больно!</p></div>
+                <div class="tsv__item"><span class="tsv__num" aria-hidden="true">8</span><p class="tsv__text">– Отцу жутко, он быстро скачет, он держит в объятьях стонущее дитя, доскакал до двора с трудом, через силу – ребенок в его руках был мертв.</p></div>
+              </div>
+
+              <p class="toc-note">Разбивка на восемь частей — редакционная; в статье Цветаевой подстрочник идёт сплошным текстом. Написание источника сохранено, оформление тире унифицировано.</p>
+
+              <blockquote class="pull">
+                <p>«У Жуковского ребенок погибает от страха. У Гете от Лесного Царя».</p>
+                <cite>Марина Цветаева · «Два „Лесных царя“»</cite>
+              </blockquote>
+
+              <h3>Из статьи «Два „Лесных царя“»</h3>
+
+              <div class="essay-grid">
+                <article class="essay-card">
+                  <blockquote>«Уже с первой строфы мы видим: ездок дан стариком, ребенок издрогшим, до первого видения Лесного Царя — уже издрогшим, что сразу наводит нас на мысль, что сам Лесной Царь бред, чего нет у Гете, у которого ребенок дрожит от достоверности Лесного Царя».</blockquote>
+                  <p>У Жуковского страх предшествует встрече; у Гёте он рождается вместе со встречей. Ребёнок у Гёте был тёпел и спокоен, пока не увидел царя.</p>
+                  <cite>Марина Цветаева</cite>
+                </article>
+                <article class="essay-card">
+                  <blockquote>«У Жуковского мы видим старика, величественного, „в темной короне, с густой бородой“… У Гете — неопределенное — неопределимое! — неизвестно какого возраста, без возраста, существо, сплошь из львиного хвоста и короны…»</blockquote>
+                  <p>Борода делает царя похожим на дедушку, хвост — на демона. В этой подмене — главное расхождение двух баллад.</p>
+                  <cite>Марина Цветаева</cite>
+                </article>
+                <article class="essay-card">
+                  <blockquote>«…и отца — два: молодой ездок и, опять-таки, старик (у Жуковского два старика, у Гете — ни одного), сохранено только единство ребенка».</blockquote>
+                  <p>У Жуковского отец назван «стариком» уже в первой строфе, а царь получает густую бороду. У Гёте ни тот, ни другой не наделены возрастом.</p>
+                  <cite>Марина Цветаева</cite>
+                </article>
+              </div>
+
+              <div class="prose">
+                <p>Вывод Цветаевой звучит как приговор и как похвала одновременно: «Вещи равновелики. Лучше перевести „Лесного Царя“, чем это сделал Жуковский, — нельзя. И не должно пытаться. За столетие давности это уже не перевод, а подлинник». Спор с Жуковским оказывается спором о том, должна ли переводная баллада звучать как русская поэзия или как немецкий подлинник.</p>
+              </div>
+            </section>
+
+            <section class="tabpanel" id="panel-sopostavlenie" role="tabpanel" aria-labelledby="tab-sopostavlenie" data-panel="sopostavlenie">
+              <p class="tab-intro">Семь мест, где оригинал и два перевода расходятся заметнее всего. В таблице — Гёте, Жуковский и Фет; слева — название сцены.</p>
+
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Сопоставление переводов">
+                <table class="compare">
+                  <thead>
+                    <tr>
+                      <th scope="col">Сцена</th>
+                      <th scope="col" lang="de">Гёте · 1782</th>
+                      <th scope="col">Жуковский · 1818</th>
+                      <th scope="col">Фет</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Первое видение</th>
+                      <td lang="de">Siehst, Vater, du den Erlkönig nicht?<br>Den Erlenkönig mit Kron’ und Schweif?</td>
+                      <td>— Родимый, лесной царь в глаза мне сверкнул:<br>Он в тёмной короне, с густой бородой.</td>
+                      <td>— Отец, иль не видишь ночного царя?<br>Лесного царя, что в короне, с хвостом?</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Ответ отца</th>
+                      <td lang="de">Mein Sohn, es ist ein Nebelstreif.</td>
+                      <td>— О нет, то белеет туман над водой.</td>
+                      <td>— Сынок, то полоска в тумане густом.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Обещания царя</th>
+                      <td lang="de">Manch’ bunte Blumen sind an dem Strand,<br>Meine Mutter hat manch’ gülden Gewand.</td>
+                      <td>Цветы бирюзовы, жемчужны струи;<br>Из золота слиты чертоги мои.</td>
+                      <td>Долина цветами пестро́ поросла,<br>Одежд золотых моя мать припасла.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Дочери</th>
+                      <td lang="de">Meine Töchter sollen dich warten schön;</td>
+                      <td>Узнаешь прекрасных моих дочерей:</td>
+                      <td>Я дам тебе в няньки моих дочерей.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Угроза</th>
+                      <td lang="de">Und bist du nicht willig, so brauch’ ich Gewalt.</td>
+                      <td>Неволей иль волей, а будешь ты мой.</td>
+                      <td>Коль сам не пойдёшь, я насильно возьму.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Крик сына</th>
+                      <td lang="de">Mein Vater, mein Vater, jetzt faßt er mich an!<br>Erlkönig hat mir ein Leids getan!</td>
+                      <td>— Родимый, лесной царь нас хочет догнать;<br>Уж вот он: мне душно, мне тяжко дышать.</td>
+                      <td>— Отец мой, отец, вот меня он схватил, —<br>Лесной царь, я чувствую, мне повредил!</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Финал</th>
+                      <td lang="de">In seinen Armen das Kind war tot.</td>
+                      <td>В руках его мёртвый младенец лежал.</td>
+                      <td>Ребёнок был мёртв на руках у него.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="table-hint">Таблица прокручивается по горизонтали →</p>
+
+              <div class="prose">
+                <p>Таблица показывает главное: Жуковский последовательно меняет регистр. Хвост становится бородой, прекрасные дочери — обещанием, угроза — формулой «неволей иль волей», крик о боли — рассказом о душном воздухе. Фет, напротив, держится за букву — и потому его текст кажется неуклюжим, но именно в нём слышнее всего Гёте.</p>
+              </div>
+            </section>
+          </div>
+
+          <div class="ornament" aria-hidden="true">✦</div>
+        </div>
+
+        <nav class="pager" id="pager" aria-label="Соседние страницы"></nav>
+
+        <footer class="site-footer">
+          <p>«Лесной царь» · Иоганн Вольфганг Гёте, 1782 · Перевод Василия Жуковского, 1818</p>
+          <p>Прогресс, закладки и выбранное оформление сохраняются в вашем браузере.</p>
+        </footer>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

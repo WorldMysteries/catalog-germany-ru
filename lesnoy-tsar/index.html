@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лесной царь — Иоганн Вольфганг Гёте · издание для чтения</title>
+  <meta name="description" content="«Лесной царь» Иоганна Вольфганга Гёте: полный перевод Василия Жуковского, немецкий оригинал с подстрочником, Фет и Цветаева, разбор, герои, музыка и живопись.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2c24'/%3E%3Cpath d='M13 46V21l13 11 6-14 6 14 13-11v25z' fill='none' stroke='%23eadfca' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='26' cy='21' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='32' cy='18' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='38' cy='21' r='3' fill='%23c9a46b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..500&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('lesnoy-car:v1') || '{}');
+      var theme = saved.theme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+      document.documentElement.dataset.theme = theme;
+      if (saved.fontStep != null) document.documentElement.style.setProperty('--fs', String([0.9, 1, 1.08, 1.16, 1.24][saved.fontStep] || 1));
+    } catch (e) {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body class="is-home">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Лесной царь — к оглавлению">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M5 23V10l6 5 5-8 5 8 6-5v13z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M8 27h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="11" cy="10" r="1.15" fill="currentColor"/><circle cx="16" cy="7" r="1.15" fill="currentColor"/><circle cx="21" cy="10" r="1.15" fill="currentColor"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">Лесной царь</span>
+        <span class="brand__sub">И. В. Гёте</span>
+      </span>
+    </a>
+    <p class="topbar__place">Издание · восемь страниц</p>
+    <div class="topbar__tools">
+      <div class="reader-settings" data-reader-settings>
+        <button class="tool-btn settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="settingsPanel" aria-label="Оформление">Aa</button>
+        <div class="settings-panel" id="settingsPanel">
+          <div class="setting-row">
+            <span class="setting-label">Оформление</span>
+            <div class="theme-switch" role="group" aria-label="Тема оформления">
+              <button class="theme-btn" type="button" data-theme-btn="day" aria-pressed="true" aria-label="Дневное оформление" title="День"><span class="theme-dot theme-dot--day" aria-hidden="true"></span><span class="theme-btn__label">День</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="sepia" aria-pressed="false" aria-label="Оформление сепия" title="Сепия"><span class="theme-dot theme-dot--sepia" aria-hidden="true"></span><span class="theme-btn__label">Сепия</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="night" aria-pressed="false" aria-label="Ночное оформление" title="Ночь"><span class="theme-dot theme-dot--night" aria-hidden="true"></span><span class="theme-btn__label">Ночь</span></button>
+            </div>
+          </div>
+          <div class="setting-row setting-row--font">
+            <span class="setting-label">Размер текста</span>
+            <div class="font-controls" role="group" aria-label="Размер шрифта">
+              <button class="font-btn" type="button" data-font="down" aria-label="Уменьшить шрифт">A−</button>
+              <span class="font-size" data-font-label>100%</span>
+              <button class="font-btn" type="button" data-font="up" aria-label="Увеличить шрифт">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="home" id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__text">
+        <p class="eyebrow">Иоганн Вольфганг Гёте</p>
+        <h1 class="hero__title" id="heroTitle"><span>Лесной</span><span class="hero__title-it">царь</span></h1>
+        <p class="hero__sub">Erlkönig <span>·</span> баллада <span>·</span> 1782</p>
+        <p class="hero__lead">В ночном лесу взрослый и ребёнок слышат разные вещи. Один — ветер в сухих листьях, другой — голос, который обещает игры, золото и дочерей. Баллада Гёте уже более двухсот лет не позволяет выбрать между двумя правдами. Восемь страниц этого издания — от первой скачки до последней строки — дают услышать каждую версию.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="noch.html">Читать с начала <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="#toc">Оглавление</a>
+          <a class="btn btn--text" id="resumeBtn" href="#" hidden>Продолжить: <span></span></a>
+        </div>
+      </div>
+      <figure class="hero__art">
+        <img class="hero__img js-img" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Moritz_von_Schwind_-_Der_Erlk%C3%B6nig_-_615_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1920px-Moritz_von_Schwind_-_Der_Erlk%C3%B6nig_-_615_-_%C3%96sterreichische_Galerie_Belvedere.jpg" width="1920" height="1320" alt="Картина Морица фон Швинда «Лесной царь»: в ночном лесу всадник прижимает к себе ребёнка; сквозь ветви над ними проступают полупрозрачная фигура Лесного царя и его дочери." loading="eager" fetchpriority="high" decoding="async">
+        <figcaption><b>Мориц фон Швинд.</b> Лесной царь. Около 1830. Дерево, масло. Австрийская галерея Бельведер, Вена.</figcaption>
+      </figure>
+    </section>
+
+    <section class="factbar" aria-label="Коротко о балладе">
+      <div class="container">
+        <div class="fact-grid">
+          <div class="fact">
+            <p class="fact__value">1782</p>
+            <p class="fact__label">год написания</p>
+          </div>
+          <div class="fact">
+            <p class="fact__value">8</p>
+            <p class="fact__label">строф по четыре строки</p>
+          </div>
+          <div class="fact">
+            <p class="fact__value">4</p>
+            <p class="fact__label">голоса: рассказчик, отец, сын, царь</p>
+          </div>
+          <div class="fact">
+            <p class="fact__value"><em>3</em></p>
+            <p class="fact__label">оформления: день, сепия, ночь</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interlude" aria-label="Строки из баллады">
+      <div class="container interlude__inner">
+        <blockquote lang="de">
+          <p>„Mein Sohn, mein Sohn, ich seh’ es genau:<br>Es scheinen die alten Weiden so grau.“</p>
+          <cite>Erlkönig · строфа шестая</cite>
+        </blockquote>
+        <p class="interlude__tr">«Мой сын, мой сын, я вижу это точно: то старые ивы так серо мерцают». Отец повторяет «мой сын» дважды — и в этом повторе слышно, как он сам начинает сомневаться в собственном объяснении.</p>
+      </div>
+    </section>
+
+    <section class="home-section" id="toc" aria-labelledby="tocTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Содержание</p>
+            <h2 id="tocTitle">Восемь страниц<br>вокруг одной ночи</h2>
+          </div>
+          <div class="section-head__side">
+            <p>Сначала — сама баллада. Затем — её подстрочник, другие переводы и разговоры, которые она собрала вокруг себя. Читать можно подряд, а можно с любого места.</p>
+            <div class="toc-meter" aria-hidden="true"><span data-progress-meter></span></div>
+            <p class="toc-progress"><b data-read-count>0</b> из <span data-read-total>8</span> страниц прочитано</p>
+          </div>
+        </div>
+
+        <div class="toc-group">
+          <div class="toc-group__head">
+            <p class="toc-group__label">Читать</p>
+            <span class="toc-group__rule" aria-hidden="true"></span>
+          </div>
+          <div class="toc-list">
+            <a class="toc-card" href="noch.html" data-page-id="noch">
+              <span class="toc-card__num" aria-hidden="true">I</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Ночь и всадник</span>
+                <span class="toc-card__desc">Что происходит в балладе, откуда взялся её сюжет и почему всё решает одна ночь.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+            <a class="toc-card" href="zhukovsky.html" data-page-id="zhukovsky">
+              <span class="toc-card__num" aria-hidden="true">II</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Лесной царь</span>
+                <span class="toc-card__desc">Канонический перевод Василия Жуковского (1818) — полностью. Каждую строку можно подписать именем того, кто её произносит.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+            <a class="toc-card" href="original.html" data-page-id="original">
+              <span class="toc-card__num" aria-hidden="true">III</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Erlkönig</span>
+                <span class="toc-card__desc">Немецкий оригинал 1782 года. Подстрочник к каждой строфе включается одной кнопкой; рядом — слова, которые не переводятся.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+            <a class="toc-card" href="perevody.html" data-page-id="perevody">
+              <span class="toc-card__num" aria-hidden="true">IV</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Другие голоса</span>
+                <span class="toc-card__desc">Фет переводит почти дословно, Цветаева спорит с Жуковским. Плюс таблица, где три текста стоят рядом.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="toc-group">
+          <div class="toc-group__head">
+            <p class="toc-group__label">После чтения</p>
+            <span class="toc-group__rule" aria-hidden="true"></span>
+          </div>
+          <div class="toc-list">
+            <a class="toc-card" href="razbor.html" data-page-id="razbor">
+              <span class="toc-card__num" aria-hidden="true">V</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Кто кого слышит</span>
+                <span class="toc-card__desc">Как устроены восемь строф, чем вольный немецкий стих отличается от русского амфибрахия и что происходит с последней строкой.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+            <a class="toc-card" href="golosa.html" data-page-id="golosa">
+              <span class="toc-card__num" aria-hidden="true">VI</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Четыре голоса</span>
+                <span class="toc-card__desc">Отец, сын, Лесной царь и рассказчик. Словарь образов: ветер, туман, скачка, ивы, двор.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+            <a class="toc-card" href="eho.html" data-page-id="eho">
+              <span class="toc-card__num" aria-hidden="true">VII</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Эхо</span>
+                <span class="toc-card__desc">Шуберт и Лёве, картина Швинда, роман Турнье и другие следы, которые баллада оставила за своими пределами.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+            <a class="toc-card" href="posleslovie.html" data-page-id="posleslovie">
+              <span class="toc-card__num" aria-hidden="true">VIII</span>
+              <span class="toc-card__body">
+                <span class="toc-card__title">Послесловие</span>
+                <span class="toc-card__desc">Загадка последней строки, несколько способов прочитать балладу вслух и короткая история текста.</span>
+                <span class="toc-card__state"></span>
+              </span>
+              <span class="toc-card__aside" aria-hidden="true"><span class="toc-card__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </a>
+          </div>
+        </div>
+
+        <p class="toc-note">Деление на главы — редакционное. Тексты баллады приведены полностью; подстрочники и примечания подготовлены для этого издания.</p>
+      </div>
+    </section>
+
+    <section class="home-section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Читальня</p>
+            <h2 id="aboutTitle">Читать, слушать,<br>возвращаться</h2>
+          </div>
+          <div class="section-head__side">
+            <p>Восемь страниц, словарь голосов и образов, лента прогресса, закладки и три оформления. Всё необходимое — под рукой, ничего лишнего.</p>
+          </div>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <p class="feature__num">01</p>
+            <h3>Текст и подстрочник</h3>
+            <p>Перевод Жуковского целиком, немецкий оригинал и русский подстрочник к каждой строфе. Подстрочник включается и выключается одной кнопкой — можно читать только Гёте или сверять его слово за словом.</p>
+          </article>
+          <article class="feature">
+            <p class="feature__num">02</p>
+            <h3>Четыре голоса</h3>
+            <p>На странице перевода видно, кому принадлежит каждая строка: рассказчику, отцу, сыну или Лесному царю. Включите разметку — и баллада превратится в партитуру для четырёх голосов.</p>
+          </article>
+          <article class="feature">
+            <p class="feature__num">03</p>
+            <h3>Читальня</h3>
+            <p>Три оформления, регулируемый размер шрифта, лента прогресса и закладки. Всё сохраняется в браузере: можно закрыть вкладку и вернуться к тому же месту.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>«Лесной царь» · Иоганн Вольфганг Гёте, 1782 · Перевод Василия Жуковского, 1818</p>
+        <p>Прогресс, закладки и выбранное оформление сохраняются в вашем браузере.</p>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

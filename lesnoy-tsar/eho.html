@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Эхо — музыка, живопись и наследие «Лесного царя» · Глава VII</title>
+  <meta name="description" content="Франц Шуберт, Карл Лёве и другие композиторы, картина Морица фон Швинда и отголоски «Лесного царя» в литературе и музыке XX–XXI веков.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2c24'/%3E%3Cpath d='M13 46V21l13 11 6-14 6 14 13-11v25z' fill='none' stroke='%23eadfca' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='26' cy='21' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='32' cy='18' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='38' cy='21' r='3' fill='%23c9a46b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..500&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('lesnoy-car:v1') || '{}');
+      var theme = saved.theme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+      document.documentElement.dataset.theme = theme;
+      if (saved.fontStep != null) document.documentElement.style.setProperty('--fs', String([0.9, 1, 1.08, 1.16, 1.24][saved.fontStep] || 1));
+    } catch (e) {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body class="is-article" data-page="eho">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Лесной царь — к оглавлению">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M5 23V10l6 5 5-8 5 8 6-5v13z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M8 27h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="11" cy="10" r="1.15" fill="currentColor"/><circle cx="16" cy="7" r="1.15" fill="currentColor"/><circle cx="21" cy="10" r="1.15" fill="currentColor"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">Лесной царь</span>
+        <span class="brand__sub">И. В. Гёте</span>
+      </span>
+    </a>
+    <p class="topbar__place">Глава VII · Эхо</p>
+    <div class="topbar__tools">
+      <div class="reader-settings" data-reader-settings>
+        <button class="tool-btn settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="settingsPanel" aria-label="Оформление и размер текста">Aa</button>
+        <div class="settings-panel" id="settingsPanel">
+          <div class="setting-row">
+            <span class="setting-label">Оформление</span>
+            <div class="theme-switch" role="group" aria-label="Тема оформления">
+              <button class="theme-btn" type="button" data-theme-btn="day" aria-pressed="true" aria-label="Дневное оформление" title="День"><span class="theme-dot theme-dot--day" aria-hidden="true"></span><span class="theme-btn__label">День</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="sepia" aria-pressed="false" aria-label="Оформление сепия" title="Сепия"><span class="theme-dot theme-dot--sepia" aria-hidden="true"></span><span class="theme-btn__label">Сепия</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="night" aria-pressed="false" aria-label="Ночное оформление" title="Ночь"><span class="theme-dot theme-dot--night" aria-hidden="true"></span><span class="theme-btn__label">Ночь</span></button>
+            </div>
+          </div>
+          <div class="setting-row setting-row--font">
+            <span class="setting-label">Размер текста</span>
+            <div class="font-controls" role="group" aria-label="Размер шрифта">
+              <button class="font-btn" type="button" data-font="down" aria-label="Уменьшить шрифт">A−</button>
+              <span class="font-size" data-font-label>100%</span>
+              <button class="font-btn" type="button" data-font="up" aria-label="Увеличить шрифт">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="tool-btn bookmark-btn" type="button" data-bookmark-toggle aria-pressed="false" aria-label="Добавить страницу в закладки" title="В закладки">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.7-5.5 3.7z"/></svg>
+      </button>
+      <button class="tool-btn menu-btn" type="button" data-menu-toggle aria-controls="sidebar" aria-expanded="false" aria-label="Открыть содержание">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="menu-btn__text">Содержание</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Содержание и закладки">
+      <div class="sidebar__inner">
+        <div class="sidebar__head">
+          <p class="sidebar__eyebrow">Иоганн Вольфганг Гёте</p>
+          <a class="sidebar__title" href="index.html">Лесной царь</a>
+          <p class="sidebar__sub">Erlkönig · 1782</p>
+          <button class="sidebar__close" type="button" data-menu-close aria-label="Закрыть содержание">×</button>
+        </div>
+        <div class="sidebar__progress">
+          <div class="meter" aria-hidden="true"><span data-progress-meter></span></div>
+          <p><b data-read-count>0</b> из <span data-read-total>8</span> страниц прочитано</p>
+        </div>
+        <div id="chapterNav" data-chapter-nav></div>
+        <section class="sidebar__bookmarks" aria-label="Закладки">
+          <p class="sidebar__heading">Закладки</p>
+          <div data-bookmarks-list></div>
+        </section>
+        <a class="sidebar__home-link" href="index.html">Оглавление издания <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+    <div class="scrim" data-scrim aria-hidden="true"></div>
+
+    <main class="main" id="main">
+      <article class="article article--wide">
+        <header class="article__head">
+          <p class="eyebrow">Глава VII · Эхо</p>
+          <h1 class="article__title">Эхо</h1>
+          <p class="article__lead">Баллада оказалась сильнее своего сюжета: её переложили на музыку, нарисовали, переписали заново и превратили в роман. Вот несколько самых долгих отголосков.</p>
+          <ul class="article__meta">
+            <li>музыка</li>
+            <li>живопись</li>
+            <li>наследие</li>
+            <li><span data-readtime>≈ 7 минут</span></li>
+          </ul>
+        </header>
+
+        <div class="article__body js-reading">
+          <div class="prose">
+            <p>У баллады длинная память. Её пели, рисовали и переписывали заново задолго до того, как она стала хрестоматийной. Ниже — несколько самых заметных следов, которые она оставила за пределами собственного текста.</p>
+          </div>
+
+          <h2>Голос и фортепиано</h2>
+          <div class="prose">
+            <p>Франц Шуберт сочинил песню на стихи Гёте в 1815 году, в восемнадцать лет; окончательная версия вышла в 1821-м как его ор. 1 (D 328). Один певец поёт за всех: за рассказчика, отца, сына и Лесного царя. Фортепиано не просто поддерживает мелодию — оно изображает скачку: непрерывные триоли, под которые голос то торопится, то замирает. Реплики царя звучат в мажоре и с обольстительной певучестью, а последняя строка становится сухим речитативом.</p>
+            <p>Карл Лёве написал свою версию в 1818 году (ор. 1 № 3). У него иной темп и иная фактура: стремительное движение мелкими длительностями в размере 9/8, меньше обаяния и больше напора. Посланная Гёте в 1816 году тетрадь песен Шуберта осталась без ответа. В 1820-м Лёве приехал к поэту в Йену, чтобы сыграть ему балладу, но сыграть было не на чем: фортепиано в доме не оказалось.</p>
+          </div>
+
+          <h2>Хронология</h2>
+          <ol class="chrono">
+            <li class="chrono__item">
+              <span class="chrono__year">1782 / 1786</span>
+              <span class="chrono__title">Корона Шрётер</span>
+              <span class="chrono__desc">Актриса и композитор, современница Гёте, написала первую мелодию к балладе; в 1786 году она была издана.</span>
+            </li>
+            <li class="chrono__item">
+              <span class="chrono__year">1793–1796</span>
+              <span class="chrono__title">Людвиг ван Бетховен</span>
+              <span class="chrono__desc">Начал песню, но не закончил. Эскизы опубликованы в 1897 году в завершении Рейнхольда Беккера.</span>
+            </li>
+            <li class="chrono__item">
+              <span class="chrono__year">1794</span>
+              <span class="chrono__title">Иоганн Фридрих Рейхардт</span>
+              <span class="chrono__desc">Одна из первых концертных обработок баллады.</span>
+            </li>
+            <li class="chrono__item">
+              <span class="chrono__year">1797–1808</span>
+              <span class="chrono__title">Карл Фридрих Цельтер</span>
+              <span class="chrono__desc">Работал над песней около десяти лет и закончил её в 1808 году.</span>
+            </li>
+            <li class="chrono__item">
+              <span class="chrono__year">1815</span>
+              <span class="chrono__title">Франц Шуберт</span>
+              <span class="chrono__desc">Пишет песню D 328; в 1821 году она выходит как ор. 1. 7 марта 1821 года — публичная премьера в венском Кернтнертор-театре.</span>
+            </li>
+            <li class="chrono__item">
+              <span class="chrono__year">1818</span>
+              <span class="chrono__title">Карл Лёве</span>
+              <span class="chrono__desc">Ор. 1 № 3. В 1820 году он привёз балладу в Йену, но сыграть её Гёте не смог.</span>
+            </li>
+          </ol>
+
+          <h2>Лесной царь на картине</h2>
+          <div class="prose">
+            <p>Мориц фон Швинд иллюстрировал балладу несколько раз; самая известная версия относится примерно к 1830 году. В центре — всадник с ребёнком; над ним простирается бледная, почти прозрачная фигура Лесного царя, а у дерева справа видны его дочери. Взрослый не замечает никого. Зритель видит всё — и оказывается в положении, которого нет ни у отца, ни у сына.</p>
+          </div>
+
+          <figure class="figure figure--plate">
+            <img class="js-img" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Moritz_von_Schwind_-_Der_Erlk%C3%B6nig_-_615_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1920px-Moritz_von_Schwind_-_Der_Erlk%C3%B6nig_-_615_-_%C3%96sterreichische_Galerie_Belvedere.jpg" width="1920" height="1320" alt="Картина Морица фон Швинда «Лесной царь»: ночной лес, всадник с ребёнком, над ними — полупрозрачная фигура Лесного царя, у дерева справа — его дочери." loading="lazy" decoding="async">
+            <figcaption><b>Мориц фон Швинд.</b> Лесной царь. Около 1830. Дерево, масло. Австрийская галерея Бельведер, Вена.</figcaption>
+          </figure>
+
+          <h2>Другие отголоски</h2>
+          <div class="echo-cards">
+            <article class="echo-card">
+              <p class="echo-card__kind">роман</p>
+              <h3>Долгая память</h3>
+              <p>Роман Мишеля Турнье «Лесной царь» (<em>Le Roi des Aulnes</em>, 1970) получил Гонкуровскую премию и взял заглавие и фигуру похитителя детей из баллады. Действие перенесено во Францию и Германию времён Второй мировой войны; сказочный сюжет оказывается страшнее в историческом контексте, а не наоборот.</p>
+            </article>
+            <article class="echo-card">
+              <p class="echo-card__kind">песня</p>
+              <h3>Рейс в никуда</h3>
+              <p>Rammstein в песне «Dalai Lama» (2004) пересказывают «Лесного царя» по-своему: коня заменяет самолёт, ночной лес — облака, а голос, который обещает и требует, звучит с неба. Сюжет узнаётся мгновенно, хотя в песне нет ни одной строки из Гёте.</p>
+            </article>
+          </div>
+
+          <div class="note">
+            <span class="note__title">Русский спор</span>
+            <p>Самый долгий русский отголосок «Лесного царя» — не музыка и не картина, а спор о переводе. В 1933 году Марина Цветаева написала «Два „Лесных царя“», где сравнила Гёте с Жуковским и пришла к выводу, что перед нами две разные, но равновеликие вещи. Подробнее — <a class="text-link" href="perevody.html#tsvetaeva">в главе о переводах</a>.</p>
+          </div>
+
+          <div class="prose">
+            <p>Эхо баллады слышится в самых неожиданных местах: в школьной практике, в концертных залах, в названиях романов и песен. Это верный признак того, что текст перестал принадлежать только своему времени. Он стал формой, в которую каждый новый век кладёт свой страх.</p>
+          </div>
+
+          <div class="ornament" aria-hidden="true">✦</div>
+        </div>
+
+        <nav class="pager" id="pager" aria-label="Соседние страницы"></nav>
+
+        <footer class="site-footer">
+          <p>«Лесной царь» · Иоганн Вольфганг Гёте, 1782 · Перевод Василия Жуковского, 1818</p>
+          <p>Прогресс, закладки и выбранное оформление сохраняются в вашем браузере.</p>
+        </footer>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

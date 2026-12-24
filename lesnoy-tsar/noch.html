@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ночь и всадник — Лесной царь · Глава I</title>
+  <meta name="description" content="Пролог к изданию «Лесного царя»: что происходит в балладе, две правды одной ночи, датский след и история текста.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2c24'/%3E%3Cpath d='M13 46V21l13 11 6-14 6 14 13-11v25z' fill='none' stroke='%23eadfca' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='26' cy='21' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='32' cy='18' r='3' fill='%23c9a46b'/%3E%3Ccircle cx='38' cy='21' r='3' fill='%23c9a46b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..500&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('lesnoy-car:v1') || '{}');
+      var theme = saved.theme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day');
+      document.documentElement.dataset.theme = theme;
+      if (saved.fontStep != null) document.documentElement.style.setProperty('--fs', String([0.9, 1, 1.08, 1.16, 1.24][saved.fontStep] || 1));
+    } catch (e) {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body class="is-article" data-page="noch">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Лесной царь — к оглавлению">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M5 23V10l6 5 5-8 5 8 6-5v13z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M8 27h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="11" cy="10" r="1.15" fill="currentColor"/><circle cx="16" cy="7" r="1.15" fill="currentColor"/><circle cx="21" cy="10" r="1.15" fill="currentColor"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">Лесной царь</span>
+        <span class="brand__sub">И. В. Гёте</span>
+      </span>
+    </a>
+    <p class="topbar__place">Глава I · Пролог</p>
+    <div class="topbar__tools">
+      <div class="reader-settings" data-reader-settings>
+        <button class="tool-btn settings-toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="settingsPanel" aria-label="Оформление и размер текста">Aa</button>
+        <div class="settings-panel" id="settingsPanel">
+          <div class="setting-row">
+            <span class="setting-label">Оформление</span>
+            <div class="theme-switch" role="group" aria-label="Тема оформления">
+              <button class="theme-btn" type="button" data-theme-btn="day" aria-pressed="true" aria-label="Дневное оформление" title="День"><span class="theme-dot theme-dot--day" aria-hidden="true"></span><span class="theme-btn__label">День</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="sepia" aria-pressed="false" aria-label="Оформление сепия" title="Сепия"><span class="theme-dot theme-dot--sepia" aria-hidden="true"></span><span class="theme-btn__label">Сепия</span></button>
+              <button class="theme-btn" type="button" data-theme-btn="night" aria-pressed="false" aria-label="Ночное оформление" title="Ночь"><span class="theme-dot theme-dot--night" aria-hidden="true"></span><span class="theme-btn__label">Ночь</span></button>
+            </div>
+          </div>
+          <div class="setting-row setting-row--font">
+            <span class="setting-label">Размер текста</span>
+            <div class="font-controls" role="group" aria-label="Размер шрифта">
+              <button class="font-btn" type="button" data-font="down" aria-label="Уменьшить шрифт">A−</button>
+              <span class="font-size" data-font-label>100%</span>
+              <button class="font-btn" type="button" data-font="up" aria-label="Увеличить шрифт">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="tool-btn bookmark-btn" type="button" data-bookmark-toggle aria-pressed="false" aria-label="Добавить страницу в закладки" title="В закладки">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.7-5.5 3.7z"/></svg>
+      </button>
+      <button class="tool-btn menu-btn" type="button" data-menu-toggle aria-controls="sidebar" aria-expanded="false" aria-label="Открыть содержание">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="menu-btn__text">Содержание</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Содержание и закладки">
+      <div class="sidebar__inner">
+        <div class="sidebar__head">
+          <p class="sidebar__eyebrow">Иоганн Вольфганг Гёте</p>
+          <a class="sidebar__title" href="index.html">Лесной царь</a>
+          <p class="sidebar__sub">Erlkönig · 1782</p>
+          <button class="sidebar__close" type="button" data-menu-close aria-label="Закрыть содержание">×</button>
+        </div>
+        <div class="sidebar__progress">
+          <div class="meter" aria-hidden="true"><span data-progress-meter></span></div>
+          <p><b data-read-count>0</b> из <span data-read-total>8</span> страниц прочитано</p>
+        </div>
+        <div id="chapterNav" data-chapter-nav></div>
+        <section class="sidebar__bookmarks" aria-label="Закладки">
+          <p class="sidebar__heading">Закладки</p>
+          <div data-bookmarks-list></div>
+        </section>
+        <a class="sidebar__home-link" href="index.html">Оглавление издания <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+    <div class="scrim" data-scrim aria-hidden="true"></div>
+
+    <main class="main" id="main">
+      <article class="article">
+        <header class="article__head">
+          <p class="eyebrow">Глава I · Пролог</p>
+          <h1 class="article__title">Ночь и всадник</h1>
+          <p class="article__lead">Чтобы услышать балладу, нужно сначала услышать тишину, из которой она начинается. Гёте почти не описывает лес: он оставляет нас наедине с ветром, ночью и голосами.</p>
+          <ul class="article__meta">
+            <li>1782</li>
+            <li>восемь строф</li>
+            <li><span data-readtime>≈ 5 минут</span></li>
+          </ul>
+        </header>
+
+        <div class="article__body js-reading">
+          <div class="prose dropcap">
+            <p>Отец везёт сына домой верхом, ночью, по лесу. Мальчик прижимается к нему; начинается ветер. С первых же строк ребёнок видит то, чего не видит взрослый: сначала силуэт в тумане, потом — целый мир с короной, хороводом дочерей и обещанием золотых одежд. Отец объясняет всё иначе: туман, шелест сухих листьев, серые ивы. Три раза он отвечает на страх сына — и каждый раз его объяснение звучит чуть менее убедительно. На четвёртый раз Лесной царь уже хватает мальчика; всадник гонит коня, достигает двора, и в его руках — мёртвый ребёнок.</p>
+          </div>
+
+          <div class="fact-grid fact-grid--article" aria-label="Баллада в четырёх числах">
+            <div class="fact">
+              <p class="fact__value">3</p>
+              <p class="fact__label">объяснения отца: туман, ветер, старые ивы</p>
+            </div>
+            <div class="fact">
+              <p class="fact__value">4</p>
+              <p class="fact__label">крика сына; последний — «он схватил меня»</p>
+            </div>
+            <div class="fact">
+              <p class="fact__value">1</p>
+              <p class="fact__label">ночь, вместившая всё действие</p>
+            </div>
+            <div class="fact">
+              <p class="fact__value">0</p>
+              <p class="fact__label">развёрнутых пейзажей: лес живёт только в словах</p>
+            </div>
+          </div>
+
+          <h2>Что происходит на самом деле</h2>
+          <div class="prose">
+            <p>Баллада устроена как спор о реальности. Сын не просто рассказывает о видении — он показывает его отцу: «Видишь, отец, ты не видишь Эрлькёнига?» Отец не просто успокаивает — он предлагает другое объяснение каждой детали: туман, ветер, старые ивы. Чем ближе к финалу, тем короче ответы отца и тем заметнее его смятение. В шестой строфе он дважды повторяет «мой сын», а в седьмой уже не отвечает: сын кричит, что его схватили.</p>
+            <p>Ни одна из версий не отменяет другую. Если Лесной царь — бред больного ребёнка, почему смерть так точно совпадает с его угрозой? Если царь реален, почему его не видит взрослый, который везёт сына через тот же лес? Текст не отвечает на эти вопросы. Он держит обе возможности рядом до последней строки — и именно эта неразрешимость не даёт читателю выдохнуть.</p>
+          </div>
+
+          <blockquote class="pull">
+            <p>«Кто скачет, кто мчится под хладною мглой?<br>Ездок запоздалый, с ним сын молодой».</p>
+            <cite>Василий Жуковский · «Лесной царь», 1818</cite>
+          </blockquote>
+
+          <h2>Датский след</h2>
+          <div class="prose">
+            <p>Сюжет пришёл к Гёте из датской народной баллады «Elveskud» — истории о Херре Олуфе, который ехал на свадьбу, встретил в поле эльфийских дев и погиб, отказавшись танцевать с дочерью короля эльфов. Иоганн Готфрид Гердер включил её немецкий пересказ, «Erlkönigs Tochter», в сборник народных песен «Stimmen der Völker in Liedern» (1778–1779).</p>
+            <p>Гёте оставил ночную скачку, лес и смерть, но поменял всё остальное: у него едут не жених на свадьбу, а отец с больным сыном; вместо эльфийской дочери является сам король; вместо соблазна танцем — игры, цветы, золотые одежды и прекрасные дочери. Баллада стала не пересказом, а новым мифом.</p>
+          </div>
+
+          <div class="note">
+            <span class="note__title">Слово Erlkönig</span>
+            <p>Датское <em>elverkonge</em> — «король эльфов». Гердер передал его по-немецки как <em>Erlkönig</em>, где <em>Erle</em> значит «ольха»; так возник «ольховый король», одновременно похожий на короля эльфов. Гёте принял это имя, а Жуковский в 1818 году сделал из него «Лесного царя» — и подарил русской поэзии собственного демона.</p>
+          </div>
+
+          <h2>Одна ночь 1782 года</h2>
+          <div class="prose">
+            <p>Гёте написал балладу в 1782 году для зингшпиля «Die Fischerin» («Рыбачка»). В начале пьесы её поёт Дортхен, ожидая отца и жениха. Премьера прошла 22 июля 1782 года в парке Тифурт под Веймаром, перед герцогским двором. Пьеса сошла со сцены, а песня осталась.</p>
+            <p>В 1789 году баллада вошла в восьмой том «Сочинений» Гёте (издание Г. Й. Гёшена, Лейпциг), в 1815-м её перепечатало тюбингенское издание Котты. В 1818 году Жуковский опубликовал русский перевод в сборнике «Für Wenige. Для немногих» (№ 4) — рядом с немецким оригиналом. С тех пор у баллады две жизни, и русская по числу читателей, пожалуй, не уступает немецкой.</p>
+          </div>
+
+          <h2>Почему это до сих пор страшно</h2>
+          <div class="prose">
+            <p>Потому что Гёте не даёт страху имени. Читатель слышит и голос отца, и голос сына, и голос Лесного царя — и не может выбрать, кто прав. Страшно не то, что в лесу водится чудовище, а то, что взрослый человек может не увидеть того, что видит ребёнок, и что его «туман» и «ветер» звучат всё более беспомощно.</p>
+            <p>И ещё одна причина — последняя строка. В ней нет трагического пафоса, нет объяснения и нет вины взрослого. Есть только факт: ребёнок мёртв. Именно поэтому балладу перечитывают: она не обещает, что мир объясним.</p>
+            <p>Дальше — <a class="text-link" href="zhukovsky.html">сам перевод</a>. Если вы давно его не перечитывали, начните с него; если помните наизусть, включите разметку голосов и послушайте, как строки перекликаются.</p>
+          </div>
+
+          <div class="ornament" aria-hidden="true">✦</div>
+        </div>
+
+        <nav class="pager" id="pager" aria-label="Соседние страницы"></nav>
+
+        <footer class="site-footer">
+          <p>«Лесной царь» · Иоганн Вольфганг Гёте, 1782 · Перевод Василия Жуковского, 1818</p>
+          <p>Прогресс, закладки и выбранное оформление сохраняются в вашем браузере.</p>
+        </footer>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
