@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эгмонт — Иоганн Вольфганг Гёте — трагедия в пяти действиях</title>
+<script>(function(){try{var t=localStorage.getItem('egmont:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('egmont:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body class="page-home" data-page="index">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Эгмонт<span>И. В. Гёте</span></a>
+  <nav class="links" aria-label="Разделы издания">
+    <a href="index.html" aria-current="page">Оглавление</a>
+    <a href="tir.html">Читать с начала</a>
+    <button type="button" class="nav-btn" id="open-drawer" aria-expanded="false" aria-controls="scenes-drawer">Все сцены (14)</button>
+    <a href="personazhi.html">Герои и места</a>
+    <a href="o-tragedii.html">О трагедии</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="scenes-drawer" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Быстрый переход по главам">
+    <div class="drawer-head">
+      <h2>Содержание издания</h2>
+      <button type="button" class="drawer-close" id="close-drawer">Закрыть</button>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие первое — Народ, дворец и любовь</h3>
+      <ul class="drawer-list">
+        <li><a href="tir.html" data-drawer-slug="tir"><span>1. Стрельбище в Брюсселе</span><span class="drawer-check" data-read-mark="tir"></span></a></li>
+        <li><a href="dvorec-1.html" data-drawer-slug="dvorec-1"><span>2. Дворец правительницы</span><span class="drawer-check" data-read-mark="dvorec-1"></span></a></li>
+        <li><a href="dom-klerhen-1.html" data-drawer-slug="dom-klerhen-1"><span>3. Бюргерский дом: Клерхен</span><span class="drawer-check" data-read-mark="dom-klerhen-1"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие второе — Город на грани и предупреждение Оранского</h3>
+      <ul class="drawer-list">
+        <li><a href="ploshchad.html" data-drawer-slug="ploshchad"><span>4. Площадь в Брюсселе</span><span class="drawer-check" data-read-mark="ploshchad"></span></a></li>
+        <li><a href="dom-egmonta.html" data-drawer-slug="dom-egmonta"><span>5. Дом Эгмонта и Оранский</span><span class="drawer-check" data-read-mark="dom-egmonta"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие третье — Уход правительницы и Золотое руно</h3>
+      <ul class="drawer-list">
+        <li><a href="otstavka-regentshi.html" data-drawer-slug="otstavka-regentshi"><span>6. Отставка правительницы</span><span class="drawer-check" data-read-mark="otstavka-regentshi"></span></a></li>
+        <li><a href="zolotoe-runo.html" data-drawer-slug="zolotoe-runo"><span>7. Комната Клерхен: Золотое руно</span><span class="drawer-check" data-read-mark="zolotoe-runo"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие четвёртое — Паутина Альбы и западня в Куленбурге</h3>
+      <ul class="drawer-list">
+        <li><a href="ulica-molchaniya.html" data-drawer-slug="ulica-molchaniya"><span>8. Улица под указами Альбы</span><span class="drawer-check" data-read-mark="ulica-molchaniya"></span></a></li>
+        <li><a href="dvorec-kulenburg.html" data-drawer-slug="dvorec-kulenburg"><span>9. Куленбургский дворец: арест</span><span class="drawer-check" data-read-mark="dvorec-kulenburg"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие пятое — Ночь Брюсселя, яд, сон о Свободе и эшафот</h3>
+      <ul class="drawer-list">
+        <li><a href="sumerki.html" data-drawer-slug="sumerki"><span>10. Сумеречная улица: призыв Клерхен</span><span class="drawer-check" data-read-mark="sumerki"></span></a></li>
+        <li><a href="tyurma-nochnaya.html" data-drawer-slug="tyurma-nochnaya"><span>11. Темница: монолог узника</span><span class="drawer-check" data-read-mark="tyurma-nochnaya"></span></a></li>
+        <li><a href="smert-klerhen.html" data-drawer-slug="smert-klerhen"><span>12. Дом Клерхен: прощание</span><span class="drawer-check" data-read-mark="smert-klerhen"></span></a></li>
+        <li><a href="son-i-kazn.html" data-drawer-slug="son-i-kazn"><span>13. Темница на рассвете: финал</span><span class="drawer-check" data-read-mark="son-i-kazn"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Послесловие — Судьба пьесы и музыка Бетховена</h3>
+      <ul class="drawer-list">
+        <li><a href="posleslovie.html" data-drawer-slug="posleslovie"><span>14. Послесловие: судьба трагедии</span><span class="drawer-check" data-read-mark="posleslovie"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Справочный аппарат</h3>
+      <ul class="drawer-list">
+        <li><a href="personazhi.html"><span>Действующие лица и места Брюсселя</span></a></li>
+        <li><a href="o-tragedii.html"><span>О трагедии: история, поэтика и переводы</span></a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="author">Иоганн Вольфганг Гёте</p>
+      <h1>Эгмонт</h1>
+      <p class="genre">Трагедия в пяти действиях · 1788</p>
+      <p class="lead">Издание-путеводитель по классической трагедии о графе Ламорале Эгмонте, вольностях Фландрии, любви брюссельской девушки Клерхен и поединке живой свободы с железным деспотизмом герцога Альбы. Четырнадцать глав чтения по всем сценам пяти действий, песни в классическом переводе А. К. Толстого, словарь действующих лиц и исторических мест Брюсселя.</p>
+      <blockquote class="epi">
+        <p>Словно бичуемые незримыми духами времени, мчат солнечные кони лёгкую колесницу нашей судьбы; и нам остаётся лишь твёрдо и мужественно править поводьями…</p>
+        <footer>Граф Эгмонт · Действие второе, сцена в Брюсселе</footer>
+      </blockquote>
+      <div class="cta">
+        <a class="btn main" href="tir.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="personazhi.html">Герои и места</a>
+        <a class="btn" href="o-tragedii.html">О трагедии</a>
+      </div>
+      <p id="resume" class="resume" hidden></p>
+    </div>
+<div class="emblem-wrap">
+  <svg class="emblem" viewBox="0 0 420 290" role="img" aria-label="Брюссель XVI века: готический шпиль ратуши на Гранд-плас, лавровый венок Свободы и цепь Золотого руна">
+    <rect class="sky1" x="0" y="0" width="420" height="290"/>
+    <path class="sky2" d="M0 132 C95 118 325 118 420 132 V290 H0 Z"/>
+    <circle class="gold" cx="210" cy="88" r="38" opacity="0.24"/>
+    <circle class="gold" cx="210" cy="88" r="24" opacity="0.5"/>
+    <!-- Лавровый венок Свободы вокруг солнца -->
+    <path class="stroke-gold" stroke-width="2.2" d="M168 110 C152 86 164 52 198 42"/>
+    <path class="stroke-gold" stroke-width="2.2" d="M252 110 C268 86 256 52 222 42"/>
+    <g class="leaf">
+      <ellipse cx="163" cy="96" rx="6" ry="3" transform="rotate(-35 163 96)"/>
+      <ellipse cx="162" cy="78" rx="6" ry="3" transform="rotate(-15 162 78)"/>
+      <ellipse cx="171" cy="61" rx="6" ry="3" transform="rotate(15 171 61)"/>
+      <ellipse cx="186" cy="48" rx="6" ry="3" transform="rotate(32 186 48)"/>
+      <ellipse cx="257" cy="96" rx="6" ry="3" transform="rotate(35 257 96)"/>
+      <ellipse cx="258" cy="78" rx="6" ry="3" transform="rotate(15 258 78)"/>
+      <ellipse cx="249" cy="61" rx="6" ry="3" transform="rotate(-15 249 61)"/>
+      <ellipse cx="234" cy="48" rx="6" ry="3" transform="rotate(-32 234 48)"/>
+    </g>
+    <!-- Силуэты гильдейских домов и шпиля Брюссельской ратуши -->
+    <path class="stone" d="M22 238 V178 L46 152 L70 178 V238 Z"/>
+    <path class="stone" d="M76 238 V168 L104 140 L132 168 V238 Z"/>
+    <path class="stone" d="M138 238 V182 H182 V238 Z"/>
+    <path class="stone" d="M238 238 V182 H282 V238 Z"/>
+    <path class="stone" d="M288 238 V166 L316 138 L344 166 V238 Z"/>
+    <path class="stone" d="M350 238 V180 L374 154 L398 180 V238 Z"/>
+    <!-- Центральная башня ратуши -->
+    <path class="spire" d="M188 238 V142 L198 118 L205 92 L210 52 L215 92 L222 118 L232 142 V238 Z"/>
+    <rect class="gold" x="206" y="158" width="8" height="16" rx="4" opacity="0.85"/>
+    <rect class="gold" x="99" y="182" width="10" height="15" rx="2" opacity="0.7"/>
+    <rect class="gold" x="311" y="180" width="10" height="15" rx="2" opacity="0.7"/>
+    <!-- Мостовая площади и орденская лента -->
+    <path class="spire" d="M0 236 C110 230 310 230 420 236 V290 H0 Z"/>
+    <path class="crimson" d="M132 246 Q210 274 288 246 L282 255 Q210 282 138 255 Z"/>
+    <circle class="gold" cx="210" cy="268" r="8"/>
+  </svg>
+  <p class="emblem-cap">Брюссель XVI столетия · Ратуша на Большой площади, венок Свободы и лента Золотого руна</p>
+</div>
+  </section>
+
+  <section class="mine" id="mine" hidden>
+    <h2>Ваши закладки</h2>
+    <ul id="bm-list"></ul>
+  </section>
+
+  <section id="toc" class="toc">
+    <div class="toc-head">
+      <div class="toc-title-wrap">
+        <h2>Оглавление (14 глав чтения)</h2>
+        <span class="read-stat" id="read-stat"></span>
+      </div>
+      <div class="chips" role="group" aria-label="Фильтр по действиям">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">Всё</button>
+        <button type="button" class="chip" data-filter="act1" aria-pressed="false">Действие I</button>
+        <button type="button" class="chip" data-filter="act2" aria-pressed="false">Действие II</button>
+        <button type="button" class="chip" data-filter="act3" aria-pressed="false">Действие III</button>
+        <button type="button" class="chip" data-filter="act4" aria-pressed="false">Действие IV</button>
+        <button type="button" class="chip" data-filter="act5" aria-pressed="false">Действие V</button>
+        <button type="button" class="chip" data-filter="fin" aria-pressed="false">Послесловие</button>
+      </div>
+    </div>
+    <section class="toc-group" data-group="act1">
+      <h3>Действие первое — Народ, дворец и любовь</h3>
+      <ol>
+        <li><a href="tir.html" data-toc-slug="tir"><span class="t">Действие I, сцена 1. Стрельбище в Брюсселе</span><span class="s">Горожане и солдаты состязаются в стрельбе из арбалета, пьют за короля и восславляют графа Эгмонта — но праздник омрачён вестями о разгромленных храмах во Фландрии и страхом перед испанскими эдиктами.</span><span class="meta-row"><span class="k">действие первое · сцена 1 · 6 мин чтения</span><span class="done-badge" data-done-badge="tir" hidden>Прочитано</span></span></a></li>
+        <li><a href="dvorec-1.html" data-toc-slug="dvorec-1"><span class="t">Действие I, сцена 2. Дворец правительницы</span><span class="s">Охота отменена: правительница Нидерландов выслушивает донесение о бунтах во Фландрии, отвергает совет веротерпимости и даёт острые психологические портреты Оранского и Эгмонта.</span><span class="meta-row"><span class="k">действие первое · сцена 2 · 5 мин чтения</span><span class="done-badge" data-done-badge="dvorec-1" hidden>Прочитано</span></span></a></li>
+        <li><a href="dom-klerhen-1.html" data-toc-slug="dom-klerhen-1"><span class="t">Действие I, сцена 3. Бюргерский дом: Клерхен и Бракенбург</span><span class="s">В тихой горнице Клерхен поёт воинскую песню под вздохи безответно влюблённого Бракенбурга, а оставшись наедине с матерью, отбрасывает упрёки ради безраздельного чувства к Эгмонту.</span><span class="meta-row"><span class="k">действие первое · сцена 3 · 6 мин чтения</span><span class="done-badge" data-done-badge="dom-klerhen-1" hidden>Прочитано</span></span></a></li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act2">
+      <h3>Действие второе — Город на грани и предупреждение Оранского</h3>
+      <ol>
+        <li><a href="ploshchad.html" data-toc-slug="ploshchad"><span class="t">Действие II, сцена 1. Площадь в Брюсселе: хартия и бунт</span><span class="s">Стряпчий Фанзен распаляет горожан рассказом о древних брабантских правах, спор перерастает в потасовку, но выехавший на площадь Эгмонт одним спокойным словом возвращает мир.</span><span class="meta-row"><span class="k">действие второе · сцена 1 · 6 мин чтения</span><span class="done-badge" data-done-badge="ploshchad" hidden>Прочитано</span></span></a></li>
+        <li><a href="dom-egmonta.html" data-toc-slug="dom-egmonta"><span class="t">Действие II, сцена 2. Дом Эгмонта: солнечные кони и Вильгельм Оранский</span><span class="s">Эгмонт отвергает старческие предостережения во имя полноты жизни, а затем вступает в великий спор с Вильгельмом Оранским, который умоляет друга покинуть Брюссель до прихода герцога Альбы.</span><span class="meta-row"><span class="k">действие второе · сцена 2 · 8 мин чтения</span><span class="done-badge" data-done-badge="dom-egmonta" hidden>Прочитано</span></span></a></li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act3">
+      <h3>Действие третье — Уход правительницы и Золотое руно</h3>
+      <ol>
+        <li><a href="otstavka-regentshi.html" data-toc-slug="otstavka-regentshi"><span class="t">Действие III, сцена 1. Дворец правительницы: приход Альбы</span><span class="s">Когда порядок в провинциях уже восстановлен мирной рукой, из Мадрида приходит весть о вступлении войска герцога Альбы — и Маргарита Пармская решает сложить полномочия, чтобы не служить ширмой для казней.</span><span class="meta-row"><span class="k">действие третье · сцена 1 · 5 мин чтения</span><span class="done-badge" data-done-badge="otstavka-regentshi" hidden>Прочитано</span></span></a></li>
+        <li><a href="zolotoe-runo.html" data-toc-slug="zolotoe-runo"><span class="t">Действие III, сцена 2. Комната Клерхен: орден Золотого руна</span><span class="s">В тихий вечер Клерхен поёт лирическую исповедь влюблённого сердца, а пришедший Эгмонт распахивает простой плащ, открывая бархат гранда и цепь ордена Золотого руна — высший знак неприкосновенности, который не спасёт его от гибели.</span><span class="meta-row"><span class="k">действие третье · сцена 2 · 7 мин чтения</span><span class="done-badge" data-done-badge="zolotoe-runo" hidden>Прочитано</span></span></a></li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act4">
+      <h3>Действие четвёртое — Паутина Альбы и западня в Куленбурге</h3>
+      <ol>
+        <li><a href="ulica-molchaniya.html" data-toc-slug="ulica-molchaniya"><span class="t">Действие IV, сцена 1. Улица в Брюсселе: указы молчания</span><span class="s">Четвёртый акт открывается в неузнаваемом Брюсселе: войска Альбы заняли заставы, на стенах расклеены приказы, объявляющие заговором любую беседу двоих-троих горожан на улице.</span><span class="meta-row"><span class="k">действие четвёртое · сцена 1 · 5 мин чтения</span><span class="done-badge" data-done-badge="ulica-molchaniya" hidden>Прочитано</span></span></a></li>
+        <li><a href="dvorec-kulenburg.html" data-toc-slug="dvorec-kulenburg"><span class="t">Действие IV, сцена 2. Куленбургский дворец: спор с Альбой и арест</span><span class="s">Оранский присылает отказ и ускользает из сети, но Эгмонт бесстрашно въезжает во двор Альбы, защищает в лицо наместнику достоинство свободных граждан — и попадает под караул.</span><span class="meta-row"><span class="k">действие четвёртое · сцена 2 · 9 мин чтения</span><span class="done-badge" data-done-badge="dvorec-kulenburg" hidden>Прочитано</span></span></a></li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="act5">
+      <h3>Действие пятое — Ночь Брюсселя, яд, сон о Свободе и эшафот</h3>
+      <ol>
+        <li><a href="sumerki.html" data-toc-slug="sumerki"><span class="t">Действие V, сцена 1. Сумеречная улица: одинокий призыв Клерхен</span><span class="s">Узнав об аресте Эгмонта, Клерхен выбегает в вечерний Брюссель и зовёт ремесленников к оружию, но недавние почитатели графа прячут глаза и разбегаются при виде стражи.</span><span class="meta-row"><span class="k">действие пятое · сцена 1 · 6 мин чтения</span><span class="done-badge" data-done-badge="sumerki" hidden>Прочитано</span></span></a></li>
+        <li><a href="tyurma-nochnaya.html" data-toc-slug="tyurma-nochnaya"><span class="t">Действие V, сцена 2. Каменная темница: ночь узника</span><span class="s">В глухой камере при тусклом светильнике Эгмонт борется с удушливой тревогой неволи, впервые ощущая тяжесть каменных сводов — но всё ещё верит в закон рыцарей Золотого руна и руку Оранского.</span><span class="meta-row"><span class="k">действие пятое · сцена 2 · 5 мин чтения</span><span class="done-badge" data-done-badge="tyurma-nochnaya" hidden>Прочитано</span></span></a></li>
+        <li><a href="smert-klerhen.html" data-toc-slug="smert-klerhen"><span class="t">Действие V, сцена 3. Дом Клерхен: чаша с ядом и гаснущая лампа</span><span class="s">Вернувшийся из ночной разведки Бракенбург открывает страшную правду о возведённом эшафоте; Клерхен незаметно выпивает принесённый им яд и уходит в мир иной впереди возлюбленного.</span><span class="meta-row"><span class="k">действие пятое · сцена 3 · 6 мин чтения</span><span class="done-badge" data-done-badge="smert-klerhen" hidden>Прочитано</span></span></a></li>
+        <li><a href="son-i-kazn.html" data-toc-slug="son-i-kazn"><span class="t">Действие V, сцена 4. Темница на рассвете: Фердинанд, явление Свободы и шествие на эшафот</span><span class="s">Выслушав приговор об усечении головы мечом, Эгмонт утешает рыдающего Фердинанда, засыпает под звуки тихой музыки, видит Свободу в образе Клерхен — и с рассветом бесстрашно идёт на казнь как победитель.</span><span class="meta-row"><span class="k">действие пятое · сцена 4 · 9 мин чтения</span><span class="done-badge" data-done-badge="son-i-kazn" hidden>Прочитано</span></span></a></li>
+      </ol>
+    </section>
+    <section class="toc-group" data-group="fin">
+      <h3>Послесловие — Судьба пьесы и музыка Бетховена</h3>
+      <ol>
+        <li><a href="posleslovie.html" data-toc-slug="posleslovie"><span class="t">Послесловие. Судьба «Эгмонта»: Гёте, Шиллер и увертюра Бетховена</span><span class="s">Как юношеский замысел 1775 года завершился под небом Италии в 1787-м, почему Фридрих Шиллер упрекнул Гёте за финал трагедии и как Людвиг ван Бетховен превратил ремарки поэта в симфонический гимн свободе.</span><span class="meta-row"><span class="k">послесловие издания · 7 мин чтения</span><span class="done-badge" data-done-badge="posleslovie" hidden>Прочитано</span></span></a></li>
+      </ol>
+    </section>
+    <p class="note-about">Композиция издания строго следует делению оригинала И. В. Гёте (Лейпциг, 1788) на пять действий и тринадцать сцен. Каждая глава сочетает литературное изложение сцены, ключевые реплики в лицах, песни Клерхен в классическом переводе А. К. Толстого (1870) и историко-драматургический комментарий.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p>«Эгмонт» (Egmont. Ein Trauerspiel in fünf Aufzügen) — Иоганн Вольфганг Гёте, 1788. Издание-путеводитель по всем пяти действиям и тринадцати сценам трагедии с историческим послесловием и справочником Брюсселя XVI века.</p>
+  <p>Немецкий оригинал Гёте и стихотворные переводы песен А. К. Толстого (1870) находятся в общественном достоянии; главы содержат литературное изложение, ключевые диалоги и историко-драматургические пояснения. Выбранная тема оформления, размер шрифта и закладки сохраняются автоматически на вашем устройстве. Навигация: <a href="index.html">оглавление</a>, <a href="tir.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-tragedii.html">о трагедии</a>.</p>
+</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

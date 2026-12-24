@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Эгмонт — Иоганн Вольфганг Гёте</title>
+  <meta name="description" content="Иоганн Вольфганг Гёте. «Эгмонт» — трагедия в пяти действиях (1788). Многостраничное издание для чтения: двенадцать сцен пяти действий, послесловие, словарь действующих лиц и мест Брюсселя.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var t=localStorage.getItem("egmont_theme");if(t)document.documentElement.setAttribute("data-theme",t);var s=localStorage.getItem("egmont_font_size");if(s)document.documentElement.style.setProperty("--reader-size",s+"px");}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="assets/book.css">
+</head>
+<body data-page="index.html" data-title="Эгмонт — Оглавление" data-kicker="Оглавление издания" data-chapter="false" data-next="deystvie-1-strelbishche.html">
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="reading-progress-bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Эгмонт</span>
+        <span class="brand-author">И. В. Гёте</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Разделы издания">
+        <a class="nav-link" href="index.html" aria-current="page">Оглавление</a>
+        <a class="nav-link" href="deystvie-1-strelbishche.html">Начать чтение</a>
+        <a class="nav-link" href="personazhi.html">Действующие лица</a>
+        <a class="nav-link" href="o-tragedii.html">О трагедии</a>
+      </nav>
+
+      <div class="reader-tools" aria-label="Настройки чтения">
+        <div class="tool-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="tool-btn" data-font-dec title="Уменьшить шрифт">А−</button>
+          <button type="button" class="tool-btn" data-font-inc title="Увеличить шрифт">А+</button>
+        </div>
+
+        <div class="tool-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="tool-btn" data-theme-btn="day" title="Дневная тема">День</button>
+          <button type="button" class="tool-btn" data-theme-btn="sepia" title="Тема сепия">Сепия</button>
+          <button type="button" class="tool-btn" data-theme-btn="night" title="Ночная тема">Ночь</button>
+        </div>
+
+        <button type="button" class="tool-btn tool-btn--solo" data-bookmarks-open title="Открыть закладки">
+          <span>Закладки</span>
+          <span class="bookmark-count" data-bookmark-count></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-label="Обложка издания">
+      <div>
+        <p class="hero-eyebrow">Иоганн Вольфганг Гёте · 1788</p>
+        <h1 class="hero-title">Эгмонт</h1>
+        <p class="hero-subtitle">Трагедия в пяти действиях · Брюссель, 1567–1568</p>
+        <p class="hero-lead">
+          Многостраничное издание для неспешного чтения: двенадцать сцен пяти действий — от весёлого стрельбища за брюссельскими стенами до поединка с герцогом Альбой в Кулембургском дворце и сна о Свободе в темнице — а также послесловие о судьбе пьесы, словарь героев и исторических мест. Три темы оформления, настройка шрифта, лента прогресса и закладки сохраняются в вашем браузере.
+        </p>
+
+        <blockquote class="hero-epigraph">
+          «Словно подгоняемые невидимыми духами, солнечные кони времени мчат лёгкую колесницу нашей судьбы; и нам не остаётся ничего иного, как, собравшись с духом, крепко держать вожжи и направлять колёса то вправо, то влево — от камня здесь, от обрыва там…»
+          <cite>Граф Эгмонт · Действие второе</cite>
+        </blockquote>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="continue-reading-btn" href="deystvie-1-strelbishche.html">Начать чтение с I действия</a>
+          <a class="btn btn-secondary" href="personazhi.html">Действующие лица и места</a>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <svg viewBox="0 0 360 280" role="img" aria-label="Брюссель XVI века: готический шпиль ратуши, ступенчатые фронтоны, солнце сквозь грозовые тучи, шпага и лавровый венок">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--gold)" stop-opacity="0.16" />
+              <stop offset="65%" stop-color="var(--accent)" stop-opacity="0.06" />
+              <stop offset="100%" stop-color="var(--bg)" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <!-- Небо и солнечный диск -->
+          <rect x="0" y="0" width="360" height="280" fill="url(#skyGrad)" />
+          <circle cx="88" cy="68" r="28" fill="var(--gold)" opacity="0.26" />
+          <circle cx="88" cy="68" r="18" fill="var(--gold)" opacity="0.72" />
+
+          <!-- Лучи света -->
+          <g stroke="var(--gold)" stroke-width="1.2" opacity="0.45">
+            <line x1="88" y1="26" x2="88" y2="14" />
+            <line x1="126" y1="68" x2="140" y2="68" />
+            <line x1="50" y1="68" x2="36" y2="68" />
+            <line x1="114" y1="42" x2="124" y2="32" />
+            <line x1="62" y1="42" x2="52" y2="32" />
+          </g>
+
+          <!-- Грозовые облака над Фландрией -->
+          <path d="M196 58 Q214 40 238 48 Q258 34 282 48 Q304 46 316 62 Q284 70 202 68 Z" fill="var(--text)" opacity="0.14" />
+          <path d="M238 86 Q254 74 274 80 Q292 70 312 82 Q328 82 336 94 Q298 98 242 94 Z" fill="var(--text)" opacity="0.1" />
+
+          <!-- Готический шпиль Брюссельской ратуши -->
+          <g fill="var(--text)" opacity="0.82">
+            <polygon points="180,26 175,66 185,66" />
+            <rect x="172" y="66" width="16" height="24" />
+            <polygon points="168,90 192,90 188,78 172,78" />
+            <rect x="166" y="90" width="28" height="44" />
+            <rect x="158" y="134" width="44" height="62" />
+          </g>
+          <!-- Окна башни -->
+          <g fill="var(--bg)">
+            <rect x="177" y="98" width="6" height="14" rx="3" />
+            <rect x="168" y="146" width="7" height="16" rx="3.5" />
+            <rect x="185" y="146" width="7" height="16" rx="3.5" />
+            <path d="M174 196 V174 a6 6 0 0 1 12 0 V196 Z" />
+          </g>
+
+          <!-- Ступенчатые фламандские фронтоны Брюсселя -->
+          <path d="M20 196 V146 H32 V136 H44 V126 H58 V136 H70 V146 H82 V196 Z" fill="var(--text)" opacity="0.48" />
+          <path d="M86 196 V152 L112 128 L138 152 V196 Z" fill="var(--text)" opacity="0.62" />
+          <path d="M138 196 V158 H158 V196 Z" fill="var(--text)" opacity="0.54" />
+          <path d="M202 196 V156 H226 V196 Z" fill="var(--text)" opacity="0.54" />
+          <path d="M226 196 V144 L250 122 L274 144 V196 Z" fill="var(--text)" opacity="0.64" />
+          <path d="M278 196 V148 H292 V138 H306 V128 H320 V138 H332 V148 H344 V196 Z" fill="var(--text)" opacity="0.45" />
+
+          <!-- Тёплые огни в окнах гильдий -->
+          <g fill="var(--gold)" opacity="0.78">
+            <rect x="44" y="156" width="6" height="9" />
+            <rect x="58" y="156" width="6" height="9" />
+            <rect x="108" y="158" width="7" height="11" />
+            <rect x="246" y="154" width="7" height="11" />
+            <rect x="304" y="158" width="6" height="9" />
+          </g>
+
+          <!-- Рыночная площадь (Гран-Плас) -->
+          <path d="M0 196 Q180 190 360 196 V280 H0 Z" fill="var(--bg-elevated)" />
+          <line x1="0" y1="196" x2="360" y2="196" stroke="var(--border-strong)" stroke-width="1.2" />
+
+          <!-- Эмблема свободы: лавровая ветвь и рыцарская шпага -->
+          <g transform="translate(180, 238)">
+            <!-- Шпага -->
+            <line x1="-68" y1="6" x2="64" y2="-8" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" />
+            <line x1="-44" y1="-8" x2="-40" y2="16" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" />
+            <circle cx="-72" cy="6.5" r="3.5" fill="var(--gold)" />
+            <!-- Лавровый венок -->
+            <path d="M-18 14 C-32 4 -30 -16 -10 -22" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" />
+            <path d="M18 14 C32 4 30 -16 10 -22" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" />
+            <circle cx="0" cy="-22" r="3" fill="var(--accent)" />
+          </g>
+        </svg>
+        <figcaption class="hero-art-caption">Брюссельская ратуша, Гран-Плас и венок Свободы</figcaption>
+      </figure>
+    </section>
+
+    <section class="reading-status" aria-label="Прогресс чтения">
+      <div class="reading-status-meta">
+        <strong id="reading-status-text">Прочитано 0 из 13 глав</strong>
+        <div class="status-meter" aria-hidden="true">
+          <div class="status-meter-fill" id="reading-status-fill"></div>
+        </div>
+      </div>
+      <div>
+        Горячие клавиши: <strong>← / →</strong> между главами, <strong>B</strong> — закладка, <strong>T</strong> — тема
+      </div>
+    </section>
+
+    <div id="toc">
+      <!-- ДЕЙСТВИЕ I -->
+      <section class="toc-section" aria-labelledby="act-1-heading">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title" id="act-1-heading">Действие первое</h2>
+          <span class="toc-group-sub">Брюссель накануне бури</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="deystvie-1-strelbishche.html" data-chapter-href="deystvie-1-strelbishche.html">
+              <span class="toc-num">I.1</span>
+              <span class="toc-body">
+                <span class="toc-title">Арбалетное стрельбище за Брюсселем</span>
+                <span class="toc-desc">Солдаты и бюргеры состязаются в стрельбе, поднимают кубки за короля, за регентшу и за любимца Фландрии — графа Эгмонта; за шутками проступает тревога о вольностях и новых епископах.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~5 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-1-dvorets.html" data-chapter-href="deystvie-1-dvorets.html">
+              <span class="toc-num">I.2</span>
+              <span class="toc-body">
+                <span class="toc-title">Дворец регентши: Маргарита Пармская и Макиавель</span>
+                <span class="toc-desc">Правительница Нидерландов получает вести об иконоборческих мятежах во Фландрии и взвешивает характеры двух вождей — беспечного Эгмонта и скрытного Оранского.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~5 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-1-klarkhen.html" data-chapter-href="deystvie-1-klarkhen.html">
+              <span class="toc-num">I.3</span>
+              <span class="toc-body">
+                <span class="toc-title">Мещанский дом: Клерхен и Бракенбург</span>
+                <span class="toc-desc">Солдатская песня «Барабан гремит…», кроткая, безнадёжная преданность Бракенбурга и бесстрашная любовь девушки из народа к графу Эгмонту.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~5 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ДЕЙСТВИЕ II -->
+      <section class="toc-section" aria-labelledby="act-2-heading">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title" id="act-2-heading">Действие второе</h2>
+          <span class="toc-group-sub">Площадь и судьбоносный выбор</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="deystvie-2-ploshchad.html" data-chapter-href="deystvie-2-ploshchad.html">
+              <span class="toc-num">II.1</span>
+              <span class="toc-body">
+                <span class="toc-title">Площадь в Брюсселе: Фансен и толпа</span>
+                <span class="toc-desc">Подстрекатель Фансен толкует бюргерам старинные брабантские грамоты, разжигая спор на улице; появление Эгмонта мгновенно усмиряет шумную ссору.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~5 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-2-egmont-i-oranskiy.html" data-chapter-href="deystvie-2-egmont-i-oranskiy.html">
+              <span class="toc-num">II.2</span>
+              <span class="toc-body">
+                <span class="toc-title">Дом Эгмонта: Секретарь и принц Оранский</span>
+                <span class="toc-desc">Монолог о «солнечных конях времени» и решающий разговор с Вильгельмом Оранским: весть о походе герцога Альбы разделяет двух друзей навсегда.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~7 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ДЕЙСТВИЕ III -->
+      <section class="toc-section" aria-labelledby="act-3-heading">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title" id="act-3-heading">Действие третье</h2>
+          <span class="toc-group-sub">Последний свет перед тенью</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="deystvie-3-dvorets.html" data-chapter-href="deystvie-3-dvorets.html">
+              <span class="toc-num">III.1</span>
+              <span class="toc-body">
+                <span class="toc-title">Дворец регентши: письма из Мадрида</span>
+                <span class="toc-desc">Маргарита Пармская читает тайное послание Филиппа II о назначении Альбы и понимает: время милосердного правления окончено.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~4 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-3-lyubov.html" data-chapter-href="deystvie-3-lyubov.html">
+              <span class="toc-num">III.2</span>
+              <span class="toc-body">
+                <span class="toc-title">Дом Клерхен: вечер в плаще Золотого руна</span>
+                <span class="toc-desc">Песня «Радость и горе…» и явление Эгмонта в парадном испанском плаще; разговор о «двух Эгмонтах» — государственном и живом — дарит трагедии краткую светлую передышку.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~6 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ДЕЙСТВИЕ IV -->
+      <section class="toc-section" aria-labelledby="act-4-heading">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title" id="act-4-heading">Действие четвёртое</h2>
+          <span class="toc-group-sub">Власть герцога Альбы</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="deystvie-4-ulitsa.html" data-chapter-href="deystvie-4-ulitsa.html">
+              <span class="toc-num">IV.1</span>
+              <span class="toc-body">
+                <span class="toc-title">Улица в Брюсселе: молчание города</span>
+                <span class="toc-desc">Войска Альбы вошли в столицу; прежний весёлый Брюссель немеет под запретами, доносами и тяжёлым шагом испанских караулов.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~5 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-4-kulleburg.html" data-chapter-href="deystvie-4-kulleburg.html">
+              <span class="toc-num">IV.2</span>
+              <span class="toc-body">
+                <span class="toc-title">Кулембургский дворец: поединок Эгмонта и Альбы</span>
+                <span class="toc-desc">Кульминация трагедии: ловушка расставлена, Оранский не явился, а Эгмонт вступает в открытый спор с Альбой о свободе и королевской власти — и отдаёт свою шпагу.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~8 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ДЕЙСТВИЕ V -->
+      <section class="toc-section" aria-labelledby="act-5-heading">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title" id="act-5-heading">Действие пятое</h2>
+          <span class="toc-group-sub">Ночь, темница и свобода</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="deystvie-5-klerkhen-na-ploshchadi.html" data-chapter-href="deystvie-5-klerkhen-na-ploshchadi.html">
+              <span class="toc-num">V.1</span>
+              <span class="toc-body">
+                <span class="toc-title">Улица и дом Клерхен: напрасный призыв</span>
+                <span class="toc-desc">Клерхен пытается поднять напуганных горожан на спасение графа; услышав от Бракенбурга о чёрном помосте на площади, она выбирает тихий уход раньше возлюбленного.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~6 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-5-temnitsa.html" data-chapter-href="deystvie-5-temnitsa.html">
+              <span class="toc-num">V.2</span>
+              <span class="toc-body">
+                <span class="toc-title">Темница: приговор и встреча с Фердинандом</span>
+                <span class="toc-desc">Ночное чтение смертного приговора и приход сына Альбы — Фердинанда, преданного почитателя Эгмонта, получающего из рук обречённого последний урок мужества.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~6 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="deystvie-5-final.html" data-chapter-href="deystvie-5-final.html">
+              <span class="toc-num">V.3</span>
+              <span class="toc-body">
+                <span class="toc-title">Сон о Свободе и путь на эшафот</span>
+                <span class="toc-desc">В небесном сиянии спящему Эгмонту является Свобода в облике Клерхен с лавровым венком; проснувшись под дробь барабанов, граф выходит на смерть как победитель.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~5 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ПОСЛЕСЛОВИЕ И ПРИЛОЖЕНИЯ -->
+      <section class="toc-section" aria-labelledby="afterword-heading">
+        <div class="toc-group-header">
+          <h2 class="toc-group-title" id="afterword-heading">Послесловие и справочный аппарат</h2>
+          <span class="toc-group-sub">Контекст, герои, музыка</span>
+        </div>
+        <ol class="toc-list">
+          <li>
+            <a class="toc-card" href="posleslovie.html" data-chapter-href="posleslovie.html">
+              <span class="toc-num">XIII</span>
+              <span class="toc-body">
+                <span class="toc-title">Послесловие. Судьба трагедии: от Веймара до музыки Бетховена</span>
+                <span class="toc-desc">Двенадцать лет работы Гёте, римское завершение пьесы, строгий отзыв Шиллера, бессмертная увертюра Людвига ван Бетховена и историческая казнь Ламораля Эгмонта в 1568 году.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">~6 мин</span>
+                <span class="toc-read-badge">✓ Прочитано</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="personazhi.html">
+              <span class="toc-num">§</span>
+              <span class="toc-body">
+                <span class="toc-title">Действующие лица и места Брюсселя</span>
+                <span class="toc-desc">Иллюстрированный словарь всех героев трагедии, фламандских понятий, старинных грамот и исторических мест действия с быстрым поиском.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">справочник</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-card" href="o-tragedii.html">
+              <span class="toc-num">i</span>
+              <span class="toc-body">
+                <span class="toc-title">О трагедии и эпохе</span>
+                <span class="toc-desc">Нидерландская революция, поэтика «демонического» в замысле Гёте, хронология создания и заметка о построении этого издания.</span>
+              </span>
+              <span class="toc-meta">
+                <span class="toc-tag">о книге</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <aside class="toc-note">
+        Разделение пяти действий на двенадцать сцен соответствует классической композиции трагедии «Эгмонт» (1788). Каждая страница объединяет подробное литературное прочтение сцены, ключевые монологи и диалоги, стихотворные песни Клерхен, список участников и историко-литературные примечания.
+      </aside>
+    </div>
+  </main>
+
+  <button type="button" class="back-top" id="back-to-top" aria-label="Наверх" title="Наверх">↑</button>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>«Эгмонт» (Egmont)</strong> — Иоганн Вольфганг Гёте, 1788. Многостраничное издание-путеводитель по трагедии в пяти действиях с ключевыми сценами, комментариями и словарём героев.</p>
+      <p>Настройки оформления, размер шрифта, прочитанные главы и закладки сохраняются локально в вашем браузере и работают автономно.</p>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="index.html">Оглавление</a>
+        <a href="deystvie-1-strelbishche.html">Начало чтения</a>
+        <a href="posleslovie.html">Послесловие</a>
+        <a href="personazhi.html">Действующие лица</a>
+        <a href="o-tragedii.html">О трагедии</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/book.js" defer></script>
+</body>
+</html>

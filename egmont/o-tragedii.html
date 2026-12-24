@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О трагедии «Эгмонт» — Иоганн Вольфганг Гёте</title>
+<script>(function(){try{var t=localStorage.getItem('egmont:theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper'}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('egmont:fs');if(f)document.documentElement.setAttribute('data-fs',f);}catch(e){document.documentElement.setAttribute('data-theme','paper')}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-ref" data-page="o-tragedii" data-egmont-static="1">
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <a class="brand" href="index.html">Эгмонт<span>И. В. Гёте</span></a>
+  <nav class="links" aria-label="Разделы издания">
+    <a href="index.html">Оглавление</a>
+    <a href="tir.html">Читать с начала</a>
+    <button type="button" class="nav-btn" id="open-drawer" aria-expanded="false" aria-controls="scenes-drawer">Все сцены (14)</button>
+    <a href="personazhi.html">Герои и места</a>
+    <a href="o-tragedii.html" aria-current="page">О трагедии</a>
+  </nav>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Тема оформления">
+      <button type="button" data-set-theme="paper" aria-pressed="false">Бумага</button>
+      <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+      <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+    </div>
+    <div class="seg" role="group" aria-label="Размер шрифта">
+      <button type="button" id="fs-down" aria-label="Уменьшить шрифт">А−</button>
+      <button type="button" id="fs-up" aria-label="Увеличить шрифт">А+</button>
+    </div>
+  </div>
+</header>
+<div class="drawer-backdrop" id="scenes-drawer" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Быстрый переход по главам">
+    <div class="drawer-head">
+      <h2>Содержание издания</h2>
+      <button type="button" class="drawer-close" id="close-drawer">Закрыть</button>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие первое — Народ, дворец и любовь</h3>
+      <ul class="drawer-list">
+        <li><a href="tir.html" data-drawer-slug="tir"><span>1. Стрельбище в Брюсселе</span><span class="drawer-check" data-read-mark="tir"></span></a></li>
+        <li><a href="dvorec-1.html" data-drawer-slug="dvorec-1"><span>2. Дворец правительницы</span><span class="drawer-check" data-read-mark="dvorec-1"></span></a></li>
+        <li><a href="dom-klerhen-1.html" data-drawer-slug="dom-klerhen-1"><span>3. Бюргерский дом: Клерхен</span><span class="drawer-check" data-read-mark="dom-klerhen-1"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие второе — Город на грани и предупреждение Оранского</h3>
+      <ul class="drawer-list">
+        <li><a href="ploshchad.html" data-drawer-slug="ploshchad"><span>4. Площадь в Брюсселе</span><span class="drawer-check" data-read-mark="ploshchad"></span></a></li>
+        <li><a href="dom-egmonta.html" data-drawer-slug="dom-egmonta"><span>5. Дом Эгмонта и Оранский</span><span class="drawer-check" data-read-mark="dom-egmonta"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие третье — Уход правительницы и Золотое руно</h3>
+      <ul class="drawer-list">
+        <li><a href="otstavka-regentshi.html" data-drawer-slug="otstavka-regentshi"><span>6. Отставка правительницы</span><span class="drawer-check" data-read-mark="otstavka-regentshi"></span></a></li>
+        <li><a href="zolotoe-runo.html" data-drawer-slug="zolotoe-runo"><span>7. Комната Клерхен: Золотое руно</span><span class="drawer-check" data-read-mark="zolotoe-runo"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие четвёртое — Паутина Альбы и западня в Куленбурге</h3>
+      <ul class="drawer-list">
+        <li><a href="ulica-molchaniya.html" data-drawer-slug="ulica-molchaniya"><span>8. Улица под указами Альбы</span><span class="drawer-check" data-read-mark="ulica-molchaniya"></span></a></li>
+        <li><a href="dvorec-kulenburg.html" data-drawer-slug="dvorec-kulenburg"><span>9. Куленбургский дворец: арест</span><span class="drawer-check" data-read-mark="dvorec-kulenburg"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Действие пятое — Ночь Брюсселя, яд, сон о Свободе и эшафот</h3>
+      <ul class="drawer-list">
+        <li><a href="sumerki.html" data-drawer-slug="sumerki"><span>10. Сумеречная улица: призыв Клерхен</span><span class="drawer-check" data-read-mark="sumerki"></span></a></li>
+        <li><a href="tyurma-nochnaya.html" data-drawer-slug="tyurma-nochnaya"><span>11. Темница: монолог узника</span><span class="drawer-check" data-read-mark="tyurma-nochnaya"></span></a></li>
+        <li><a href="smert-klerhen.html" data-drawer-slug="smert-klerhen"><span>12. Дом Клерхен: прощание</span><span class="drawer-check" data-read-mark="smert-klerhen"></span></a></li>
+        <li><a href="son-i-kazn.html" data-drawer-slug="son-i-kazn"><span>13. Темница на рассвете: финал</span><span class="drawer-check" data-read-mark="son-i-kazn"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Послесловие — Судьба пьесы и музыка Бетховена</h3>
+      <ul class="drawer-list">
+        <li><a href="posleslovie.html" data-drawer-slug="posleslovie"><span>14. Послесловие: судьба трагедии</span><span class="drawer-check" data-read-mark="posleslovie"></span></a></li>
+      </ul>
+    </div>
+    <div class="drawer-group">
+      <h3>Справочный аппарат</h3>
+      <ul class="drawer-list">
+        <li><a href="personazhi.html"><span>Действующие лица и места Брюсселя</span></a></li>
+        <li><a href="o-tragedii.html" aria-current="page"><span>О трагедии: история, поэтика и переводы</span></a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<main class="reader">
+  <article class="ch">
+    <p class="where"><a href="index.html">Эгмонт</a> · О произведении</p>
+    <h1>О трагедии «Эгмонт»</h1>
+    <p class="sub">Замысел 1775 года, завершение в Риме, понятие «демонического» и русские переводы</p>
+    <nav class="mini-toc" aria-label="Разделы статьи">
+      <strong>В этой статье</strong>
+      <ol>
+        <li><a href="#avtor">Автор и двенадцать лет работы (1775–1787)</a></li>
+        <li><a href="#istoriya">Исторический Ламораль Эгмонт и поэтическое преображение</a></li>
+        <li><a href="#demonicheskoe">Поэтика «демонического» и колесница судьбы</a></li>
+        <li><a href="#vlast">Четыре взгляда на государство и народ</a></li>
+        <li><a href="#perevody">Русская судьба «Эгмонта» и об этом издании</a></li>
+      </ol>
+    </nav>
+    <div class="text essay">
+      <h2 class="sec-head" id="avtor">1. Автор и двенадцать лет работы (1775–1787)</h2>
+      <p>Иоганн Вольфганг Гёте (1749, Франкфурт-на-Майне — 1832, Веймар) задумал «Эгмонта» осенью 1775 года, двадцатишестилетним автором «Гёца фон Берлихингена» и «Страданий юного Вертера». Ожидая веймарскую карету герцога Карла Августа, молодой поэт читал старинные латинские хроники Фамиано Страды и Николаса Бургундия о Нидерландском восстании и набрасывал первые сцены не подряд, а вершина за вершиной, повинуясь внутреннему порыву.</p>
+      <p>В Веймаре, где Гёте на целое десятилетие погрузился в труды Тайного совета, управление дорогами, рудниками и финансами герцогства, рукопись двигалась медленно и прерывисто. Зато поэт приобрёл редчайший для драматурга личный опыт большой политики. Окончательную форму трагедия обрела лишь летом 1787 года в Риме, под южным небом Италии, и вышла в печати весной 1788 года в Лейпциге. Оттого «Эгмонт» стоит на самом перевале творчества Гёте: в нём ещё кипит народная стихия «Бури и натиска», но архитектура пяти актов уже дышит строгой соразмерностью веймарской классики.</p>
+      <h2 class="sec-head" id="istoriya">2. Исторический Ламораль Эгмонт и поэтическое преображение</h2>
+      <p>Реальный Ламораль, граф Эгмонт, принц Гаврский (1522–1568), принадлежал к знатнейшим родам Европы, с юности служил императору Карлу V в походах на Алжир и во Францию, а блестящими кавалерийскими победами при Сен-Кентене и Гравелингене упрочил европейское преобладание Филиппа II. Верный католик и лояльный вассал короны, он в то же время ездил в 1565 году в Мадрид просить о смягчении религиозных преследований и выводе иноземных войск. Арестованный герцогом Альбой 9 сентября 1567 года и осуждённый «Кровавым советом» по девяноста пунктам обвинения, Эгмонт был обезглавлен 5 июня 1568 года на брюссельской Гранд-плас.</p>
+      <p>Гёте сознательно освободил своего героя от многих бытовых уз исторического прототипа — сорокапятилетнего отца одиннадцати детей, обременённого заботой о родовых поместьях. Поэт омолодил Эгмонта, подарил ему вымышленную возлюбленную из народа — Клерхен — и сжал события двух лет (от иконоборческого взрыва августа 1566 года до казни июня 1568-го) в единый стремительный драматический поток. Благодаря этому частная судьба фламандского вельможи поднялась до общечеловеческого мифа о столкновении живой личности с бездушной государственной машиной.</p>
+      <h2 class="sec-head" id="demonicheskoe">3. Поэтика «демонического» и колесница судьбы</h2>
+      <p>Позднее, в двадцатой книге автобиографии «Поэзия и правда», сам Гёте дал ключ к загадке характера Эгмонта через философское понятие «демонического» (das Dämonische). Речь идёт не о злом духе, а о таинственной, неисчерпаемой жизненной силе, присущей натуре великодушной, обаятельной и бесстрашной. Такой человек притягивает к себе сердца всех сословий — от старого солдата Рунсума и девушки Клерхен до сына собственного палача Фердинанда, — но именно безграничное доверие к своему жребию делает его глухим к спасительной расчётливости.</p>
+      <p>Центральная метафора этой философии — знаменитый образ «солнечных коней времени» из второго действия, мчащих лёгкую колесницу человеческой судьбы над камнями и пропастями. Эгмонт не может стать осторожным беглецом, не перестав быть самим собой: его гибель вытекает не из ошибки ума, а из верности собственной цельной природе.</p>
+      <h2 class="sec-head" id="vlast">4. Четыре взгляда на государство и народ</h2>
+      <p>В «Эгмонте» нет картонных злодеев и плоских риторических рупоров: Гёте выстраивает тончайший многоголосый спор о природе власти. Маргарита Пармская воплощает традиционное династическое правление, стремящееся сохранять равновесие, но бессильное перед фанатизмом метрополии. Вильгельм Оранский представляет гений политического реализма и дальновидной стратегии, без которой невозможно победить в затяжной исторической борьбе.</p>
+      <p>Герцог Альба выступает носителем геометрического деспотизма Нового времени, убеждённого, что порядок возможен лишь там, где подавлена всякая самодеятельность граждан. Наконец, Эгмонт утверждает органический идеал вольного союза государя и самоуправляющегося народа, где закон вырастает из живого обычая, труда и взаимного уважения.</p>
+      <h2 class="sec-head" id="perevody">5. Русская судьба «Эгмонта» и об этом издании</h2>
+      <p>В России «Эгмонт» привлёк внимание уже в пушкинскую эпоху: в 1820-е годы сцены из трагедии и походную песню Клерхен переводил юный поэт-любомудр Дмитрий Веневитинов. На протяжении XIX столетия к лирике Клерхен обращались Фёдор Тютчев, Михаил Михайлов, Владимир Бенедиктов, Иван Тургенев и Алексей Константинович Толстой, создавший в 1870 году канонические переводы обеих песен. Полные переводы драмы публиковали Андрей Струговщиков, Николай Гербель, а в XX веке — Юрий Верховский и Наталия Ман; на русской сцене образ Эгмонта прославили постановки Малого театра с участием Александра Южина и Александра Остужева под симфоническую партитуру Бетховена.</p>
+      <p>Настоящее многостраничное издание-путеводитель построено строго по композиции подлинника Гёте: тринадцать сцен всех пяти действий и историко-литературное послесловие образуют четырнадцать последовательных глав чтения. Каждая глава соединяет подробный разбор драматического действия, узловые диалоги и монологи в лицах, классические стихотворные переводы песен А. К. Толстого (находящиеся в общественном достоянии) и исторические справки о реалиях Нидерландов XVI века. Выбранная тема оформления («Бумага», «Сепия» или «Ночь»), размер шрифта, прочитанные главы и закладки автоматически сохраняются на вашем устройстве.</p>
+    </div>
+  </article>
+  <nav class="pager" aria-label="Навигация по разделам">
+    <a class="prev" href="personazhi.html" rel="prev"><small>← Справочник</small><span>Действующие лица и места Брюсселя</span></a>
+    <a class="next" href="tir.html" rel="next"><small>К началу пьесы →</small><span>Действие I, сцена 1. Стрельбище в Брюсселе</span></a>
+  </nav>
+</main>
+<footer class="foot">
+  <p>«Эгмонт» (Egmont. Ein Trauerspiel in fünf Aufzügen) — Иоганн Вольфганг Гёте, 1788. Издание-путеводитель по всем пяти действиям и тринадцати сценам трагедии с историческим послесловием и справочником Брюсселя XVI века.</p>
+  <p>Немецкий оригинал Гёте и стихотворные переводы песен А. К. Толстого (1870) находятся в общественном достоянии; главы содержат литературное изложение, ключевые диалоги и историко-драматургические пояснения. Выбранная тема оформления, размер шрифта и закладки сохраняются автоматически на вашем устройстве. Навигация: <a href="index.html">оглавление</a>, <a href="tir.html">начало чтения</a>, <a href="personazhi.html">герои и места</a>, <a href="o-tragedii.html">о трагедии</a>.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
