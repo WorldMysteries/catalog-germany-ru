@@ -1,0 +1,2 @@
+/* The edition uses one shared, local stylesheet for every page. */
+#root, .edition { min-height: 100vh; }
