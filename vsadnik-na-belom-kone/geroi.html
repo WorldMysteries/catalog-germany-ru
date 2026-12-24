@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Действующие лица — Всадник на белом коне · Шторм</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Всадник на белом коне</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="chast-1.html">Повесть</a><a href="geroi.html" class="active">Герои</a><a href="razbor.html">Разбор</a><a href="istoriya.html">История</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Герои</span></nav>
+        <p class="chapter-eyebrow">Словарь персонажей</p>
+        <h1>Действующие лица</h1>
+        <p class="chapter-lead">Жители северофризской деревни, рассказчики из рамочной истории и загадочный белый конь — с поиском и фильтрами.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="geroi.html" data-page-title="Действующие лица" data-page-url="geroi.html">В закладки</button><span>9 персонажей</span></div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по имени или роли героя…" aria-label="Поиск по персонажам">
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Группы персонажей">
+        <button type="button" class="tab-btn is-active" data-role-filter="all">Все (9)</button>
+        <button type="button" class="tab-btn" data-role-filter="family">Семья Хайена (4)</button>
+        <button type="button" class="tab-btn" data-role-filter="village">Деревня и служба (3)</button>
+        <button type="button" class="tab-btn" data-role-filter="frame">Обрамление и миф (2)</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Хауке Хайен</h3><span class="glossary-role">Граф плотины</span></div>
+          <p>Замкнутый, упрямый и гениальный самоучка, построивший новую пологую плотину против штормов Северного моря. Соединяет светлый разум с гордыней одиночки и погибает, бросаясь на белом коне в прорыв старой дамбы.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Эльке Фолькертс</h3><span class="glossary-role">Жена Хауке</span></div>
+          <p>Умная, рассудительная и верная дочь старого графа. Первая оценила способности Хауке, помогла ему занять должность и оставалась его единственной настоящей опорой. Гибнет вместе с дочерью в ночь прорыва.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Теде Хайен</h3><span class="glossary-role">Отец Хауке</span></div>
+          <p>Скромный землемер и крестьянин, чья точность и привычка считать передались сыну. Поначалу скептически смотрит на увлечения Хауке, но поддерживает его и оставляет ему дом и землю.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Винеке</h3><span class="glossary-role">Дочь Хауке и Эльке</span></div>
+          <p>Долгожданный, хрупкий ребёнок пары, за здоровье которого тревожатся и родители, и вся деревня. В штормовую ночь отправляется с матерью к Хауке и тонет вместе с ней.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="village">
+          <div class="glossary-head"><h3>Теде Фолькертс</h3><span class="glossary-role">Старый граф плотины</span></div>
+          <p>Благодушный и ленивый хозяин, у которого Хауке начинает службу младшим работником. Представитель старого уклада, при котором плотина держалась больше по привычке, чем по расчёту.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="village">
+          <div class="glossary-head"><h3>Оле Петерс</h3><span class="glossary-role">Старший работник · Соперник</span></div>
+          <p>Завистливый и прижимистый антагонист Хауке. Проиграв ему место у Эльке и должность графа, постоянно разжигает недовольство крестьян и подталкивает к отказу от починки старой плотины.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="village">
+          <div class="glossary-head"><h3>Верховный смотритель плотин</h3><span class="glossary-role">Областное начальство</span></div>
+          <p>Высокий чиновник, который ценит точность и здравый смысл Хауке, утверждает его в должности и даёт согласие на возведение новой дамбы вопреки ворчанию общины.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="frame">
+          <div class="glossary-head"><h3>Школьный учитель</h3><span class="glossary-role">Рассказчик в трактире</span></div>
+          <p>Старый просвещённый человек за печью, который излагает историю Хауке Хайена так, чтобы отделить реальные дела и трагедию героя от деревенских суеверий — но при этом не вычёркивает саму легенду.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="frame">
+          <div class="glossary-head"><h3>Белый конь</h3><span class="glossary-role">Символ и образ мифа</span></div>
+          <p>Лошадь, купленная у загадочного незнакомца за бесценок. Для Хауке — преданный скакун для объезда плотины; для суеверной деревни — оживший скелет с островка Еверсзанд и предвестник беды.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По вашему запросу герои не найдены. Попробуйте изменить слова поиска или вкладку.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="chast-6.html"><div class="nav-dir">← Назад</div><div class="nav-title">Часть VI. Штормовой прилив и финал</div></a>
+        <a class="nav-card next" href="razbor.html"><div class="nav-dir">Далее →</div><div class="nav-title">Разум против суеверия</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="chast-6.html">Часть VI</a><a href="razbor.html">Разбор</a></div><p class="footer-note">Издание-путеводитель по новелле Теодора Шторма «Всадник на белом коне».</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
