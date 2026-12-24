@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Действующие лица — Разбойники · Шиллер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Разбойники</span></a><nav class="main-nav"><a href="index.html">Оглавление</a><a href="akt-1.html">Действия</a><a href="geroi.html" class="active">Герои</a><a href="konflikt.html">Два мира</a><a href="istoriya.html">История</a></nav><div class="reader-controls"><div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div><div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div></div></div></header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Герои</span></nav>
+        <p class="chapter-eyebrow">Словарь персонажей</p>
+        <h1>Действующие лица</h1>
+        <p class="chapter-lead">От франконского замка до богемских лесов: все ключевые герои драмы с поиском и отбором по кругу действия.</p>
+        <div class="chapter-toolbar"><button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle" data-page-id="geroi.html" data-page-title="Действующие лица" data-page-url="geroi.html">В закладки</button><span>10 персонажей</span></div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по имени или описанию героя…" aria-label="Поиск по персонажам">
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Фильтр по окружению">
+        <button type="button" class="tab-btn is-active" data-role-filter="all">Все (10)</button>
+        <button type="button" class="tab-btn" data-role-filter="family">Семья Мооров (4)</button>
+        <button type="button" class="tab-btn" data-role-filter="band">Шайка в лесу (4)</button>
+        <button type="button" class="tab-btn" data-role-filter="court">Замок и совесть (2)</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Максимилиан фон Моор</h3><span class="glossary-role">Правящий граф</span></div>
+          <p>Старый отец Карла и Франца. Доверчивый и мягкий человек, легко поддающийся на козни младшего сына. Франц бросает его умирать от голода в лесной башне; в финале граф погибает от потрясения, узнав, что его спаситель — разбойничий атаман.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Карл фон Моор</h3><span class="glossary-role">Старший сын · Атаман</span></div>
+          <p>Одарённый и пылкий идеалист, обманутый подложным письмом брата. В отчаянии уходит в богемские леса и возглавляет разбойников, надеясь силой творить справедливость. К финалу понимает, что зло лишь множит зло, и добровольно сдаётся правосудию.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Франц фон Моор</h3><span class="glossary-role">Младший сын</span></div>
+          <p>Холодный расчётливый заговорщик, озлобленный на природу и общество за своё положение. Подделывает письма, чтобы устранить Карла и захватить наследство, а затем пытается погубить отца. Перед лицом Страшного суда и осады замка кончает жизнь самоубийством.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="family">
+          <div class="glossary-head"><h3>Амалия фон Эдельрейх</h3><span class="glossary-role">Невеста Карла</span></div>
+          <p>Племянница старого графа, верная своей первой любви. Неподкупно отвергает притязания и угрозы Франца. Узнав правду о Карле в финале, готова простить его, но погибает от его руки, когда атаман оказывается пленником собственной клятвы разбойникам.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="band">
+          <div class="glossary-head"><h3>Шпигельберг</h3><span class="glossary-role">Подстрекатель · Соперник</span></div>
+          <p>Именно он подаёт Карлу и студентам идею создать шайку разбойников. Завидует власти Карла и склонен к беспричинной жестокости; замышляет мятеж против атамана, но гибнет от руки верного Швейцера.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="band">
+          <div class="glossary-head"><h3>Швейцер</h3><span class="glossary-role">Правая рука Карла</span></div>
+          <p>Безоговорочно преданный Карлу воин. Устраняет заговорщика Шпигельберга и ведёт отряд на штурм замка Мооров. Не выполнив клятву доставить Франца живым, стреляется над его трупом.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="band">
+          <div class="glossary-head"><h3>Роллер</h3><span class="glossary-role">Один из первых разбойников</span></div>
+          <p>Храбрый и весёлый соратник Карла, участвующий в смелых вылазках шайки. Его судьба и опасные приключения подчёркивают цену разбойничьей «свободы» и товарищества.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="band">
+          <div class="glossary-head"><h3>Косинский</h3><span class="glossary-role">Молодой дворянин</span></div>
+          <p>Юноша, чья возлюбленная Амалия была похищена и погублена сильными мира сего. Приходит в лес проситься в шайку; само его имя и история пробуждают в Карле тоску по дому и невесте и толкают его к возвращению в замок.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="court">
+          <div class="glossary-head"><h3>Даниэль</h3><span class="glossary-role">Старый слуга замка</span></div>
+          <p>Олицетворение верности и совести. Узнаёт переодетого Карла (графа фон Бранда) по старому шраму и помогает ему избежать ловушки. В пятом акте отказывается убить обезумевшего Франца.</p>
+        </section>
+
+        <section class="glossary-card" data-role-cat="court">
+          <div class="glossary-head"><h3>Пастор Мозер</h3><span class="glossary-role">Священник</span></div>
+          <p>Непоколебимый голос морального закона. В ночном споре пятого акта разрушает циничные аргументы Франца, называя отцеубийство и братоубийство тягчайшими грехами, после чего хозяина замка охватывает смертельный страх.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По вашему запросу герои не найдены. Попробуйте изменить слова поиска или переключить вкладку.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="akt-5.html"><div class="nav-dir">← Назад</div><div class="nav-title">Акт V. Страшный суд и финал</div></a>
+        <a class="nav-card next" href="konflikt.html"><div class="nav-dir">Далее →</div><div class="nav-title">Два мира: замок и лес</div></a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="akt-5.html">Акт V</a><a href="konflikt.html">Два мира</a></div><p class="footer-note">Издание-путеводитель по драме Фридриха Шиллера «Разбойники».</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
