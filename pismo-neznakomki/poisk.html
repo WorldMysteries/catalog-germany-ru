@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Поиск по тексту — Письмо незнакомки</title>
+    <meta name="description" content="Быстрый поиск по всем главам, примечаниям, хронологии и мотивам издания «Письмо незнакомки» Стефана Цвейга." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('zweig_letter_prefs_v1') || '{}');
+          var r = document.documentElement;
+          r.setAttribute('data-theme', p.theme || 'paper');
+          r.setAttribute('data-font-size', p.fontSize || 'md');
+          r.setAttribute('data-leading', p.leading || 'normal');
+          r.setAttribute('data-measure', p.measure || 'normal');
+          r.setAttribute('data-notes', p.notes || 'visible');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-page="poisk.html">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress-fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-mark">Письмо незнакомки</a>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie" class="nav-link">Оглавление</a>
+          <a href="hronologiya.html" class="nav-link">Хронология</a>
+          <a href="motivy.html" class="nav-link">Мотивы</a>
+          <a href="avtor.html" class="nav-link">Об авторе</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="poisk.html" class="header-search-btn" aria-current="page" aria-label="Поиск по тексту">
+            <span>Поиск</span>
+            <span class="kbd-hint" aria-hidden="true">/</span>
+          </a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="5.5" x2="17" y2="5.5"></line>
+              <line x1="3" y1="10" x2="17" y2="10"></line>
+              <line x1="3" y1="14.5" x2="17" y2="14.5"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html#oglavlenie">Оглавление</a></li>
+        <li><a href="hronologiya.html">Хронология</a></li>
+        <li><a href="motivy.html">Мотивы</a></li>
+        <li><a href="avtor.html">Об авторе</a></li>
+        <li><a href="poisk.html">Поиск по тексту</a></li>
+      </ul>
+    </div>
+
+    <main class="page-main">
+      <section class="subpage-header">
+        <div class="container-narrow">
+          <nav class="breadcrumb" aria-label="Путь к разделу">
+            <a href="index.html">Издание</a>
+            <span aria-hidden="true">/</span>
+            <span>Поиск</span>
+          </nav>
+          <h1 class="subpage-title">Поиск по изданию</h1>
+          <p class="subpage-lead">
+            Мгновенный поиск по главам, цитатам, примечаниям, хронологии и мотивам. Клавиша «/» переносит курсор в строку поиска с любой страницы.
+          </p>
+        </div>
+      </section>
+
+      <section class="search-section">
+        <div class="container-narrow">
+          <form id="search-form" role="search">
+            <div class="search-bar-wrap">
+              <label for="site-search-input" class="sr-only">Поисковый запрос</label>
+              <input
+                type="search"
+                id="site-search-input"
+                class="search-input"
+                placeholder="Например: белые розы, Инсбрук, Иоганн, синяя ваза..."
+                autocomplete="off"
+                autofocus
+              />
+              <button type="submit" class="btn-primary">Найти</button>
+            </div>
+          </form>
+
+          <div class="search-suggestions">
+            <span>Частые запросы:</span>
+            <button type="button" class="search-suggestion-btn" data-query="розы">розы</button>
+            <button type="button" class="search-suggestion-btn" data-query="ваза">ваза</button>
+            <button type="button" class="search-suggestion-btn" data-query="Иоганн">Иоганн</button>
+            <button type="button" class="search-suggestion-btn" data-query="Инсбрук">Инсбрук</button>
+            <button type="button" class="search-suggestion-btn" data-query="муфту">муфта</button>
+            <button type="button" class="search-suggestion-btn" data-query="Табарин">Табарин</button>
+          </div>
+
+          <p class="search-count" id="search-count">Введите слово или фразу для поиска по всем главам, мотивам и хронологии.</p>
+          <ul class="search-results" id="search-results"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Стефан Цвейг · «Письмо незнакомки» (1922)</span>
+        <nav class="footer-nav" aria-label="Нижняя навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="hronologiya.html">Хронология</a>
+          <a href="motivy.html">Мотивы</a>
+          <a href="avtor.html">Об авторе</a>
+          <a href="poisk.html">Поиск</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="assets/js/search-data.js" defer></script>
+    <script src="assets/js/reader.js" defer></script>
+  </body>
+</html>

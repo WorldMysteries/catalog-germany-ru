@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Письмо незнакомки — Стефан Цвейг</title>
+    <meta name="description" content="Литературное издание новеллы Стефана Цвейга «Письмо незнакомки» (1922): семь глав с примечаниями на полях, хронологией событий, разбором мотивов и поиском по тексту." />
+    <meta property="og:title" content="Письмо незнакомки — Стефан Цвейг" />
+    <meta property="og:description" content="Свободное литературное переложение новеллы Стефана Цвейга 1922 года с удобным режимом чтения и архивным указателем." />
+    <meta property="og:type" content="book" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('zweig_letter_prefs_v1') || '{}');
+          var r = document.documentElement;
+          r.setAttribute('data-theme', p.theme || 'paper');
+          r.setAttribute('data-font-size', p.fontSize || 'md');
+          r.setAttribute('data-leading', p.leading || 'normal');
+          r.setAttribute('data-measure', p.measure || 'normal');
+          r.setAttribute('data-notes', p.notes || 'visible');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body data-view="home" data-page="index.html">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress-fill" id="reading-progress-fill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-mark">Письмо незнакомки</a>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#oglavlenie" class="nav-link" aria-current="page">Оглавление</a>
+          <a href="hronologiya.html" class="nav-link">Хронология</a>
+          <a href="motivy.html" class="nav-link">Мотивы</a>
+          <a href="avtor.html" class="nav-link">Об авторе</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="poisk.html" class="header-search-btn" aria-label="Поиск по тексту">
+            <span>Поиск</span>
+            <span class="kbd-hint" aria-hidden="true">/</span>
+          </a>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="5.5" x2="17" y2="5.5"></line>
+              <line x1="3" y1="10" x2="17" y2="10"></line>
+              <line x1="3" y1="14.5" x2="17" y2="14.5"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html#oglavlenie">Оглавление</a></li>
+        <li><a href="hronologiya.html">Хронология</a></li>
+        <li><a href="motivy.html">Мотивы</a></li>
+        <li><a href="avtor.html">Об авторе</a></li>
+        <li><a href="poisk.html">Поиск по тексту</a></li>
+      </ul>
+    </div>
+
+    <main class="page-main">
+      <section class="edition-hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="meta-line">
+                <span>Стефан Цвейг</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Вена, 1922</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Шифр AT-1922-04</span>
+              </div>
+
+              <h1 class="hero-title">Письмо незнакомки</h1>
+              <p class="hero-subtitle">Brief einer Unbekannten</p>
+              <p class="hero-summary">
+                В свой сорок первый день рождения известный венский писатель находит на столе тяжёлый конверт без обратного адреса. Внутри — исповедь женщины, которая всю жизнь любила его тайно, без жалоб и ожиданий, и решилась заговорить лишь на пороге смерти.
+              </p>
+
+              <div class="hero-actions">
+                <a href="glava-1.html" class="btn-primary" id="primary-read-cta">Начать чтение</a>
+                <a href="#oglavlenie" class="btn-secondary">Перейти к главам</a>
+              </div>
+              <p class="continue-banner" id="continue-banner"></p>
+            </div>
+
+            <figure class="figure-frame">
+              <img
+                src="src/assets/images/hero_vienna_letter_1798137056858.jpg"
+                alt="Письменный стол в старой венской квартире в сумерках: запечатанный конверт без адреса, перо и белые розы в синей фарфоровой вазе"
+                class="figure-aspect-hero"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="dossier-strip" aria-label="Сведения об издании">
+        <div class="container">
+          <dl class="dossier-grid">
+            <div class="dossier-item">
+              <dt>Жанр</dt>
+              <dd>Эпистолярная новелла</dd>
+            </div>
+            <div class="dossier-item">
+              <dt>Первая публикация</dt>
+              <dd>Вена, 1922 год</dd>
+            </div>
+            <div class="dossier-item">
+              <dt>Состав издания</dt>
+              <dd>7 глав и 3 справочных раздела</dd>
+            </div>
+            <div class="dossier-item">
+              <dt>Время чтения</dt>
+              <dd>Около 32 минут</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="epigraph-band">
+        <div class="container">
+          <figure class="epigraph-quote">
+            <blockquote>«Тебе, никогда меня не знавшему»</blockquote>
+            <figcaption>Обращение на первой странице письма — Глава I</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="toc-section" id="oglavlenie">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Оглавление</h2>
+            <span class="section-note">Навигация по главам · клавиши ← и → внутри текста</span>
+          </div>
+
+          <ol class="chapter-list">
+            <li class="chapter-row" data-toc-chapter="glava-1">
+              <a href="glava-1.html" class="chapter-link">
+                <span class="chapter-num">I</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Конверт без обратного адреса</h3>
+                  <p class="chapter-excerpt">Писатель Р. возвращается в Вену в свой сорок первый день рождения. Среди утренней почты лежит толстый незнакомый конверт, начинающийся словами, от которых холодеет рука.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>4 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+
+            <li class="chapter-row" data-toc-chapter="glava-2">
+              <a href="glava-2.html" class="chapter-link">
+                <span class="chapter-num">II</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Девочка напротив</h3>
+                  <p class="chapter-excerpt">Тринадцать лет, чужой доходный дом, лестничная площадка и дверь, за которой живёт человек из другого мира. Белые книги, музыка, синяя фарфоровая ваза и первый взгляд старого Иоганна.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>5 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+
+            <li class="chapter-row" data-toc-chapter="glava-3">
+              <a href="glava-3.html" class="chapter-link">
+                <span class="chapter-num">III</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Инсбрук</h3>
+                  <p class="chapter-excerpt">Мать выходит замуж, и шестнадцатилетнюю девушку увозят в серый предгорный город. Два года беззвучной тоски, отказ от благоразумного брака и тайное возвращение в Вену.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>4 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+
+            <li class="chapter-row" data-toc-chapter="glava-4">
+              <a href="glava-4.html" class="chapter-link">
+                <span class="chapter-num">IV</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Три ночи</h3>
+                  <p class="chapter-excerpt">Вечер в морозной Вене, тихая встреча у подъезда и его рассеянная улыбка: он не узнаёт выросшую соседскую девочку. Три дня полного счастья перед внезапным отъездом.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>5 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+
+            <li class="chapter-row" data-toc-chapter="glava-5">
+              <a href="glava-5.html" class="chapter-link">
+                <span class="chapter-num">V</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Тайна материнства</h3>
+                  <p class="chapter-excerpt">Рождение сына, одиночество среди чужих взглядов и твёрдое решение не обременять отца. Так возникает тихий обычай — букет белых роз в каждый его день рождения.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>5 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+
+            <li class="chapter-row" data-toc-chapter="glava-6">
+              <a href="glava-6.html" class="chapter-link">
+                <span class="chapter-num">VI</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Ночь в «Табарине»</h3>
+                  <p class="chapter-excerpt">Случайная встреча в ночном ресторане спустя годы. Он вновь принимает её за незнакомку, а утром неловко суёт купюры в муфту. И только старый слуга Иоганн в прихожей всё понимает.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>5 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+
+            <li class="chapter-row" data-toc-chapter="glava-7">
+              <a href="glava-7.html" class="chapter-link">
+                <span class="chapter-num">VII</span>
+                <div class="chapter-body">
+                  <h3 class="chapter-name">Последнее письмо и пустая ваза</h3>
+                  <p class="chapter-excerpt">Сын умирает от лихорадки, последние силы уходят на прощальные строки. Р. дочитывает письмо, поднимает глаза к письменному столу — и впервые видит пустую синюю вазу.</p>
+                </div>
+                <div class="chapter-meta">
+                  <span>4 мин</span>
+                  <span class="chapter-status"></span>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="archive-section" aria-label="Дополнительные материалы">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Сопроводительные разделы</h2>
+            <span class="section-note">Материалы к чтению</span>
+          </div>
+
+          <div class="archive-grid">
+            <a href="hronologiya.html" class="archive-card">
+              <span class="archive-card-index">01 · Лента событий</span>
+              <h3 class="archive-card-title">Хронология</h3>
+              <p class="archive-card-desc">Сопоставление возрастов, переездов, встреч и ежегодных букетов белых роз — от тринадцатилетия героини до сорок первого дня рождения писателя.</p>
+              <span class="archive-card-cta">Открыть хронологию</span>
+            </a>
+
+            <a href="motivy.html" class="archive-card">
+              <span class="archive-card-index">02 · Разбор</span>
+              <h3 class="archive-card-title">Образы и мотивы</h3>
+              <p class="archive-card-desc">Смысловая роль белых роз, синей фарфоровой вазы, слуги Иоганна, денег в муфте и болезненного контраста между памятью и забвением.</p>
+              <span class="archive-card-cta">Открыть мотивы</span>
+            </a>
+
+            <a href="avtor.html" class="archive-card">
+              <span class="archive-card-index">03 · Справка</span>
+              <h3 class="archive-card-title">Об авторе и издании</h3>
+              <p class="archive-card-desc">История создания новеллы в австрийском цикле «Амок», творческий метод Стефана Цвейга и выходные сведения данного переложения.</p>
+              <span class="archive-card-cta">Читать справку</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Стефан Цвейг · «Письмо незнакомки» (1922)</span>
+        <nav class="footer-nav" aria-label="Нижняя навигация">
+          <a href="glava-1.html">Начать чтение</a>
+          <a href="hronologiya.html">Хронология</a>
+          <a href="motivy.html">Мотивы</a>
+          <a href="avtor.html">Об авторе</a>
+          <a href="poisk.html">Поиск</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="assets/js/reader.js" defer></script>
+  </body>
+</html>
