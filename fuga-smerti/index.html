@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фуга смерти — Пауль Целан · Электронное издание</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Фуга смерти</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="active">Оглавление</a>
+        <a href="chast-1.html">Читать с начала</a>
+        <a href="kompozitsiya.html">Композиция</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-eyebrow">Пауль Целан · Todesfuge</p>
+      <h1>Фуга смерти</h1>
+      <p class="hero-subtitle">
+        Многостраничное издание-путеводитель по одному из самых значительных стихотворений XX века: четыре части музыкального разбора (строки 1–36), интерактивная партитура голосов, словарь образов и мотивов, история создания, поэтика переводов и послесловие о судьбе текста.
+      </p>
+
+      <div class="epigraph">
+        <blockquote>«Чёрное молоко рассвета мы пьём его вечерами»</blockquote>
+        <p class="epigraph-de">Schwarze Milch der Frühe wir trinken sie abends</p>
+        <cite>Начальный мотив · «Мак и память» (Mohn und Gedächtnis), 1952</cite>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="chast-1.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="kompozitsiya.html">Схема фуги</a>
+        <a class="btn" href="motivy.html">Словарь мотивов</a>
+      </div>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <div class="meta-label">Написание</div>
+          <div class="meta-value">1944–1945</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Первая печать</div>
+          <div class="meta-value">1947 (рум.) · 1952 (нем.)</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Объём оригинала</div>
+          <div class="meta-value">36 строк без пунктуации</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Страниц чтения</div>
+          <div class="meta-value">9 разделов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bookmarks-panel" id="bookmarksPanel" hidden>
+      <h2>Ваши закладки</h2>
+      <ul class="bookmarks-list" id="bookmarksList"></ul>
+    </section>
+
+    <section id="toc">
+      <div class="section-header">
+        <h2>Оглавление</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+          <button type="button" class="tab-btn is-active" data-toc-filter="all">Всё</button>
+          <button type="button" class="tab-btn" data-toc-filter="fugue">Части фуги</button>
+          <button type="button" class="tab-btn" data-toc-filter="analysis">Разборы</button>
+          <button type="button" class="tab-btn" data-toc-filter="context">Контекст</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-toc-group="fugue">
+        <h3 class="toc-group-title">Части фуги — четыре движения, от рассвета к молчанию</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="chast-1.html">
+              <span class="toc-kicker">Часть I · Строки 1–9</span>
+              <h4 class="toc-title">Экспозиция: чёрное молоко и господин</h4>
+              <p class="toc-desc">Вступление хорового «мы», могила в воздухе и появление «его» — человека, который играет со змеями, пишет в Германию и свистит псам и евреям.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="chast-2.html">
+              <span class="toc-kicker">Часть II · Строки 10–18</span>
+              <h4 class="toc-title">Разработка: Маргарита и Суламифь</h4>
+              <p class="toc-desc">Перестановка порядка слов, голубоглазый надсмотрщик с оружием и первое звучание контрапункта между золотыми и пепельными волосами.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="chast-3.html">
+              <span class="toc-kicker">Часть III · Строки 19–26</span>
+              <h4 class="toc-title">Стретта: мастер из Германии</h4>
+              <p class="toc-desc">Вступает третья тема: формула о смерти как мастере из Германии, приказ играть громче и угроза подняться дымом в небо.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="chast-4.html">
+              <span class="toc-kicker">Часть IV · Строки 27–36</span>
+              <h4 class="toc-title">Кода: свинец, пепел и тишина</h4>
+              <p class="toc-desc">Предельное сгущение всех мотивов, свинцовая пуля и заключительное двустишие, где последнее слово остаётся за Суламифью.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="analysis">
+        <h3 class="toc-group-title">Разборы и справочники</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="kompozitsiya.html">
+              <span class="toc-kicker">Разбор</span>
+              <h4 class="toc-title">Композиция и партитура голосов</h4>
+              <p class="toc-desc">Как стихотворение устроено по законам полифонической фуги: интерактивное выделение тем «мы», «он» и «смерть», паратаксис и ритм.</p>
+              <span class="toc-meta"><span>интерактивная схема</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="motivy.html">
+              <span class="toc-kicker">Справочник</span>
+              <h4 class="toc-title">Словарь образов и мотивов</h4>
+              <p class="toc-desc">Чёрное молоко, могила в воздухе, змеи, золотые и пепельные волосы, мастер, музыка и библейские отсылки с поиском и фильтром.</p>
+              <span class="toc-meta"><span>10 ключевых образов</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="context">
+        <h3 class="toc-group-title">Контекст и судьба текста</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="istoriya.html">
+              <span class="toc-kicker">Контекст</span>
+              <h4 class="toc-title">История создания и хронология</h4>
+              <p class="toc-desc">От Черновцов и сообщений о Яновском лагере до первой публикации в Бухаресте и сборника «Мак и память» 1952 года.</p>
+              <span class="toc-meta"><span>хронология 1920–1952</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="perevody.html">
+              <span class="toc-kicker">Язык</span>
+              <h4 class="toc-title">Русские переводы и звучание</h4>
+              <p class="toc-desc">Почему переводить «Фугу смерти» так трудно: аллитерация Rüden / Juden, отсутствие знаков препинания и выбор интонации.</p>
+              <span class="toc-meta"><span>сравнительный обзор</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="posleslovie.html">
+              <span class="toc-kicker">Послесловие</span>
+              <h4 class="toc-title">Спор об Адорно и наследие</h4>
+              <p class="toc-desc">Эстетика памяти, полемика вокруг высказывания Теодора Адорно и отклик в искусстве — от живописи Ансельма Кифера до наших дней.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="chast-1.html">Начать чтение</a>
+        <a href="kompozitsiya.html">Композиция</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">История</a>
+        <a href="perevody.html">Переводы</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p class="footer-note">
+        Пауль Целан, «Фуга смерти» (Todesfuge, 1944–1945). Редакционное издание-путеводитель: постраничный разбор, аналитический пересказ и справочный аппарат с краткими цитатами. Полные тексты немецкого оригинала и русских переводов охраняются авторским правом и не воспроизводятся здесь целиком. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают без подключения к сети.
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

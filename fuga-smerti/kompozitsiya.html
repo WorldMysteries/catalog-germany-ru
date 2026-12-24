@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Композиция и партитура голосов — Фуга смерти · Пауль Целан</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Фуга смерти</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="chast-1.html">Части фуги</a>
+        <a href="kompozitsiya.html" class="active">Композиция</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Оглавление</a>
+          <span>/</span>
+          <span>Композиция</span>
+        </nav>
+        <p class="chapter-eyebrow">Разбор формы</p>
+        <h1>Композиция и партитура голосов</h1>
+        <p class="chapter-lead">
+          Литературоведы рассматривают «Фугу смерти» как двойную или тройную фугу, где голоса жертв, палача и самой Смерти вступают, переплетаются и сжимаются в финале.
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="kompozitsiya.html"
+            data-page-title="Композиция и партитура голосов"
+            data-page-url="kompozitsiya.html">В закладки</button>
+          <span>Интерактивный разбор</span>
+        </div>
+      </header>
+
+      <div class="prose">
+        <p>
+          Фуга — полифоническая форма XVII века, в переводе с итальянского буквально означающая «бег» или «побег». Её основа — проведение одной или нескольких тем через разные голоса и переклички. Целан отказался от первоначального названия «Танго смерти» именно ради слова «фуга», чтобы вызвать у читателя немедленную ассоциацию с музыкой Иоганна Себастьяна Баха и предельно строгим контрапунктом.
+        </p>
+
+        <h2>Выделите голос на схеме</h2>
+        <p>
+          Нажмите на одну из кнопок ниже, чтобы проследить, как отдельная тема проходит через все четыре части стихотворения:
+        </p>
+      </div>
+
+      <div class="voice-legend" role="group" aria-label="Фильтр голосов фуги">
+        <button type="button" class="voice-btn is-active" data-voice="all">Все голоса</button>
+        <button type="button" class="voice-btn" data-voice="we">Тема «мы» (узники)</button>
+        <button type="button" class="voice-btn" data-voice="he">Противотема «он» (палач)</button>
+        <button type="button" class="voice-btn" data-voice="death">Тема «Смерть — мастер»</button>
+      </div>
+
+      <div class="score-table" id="voiceScore">
+        <div class="score-row">
+          <div class="score-row-head">
+            <span class="score-row-title">Часть I · Экспозиция (строки 1–9)</span>
+            <a href="chast-1.html">Открыть разбор →</a>
+          </div>
+          <div class="score-bars">
+            <span class="voice-chip v-we" data-chip-voice="we">«Чёрное молоко рассвета» (вечер, полдень, утро, ночь)</span>
+            <span class="voice-chip v-we" data-chip-voice="we">Могила в воздухе</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Человек в доме · змеи · письмо в Германию</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Маргарита (золотые волосы)</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Свист псам и евреям · приказ играть и танцевать</span>
+          </div>
+        </div>
+
+        <div class="score-row">
+          <div class="score-row-head">
+            <span class="score-row-title">Часть II · Разработка (строки 10–18)</span>
+            <a href="chast-2.html">Открыть разбор →</a>
+          </div>
+          <div class="score-bars">
+            <span class="voice-chip v-we" data-chip-voice="we">Повтор «чёрного молока» со смещённым порядком времени</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Письмо к Маргарите · змеи · звёзды</span>
+            <span class="voice-chip v-we" data-chip-voice="we">Суламифь (пепельные волосы) — ответный контрапункт</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Железо на поясе · голубые глаза · рыть глубже</span>
+          </div>
+        </div>
+
+        <div class="score-row">
+          <div class="score-row-head">
+            <span class="score-row-title">Часть III · Стретта (строки 19–26)</span>
+            <a href="chast-3.html">Открыть разбор →</a>
+          </div>
+          <div class="score-bars">
+            <span class="voice-chip v-we" data-chip-voice="we">Новое, более частое вступление «чёрного молока»</span>
+            <span class="voice-chip v-death" data-chip-voice="death">«Смерть — это мастер из Германии»</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Приказ играть темнее · угроза дымом в небо</span>
+            <span class="voice-chip v-we" data-chip-voice="we">Могила в облаках (разгадка метафоры воздуха)</span>
+          </div>
+        </div>
+
+        <div class="score-row">
+          <div class="score-row-head">
+            <span class="score-row-title">Часть IV · Кода (строки 27–36)</span>
+            <a href="chast-4.html">Открыть разбор →</a>
+          </div>
+          <div class="score-bars">
+            <span class="voice-chip v-death" data-chip-voice="death">«Смерть — мастер из Германии · глаз его голубой»</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Свинцовая пуля · травля псами · обращение на «ты»</span>
+            <span class="voice-chip v-he" data-chip-voice="he">Золотые волосы Маргариты</span>
+            <span class="voice-chip v-we" data-chip-voice="we">Пепельные волосы Суламифи → молчание</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="prose">
+        <h2>Паратаксис и ритм</h2>
+        <p>
+          Помимо самой структуры голосов, музыкальность текста держится на трёх формальных решениях Целана:
+        </p>
+        <ul>
+          <li><strong>36 строк без пунктуации.</strong> В оригинале отсутствуют точки, запятые и тире. Это не ошибка и не украшение: синтаксис становится текучим, фразы набегают друг на друга без паузы, как такты нескончаемого марша или заклинания.</li>
+          <li><strong>Дактиль и амфибрахий.</strong> В стихотворении преобладают трёхсложные стопы с их покачивающимся, почти гипнотическим движением. Они напоминают сразу и колыбельную, и погребальное шествие, и вынужденный танец.</li>
+          <li><strong>Паратаксис.</strong> Простые предложения сцеплены рядом без сложных союзов объяснения («потому что», «хотя», «следовательно»). Целан отказывается объяснять или оправдывать зло — он только ставит его рядом с речью жертв, предоставляя сталкиваться самим фактам.</li>
+        </ul>
+
+        <div class="note-box">
+          <h3>Одна, две или три темы?</h3>
+          <p>
+            В науке о Целане нет единого ответа, считать ли «Фугу смерти» двойной фугой (голоса «мы» и «он») или тройной (с самостоятельной темой «Смерть — мастер из Германии»). Часть исследователей сводит весь текст к одной теме в хоровом «мы», тогда как сцены с «ним» образуют развивающийся контрапункт.
+          </p>
+        </div>
+      </div>
+
+      <nav class="chapter-nav" aria-label="Переход между разделами">
+        <a class="nav-card prev" href="chast-4.html">
+          <div class="nav-dir">← Назад</div>
+          <div class="nav-title">Часть IV. Кода</div>
+        </a>
+        <a class="nav-card next" href="motivy.html">
+          <div class="nav-dir">Далее →</div>
+          <div class="nav-title">Словарь образов и мотивов</div>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="chast-1.html">Часть I</a>
+        <a href="motivy.html">Мотивы</a>
+        <a href="istoriya.html">История</a>
+      </div>
+      <p class="footer-note">Редакционное издание-путеводитель по стихотворению Пауля Целана «Фуга смерти» (Todesfuge).</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

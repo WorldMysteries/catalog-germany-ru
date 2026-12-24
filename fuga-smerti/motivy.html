@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь образов и мотивов — Фуга смерти · Пауль Целан</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Фуга смерти</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="chast-1.html">Части фуги</a>
+        <a href="kompozitsiya.html">Композиция</a>
+        <a href="motivy.html" class="active">Мотивы</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs" aria-label="Путь">
+          <a href="index.html">Оглавление</a>
+          <span>/</span>
+          <span>Мотивы</span>
+        </nav>
+        <p class="chapter-eyebrow">Справочник</p>
+        <h1>Словарь образов и мотивов</h1>
+        <p class="chapter-lead">
+          Десять сквозных образов, из которых сплетено стихотворение. Используйте поиск или переключение групп, чтобы быстро найти нужную статью.
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="motivy.html"
+            data-page-title="Словарь образов и мотивов"
+            data-page-url="motivy.html">В закладки</button>
+          <span>10 статей</span>
+        </div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по образу или немецкому слову…" aria-label="Поиск по словарю мотивов">
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Категории мотивов">
+        <button type="button" class="tab-btn is-active" data-motif-filter="all">Все (10)</button>
+        <button type="button" class="tab-btn" data-motif-filter="names">Имена и фигуры</button>
+        <button type="button" class="tab-btn" data-motif-filter="nature">Свет, цвет и пространство</button>
+        <button type="button" class="tab-btn" data-motif-filter="death">Смерть и насилие</button>
+        <button type="button" class="tab-btn" data-motif-filter="music">Музыка и речь</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-motif-cat="nature">
+          <div class="glossary-head">
+            <h3>Чёрное молоко рассвета</h3>
+            <span class="glossary-de">Schwarze Milch der Frühe</span>
+          </div>
+          <p>
+            Центральный оксюморон, открывающий стихотворение и возвращающийся во всех частях. Питающее белое молоко и начало дня оказываются чёрными — образ мира, в котором источник жизни превратился в отраву. Исследователи отмечают перекличку этого образа со стихотворением черновицкой поэтессы Розы Ауслендер (1939) и с библейским Плачем Иеремии.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="nature">
+          <div class="glossary-head">
+            <h3>Могила в воздухе / в облаках</h3>
+            <span class="glossary-de">ein Grab in den Lüften / in den Wolken</span>
+          </div>
+          <p>
+            Двусмысленный образ из первой строки хора («там не тесно лежать») раскрывается к третьей части, когда надсмотрщик прямо грозит узникам, что они поднимутся «дымом в воздух». Земля и небо меняются местами: для жертв крематория могилой становится само небо.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="names">
+          <div class="glossary-head">
+            <h3>Маргарита</h3>
+            <span class="glossary-de">dein goldenes Haar Margarete</span>
+          </div>
+          <p>
+            Имя возлюбленной, которой «он» пишет письма в Германию. В немецкой культурной памяти оно прочно связано с Гретхен (Маргаритой) из «Фауста» И. В. Гёте. Её «золотые волосы» становятся эмблемой романтического, идиллического и одновременно недосягаемого немецкого мира.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="names">
+          <div class="glossary-head">
+            <h3>Суламифь</h3>
+            <span class="glossary-de">dein aschenes Haar Sulamith</span>
+          </div>
+          <p>
+            Библейский образ из «Песни песней» (женская форма имени Соломон), символизирующий еврейскую традицию и народ. В противовес золоту Маргариты её волосы названы пепельными. Именно на имени Суламифи завершается стихотворение, оставляя за ней последнее слово.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="names">
+          <div class="glossary-head">
+            <h3>Человек в доме («он»)</h3>
+            <span class="glossary-de">Ein Mann wohnt im Haus</span>
+          </div>
+          <p>
+            Надсмотрщик и палач, изображённый не как безликая сила, а как сентиментальный и жестокий эстет: он живёт в доме, пишет нежные письма, любуется звёздами, играет со змеями — и одновременно командует казнью. Его голубые глаза в четвёртой части сливаются с образом самой Смерти.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="death">
+          <div class="glossary-head">
+            <h3>Смерть — мастер из Германии</h3>
+            <span class="glossary-de">der Tod ist ein Meister aus Deutschland</span>
+          </div>
+          <p>
+            Ключевая формула второй половины стихотворения. Слово <em>Meister</em> соединяет смыслы «ремесленник», «виртуоз», «художник» и «наставник», подчёркивая страшный союз холодного технического расчёта и высокой культуры.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="death">
+          <div class="glossary-head">
+            <h3>Змеи</h3>
+            <span class="glossary-de">der spielt mit den Schlangen</span>
+          </div>
+          <p>
+            Повседневная забава хозяина дома. Образ соединяет ветхозаветный символ зла и искушения с ощущением холодной, приручённой опасности, которой надсмотрщик владеет с лёгкостью.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="death">
+          <div class="glossary-head">
+            <h3>Псы и евреи</h3>
+            <span class="glossary-de">Rüden / Juden</span>
+          </div>
+          <p>
+            В немецком оригинале эти два слова образуют резкий звуковой ассонанс. Сопоставление свиста, адресованного сначала собакам, а потом людям, обнажает механизм расчеловечивания в языке лагеря.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="music">
+          <div class="glossary-head">
+            <h3>Скрипки, музыка и танец</h3>
+            <span class="glossary-de">spielt auf zum Tanz</span>
+          </div>
+          <p>
+            Приказ играть и танцевать во время рытья могил опирается на реальные свидетельства о лагерных оркестрах (в частности, о «Танго смерти» в Яновском лагере под Львовом) и на поэтическую традицию от «Невольничьего корабля» Генриха Гейне.
+          </p>
+        </section>
+
+        <section class="glossary-card" data-motif-cat="music">
+          <div class="glossary-head">
+            <h3>Хоровое «мы»</h3>
+            <span class="glossary-de">wir trinken … wir schaufeln</span>
+          </div>
+          <p>
+            Коллективный голос жертв, несущий литургическую и поминальную интонацию (в духе ветхозаветных плачей и псалмов). Он не выделяет отдельного героя: говорит вся общность, обречённая на истребление и всё же сохраняющая голос.
+          </p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>
+        По этому запросу ничего не найдено. Попробуйте очистить поле поиска или выбрать другую категорию.
+      </div>
+
+      <nav class="chapter-nav" aria-label="Переход между разделами">
+        <a class="nav-card prev" href="kompozitsiya.html">
+          <div class="nav-dir">← Назад</div>
+          <div class="nav-title">Композиция и партитура</div>
+        </a>
+        <a class="nav-card next" href="istoriya.html">
+          <div class="nav-dir">Далее →</div>
+          <div class="nav-title">История создания</div>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="kompozitsiya.html">Композиция</a>
+        <a href="istoriya.html">История</a>
+        <a href="perevody.html">Переводы</a>
+      </div>
+      <p class="footer-note">Редакционное издание-путеводитель по стихотворению Пауля Целана «Фуга смерти» (Todesfuge).</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
