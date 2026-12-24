@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Четвёртая элегия — Дуинские элегии</title>
+    <meta name="description" content="Четвёртая элегия Райнера Марии Рильке (Die vierte Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, примечания на полях." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="4">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-5.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Четвёртая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия IV</p>
+          <h1 class="elegy-hero__title">Четвёртая элегия</h1>
+          <p class="elegy-hero__subtitle">Die vierte Elegie</p>
+          <div class="elegy-hero__meta">
+            <span>Мюнхен</span>
+            <span aria-hidden="true">·</span>
+            <span>22–23 ноября 1915</span>
+            <span aria-hidden="true">·</span>
+            <span>Кукла, театр сердца и детство</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html" aria-current="page">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>О деревья жизни, когда же зима ваша?<a href="#note-1" class="note-ref">1</a></span>
+                <span class="line">Мы не согласны. Не вразумлены,</span>
+                <span class="line">как перелётные птицы. Запоздалые и внезапные,</span>
+                <span class="line">мы сами навязываемся ветрам и падаем</span>
+                <span class="line"><span class="line-num">5</span>на равнодушный пруд.</span>
+                <span class="line">Цветенье и увяданье известны нам разом.</span>
+                <span class="line">И где-то всё ещё ходят львы и не знают,</span>
+                <span class="line">пока они величественны, никакой немощи.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>O Bäume Lebens, o wann winterlich?</span>
+                <span class="line">Wir sind nicht einig. Sind nicht wie die Zug-</span>
+                <span class="line">vögel verständigt. Überholt und spät,</span>
+                <span class="line">so drängen wir uns plötzlich Winden auf</span>
+                <span class="line"><span class="line-num">5</span>und fallen ein auf teilnahmslosen Teich.</span>
+                <span class="line">Blühn und Verdorrn ist uns zugleich bewußt.</span>
+                <span class="line">Und irgendwo gehn Löwen noch und wissen,</span>
+                <span class="line">solang sie herrlich sind, von keiner Ohnmacht.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Вражда нам ближе всех. Разве не сходят</span>
+                <span class="line">влюблённые вечно на грани друг в друге,</span>
+                <span class="line">обещавшие себе простор, охоту и дом?</span>
+                <span class="line">Тогда на мгновенно набросанной картине</span>
+                <span class="line">усердно рисуется задник — противоположность,</span>
+                <span class="line">чтоб нам было что видеть; ибо с нами поступают</span>
+                <span class="line">предельно отчётливо. Мы не знаем очертаний</span>
+                <span class="line">чувства; только то, что формует его снаружи.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Feindschaft ist uns das Nächste. Treten Liebende</span>
+                <span class="line">nicht immerfort an Ränder, eins im andern,</span>
+                <span class="line">die sich versprachen Weite, Jagd und Heimat.</span>
+                <span class="line">Da wird für eines Augenblickes Zeichnung</span>
+                <span class="line">ein Grund von Gegenteil bereitet, mühsam,</span>
+                <span class="line">daß wir sie sähen; denn man ist sehr deutlich</span>
+                <span class="line">mit uns. Wir kennen den Kontur</span>
+                <span class="line">des Fühlens nicht: nur, was ihn formt von außen.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Я не хочу этих полунаполненных масок —</span>
+                <span class="line">нет, лучше кукла<a href="#note-2" class="note-ref">2</a>. Она полна.</span>
+                <span class="line">Я выдержу оболочку и проволоку,</span>
+                <span class="line">и лицо её, что есть одна лишь видимость. Здесь. Я перед ней.</span>
+                <span class="line">И даже если огни погаснут, даже если</span>
+                <span class="line">мне скажут: «больше ничего», — я всё равно останусь.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Ich will nicht diese halbgefüllten Masken,</span>
+                <span class="line">lieber die Puppe. Die ist voll. Ich will</span>
+                <span class="line">den Balg aushalten und den Draht und ihr</span>
+                <span class="line">Gesicht aus Aussehn. Hier. Ich bin davor.</span>
+                <span class="line">Wenn auch die Lampen ausgehn, wenn mir auch</span>
+                <span class="line">gesagt wird: Nichts mehr – … ich bin dennoch da.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Ангел и кукла: тогда наконец это станет спектаклем.</span>
+                <span class="line">Тогда сойдётся то, что мы непрерывно</span>
+                <span class="line">разделяем своим присутствием. Тогда из времён года</span>
+                <span class="line">возникнет, наконец, круговорот свершившегося.<a href="#note-3" class="note-ref">3</a></span>
+                <span class="line">Поверх нас тогда играет ангел.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Engel und Puppe: dann ist endlich Schauspiel.</span>
+                <span class="line">Dann kommt zusammen, was wir immerfort</span>
+                <span class="line">entzwein, indem wir da sind. Dann entsteht</span>
+                <span class="line">aus unsern Jahreszeiten erst der Umkreis</span>
+                <span class="line">des ganzen Wandelns. Über, über uns</span>
+                <span class="line">spielt dann der Engel.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Кто покажет ребёнка, каким он стоит? Кто поставит</span>
+                <span class="line">его в созвездье и даст ему в руку</span>
+                <span class="line">меру отдалённости? Кто вылепит его смерть</span>
+                <span class="line">из серого хлеба, что твердеет — или оставит её</span>
+                <span class="line">там, в круглом рту, словно сердцевину</span>
+                <span class="line">прекрасного яблока?.. Убийц легко</span>
+                <span class="line">понять. Но это: вмещать смерть, всю смерть</span>
+                <span class="line">ещё прежде жизни так кротко и не гневаться —</span>
+                <span class="line">невыразимо.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Wer zeigt ein Kind, so wie es steht? Wer stellt</span>
+                <span class="line">es ins Gestirn und giebt das Maß des Abstands</span>
+                <span class="line">ihm in die Hand? Wer macht den Kindertod</span>
+                <span class="line">aus grauem Brot, das hart wird, – oder läßt</span>
+                <span class="line">ihn drin im runden Mund, so wie den Gröps</span>
+                <span class="line">von einem schönen Apfel? … Mörder sind</span>
+                <span class="line">leicht einzusehen. Aber dies: den Tod,</span>
+                <span class="line">den ganzen Tod, noch vor dem Leben so</span>
+                <span class="line">sanft zu enthalten und nicht bös zu sein,</span>
+                <span class="line">ist unbeschreiblich.</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>«О деревья жизни».</strong> Единственная элегия, написанная в разгар Первой мировой войны — в Мюнхене, в ноябре 1915 года. Отсюда её суровая, почти горькая интонация.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Кукла.</strong> Любимый образ Рильке (восходящий к эссе Г. фон Клейста о театре марионеток): в ней нет фальшивой полуигры, свойственной взрослым.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Ангел и кукла.</strong> Чистая полярность — абсолютная полнота бытия и чистая безвольная оболочка. Между ними вдруг исчезает человеческий разлад.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Написанная в ноябре 1915 года, Четвёртая элегия заметно отличается от остальных даже размером — она сложена строгим пятистопным ямбом без рифмы. Её мир — это театр, в котором человек не успевает войти в согласный ритм природы и вынужден сидеть перед сценой собственного сердца.
+            </p>
+            <p>
+              Однако и здесь вспыхивает надежда: в образе ребёнка, спокойно держащего в себе и жизнь, и смерть без злобы, поэт находит тихое оправдание хрупкого существования.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Четвёртой элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-3.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">III. Третья элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-5.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">V. Пятая элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

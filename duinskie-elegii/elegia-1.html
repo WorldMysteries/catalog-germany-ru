@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Первая элегия — Дуинские элегии</title>
+    <meta name="description" content="Первая элегия Райнера Марии Рильке (Die erste Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, примечания на полях." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="1">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-2.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Первая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия I</p>
+          <h1 class="elegy-hero__title">Первая элегия</h1>
+          <p class="elegy-hero__subtitle">Die erste Elegie</p>
+          <div class="elegy-hero__meta">
+            <span>Замок Дуино</span>
+            <span aria-hidden="true">·</span>
+            <span>Январь 1912</span>
+            <span aria-hidden="true">·</span>
+            <span>Княгине Марии фон Турн-и-Таксис-Гогенлоэ</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html" aria-current="page">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn" aria-label="Уменьшить шрифт">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn" aria-label="Увеличить шрифт">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <figure class="poem-plate">
+              <div class="media-frame media-frame--wide">
+                <img
+                  src="src/assets/images/hero_duino_castle_1798113802390.jpg"
+                  alt="Скалы замка Дуино над зимним Адриатическим морем"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="figure-caption">Замок Дуино над заливом. Здесь в январе 1912 года прозвучал первый вопрос цикла.</figcaption>
+            </figure>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Кто, если бы я вскрикнул, услышал бы меня из ангельских<a href="#note-1" class="note-ref">1</a></span>
+                <span class="line">чинов? и пусть бы даже</span>
+                <span class="line">один из них внезапно прижал меня к сердцу: я бы истлел от его</span>
+                <span class="line">более мощного бытия. Ибо прекрасное — не что иное,</span>
+                <span class="line"><span class="line-num">5</span>как начало ужасного, которое мы ещё едва переносим,</span>
+                <span class="line">и мы так дивимся ему, потому что оно безмятежно гнушается</span>
+                <span class="line">разрушить нас. Всякий ангел ужасен.</span>
+                <span class="line">И потому я сдерживаю себя и проглатываю призывный напев</span>
+                <span class="line">тёмного рыданья. Увы, к кому нам тогда</span>
+                <span class="line"><span class="line-num">10</span>обратиться? Ни к ангелам, ни к людям,</span>
+                <span class="line">и смышлёные звери уже чуют,</span>
+                <span class="line">что мы не очень-то уверенно чувствуем себя как дома</span>
+                <span class="line">в истолкованном мире.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Wer, wenn ich schriee, hörte mich denn aus der Engel</span>
+                <span class="line">Ordnungen? und gesetzt selbst, es nähme</span>
+                <span class="line">einer mich plötzlich ans Herz: ich verginge von seinem</span>
+                <span class="line">stärkeren Dasein. Denn das Schöne ist nichts</span>
+                <span class="line"><span class="line-num">5</span>als des Schrecklichen Anfang, den wir noch grade ertragen,</span>
+                <span class="line">und wir bewundern es so, weil es gelassen verschmäht,</span>
+                <span class="line">uns zu zerstören. Ein jeder Engel ist schrecklich.</span>
+                <span class="line">Und so verhalt ich mich denn und verschlucke den Lockruf</span>
+                <span class="line">dunkelen Schluchzens. Ach, wen vermögen</span>
+                <span class="line"><span class="line-num">10</span>wir denn zu brauchen? Engel nicht, Menschen nicht,</span>
+                <span class="line">und die findigen Tiere merken es schon,</span>
+                <span class="line">daß wir nicht sehr verläßlich zu Haus sind</span>
+                <span class="line">in der gedeuteten Welt.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Нам остаётся, быть может, некое дерево на склоне,</span>
+                <span class="line">чтоб мы глядели на него изо дня в день; нам остаётся</span>
+                <span class="line"><span class="line-num">15</span>вчерашняя улица и избалованная верность</span>
+                <span class="line">привычки, которой понравилось у нас — и вот она не ушла.</span>
+                <span class="line">О, и ночь, ночь, когда ветер, полный мирового пространства,</span>
+                <span class="line">разъедает нам лицо — кому не осталась бы она,</span>
+                <span class="line">желанная, тихо разочаровывающая, с трудом предстоящая</span>
+                <span class="line"><span class="line-num">20</span>одинокому сердцу. Легче ли она влюблённым?</span>
+                <span class="line">Увы, они лишь заслоняют друг другом свою участь.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Es bleibt uns vielleicht irgend ein Baum an dem Abhang,</span>
+                <span class="line">daß wir ihn täglich wiedersähn; es bleibt uns</span>
+                <span class="line"><span class="line-num">15</span>die Straße von gestern und das verzogene Treusein</span>
+                <span class="line">einer Gewohnheit, der es bei uns gefiel, und so blieb sie und ging nicht.</span>
+                <span class="line">O und die Nacht, die Nacht, wenn der Wind voller Weltraum</span>
+                <span class="line">uns am Angesicht zehrt –, wem bliebe sie nicht, die ersehnte,</span>
+                <span class="line">sanft enttäuschende, welche dem einzelnen Herzen</span>
+                <span class="line"><span class="line-num">20</span>mühsam bevorsteht. Ist sie den Liebenden leichter?</span>
+                <span class="line">Ach, sie verdecken sich nur mit einander ihr Los.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Разве не помнишь ты ещё? Прославляй же, как Гаспара Стампа<a href="#note-2" class="note-ref">2</a>,</span>
+                <span class="line">ту девушку, от которой ускользнул возлюбленный,</span>
+                <span class="line">чтоб высоким примером любящей она стала и говорила:</span>
+                <span class="line">«О, если б я могла быть как она!» Не пора ли нам</span>
+                <span class="line"><span class="line-num">25</span>наконец, любя, освободиться от любимого и трепетно выстоять:</span>
+                <span class="line">как стрела выдерживает тетиву, чтобы в собранном взлёте</span>
+                <span class="line">стать чем-то большим, чем сама себя. Ибо оставанья нет нигде.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Weißt du’s noch nicht? Wirf aus den Armen die Leere</span>
+                <span class="line">zu den Räumen hinzu, die wir atmen; vielleicht daß die Vögel</span>
+                <span class="line">die erweiterte Luft fühlen mit innigerm Flug.</span>
+                <span class="line">Ja, die Frühlinge brauchten dich wohl. Es muteten manche</span>
+                <span class="line"><span class="line-num">25</span>Sterne dir zu, daß du sie spürtest. Es hob</span>
+                <span class="line">sich eine Woge heran im Vergangenen, oder</span>
+                <span class="line">da du vorüberkamst am geöffneten Fenster,</span>
+                <span class="line">gab eine Geige sich hin.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Но что такое это? Зачем нам всё это — голоса,</span>
+                <span class="line">которые мы слышим в тишине? Увы, мы нужны</span>
+                <span class="line">рано умершим<a href="#note-3" class="note-ref">3</a>. Слышишь ли тихий шелест</span>
+                <span class="line">того непрестанного веяния, что складывается из безмолвия?</span>
+                <span class="line">Правда, странно: больше не населять землю,</span>
+                <span class="line">едва заученные обычаи больше не соблюдать,</span>
+                <span class="line">розам и прочим, исполненным обетованья вещам</span>
+                <span class="line">не давать смысла человеческого будущего.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Freilich ist es seltsam, die Erde nicht mehr zu bewohnen,</span>
+                <span class="line">kaum erlernte Gebräuche nicht mehr zu üben,</span>
+                <span class="line">Rosen, und andern eigens versprechenden Dingen</span>
+                <span class="line">nicht die Bedeutung menschlicher Zukunft zu geben;</span>
+                <span class="line">das, was man war in unendlich ängstlichen Händen,</span>
+                <span class="line">nicht mehr zu sein, und selbst den eigenen Namen</span>
+                <span class="line">wegzulassen wie ein zerbrochenes Spielzeug.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Разве напрасна была древняя повесть о том,</span>
+                <span class="line">как в плаче по Лину<a href="#note-4" class="note-ref">4</a> дерзкая первая музыка</span>
+                <span class="line">пронзила окаменелое бездушие; и только в потрясённом пространстве,</span>
+                <span class="line">из которого почти божественный юноша внезапно ушёл навеки,</span>
+                <span class="line">пустота впервые пришла в ту дрожь,</span>
+                <span class="line">что ныне увлекает нас, утешает и помогает нам.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Ist die Sage umsonst, daß einst in der Klage um Linos</span>
+                <span class="line">wagende erste Musik dürre Erstarrung durchdrang;</span>
+                <span class="line">daß erst im erschrockenen Raum, den ein beinah göttlicher Jüngling</span>
+                <span class="line">plötzlich für immer verließ, das Leere in jene</span>
+                <span class="line">Schwingung geriet, die uns jetzt hinreißt und tröstet und hilft.</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф для настоящего читательского издания.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>Ангельские чины.</strong> У Рильке ангел — предельная мера совершенства и свершённого незримого бытия, а не библейский посредник. См. <a href="slovarik.html">Словарь образов</a>.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Гаспара Стампа</strong> (1523–1554) — итальянская поэтесса Возрождения из Венеции, чьи сонеты прославляют безответную, но всепоглощающую любовь.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Рано умершие.</strong> Образ юных теней, которым легче отвыкнуть от земного уклада, проходит через весь цикл вплоть до Десятой элегии.
+            </div>
+            <div class="note-item" id="note-4">
+              <span class="note-item__num">4</span>
+              <strong>Лин (Linos)</strong> — мифологический юный певец и сын Аполлона, из скорби по которому, согласно преданию, родилась первая человеческая песня.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Первая элегия задаёт напряжение всей книги: между человеческим зовом и бесстрастным сиянием ангела, между привычным «истолкованным миром» и безмерной ночью мирового пространства. Поэт ищет опору — в дереве на склоне, в памяти о великих любящих, в тихом присутствии рано умерших — и находит её в самом возникновении музыки из утраты.
+            </p>
+            <p>
+              Характерно движение от страха перед тишиной к доверчивому согласию с ней: пустота, оставшаяся после ухода Лина, превращается в звучащее пространство утешения.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Первой элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="index.html#oglavlenie" class="pager-link">
+              <span class="pager-link__dir">← Назад</span>
+              <span class="pager-link__title">К оглавлению цикла</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-2.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">II. Вторая элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

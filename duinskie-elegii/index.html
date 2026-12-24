@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дуинские элегии — Райнер Мария Рильке</title>
+    <meta name="description" content="Читательское издание цикла «Дуинские элегии» Райнера Марии Рильке с параллельным оригиналом 1923 года, примечаниями на полях, историей создания и словарём образов." />
+    <meta property="og:title" content="Дуинские элегии — Райнер Мария Рильке" />
+    <meta property="og:description" content="Читательское издание цикла «Дуинские элегии» Райнера Марии Рильке с параллельным оригиналом 1923 года, примечаниями на полях и словарём образов." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#oglavlenie" aria-current="page">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-1.html" class="btn-primary" id="headerReadCta">Читать</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Мобильное меню">
+      <nav class="mobile-drawer__links">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+      <a href="elegia-1.html" class="btn-primary" style="width: 100%;">Начать чтение</a>
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <div class="kicker">
+              <span>Райнер Мария Рильке</span>
+              <span aria-hidden="true">·</span>
+              <span>1912–1922</span>
+              <span aria-hidden="true">·</span>
+              <span>Duineser Elegien</span>
+            </div>
+            <h1 class="hero__title">Дуинские элегии</h1>
+            <p class="hero__subtitle">Из владений княгини Марии фон Турн-и-Таксис-Гогенлоэ</p>
+            <p class="hero__lead">
+              Десять больших стихотворений, начатых на обрыве над Адриатическим морем зимой 1912 года и завершённых спустя десятилетие в швейцарской башне Мюзо. Каждая элегия открывается на отдельной странице — с русским редакционным переводом, параллельным немецким текстом первого издания 1923 года и пояснениями на полях.
+            </p>
+            <div class="hero__cta">
+              <a href="elegia-1.html" class="btn-primary">Открыть первую элегию</a>
+              <a href="#oglavlenie" class="btn-secondary">Перейти к оглавлению</a>
+            </div>
+            <p class="hero__resume-note" id="resumeNote"></p>
+          </div>
+
+          <figure class="hero__figure">
+            <div class="media-frame">
+              <img
+                src="src/assets/images/hero_duino_castle_1798113802390.jpg"
+                alt="Замок Дуино на скалистом берегу Адриатического моря в утреннем тумане"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="figure-caption">Илл. 1. Замок Дуино близ Триеста — место замысла и первых строк цикла.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="edition-strip">
+        <div class="container edition-strip__grid">
+          <div class="edition-strip__item">
+            <span class="edition-strip__label">Состав цикла</span>
+            <span class="edition-strip__value">10 элегий · отдельные страницы</span>
+          </div>
+          <div class="edition-strip__item">
+            <span class="edition-strip__label">Первое издание</span>
+            <span class="edition-strip__value">Insel-Verlag, Лейпциг, 1923</span>
+          </div>
+          <div class="edition-strip__item">
+            <span class="edition-strip__label">Текст</span>
+            <span class="edition-strip__value">Перевод и параллельный оригинал</span>
+          </div>
+          <div class="edition-strip__item">
+            <span class="edition-strip__label">Удобство чтения</span>
+            <span class="edition-strip__value">Три оттенка бумаги · заметки на полях</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="section" id="oglavlenie">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Оглавление цикла</h2>
+            <span class="section__meta">10 глав · 1912–1922</span>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Отбор по периоду создания">
+            <button type="button" class="filter-btn is-active" data-period-filter="all">Все десять</button>
+            <button type="button" class="filter-btn" data-period-filter="duino">Дуино, 1912–1913</button>
+            <button type="button" class="filter-btn" data-period-filter="munich">Мюнхен, 1915</button>
+            <button type="button" class="filter-btn" data-period-filter="muzot">Мюзо, февраль 1922</button>
+          </div>
+
+          <div class="toc-list">
+            <a href="elegia-1.html" class="toc-row" data-elegy-id="1" data-period="duino">
+              <span class="toc-row__num">I</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Первая элегия</h3>
+                <span class="toc-row__german">Die erste Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Кто, если бы я вскрикнул, услышал бы меня из ангельских чинов?..»</p>
+              <span class="toc-row__meta">Дуино, 1912<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-2.html" class="toc-row" data-elegy-id="2" data-period="duino">
+              <span class="toc-row__num">II</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Вторая элегия</h3>
+                <span class="toc-row__german">Die zweite Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Всякий ангел ужасен. И всё же, горе мне, пою вас, почти смертоносные птицы души…»</p>
+              <span class="toc-row__meta">Дуино, 1912<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-3.html" class="toc-row" data-elegy-id="3" data-period="duino">
+              <span class="toc-row__num">III</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Третья элегия</h3>
+                <span class="toc-row__german">Die dritte Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Одно дело — воспеть возлюбленную. Другое, увы, — ту сокрытую, виновную реку крови…»</p>
+              <span class="toc-row__meta">Дуино — Париж, 1912–1913<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-4.html" class="toc-row" data-elegy-id="4" data-period="munich">
+              <span class="toc-row__num">IV</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Четвёртая элегия</h3>
+                <span class="toc-row__german">Die vierte Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«О деревья жизни, когда же зима ваша? Мы не согласны. Мы не вразумлены, как перелётные птицы…»</p>
+              <span class="toc-row__meta">Мюнхен, 1915<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-5.html" class="toc-row" data-elegy-id="5" data-period="muzot">
+              <span class="toc-row__num">V</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Пятая элегия</h3>
+                <span class="toc-row__german">Die fünfte Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Кто же они, скажи мне, странствующие, эти чуть более летучие, чем мы сами…»</p>
+              <span class="toc-row__meta">Мюзо, 1922<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-6.html" class="toc-row" data-elegy-id="6" data-period="muzot">
+              <span class="toc-row__num">VI</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Шестая элегия</h3>
+                <span class="toc-row__german">Die sechste Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Смоковница, сколь давно уже для меня значительно, как ты почти минуешь цветенье…»</p>
+              <span class="toc-row__meta">Дуино — Мюзо, 1912–1922<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-7.html" class="toc-row" data-elegy-id="7" data-period="muzot">
+              <span class="toc-row__num">VII</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Седьмая элегия</h3>
+                <span class="toc-row__german">Die siebente Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Не призыв уж, не призыв, возмужавший голос, пусть будет природой твоего крика…»</p>
+              <span class="toc-row__meta">Мюзо, 1922<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-8.html" class="toc-row" data-elegy-id="8" data-period="muzot">
+              <span class="toc-row__num">VIII</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Восьмая элегия</h3>
+                <span class="toc-row__german">Die achte Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Всеми глазами видит тварь Открытое. Лишь наши глаза словно обращены вспять…»</p>
+              <span class="toc-row__meta">Мюзо, 1922<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-9.html" class="toc-row" data-elegy-id="9" data-period="muzot">
+              <span class="toc-row__num">IX</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Девятая элегия</h3>
+                <span class="toc-row__german">Die neunte Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Зачем, коли можно прожить положенный срок бытия лавром, слегка потемнее прочей листвы…»</p>
+              <span class="toc-row__meta">Дуино — Мюзо, 1912–1922<span class="toc-row__status"></span></span>
+            </a>
+
+            <a href="elegia-10.html" class="toc-row" data-elegy-id="10" data-period="muzot">
+              <span class="toc-row__num">X</span>
+              <span class="toc-row__title-block">
+                <h3 class="toc-row__title">Десятая элегия</h3>
+                <span class="toc-row__german">Die zehnte Elegie</span>
+              </span>
+              <p class="toc-row__incipit">«Чтобы однажды, на выходе из сурового прозренья, я воспел ликованье и славу согласным ангелам…»</p>
+              <span class="toc-row__meta">Дуино — Мюзо, 1912–1922<span class="toc-row__status"></span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="pull-quote">
+            <blockquote>«Ибо прекрасное — не что иное, как начало ужасного, которое мы ещё едва переносим; и мы так дивимся ему, потому что оно безмятежно гнушается разрушить нас.»</blockquote>
+            <cite>Первая элегия · строка 4–6</cite>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container editorial-split">
+          <div class="editorial-split__body">
+            <div class="kicker">История книги · 1912–1922</div>
+            <h3>Десять лет тишины и неделя в башне Мюзо</h3>
+            <p>
+              В январе 1912 года, прогуливаясь вдоль бушующего залива под стенами замка Дуино, Рильке будто услышал в ветре первый вопрос цикла. В течение зимы родились Первая и Вторая элегии и наброски следующих. Но война, скитания по Европе и долгое молчание прервали работу почти на целое десятилетие.
+            </p>
+            <p>
+              Только в феврале 1922 года, в уединённой каменной башне Мюзо в швейцарском кантоне Вале, цикл сложился внезапно и нераздельно — за считаные дни, одновременно с «Сонетами к Орфею».
+            </p>
+            <a href="o-cikle.html" class="text-link">Читать очерк об истории цикла →</a>
+          </div>
+          <figure class="editorial-split__media" style="margin: 0;">
+            <div class="media-frame media-frame--4-3">
+              <img
+                src="src/assets/images/plate_muzot_tower_1798113805286.jpg"
+                alt="Уединённая каменная башня Мюзо в швейцарской альпийской долине зимой"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="figure-caption">Илл. 2. Башня Мюзо (Château de Muzot), Вале, Швейцария.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Образы и гравюры издания</h2>
+            <a href="slovarik.html" class="text-link">Открыть словарь образов →</a>
+          </div>
+          <div class="plates-grid">
+            <figure class="plate-card">
+              <div class="media-frame media-frame--4-3 media-frame--crop-etching">
+                <img
+                  src="src/assets/images/plate_angels_etching_1798113804970.jpg"
+                  alt="Гравюра: монументальные каменные арки и лучи света сквозь облака"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <h3 class="plate-card__title">Ангел и «почти смертоносная» красота</h3>
+              <p class="plate-card__desc">В «Дуинских элегиях» ангел не вестник утешения, а мера свершённого бытия, в присутствии которой хрупкий человеческий мир меркнет.</p>
+              <a href="elegia-2.html" class="text-link">Ко Второй элегии →</a>
+            </figure>
+
+            <figure class="plate-card">
+              <div class="media-frame media-frame--4-3">
+                <img
+                  src="src/assets/images/plate_saltimbanques_1798113804068.jpg"
+                  alt="Рисунок сепией и углём: бродячие артисты отдыхают на пустой равнине у свёрнутого ковра"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <h3 class="plate-card__title">Бродячие артисты и тонкий ковёр</h3>
+              <p class="plate-card__desc">Написанная последней, Пятая элегия посвящена фрау Херте Кёниг и навеяна полотном Пикассо «Странствующие гимнасты».</p>
+              <a href="elegia-5.html" class="text-link">К Пятой элегии →</a>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0; max-width: 44ch;">Райнер Мария Рильке (1875–1926). Читательское издание с параллельным оригиналом 1923 года, маргиналиями и указателем мотивов.</p>
+          </div>
+          <nav class="site-footer__links" aria-label="Ссылки в подвале">
+            <a href="elegia-1.html">Первая элегия</a>
+            <a href="elegia-10.html">Десятая элегия</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <span>Немецкий текст: по первому изданию Insel-Verlag, Leipzig, 1923.</span>
+          <span>Русский текст: редакционный перевод для настоящего издания.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

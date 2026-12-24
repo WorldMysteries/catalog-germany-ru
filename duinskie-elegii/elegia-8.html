@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Восьмая элегия — Дуинские элегии</title>
+    <meta name="description" content="Восьмая элегия Райнера Марии Рильке (Die achte Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, посвящение Рудольфу Каснеру." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="8">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-9.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Восьмая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия VIII</p>
+          <h1 class="elegy-hero__title">Восьмая элегия</h1>
+          <p class="elegy-hero__subtitle">Die achte Elegie · Rudolf Kassner zugeeignet</p>
+          <div class="elegy-hero__meta">
+            <span>Замок Мюзо</span>
+            <span aria-hidden="true">·</span>
+            <span>7–8 февраля 1922</span>
+            <span aria-hidden="true">·</span>
+            <span>Посвящена Рудольфу Каснеру</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html" aria-current="page">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Всеми глазами видит тварь</span>
+                <span class="line">Открытое<a href="#note-1" class="note-ref">1</a>. Лишь наши глаза словно</span>
+                <span class="line">обращены вспять и поставлены вокруг неё</span>
+                <span class="line">ловушками, кругом её свободного выхода.</span>
+                <span class="line"><span class="line-num">5</span>Что есть вовне, мы узнаём лишь</span>
+                <span class="line">из лика зверя; ведь и раннего ребёнка</span>
+                <span class="line">мы уже поворачиваем и заставляем видеть вспять</span>
+                <span class="line">образы, а не Открытое, что так</span>
+                <span class="line">глубоко в лице животного. Свободное от смерти.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Mit allen Augen sieht die Kreatur</span>
+                <span class="line">das Offene. Nur unsre Augen sind</span>
+                <span class="line">wie umgekehrt und ganz um sie gestellt</span>
+                <span class="line">als Fallen, rings um ihren freien Ausgang.</span>
+                <span class="line"><span class="line-num">5</span>Was draußen ist, wir wissens aus des Tiers</span>
+                <span class="line">Antlitz allein; denn schon das frühe Kind</span>
+                <span class="line">wenden wir um und zwingens, daß es rückwärts</span>
+                <span class="line">Gestaltung sehe, nicht das Offne, das</span>
+                <span class="line">im Tiergesicht so tief ist. Frei von Tod.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Его видим только мы; свободный зверь</span>
+                <span class="line">всегда имеет свой закат позади</span>
+                <span class="line">и впереди — Бога, и когда он идёт, то идёт</span>
+                <span class="line">в вечность, точно так, как бегут родники.<a href="#note-2" class="note-ref">2</a></span>
+                <span class="line">Мы же никогда — ни на единый день — не имеем</span>
+                <span class="line">перед собой чистого пространства, в котором цветы</span>
+                <span class="line">бесконечно раскрываются. Всегда это — Мир,</span>
+                <span class="line">и никогда — Нигде без «нет».</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Ihn sehen wir allein; das freie Tier</span>
+                <span class="line">hat seinen Untergang stets hinter sich</span>
+                <span class="line">und vor sich Gott, und wenn es geht, so gehts</span>
+                <span class="line">in Ewigkeit, so wie die Brunnen gehen.</span>
+                <span class="line">Wir haben nie, nicht einen einzigen Tag,</span>
+                <span class="line">den reinen Raum vor uns, in dem die Blumen</span>
+                <span class="line">unendlich aufgehn. Immer ist es Welt</span>
+                <span class="line">und niemals Nirgends ohne Nicht:</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">О блаженство маленького существа,</span>
+                <span class="line">что навсегда остаётся в лоне, его вскормившем;</span>
+                <span class="line">о счастье комара, который всё ещё внутри</span>
+                <span class="line">прыгает, даже когда празднует свадьбу:</span>
+                <span class="line">ведь лоно есть всё.<a href="#note-3" class="note-ref">3</a></span>
+                <span class="line">И как смущена та, которой надо летать</span>
+                <span class="line">и которая происходит из чрева. Словно</span>
+                <span class="line">испугавшись самой себя, она рассекает воздух</span>
+                <span class="line">как трещина сквозь чашу.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">O Seligkeit der kleinen Kreatur,</span>
+                <span class="line">die immer bleibt im Schoße, der sie austrug;</span>
+                <span class="line">o Glück der Mücke, die noch innen hüpft,</span>
+                <span class="line">selbst wenn sie Hochzeit hat: denn Schoß ist Alles.</span>
+                <span class="line">Und wie bestürzt ist eins, das fliegen muß</span>
+                <span class="line">und stammt aus einem Schoß. Wie vor sich selbst</span>
+                <span class="line">erschrocken, durchzuckts die Luft, wie wenn ein Sprung</span>
+                <span class="line">durch eine Tasse geht.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">И мы: вечно зрители, везде,</span>
+                <span class="line">обращённые ко всему и никогда — наружу!</span>
+                <span class="line">Оно переполняет нас. Мы наводим в нём порядок. Оно рассыпается.</span>
+                <span class="line">Мы снова наводим порядок — и рассыпаемся сами.</span>
+                <span class="line">Кто же так перевернул нас, что,</span>
+                <span class="line">что бы мы ни делали, мы всегда в осанке</span>
+                <span class="line">уходящего человека?</span>
+                <span class="line">Так живём мы, вечно прощаясь.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Und wir: Zuschauer, immer, überall,</span>
+                <span class="line">dem allen zugewandt und nie hinaus!</span>
+                <span class="line">Uns überfüllts. Wir ordnens. Es zerfällt.</span>
+                <span class="line">Wir ordnens wieder und zerfallen selbst.</span>
+                <span class="line">Wer hat uns also umgedreht, daß wir,</span>
+                <span class="line">was wir auch tun, in jener Haltung sind</span>
+                <span class="line">von einem, welcher fortgeht? …</span>
+                <span class="line">So leben wir und nehmen immer Abschied.</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>Открытое (das Offene).</strong> Одно из важнейших понятий всего творчества Рильке — бескрайняя цельность мира, не разделённого на «я» и «объект», на жизнь и страх смерти.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Рудольф Каснер</strong> (1873–1959) — австрийский философ культуры и друг Рильке, с чьими размышлениями о мере и «открытом» ведёт диалог эта элегия.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Летучая мышь и комар.</strong> Сравнивая рождённых в утробе с насекомыми, Рильке показывает происхождение человеческого беспокойства — вечной разлуки с первоначальным покоем.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Восьмая элегия, как и Четвёртая, написана строгим пятистопным ямбом — словно сознательная, прозрачная речь разума о собственной ограниченности. Только животное глядит прямо в «Открытое», человек же обречён быть зрителем, вечно наводящим порядок среди рассыпающегося мира.
+            </p>
+            <p>
+              Завершающая строка — «Так живём мы, вечно прощаясь» — одна из самых пронзительных формул всего цикла, непосредственно готовящая ответ Девятой элегии.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Восьмой элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-7.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">VII. Седьмая элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-9.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">IX. Девятая элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

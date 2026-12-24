@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вторая элегия — Дуинские элегии</title>
+    <meta name="description" content="Вторая элегия Райнера Марии Рильке (Die zweite Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, примечания на полях." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="2">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-3.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Вторая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия II</p>
+          <h1 class="elegy-hero__title">Вторая элегия</h1>
+          <p class="elegy-hero__subtitle">Die zweite Elegie</p>
+          <div class="elegy-hero__meta">
+            <span>Замок Дуино</span>
+            <span aria-hidden="true">·</span>
+            <span>Январь 1912</span>
+            <span aria-hidden="true">·</span>
+            <span>Образ ангела и человеческого дыхания</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html" aria-current="page">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <figure class="poem-plate">
+              <div class="media-frame media-frame--wide media-frame--crop-etching">
+                <img
+                  src="src/assets/images/plate_angels_etching_1798113804970.jpg"
+                  alt="Гравюра: монументальные каменные арки под потоками света"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="figure-caption">Арки света и камня — образ ангельского пространства как зеркал, возвращающих собственный свет.</figcaption>
+            </figure>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Всякий ангел ужасен. И всё же, горе мне,</span>
+                <span class="line">пою вас, почти смертоносные птицы души,</span>
+                <span class="line">зная о вас. Где же дни Товии<a href="#note-1" class="note-ref">1</a>,</span>
+                <span class="line">когда один из самых лучезарных стоял у простого порога,</span>
+                <span class="line"><span class="line-num">5</span>слегка снаряжённый для странствия и уж не пугающий;</span>
+                <span class="line">(юноша любопытствующему юноше).</span>
+                <span class="line">Ныне же выйди грозный архангел</span>
+                <span class="line">из-за звёзд на один лишь шаг сюда и вниз:</span>
+                <span class="line">высоко бьющееся сердце сразило бы нас насмерть.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Jeder Engel ist schrecklich. Und dennoch, weh mir,</span>
+                <span class="line">ansing ich euch, fast tödliche Vögel der Seele,</span>
+                <span class="line">wissend um euch. Wohin sind die Tage Tobiae,</span>
+                <span class="line">da der Strahlendsten einer stand an der einfachen Haustür,</span>
+                <span class="line"><span class="line-num">5</span>zur Reise ein wenig verkleidet und schon nicht mehr furchtbar;</span>
+                <span class="line">(Jüngling dem Jüngling, wie er neugierig hinaussah).</span>
+                <span class="line">Träte der Erzengel jetzt, der gefährliche, hinter den Sternen</span>
+                <span class="line">eines Schrittes nur nieder und herwärts: hochauf-</span>
+                <span class="line">schlagend erschlüg uns das eigene Herz.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">10</span>Ранние счастливцы, вы, баловни творенья,</span>
+                <span class="line">хребты гор, утренне-алые отроги</span>
+                <span class="line">всего сотворённого, — пыльца цветущего божества,</span>
+                <span class="line">суставы света, проходы, лестницы, престолы,</span>
+                <span class="line">пространства из сущности, щиты из блаженства, вихри</span>
+                <span class="line"><span class="line-num">15</span>бурного восторженного чувства и вдруг, порознь,</span>
+                <span class="line">зеркала<a href="#note-2" class="note-ref">2</a>: что источают собственную красоту</span>
+                <span class="line">и снова вбирают её в собственный лик.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">10</span>Frühe Geglückte, ihr Verwöhnten der Schöpfung,</span>
+                <span class="line">Höhenzüge, morgenrötliche Grate</span>
+                <span class="line">aller Erschaffung, – Pollen der blühenden Gottheit,</span>
+                <span class="line">Gelenke des Lichtes, Gänge, Treppen, Throne,</span>
+                <span class="line">Räume aus Wesen, Schilde aus Wonne, Tumulte</span>
+                <span class="line"><span class="line-num">15</span>stürmisch entzückten Gefühls und plötzlich, einzeln,</span>
+                <span class="line">Spiegel: die die entströmte eigene Schönheit</span>
+                <span class="line">wiederschöpfen zurück in das eigene Antlitz.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Ведь мы, когда чувствуем, испаряемся; ах, мы</span>
+                <span class="line">выдыхаем себя и уходим; от угля к углю</span>
+                <span class="line">мы даём всё более слабый аромат. Пусть скажет кто-нибудь:</span>
+                <span class="line">«Да, ты входишь в мою кровь, эта комната, весна</span>
+                <span class="line">наполняется тобою…» Что проку? Он не удержит нас:</span>
+                <span class="line">мы исчезаем в нём и вокруг него.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Denn wir, wo wir fühlen, verflüchtigen; ach wir</span>
+                <span class="line">atmen uns aus und dahin; von Holzglut zu Holzglut</span>
+                <span class="line">geben wir schwächern Geruch. Da sagt uns wohl einer:</span>
+                <span class="line">ja, du gehst mir ins Blut, dieses Zimmer, der Frühling</span>
+                <span class="line">füllt sich mit dir … Was hilfts, er kann uns nicht halten,</span>
+                <span class="line">wir schwinden in ihm und um ihn.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Не дивила ли вас на аттических стелах<a href="#note-3" class="note-ref">3</a> осмотрительность</span>
+                <span class="line">человеческого жеста? Не клались ли любовь и прощанье</span>
+                <span class="line">так легко на плечи, словно они из иного</span>
+                <span class="line">вещества, чем у нас? Помните руки,</span>
+                <span class="line">как они лежат без тяжести, хоть в торсах и таится сила.</span>
+                <span class="line">Эти владевшие собой знали: «Мы простираемся лишь досюда,</span>
+                <span class="line">это наше, вот так касаться друг друга…»</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Erstaunte euch nicht auf attischen Stelen die Vorsicht</span>
+                <span class="line">menschlicher Geste? war nicht Liebe und Abschied</span>
+                <span class="line">so leicht auf die Schultern gelegt, als wär es aus anderm</span>
+                <span class="line">Stoffe gemacht als bei uns? Gedenkt euch der Hände,</span>
+                <span class="line">wie sie drucklos beruhen, obwohl in den Torsen die Kraft steht.</span>
+                <span class="line">Diese Beherrschten wußten damit: so weit sind wirs,</span>
+                <span class="line">dieses ist unser, uns so zu berühren; stärker</span>
+                <span class="line">stemmen die Götter uns an.</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>Дни Товии.</strong> Библейская книга Товита, где архангел Рафаил является юноше Товии под видом обычного спутника на пороге дома.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Зеркала.</strong> Знаменитая метафора самодостаточности ангела: ничего из своей полноты он не теряет, в отличие от человека, который непрерывно «испаряется».
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Аттические стелы.</strong> Древнегреческие надгробные рельефы, поражавшие Рильке сдержанностью прощального прикосновения без грубой тяжести.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Вторая элегия — продолжение и усиление первой. Поэт строит ошеломляющую литанию ангелу («хребты гор, утренне-алые отроги»), а затем обращается к нашей собственной природе — ускользающей, выдыхающей себя, неспособной удержать даже любимого человека.
+            </p>
+            <p>
+              Противовесом этому распылению становятся греческие надгробия: образ тихой меры, при которой прикосновение остаётся лёгким, а человеческое сердце находит собственную узкую, но достойную полосу земли.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка ко Второй элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-1.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">I. Первая элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-3.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">III. Третья элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

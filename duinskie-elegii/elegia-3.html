@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Третья элегия — Дуинские элегии</title>
+    <meta name="description" content="Третья элегия Райнера Марии Рильке (Die dritte Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, примечания на полях." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="3">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-4.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Третья элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия III</p>
+          <h1 class="elegy-hero__title">Третья элегия</h1>
+          <p class="elegy-hero__subtitle">Die dritte Elegie</p>
+          <div class="elegy-hero__meta">
+            <span>Дуино — Париж</span>
+            <span aria-hidden="true">·</span>
+            <span>1912 — осень 1913</span>
+            <span aria-hidden="true">·</span>
+            <span>Сокрытая река крови</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html" aria-current="page">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Одно дело — воспеть возлюбленную. Другое, увы,</span>
+                <span class="line">того сокрытого, виновного речного бога крови<a href="#note-1" class="note-ref">1</a>.</span>
+                <span class="line">Кого она знает издалека, её юноша — что знает он сам</span>
+                <span class="line">о владыке желанья, который нередко из одиночества,</span>
+                <span class="line"><span class="line-num">5</span>прежде чем дева смягчит его, словно её и не было,</span>
+                <span class="line">из каких только неведомых глубин поднимал</span>
+                <span class="line">своё источающее ночь чело, вздымая всю бурю</span>
+                <span class="line">к возмущенью.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Eines ist, die Geliebte zu singen. Ein anderes, wehe,</span>
+                <span class="line">jenen verborgenen schuldigen Fluß-Gott des Bluts.</span>
+                <span class="line">Den sie von weitem erkennt, ihren Jüngling, was weiß er selbst</span>
+                <span class="line">von dem Herren der Lust, der aus dem Einsamen oft,</span>
+                <span class="line"><span class="line-num">5</span>ehe das Mädchen noch linderte, oft auch als wäre sie nicht,</span>
+                <span class="line">ach, von welchem Unkenntlichen triefend das Gotthaupt</span>
+                <span class="line">aufhob, aufrufend die Nacht zu unendlichem Aufruhr.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Мать, ты сделала его малым; ты же его и начала;</span>
+                <span class="line">тебе он был нов, над новыми глазами</span>
+                <span class="line">ты склонила дружелюбный мир и отвела чужой.</span>
+                <span class="line">Ах, где же годы, когда ты просто</span>
+                <span class="line">стройным своим телом заслоняла ему бушующий хаос?<a href="#note-2" class="note-ref">2</a></span>
+                <span class="line">Многое ты так от него укрыла; пугающую ночную комнату</span>
+                <span class="line">ты сделала безвредной, из сердца, исполненного прибежища,</span>
+                <span class="line">ты примешивала человеческий простор к его ночному пространству.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Mutter, du machtest ihn klein, du warsts, die ihn anfing;</span>
+                <span class="line">dir war er neu, du beugtest über die neuen</span>
+                <span class="line">Augen die freundliche Welt und wehrtest der fremden.</span>
+                <span class="line">Wo, ach, hin sind die Jahre, da du ihm einfach</span>
+                <span class="line">mit der schlanken Gestalt wallendes Chaos vertratst?</span>
+                <span class="line">Vieles verbargst du ihm so; das nächtlich verdächtige Zimmer</span>
+                <span class="line">machtest du harmlos, aus deinem Herzen voll Zuflucht</span>
+                <span class="line">mischtest du menschlichern Raum seinem Nacht-Raum hinzu.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Ведь внутри себя он любил их: своё внутреннее,</span>
+                <span class="line">чащу своего естества, тот немой древний лес,</span>
+                <span class="line">на обломках которого стояло его светлое сердце.</span>
+                <span class="line">Он любил это. Ушёл. Пошёл по собственным корням</span>
+                <span class="line">дальше, в могучий исток, где его малое рожденье</span>
+                <span class="line">уже было превзойдено. Любя, он спускался вниз</span>
+                <span class="line">в старейшую кровь, в ущелья, где покоилось чудовище,</span>
+                <span class="line">ещё сытое предками.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Liebend stieg er hinab in das ältere Blut, in die Schluchten,</span>
+                <span class="line">wo das Furchtbare lag, noch satt von den Vätern. Und jedes</span>
+                <span class="line">Schreckliche kannte ihn, blinzelte, war wie verständigt.</span>
+                <span class="line">Ja, das Entsetzliche lächelte … Selten</span>
+                <span class="line">hast du so zärtlich gelächelt, Mutter.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Смотри, мы не любим так, как цветы, лишь из одного</span>
+                <span class="line">года; в наших жилах, когда мы любим,</span>
+                <span class="line">вздымается немыслимая древность. О дева,</span>
+                <span class="line">вот что было: мы любили в себе не одного, будущего,</span>
+                <span class="line">но несметных кипящих предков; не одного лишь ребёнка,</span>
+                <span class="line">но отцов, покоящихся, точно руины гор, на нашем дне.<a href="#note-3" class="note-ref">3</a></span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Sieh, wir lieben nicht, wie die Blumen, aus einem</span>
+                <span class="line">einzigen Jahr; uns steigt, wo wir lieben,</span>
+                <span class="line">unvordenklicher Saft in die Arme. O Mädchen,</span>
+                <span class="line">dies: daß wir liebten in uns, nicht Eines, ein Künftiges, sondern</span>
+                <span class="line">das zahllos Brauende; nicht ein einzelnes Kind,</span>
+                <span class="line">sondern die Väter, die wie Trümmer Gebirgs</span>
+                <span class="line">uns im Grunde beruhn.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">О, тише, тише, сделай перед ним доброе, надёжное</span>
+                <span class="line">дело будней — веди его ближе к саду,</span>
+                <span class="line">дай ему ночей перевес…</span>
+                <span class="line">Удерживай его…</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">O leise, leise,</span>
+                <span class="line">tu ein liebes vor ihm, ein verläßliches Tagwerk, – führ ihn</span>
+                <span class="line">nah an den Garten heran, gib ihm der Nächte</span>
+                <span class="line">Übergewicht …</span>
+                <span class="line">Verhalt ihn …</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>Речной бог крови.</strong> Стихия досознательного влечения, старше личной любви и старше разума — тема, сближающая эту элегию с психологическими прозрениями начала XX века.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Заслоняя бушующий хаос.</strong> Образ материнской комнаты, где детство временно защищено от бездны наследственной памяти и ночных страхов.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Отцы как руины гор.</strong> В глубине отдельного чувства скрыта тяжесть бесчисленных поколений, унаследовавших свои страхи и сны.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Третья элегия спускается от неба и ангелов в тёмную чащу крови и памяти. Любовь оказывается не светлым уединением двоих, а встречей с древними пластами рода — со стихией, которую юноша носит в себе, сам о ней не ведая.
+            </p>
+            <p>
+              Финальное обращение к девушке звучит почти заклинанием: не противостоять буре силой, а тихо удержать возлюбленного вблизи человеческого сада, в простоте повседневного труда.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Третьей элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-2.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">II. Вторая элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-4.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">IV. Четвёртая элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

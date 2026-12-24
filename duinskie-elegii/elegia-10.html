@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Десятая элегия — Дуинские элегии</title>
+    <meta name="description" content="Десятая элегия Райнера Марии Рильке (Die zehnte Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, примечания на полях." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="10">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="index.html#oglavlenie" class="btn-primary">Оглавление</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Десятая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия X</p>
+          <h1 class="elegy-hero__title">Десятая элегия</h1>
+          <p class="elegy-hero__subtitle">Die zehnte Elegie</p>
+          <div class="elegy-hero__meta">
+            <span>Дуино — Париж — Мюзо</span>
+            <span aria-hidden="true">·</span>
+            <span>Февраль 1912 — 11 февраля 1922</span>
+            <span aria-hidden="true">·</span>
+            <span>Страна Плачей и звёзды скорби</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html" aria-current="page">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <figure class="poem-plate">
+              <div class="media-frame media-frame--wide media-frame--crop-stars">
+                <img
+                  src="src/assets/images/plate_constellations_1798113804984.jpg"
+                  alt="Гравюра: ночные горы под созвездиями"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="figure-caption">Ночное небо и горы Первоскорби — последние просторы Десятой элегии.</figcaption>
+            </figure>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Чтобы однажды, на выходе из сурового прозренья,</span>
+                <span class="line">я воспел ликованье и славу согласным ангелам.</span>
+                <span class="line">Чтобы из чётко бьющих молоточков сердца</span>
+                <span class="line">ни один не сфальшивил на мягких, сомневающихся или</span>
+                <span class="line"><span class="line-num">5</span>рвущихся струнах. Чтобы мой струящийся лик</span>
+                <span class="line">сделал меня светлее; чтобы неприметный плач расцвёл.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Daß ich dereinst, an dem Ausgang der grimmigen Einsicht,</span>
+                <span class="line">Jubel und Ruhm aufsinge zustimmenden Engeln.</span>
+                <span class="line">Daß von den klar geschlagenen Hämmern des Herzens</span>
+                <span class="line">keiner versage an weichen, zweifelnden oder</span>
+                <span class="line"><span class="line-num">5</span>reißenden Saiten. Daß mich mein strömendes Antlitz</span>
+                <span class="line">glänzender mache; daß das unscheinbare Weinen</span>
+                <span class="line">blühe.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">О как странны переулки Города скорби<a href="#note-1" class="note-ref">1</a>,</span>
+                <span class="line">где в лживой тишине, сотканной из переизбытка шума,</span>
+                <span class="line">яростно толкает пустота, отлитая в форму</span>
+                <span class="line">пошлой шумихи: лопнувший памятник и ярмарка.</span>
+                <span class="line">О как ангел растоптал бы бесследно их торжище утешений,</span>
+                <span class="line">стеснённое церковью, купленной готовой:</span>
+                <span class="line">чистой и закрытой и разочарованной, как почта в воскресенье.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">O, wie spurlos zerträte ein Engel ihnen den Trostmarkt,</span>
+                <span class="line">den die Kirche begrenzt, ihre fertig gekaufte:</span>
+                <span class="line">reinlich und zu und enttäuscht wie ein Postamt am Sonntag.</span>
+                <span class="line">Draußen aber kräuseln sich immer die Ränder von Jahrmarkt.</span>
+                <span class="line">Schaukeln der Freiheit! Taucher und Gaukler des Eifers!</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Но за последней дощатой оградой — там подлинно!</span>
+                <span class="line">Дети играют, и любящие держат друг друга — серьёзно,</span>
+                <span class="line">в скудной траве, и собаки идут за природой.</span>
+                <span class="line">Ещё дальше манит юношу; может быть, он любит</span>
+                <span class="line">юную Плач… Он идёт за нею в долину.<a href="#note-2" class="note-ref">2</a></span>
+                <span class="line">И старшая Плач ведёт его тихо</span>
+                <span class="line">мимо руин замков и древних родовых копий,</span>
+                <span class="line">где слёзы зреют в пластах земли.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Aber das Äußerste, das, hinter der letzten Planke,</span>
+                <span class="line">da ists wirklich. Kinder spielen, und Liebende halten einander, – ernstlich,</span>
+                <span class="line">im ärmlichen Gras, und Hunde haben Natur.</span>
+                <span class="line">Weiter noch zieht es den Jüngling; vielleicht, daß er eine junge</span>
+                <span class="line">Klage liebt … Hinter ihr her kommt er in Wiesen. Sie sagt:</span>
+                <span class="line">– Weit. Wir wohnen dort draußen …</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">И она показывает ему новые звёзды<a href="#note-3" class="note-ref">3</a></span>
+                <span class="line">земли скорби, и называет их тихо:</span>
+                <span class="line">«Всадник», «Посох», и то более полное созвездье</span>
+                <span class="line">они зовут «Плодовым венком». Потом ещё дальше к полюсу:</span>
+                <span class="line">«Колыбель»; «Дорога»; «Пылающая книга»; «Кукла»; «Окно».</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Siehe, die Sterne des Leidlands.</span>
+                <span class="line">Langsam nennt sie die Namen: „Hier,</span>
+                <span class="line">siehe: den Reiter, den Stab, und das vollre Sternbild</span>
+                <span class="line">nennen sie: Fruchtkranz. Dann, weiter, dem Pol zu:</span>
+                <span class="line">Wiege; Weg; Das brennende Buch; Puppe; Fenster.“</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Но если б бесконечно ушедшие разбудили в нас притчу,<a href="#note-4" class="note-ref">4</a></span>
+                <span class="line">смотрите: они указали бы нам, быть может, на серёжки</span>
+                <span class="line">пустого орешника, которые свисают,</span>
+                <span class="line">или имели бы в виду дождь, что падает на тёмную землю</span>
+                <span class="line">в начале весны.</span>
+                <span class="line">И мы, думающие о счастье как о восхожденье,</span>
+                <span class="line">почувствовали бы волненье, что почти ужасает,</span>
+                <span class="line">когда счастливое падает.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Aber erweckten sie uns ein Gleichnis, die unendlich Toten,</span>
+                <span class="line">siehe, sie zeigten vielleicht auf die Kätzchen der leeren</span>
+                <span class="line">Hasel, die hängenden, oder</span>
+                <span class="line">meinten den Regen, der fällt auf dunkles Erdreich im Frühjahr. –</span>
+                <span class="line">Und wir, die an steigendes Glück</span>
+                <span class="line">denken, empfänden die Rührung,</span>
+                <span class="line">die uns beinah bestürzt,</span>
+                <span class="line">wenn ein Glückliches fällt.</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>Город скорби (Leid-Stadt).</strong> Сатирический образ современного шумного мира, заглушающего подлинное страдание ярмаркой мнимых утешений.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Долина Плачей.</strong> Рильке создаёт новую мифологию: скорбь — не распад, а древняя великая страна, со своими созвездиями, сфинксами, родниками и ущельями.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Созвездия земли скорби.</strong> В их названиях возвращаются образы предыдущих элегий: «Кукла», «Окно», «Плодовый венок», «Пылающая книга».
+            </div>
+            <div class="note-item" id="note-4">
+              <span class="note-item__num">4</span>
+              <strong>«Когда счастливое падает».</strong> Неожиданно тихое завершение всей книги: блаженство подобно не бесконечному взлёту, а весеннему дождю и ореховым серёжкам, спокойно падающим на тёмную землю.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Десятая элегия замыкает круг книги. Первые её строки, прозвучавшие ещё в Дуино в 1912 году, ведут через ярмарочную суету Города скорби в тихое пространство за его стенами — туда, где начинается подлинное прощание и тихая, благородная печаль.
+            </p>
+            <p>
+              Вместо громкого триумфа цикл заканчивается образом падающего весеннего дождя и серёжек орешника: принятие земной убыли и становится высшей формой утешения.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Десятой элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-9.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">IX. Девятая элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">К началу оглавления</a>
+            <a href="o-cikle.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Послесловие →</span>
+              <span class="pager-link__title">О цикле и хронология</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

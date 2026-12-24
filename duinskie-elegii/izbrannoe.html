@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Закладки и чтение — Дуинские элегии</title>
+    <meta name="description" content="Ваши сохранённые закладки, прогресс чтения, личные пометки и выбор оттенка бумаги для чтения «Дуинских элегий»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html" aria-current="page">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-1.html" class="btn-primary" id="headerReadCta">Читать</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html" aria-current="page">Закладки</a>
+      </nav>
+      <a href="elegia-1.html" class="btn-primary" style="width: 100%;">Открыть первую элегию</a>
+    </div>
+
+    <main>
+      <header class="page-header">
+        <div class="container container--narrow">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <span>Закладки</span>
+          </div>
+          <h1>Закладки и личные пометки</h1>
+          <p>Все отметки, настройки бумаги и заметки сохраняются только в вашем браузере и не передаются наружу.</p>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="container container--narrow">
+          <div class="progress-summary">
+            <div style="flex: 1; min-width: 240px;">
+              <div id="progressText" style="font-family: var(--font-ui); font-size: 0.9375rem; font-weight: 500; font-variant-numeric: tabular-nums;">Прочитано элегий: 0 из 10</div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill" id="progressFill"></div>
+              </div>
+            </div>
+
+            <div class="toolbar-group">
+              <span style="font-family: var(--font-ui); font-size: 0.8125rem; color: var(--ink-muted);">Бумага:</span>
+              <div class="segmented" role="group" aria-label="Оттенок бумаги">
+                <button type="button" data-set-theme="light">Светлая</button>
+                <button type="button" data-set-theme="sepia">Сепия</button>
+                <button type="button" data-set-theme="night">Ночь</button>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="section__title" style="font-size: 1.75rem; margin-bottom: 18px;">Отмеченные элегии</h2>
+          <div id="bookmarksContainer"></div>
+
+          <h2 class="section__title" style="font-size: 1.75rem; margin: 48px 0 18px;">Ваши пометки</h2>
+          <div id="notesContainer"></div>
+
+          <div style="margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end;">
+            <button type="button" class="btn-secondary" id="clearProgressBtn">Очистить прогресс и заметки</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке. Читательское издание.</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

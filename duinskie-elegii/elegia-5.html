@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пятая элегия — Дуинские элегии</title>
+    <meta name="description" content="Пятая элегия Райнера Марии Рильке (Die fünfte Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, посвящение фрау Херте Кёниг." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="5">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-6.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Пятая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия V</p>
+          <h1 class="elegy-hero__title">Пятая элегия</h1>
+          <p class="elegy-hero__subtitle">Die fünfte Elegie · Frau Hertha Koenig zugeeignet</p>
+          <div class="elegy-hero__meta">
+            <span>Замок Мюзо</span>
+            <span aria-hidden="true">·</span>
+            <span>14 февраля 1922</span>
+            <span aria-hidden="true">·</span>
+            <span>Посвящена фрау Херте Кёниг</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html" aria-current="page">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <figure class="poem-plate">
+              <div class="media-frame media-frame--wide">
+                <img
+                  src="src/assets/images/plate_saltimbanques_1798113804068.jpg"
+                  alt="Бродячие артисты отдыхают на пустой равнине у свёрнутого ковра"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="figure-caption">Образ странствующих гимнастов (Saltimbanques), навеянный полотном Пабло Пикассо 1905 года.</figcaption>
+            </figure>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Кто же они, скажи мне, странствующие<a href="#note-1" class="note-ref">1</a>, эти чуть более</span>
+                <span class="line">летучие, чем мы сами, кого с самого раннего детства</span>
+                <span class="line">торопливо выжимает — ради кого, ради кого? —</span>
+                <span class="line">неустанная воля? Она выжимает их,</span>
+                <span class="line"><span class="line-num">5</span>гнёт их, обвивает и подбрасывает,</span>
+                <span class="line">ловит и бросает назад; словно с промасленного,</span>
+                <span class="line">более гладкого воздуха они падают</span>
+                <span class="line">на истёртый от их вечного прыганья,</span>
+                <span class="line">всё утончающийся ковёр, на этот потерянный</span>
+                <span class="line"><span class="line-num">10</span>в мировом пространстве ковёр.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Wer aber sind sie, sag mir, die Fahrenden, diese ein wenig</span>
+                <span class="line">Flüchtigern noch als wir selbst, die dringend von früh an</span>
+                <span class="line">wringt ein wem, wem zu Liebe</span>
+                <span class="line">niemals zufriedener Wille? Sondern er wringt sie,</span>
+                <span class="line"><span class="line-num">5</span>biegt sie, schlingt sie und schwingt sie,</span>
+                <span class="line">wirft sie und fängt sie zurück; wie aus geölter,</span>
+                <span class="line">glatterer Luft kommen sie nieder</span>
+                <span class="line">auf dem verzehrten, von ihrem ewigen</span>
+                <span class="line">Aufsprung dünneren Teppich, diesem verlorenen</span>
+                <span class="line"><span class="line-num">10</span>Teppich im Weltall.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Ты, что с тем ударом, какой лишь плодам известен,</span>
+                <span class="line">незрелым, стократно на день падаешь с дерева</span>
+                <span class="line">сотворённого совместно движенья (которое, быстрее воды,</span>
+                <span class="line">за считаные миги имеет весну, лето и осень) —</span>
+                <span class="line">падаешь и ударяешься о могилу:<a href="#note-2" class="note-ref">2</a></span>
+                <span class="line">иногда в полупаузе хочет у тебя возникнуть</span>
+                <span class="line">любовное выраженье на лице к редко</span>
+                <span class="line">ласковой матери…</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Du, der mit dem Aufschlag, wie nur Früchte ihn kennen,</span>
+                <span class="line">unreif, täglich hundertmal abfällt vom Baum</span>
+                <span class="line">der gemeinsam erbauten Bewegung (der, rascher als Wasser,</span>
+                <span class="line">in wenig Minuten Lenz, Sommer und Herbst hat) –</span>
+                <span class="line">abfällt und anprallt ans Grab:</span>
+                <span class="line">manchmal, in halber Pause, will dir ein liebes</span>
+                <span class="line">Antlitz entstehn hinüber zu deiner selten</span>
+                <span class="line">zärtlichen Mutter;</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Ангел! О, возьми её, сорви её, мелколистную целебную траву.</span>
+                <span class="line">Создай вазу, сохрани её! Поставь среди радостей,</span>
+                <span class="line">ещё не раскрывшихся для нас; в прекрасной урне</span>
+                <span class="line">прославь её дерзким, цветущим надписаньем:</span>
+                <span class="line">«Subrisio Saltat.»<a href="#note-3" class="note-ref">3</a></span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Engel! o nimms, pflücks, das kleinblütige Heilkraut.</span>
+                <span class="line">Schaff eine Vase, bewahrs! Stells unter jene, uns noch</span>
+                <span class="line">nicht offenen Freuden; in lieblicher Urne</span>
+                <span class="line">rühms mit blumiger schwungiger Aufschrift:</span>
+                <span class="line">„Subrisio Saltat.“</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">О площадь — о площадь в Париже, бесконечное зрелище,</span>
+                <span class="line">где модистка мадам Ламорт</span>
+                <span class="line">непоседливые пути земли, бесконечные ленты,</span>
+                <span class="line">свивает и плетёт и выдумывает из них новые петли…</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Plätze, o Platz in Paris, unendlicher Schauplatz,</span>
+                <span class="line">wo die Modistin Madame Lamort</span>
+                <span class="line">die ruhlosen Wege der Erde, endlose Bänder,</span>
+                <span class="line">schlingt und windet und neue aus ihnen</span>
+                <span class="line">Schleifen erfindet …</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Ангел! Пусть будет площадь, которой мы не знаем, и там,</span>
+                <span class="line">на невыразимом ковре, пусть любящие покажут</span>
+                <span class="line">то, чего здесь никогда не умели: смелые</span>
+                <span class="line">высокие фигуры полёта сердца, башни из наслажденья…</span>
+                <span class="line">и вдруг увенчанные бесшумной улыбкой, перед зрителями —</span>
+                <span class="line">бесчисленными беззвучными мертвецами:</span>
+                <span class="line">разве не бросили бы они тогда свои последние,</span>
+                <span class="line">вечно сбережённые монеты счастья перед</span>
+                <span class="line">подлинно улыбающейся парой на утишенном ковре?<a href="#note-4" class="note-ref">4</a></span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Engel!: es wäre ein Platz, den wir nicht wissen, und dorten,</span>
+                <span class="line">auf unsäglichem Teppich, zeigten die Liebenden, die’s hier</span>
+                <span class="line">bis zum Können nie bringen, ihre kühnen</span>
+                <span class="line">hohen Figuren des Herzschwungs, ihre Türme aus Lust …</span>
+                <span class="line">würfen die dann ihre letzten, immer ersparten,</span>
+                <span class="line">immer verborgenen, die wir nicht kennen, ewig</span>
+                <span class="line">gültigen Münzen des Glücks vor das endlich</span>
+                <span class="line">wahrhaft lächelnde Paar auf gestilltem Teppich?</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>Странствующие (Saltimbanques).</strong> Рильке несколько месяцев жил в мюнхенской квартире Херты Кёниг, где висела знаменитая картина Пикассо «Семья акробатов» (1905).
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>Паденье юного акробата.</strong> Прыгун изображён как вечно падающий незрелый плод с «дерева движения» — без награды и покоя.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>Subrisio Saltat.</strong> (лат. <em>Subrisio Saltatoris</em>) — «Улыбка акробата». Мимолётное подлинное чувство, которое Рильке просит ангела сберечь как редкую целебную траву.
+            </div>
+            <div class="note-item" id="note-4">
+              <span class="note-item__num">4</span>
+              <strong>Утишенный ковёр.</strong> На воображаемой площади в ином мире даже бедные усилия человеческой любви наконец удаются, и мёртвые аплодируют «вечными монетами счастья».
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Пятая элегия была написана самой последней — 14 февраля 1922 года, и заменила собой прежний набросок. Она словно переводит весь цикл на ярмарочную площадь жизни: истёртый ковёр акробатов становится образом непрочного человеческого существования, где умение приходит раньше смысла.
+            </p>
+            <p>
+              Финал неожиданно светел: мнимая ловкость преображается в подлинное мастерство любящих, которым сочувствуют молчаливые ряды ушедших.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Пятой элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-4.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">IV. Четвёртая элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-6.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">VI. Шестая элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

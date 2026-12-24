@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Седьмая элегия — Дуинские элегии</title>
+    <meta name="description" content="Седьмая элегия Райнера Марии Рильке (Die siebente Elegie). Русский перевод, параллельный немецкий оригинал 1923 года, примечания на полях." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-elegy-id="7">
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress__fill" id="readingProgressFill"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand">Дуинские элегии</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#oglavlenie">Оглавление</a>
+          <a href="o-cikle.html">О цикле</a>
+          <a href="slovarik.html">Словарь образов</a>
+          <a href="izbrannoe.html">Закладки</a>
+        </nav>
+        <div class="header-actions">
+          <a href="elegia-8.html" class="btn-primary">Далее</a>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Меню</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-drawer__links">
+        <a href="index.html">Оглавление</a>
+        <a href="o-cikle.html">О цикле</a>
+        <a href="slovarik.html">Словарь образов</a>
+        <a href="izbrannoe.html">Закладки</a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="elegy-hero">
+        <div class="container container--reader">
+          <div class="breadcrumb">
+            <a href="index.html">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#oglavlenie">Оглавление</a>
+            <span aria-hidden="true">/</span>
+            <span>Седьмая элегия</span>
+          </div>
+          <p class="elegy-hero__num">Элегия VII</p>
+          <h1 class="elegy-hero__title">Седьмая элегия</h1>
+          <p class="elegy-hero__subtitle">Die siebente Elegie</p>
+          <div class="elegy-hero__meta">
+            <span>Замок Мюзо</span>
+            <span aria-hidden="true">·</span>
+            <span>Февраль 1922</span>
+            <span aria-hidden="true">·</span>
+            <span>Хвала здешнему бытию</span>
+          </div>
+          <nav class="elegy-strip" aria-label="Быстрый переход к элегиям">
+            <a href="elegia-1.html">I</a>
+            <a href="elegia-2.html">II</a>
+            <a href="elegia-3.html">III</a>
+            <a href="elegia-4.html">IV</a>
+            <a href="elegia-5.html">V</a>
+            <a href="elegia-6.html">VI</a>
+            <a href="elegia-7.html" aria-current="page">VII</a>
+            <a href="elegia-8.html">VIII</a>
+            <a href="elegia-9.html">IX</a>
+            <a href="elegia-10.html">X</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+        <div class="container container--reader reader-toolbar__inner">
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Режим текста">
+              <button type="button" data-view-mode="ru" class="is-active">Перевод</button>
+              <button type="button" data-view-mode="de">Оригинал</button>
+              <button type="button" data-view-mode="parallel">Параллельно</button>
+            </div>
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="tool-btn" id="fontDecBtn">A−</button>
+            <span id="fontSizeReadout" style="font-variant-numeric: tabular-nums; min-width: 40px; text-align: center; color: var(--ink-muted);">17 px</span>
+            <button type="button" class="tool-btn" id="fontIncBtn">A+</button>
+            <button type="button" class="tool-btn" id="leadingToggleBtn">Интервал</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="segmented" role="group" aria-label="Оттенок бумаги">
+              <button type="button" data-set-theme="light">Светлая</button>
+              <button type="button" data-set-theme="sepia">Сепия</button>
+              <button type="button" data-set-theme="night">Ночь</button>
+            </div>
+            <button type="button" class="tool-btn is-active" id="toggleNotesBtn">Примечания: вкл</button>
+            <button type="button" class="tool-btn" id="bookmarkBtn">Закладка</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--reader">
+        <div class="reader-layout mode-ru" id="readerLayout">
+          <article class="poem-body">
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line"><span class="line-num">1</span>Не призыв уж, не призыв<a href="#note-1" class="note-ref">1</a>, возмужавший голос,</span>
+                <span class="line">пусть будет природой твоего крика; пусть ты кричал</span>
+                <span class="line">столь же чисто, как птица, когда подъемлющий год</span>
+                <span class="line">возносит её, почти забывающую, что она —</span>
+                <span class="line"><span class="line-num">5</span>лишь бедное животное, а не единственное сердце,</span>
+                <span class="line">что брошено в светлое, в сокровенные небеса.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line"><span class="line-num">1</span>Werbung nicht mehr, nicht Werbung, entwachsene Stimme,</span>
+                <span class="line">sei deines Schreies Natur; zwar schriest du rein wie der Vogel,</span>
+                <span class="line">wenn ihn die steigende Jahreszeit hochhebt, beinah vergessend,</span>
+                <span class="line">daß er ein kümmerndes Tier und nicht nur ein einzelnes Herz sei,</span>
+                <span class="line"><span class="line-num">5</span>das sie ins Heitere wirft, in die innigen Himmel.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Быть здесь — прекрасно! Это знали и вы,</span>
+                <span class="line">девы, вы, казалось бы, лишённые, ушедшие в убогие</span>
+                <span class="line">улицы городов, где гноится отброс.</span>
+                <span class="line">Ведь у каждой из вас был час, быть может даже не целый</span>
+                <span class="line">час, едва измеримая временем мера</span>
+                <span class="line">между двумя мгновеньями, когда она обретала</span>
+                <span class="line">существованье. Всё. Жилы, полные бытия.<a href="#note-2" class="note-ref">2</a></span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Hiersein ist herrlich. Ihr wußtet es, Mädchen, ihr auch,</span>
+                <span class="line">die ihr scheinbar entbehrt, versunkt –, ihr, in den ärgsten</span>
+                <span class="line">Gassen der Städte, schwärend, oder dem Abfall</span>
+                <span class="line">offen. Denn eine Stunde war jeder, vielleicht nicht</span>
+                <span class="line">ganz eine Stunde, ein mit den Maßen der Zeit kaum</span>
+                <span class="line">Meßliches zwischen zwei Weilen –, da sie ein Dasein</span>
+                <span class="line">hatte. Alles. Die Adern voll Dasein.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Нигде, возлюбленная, не будет мира, кроме как внутри.<a href="#note-3" class="note-ref">3</a></span>
+                <span class="line">Наша жизнь проходит в преображенье. И всё</span>
+                <span class="line">внешнее тает. Где некогда стоял прочный дом,</span>
+                <span class="line">выдвигается вымышленный чертёж, насквозь принадлежащий</span>
+                <span class="line">мысли, словно он всё ещё стоит в мозгу.</span>
+                <span class="line">Огромные хранилища силы творит себе дух эпохи,</span>
+                <span class="line">бесформенные, как само напряжённое рвенье,</span>
+                <span class="line">что он извлекает из всего. Храмов он больше не знает.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Nirgends, Geliebte, wird Welt sein, als innen. Unser</span>
+                <span class="line">Leben geht hin mit Verwandlung. Und immer geringer</span>
+                <span class="line">schwindet das Außen. Wo einmal ein dauerndes Haus war,</span>
+                <span class="line">schlägt sich erdachtes Gebild vor, quer, zu Erdenklichem</span>
+                <span class="line">völlig gehörig, als ständ es noch ganz im Gehirne.</span>
+                <span class="line">Weite Speicher der Kraft schafft sich der Zeitgeist, gestaltlos</span>
+                <span class="line">wie der spannende Drang, den er aus allem gewinnt.</span>
+                <span class="line">Tempel kennt er nicht mehr.</span>
+              </div>
+            </div>
+
+            <div class="stanza">
+              <div class="stanza__ru">
+                <span class="line">Не думай, что я призываю! Ангел, и даже если б я звал —</span>
+                <span class="line">ты не пришёл бы. Ибо мой возглас всегда</span>
+                <span class="line">полон отказом; против такого теченья</span>
+                <span class="line">тебе не шагнуть. Как вытянутая рука — мой зов.</span>
+                <span class="line">И открытая её ладонь для хватки остаётся впереди,</span>
+                <span class="line">отверстая, словно защита и предостереженье,</span>
+                <span class="line">Непостижимый, широко раскрытая.</span>
+              </div>
+              <div class="stanza__de" lang="de">
+                <span class="line">Glaub nicht, daß ich werbe.</span>
+                <span class="line">Engel, und würb ich dich auch! Du kommst nicht. Denn mein</span>
+                <span class="line">Anruf ist immer voll Hinweg; wider so starke</span>
+                <span class="line">Strömung kannst du nicht schreiten. Wie ein gestreckter</span>
+                <span class="line">Arm ist mein Rufen. Und seine zum Greifen</span>
+                <span class="line">oben offene Hand bleibt vor dir</span>
+                <span class="line">offen, wie Abwehr und Warnung,</span>
+                <span class="line">Unfaßlicher, weitauf.</span>
+              </div>
+            </div>
+
+            <p class="edition-note">
+              Немецкий текст воспроизводится по первому изданию <em>Duineser Elegien</em> (Insel-Verlag, Leipzig, 1923). Русский текст — редакционный перевод избранных строф.
+            </p>
+          </article>
+
+          <aside class="margin-notes" aria-label="Примечания на полях">
+            <h2 class="margin-notes__title">Примечания</h2>
+            <div class="note-item" id="note-1">
+              <span class="note-item__num">1</span>
+              <strong>«Не призыв уж…».</strong> Перелом всего цикла: если в Первой элегии голос ещё взывал к ангелу о помощи, то здесь он отказывается от мольбы и утверждает собственную высоту.
+            </div>
+            <div class="note-item" id="note-2">
+              <span class="note-item__num">2</span>
+              <strong>«Быть здесь — прекрасно».</strong> Знаменитое «Hiersein ist herrlich» — главная нота пробуждения в башне Мюзо.
+            </div>
+            <div class="note-item" id="note-3">
+              <span class="note-item__num">3</span>
+              <strong>«Нигде не будет мира, кроме как внутри».</strong> Поэт отвечает на утрату старинных храмов и ремёсел в машинном XX веке: подлинные соборы, колонны и сфинксы должны быть воздвигнуты внутри человеческого духа.
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="commentary-section">
+        <div class="container container--reader commentary-grid">
+          <div>
+            <h2>Краткий разбор</h2>
+            <p>
+              Седьмая элегия — решительный поворот от жалобы к ликующему утверждению земной жизни. Её открывают ликующие переливы весенней птицы, а в центре звучит строка, освещающая всю вторую половину книги: «Нигде, возлюбленная, не будет мира, кроме как внутри».
+            </p>
+            <p>
+              К финалу голос даже останавливает ангела: ладонь поэта раскрыта не для того, чтобы заманить его вниз, а чтобы удержать дистанцию между непостижимым и свободным человеческим достоинством.
+            </p>
+          </div>
+          <div class="reader-note-box">
+            <label for="readerNoteField">Ваша пометка к Седьмой элегии</label>
+            <textarea id="readerNoteField" placeholder="Запишите строку, мысль или впечатление..."></textarea>
+            <div class="reader-note-box__footer">
+              <span>Хранится локально в браузере</span>
+              <span id="readerNoteStatus"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="chapter-pager" aria-label="Переход между элегиями">
+        <div class="container container--reader">
+          <div class="chapter-pager__grid">
+            <a href="elegia-6.html" class="pager-link" id="prevElegyLink">
+              <span class="pager-link__dir">← Предыдущая элегия</span>
+              <span class="pager-link__title">VI. Шестая элегия</span>
+            </a>
+            <a href="index.html#oglavlenie" class="pager-center">Все 10 элегий</a>
+            <a href="elegia-8.html" class="pager-link pager-link--next" id="nextElegyLink">
+              <span class="pager-link__dir">Следующая элегия →</span>
+              <span class="pager-link__title">VIII. Восьмая элегия</span>
+            </a>
+          </div>
+          <p class="pager-hint">Для перелистывания работают клавиши ← и → на клавиатуре.</p>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container container--reader">
+        <div class="site-footer__grid">
+          <div>
+            <p class="site-footer__title">Дуинские элегии</p>
+            <p style="margin: 0;">Райнер Мария Рильке (1875–1926).</p>
+          </div>
+          <nav class="site-footer__links">
+            <a href="index.html">Оглавление</a>
+            <a href="o-cikle.html">О цикле</a>
+            <a href="slovarik.html">Словарь образов</a>
+            <a href="izbrannoe.html">Закладки</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
