@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Римские элегии — Иоганн Вольфганг Гёте · Электронное издание</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Римские элегии</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="active">Оглавление</a>
+        <a href="elegii-1-4.html">Читать с начала</a>
+        <a href="forma.html">Форма</a>
+        <a href="motivy.html">Словарь</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button>
+          <button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button>
+          <button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="ctrl-btn" id="fontDec" aria-label="Уменьшить шрифт">А−</button>
+          <button type="button" class="ctrl-btn" id="fontInc" aria-label="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-eyebrow">Иоганн Вольфганг Гёте · Römische Elegien</p>
+      <h1>Римские элегии</h1>
+      <p class="hero-subtitle">
+        Многостраничное издание-путеводитель по знаменитому циклу из 20 элегий, созданному в 1788–1790 годах и впервые опубликованному в журнале Шиллера «Оры» (1795): пять глав чтения, разбор элегического дистиха, словарь Рима и мифов, а также история создания и судьбы текста.
+      </p>
+
+      <div class="epigraph">
+        <blockquote>«Тебе, гекзаметр, тебе, пентаметр, да будет доверено, / как радует она меня днём и как осчастливливает ночью.»</blockquote>
+        <p class="epigraph-de">Dir, Hexameter, dir, Pentameter, sei es vertrauet, / Wie sie des Tags mich erfreut, wie sie des Nachts mich beglückt.</p>
+        <cite>Элегия XX · «Римские элегии», 1795</cite>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="elegii-1-4.html">Читать с начала</a>
+        <a class="btn" href="#toc">К оглавлению</a>
+        <a class="btn" href="forma.html">О форме</a>
+        <a class="btn" href="motivy.html">Словарь</a>
+      </div>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <div class="meta-label">Написание</div>
+          <div class="meta-value">1788–1790 (Веймар)</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Первая печать</div>
+          <div class="meta-value">1795 · журнал «Оры»</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Объём канона</div>
+          <div class="meta-value">20 элегий (из 24)</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Страниц чтения</div>
+          <div class="meta-value">8 разделов</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bookmarks-panel" id="bookmarksPanel" hidden>
+      <h2>Ваши закладки</h2>
+      <ul class="bookmarks-list" id="bookmarksList"></ul>
+    </section>
+
+    <section id="toc">
+      <div class="section-header">
+        <h2>Оглавление</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+          <button type="button" class="tab-btn is-active" data-toc-filter="all">Всё</button>
+          <button type="button" class="tab-btn" data-toc-filter="cycle">Цикл (I–XX)</button>
+          <button type="button" class="tab-btn" data-toc-filter="ref">Разборы</button>
+        </div>
+      </div>
+
+      <div class="toc-group" data-toc-group="cycle">
+        <h3 class="toc-group-title">Цикл элегий — от камней Вечного города до тайны стиха</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="elegii-1-4.html">
+              <span class="toc-kicker">Элегии I–IV</span>
+              <h4 class="toc-title">Камни Рима и храм Амора</h4>
+              <p class="toc-desc">Северный путник спрашивает молчащие камни Вечного города — и узнаёт, что без любви даже дворцы и храмы остаются немыми.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="elegii-5-8.html">
+              <span class="toc-kicker">Элегии V–VIII</span>
+              <h4 class="toc-title">Мрамор, свет Юга и северный сумрак</h4>
+              <p class="toc-desc">Знаменитая пятая элегия, где зрение, осязание и поэзия сливаются воедино, и седьмая — гимн солнечному Риму в противовес серому Северу.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="elegii-9-12.html">
+              <span class="toc-kicker">Элегии IX–XII</span>
+              <h4 class="toc-title">Очаг, вино и земное счастье</h4>
+              <p class="toc-desc">Осенний огонь в очаге, простая близость влюблённых и спокойная радость земного бытия без тоски по недостижимому.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="elegii-13-16.html">
+              <span class="toc-kicker">Элегии XIII–XVI</span>
+              <h4 class="toc-title">Амор, римские улицы и игра чувств</h4>
+              <p class="toc-desc">Проказливый бог любви, остерии и ночные встречи: ироничная и живая сторона античного Рима, увиденная глазами поэта.</p>
+              <span class="toc-meta"><span>чтение ~3 мин</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="elegii-17-20.html">
+              <span class="toc-kicker">Элегии XVII–XX</span>
+              <h4 class="toc-title">Тайна, тростник Мидаса и стихи</h4>
+              <p class="toc-desc">В финале цикла поэт не в силах молчать о своём счастье и доверяет сокровенную тайну гекзаметру и пентаметру.</p>
+              <span class="toc-meta"><span>чтение ~4 мин</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="toc-group" data-toc-group="ref">
+        <h3 class="toc-group-title">Форма, словарь и судьба цикла</h3>
+        <ul class="toc-grid">
+          <li class="toc-card">
+            <a href="forma.html">
+              <span class="toc-kicker">Поэтика</span>
+              <h4 class="toc-title">Элегический дистих и римские образцы</h4>
+              <p class="toc-desc">Почему «элегия» здесь не плач, а радостная песнь любви: гекзаметр и пентаметр, диалог с Катуллом, Тибуллом, Проперцием и Овидием.</p>
+              <span class="toc-meta"><span>разбор формы</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="motivy.html">
+              <span class="toc-kicker">Справочник</span>
+              <h4 class="toc-title">Словарь Рима, богов и мотивов</h4>
+              <p class="toc-desc">Roma ↔ Amor, Фаустина, Амор, Юпитер, Мидас, Луна, мрамор и очаг — с поиском и фильтром по категориям.</p>
+              <span class="toc-meta"><span>9 статей</span><span>→</span></span>
+            </a>
+          </li>
+          <li class="toc-card">
+            <a href="istoriya.html">
+              <span class="toc-kicker">Контекст</span>
+              <h4 class="toc-title">История создания и журнал «Оры»</h4>
+              <p class="toc-desc">От итальянского путешествия и встречи с Кристианой Вульпиус до публикации 1795 года, шутки Гердера и полного издания 1914 года.</p>
+              <span class="toc-meta"><span>хронология 1786–1914</span><span>→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Оглавление</a>
+        <a href="elegii-1-4.html">Начать чтение</a>
+        <a href="forma.html">Форма</a>
+        <a href="motivy.html">Словарь</a>
+        <a href="istoriya.html">История</a>
+      </div>
+      <p class="footer-note">
+        Иоганн Вольфганг Гёте, «Римские элегии» (Römische Elegien, 1788–1790). Многостраничное издание-путеводитель: разбор всех двадцати элегий канонического цикла, ключевые двустишия в оригинале и переводе, поэтика дистиха и словарь образов. Темы оформления, размер шрифта и закладки сохраняются в вашем браузере и работают без подключения к сети.
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

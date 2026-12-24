@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь Рима, богов и мотивов — Римские элегии · Гёте</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>Римские элегии</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="elegii-1-4.html">Цикл</a>
+        <a href="forma.html">Форма</a>
+        <a href="motivy.html" class="active">Словарь</a>
+        <a href="istoriya.html">История</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group"><button type="button" class="ctrl-btn" data-set-theme="paper">Бумага</button><button type="button" class="ctrl-btn" data-set-theme="sepia">Сепия</button><button type="button" class="ctrl-btn" data-set-theme="night">Ночь</button></div>
+        <div class="control-group"><button type="button" class="ctrl-btn" id="fontDec">А−</button><button type="button" class="ctrl-btn" id="fontInc">А+</button></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="reading-column">
+      <header class="chapter-header">
+        <nav class="breadcrumbs"><a href="index.html">Оглавление</a><span>/</span><span>Словарь</span></nav>
+        <p class="chapter-eyebrow">Справочник</p>
+        <h1>Словарь Рима, богов и мотивов</h1>
+        <p class="chapter-lead">
+          Девять ключевых понятий и имён, помогающих читать цикл без спешки. Используйте поиск или переключение категорий.
+        </p>
+        <div class="chapter-toolbar">
+          <button type="button" class="btn btn-sm btn-bookmark" id="bookmarkToggle"
+            data-page-id="motivy.html"
+            data-page-title="Словарь Рима, богов и мотивов"
+            data-page-url="motivy.html">В закладки</button>
+          <span>9 статей</span>
+        </div>
+      </header>
+
+      <div class="search-bar">
+        <input type="search" id="glossarySearch" class="search-input" placeholder="Поиск по имени, месту или мотиву…" aria-label="Поиск по словарю">
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Категории словаря">
+        <button type="button" class="tab-btn is-active" data-motif-filter="all">Все (9)</button>
+        <button type="button" class="tab-btn" data-motif-filter="rome">Рим</button>
+        <button type="button" class="tab-btn" data-motif-filter="myths">Боги и мифы</button>
+        <button type="button" class="tab-btn" data-motif-filter="art">Любовь и искусство</button>
+      </div>
+
+      <div class="glossary-grid">
+        <section class="glossary-card" data-motif-cat="rome">
+          <div class="glossary-head"><h3>Roma ↔ Amor</h3><span class="glossary-de">палиндром</span></div>
+          <p>Старинная игра слов: прочитанное с конца имя Вечного города превращается в имя бога любви. В цикле это главный символ того, что Рим открывается лишь влюблённому.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="art">
+          <div class="glossary-head"><h3>Фаустина</h3><span class="glossary-de">Faustina</span></div>
+          <p>Художественное имя возлюбленной (от лат. «приносящая счастье»), объединяющее римский образ и память о Кристиане Вульпиус в Веймаре.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="myths">
+          <div class="glossary-head"><h3>Амор</h3><span class="glossary-de">Amor</span></div>
+          <p>Лукавый римский бог любви — одновременно покровитель, насмешник и главный учитель поэзии в цикле.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="art">
+          <div class="glossary-head"><h3>Мрамор</h3><span class="glossary-de">Marmor</span></div>
+          <p>В пятой элегии — образ античной скульптуры, которую поэт постигает не холодным взглядом, а через живое чувство и прикосновение.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="rome">
+          <div class="glossary-head"><h3>Юг и Север</h3><span class="glossary-de">Süden / Norden</span></div>
+          <p>В седьмой элегии ясное римское небо и чёткие формы античности противопоставлены серому, туманному северному сумраку.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="rome">
+          <div class="glossary-head"><h3>Остерия</h3><span class="glossary-de">Osteria</span></div>
+          <p>Римская таверна в пятнадцатой элегии — место, где среди гостей и вина возлюбленная выводит на столе знак тайного свидания.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="myths">
+          <div class="glossary-head"><h3>Тростник Мидаса</h3><span class="glossary-de">Midas’ Rohr</span></div>
+          <p>Античный миф в двадцатой элегии о тайне, которую нельзя удержать в земле: так и стихи поневоле открывают миру счастье влюблённых.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="myths">
+          <div class="glossary-head"><h3>Фама</h3><span class="glossary-de">Fama</span></div>
+          <p>Богиня молвы в девятнадцатой элегии, разносящая слухи и поддразнивающая тех, кто пытается скрыть любовь.</p>
+        </section>
+        <section class="glossary-card" data-motif-cat="art">
+          <div class="glossary-head"><h3>Очаг</h3><span class="glossary-de">Herd</span></div>
+          <p>В девятой элегии — символ домашнего тепла, покоя и простого земного счастья влюблённых.</p>
+        </section>
+      </div>
+
+      <div class="empty-state" id="glossaryEmpty" hidden>По этому запросу ничего не найдено. Очистите поле поиска или выберите другую категорию.</div>
+
+      <nav class="chapter-nav">
+        <a class="nav-card prev" href="forma.html"><div class="nav-dir">← Назад</div><div class="nav-title">Элегический дистих</div></a>
+        <a class="nav-card next" href="istoriya.html"><div class="nav-dir">Далее →</div><div class="nav-title">История создания</div></a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Оглавление</a><a href="forma.html">Форма</a><a href="istoriya.html">История</a></div><p class="footer-note">Издание-путеводитель по «Римским элегиям» Иоганна Вольфганга Гёте.</p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
