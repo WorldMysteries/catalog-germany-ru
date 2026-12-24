@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Действие пятое — Мария Стюарт</title>
+    <meta name="description" content="Действие пятое трагедии Фридриха Шиллера «Мария Стюарт»: прощание, исповедь, казнь и финал, явления I–XV." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+        var f = localStorage.getItem("ms_font_family");
+        if (f) document.documentElement.setAttribute("data-font", f);
+        var fs = localStorage.getItem("ms_font_size");
+        if (fs) document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="act" data-act-id="act-5" data-act-title="Действие пятое" data-act-url="act-5.html">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link" aria-current="page">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+      <div class="reader-toolbar__inner">
+        <div class="reader-toolbar__group">
+          <button type="button" class="tool-btn toc-mobile-trigger" data-toggle-toc aria-expanded="false">Оглавление</button>
+          <span class="reader-toolbar__label">Шрифт</span>
+          <button type="button" class="tool-btn" data-font-step="-1" aria-label="Уменьшить шрифт">A−</button>
+          <span class="font-size-readout" data-font-size-readout>18px</span>
+          <button type="button" class="tool-btn" data-font-step="1" aria-label="Увеличить шрифт">A+</button>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Гарнитура">
+            <button type="button" class="tool-btn" data-set-font="serif">Lora</button>
+            <button type="button" class="tool-btn" data-set-font="ptserif">PT Serif</button>
+            <button type="button" class="tool-btn" data-set-font="sans">Без засечек</button>
+          </div>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Ширина колонки">
+            <button type="button" class="tool-btn" data-set-width="narrow">Узко</button>
+            <button type="button" class="tool-btn" data-set-width="normal">Обычно</button>
+            <button type="button" class="tool-btn" data-set-width="wide">Широко</button>
+          </div>
+        </div>
+        <div class="reader-toolbar__group">
+          <div class="segmented" role="group" aria-label="Тема чтения">
+            <button type="button" class="tool-btn" data-set-theme="paper">Бумага</button>
+            <button type="button" class="tool-btn" data-set-theme="sepia">Сепия</button>
+            <button type="button" class="tool-btn" data-set-theme="night">Ночь</button>
+          </div>
+          <button type="button" class="tool-btn" data-toggle-focus>Фокус</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reader-layout">
+      <aside class="reader-sidebar" aria-label="Оглавление">
+        <p class="toc-heading">Все действия</p>
+        <nav class="toc-acts">
+          <a href="act-1.html" class="toc-act-link"><span>I. Фотерингей</span><span class="tabular">8</span></a>
+          <a href="act-2.html" class="toc-act-link"><span>II. Вестминстер</span><span class="tabular">9</span></a>
+          <a href="act-3.html" class="toc-act-link"><span>III. Парк</span><span class="tabular">8</span></a>
+          <a href="act-4.html" class="toc-act-link"><span>IV. Вестминстер</span><span class="tabular">12</span></a>
+          <a href="act-5.html" class="toc-act-link is-current"><span>V. Финал</span><span class="tabular">15</span></a>
+        </nav>
+        <p class="toc-heading">Явления действия V</p>
+        <nav class="toc-scenes">
+          <a href="#scene-1" class="toc-scene-link">1. Ночь перед казнью</a>
+          <a href="#scene-2" class="toc-scene-link">2. Встреча со старым слугой</a>
+          <a href="#scene-3" class="toc-scene-link">3. Приближение утра</a>
+          <a href="#scene-4" class="toc-scene-link">4. Чаша прощания</a>
+          <a href="#scene-5" class="toc-scene-link">5. Требование последних почестей</a>
+          <a href="#scene-6" class="toc-scene-link">6. Прощание со свитой</a>
+          <a href="#scene-7" class="toc-scene-link">7. Исповедь перед Мельвилем</a>
+          <a href="#scene-8" class="toc-scene-link">8. Выход к Берли и Лейстеру</a>
+          <a href="#scene-9" class="toc-scene-link">9. Прощание с Лейстером</a>
+          <a href="#scene-10" class="toc-scene-link">10. Монолог Лейстера</a>
+          <a href="#scene-11" class="toc-scene-link">11. Ожидание в Вестминстере</a>
+          <a href="#scene-12" class="toc-scene-link">12. Ложное спокойствие</a>
+          <a href="#scene-13" class="toc-scene-link">13. Сомнения Шрусбери</a>
+          <a href="#scene-14" class="toc-scene-link">14. Вызов Дэвисона</a>
+          <a href="#scene-15" class="toc-scene-link">15. Одиночество королевы</a>
+        </nav>
+      </aside>
+
+      <article class="reader-article">
+        <header class="act-header">
+          <div class="meta-line"><span>Фридрих Шиллер</span><span class="meta-sep">·</span><span>Мария Стюарт</span><span class="meta-sep">·</span><span>15 явлений</span></div>
+          <h1 class="act-title">Действие пятое</h1>
+          <p class="act-setting">Явления I–X — замок Фотерингей. Явления XI–XV — Вестминстерский дворец.</p>
+        </header>
+
+        <figure class="act-figure">
+          <div class="act-figure__frame act-figure__frame--crop-frame">
+            <img src="src/assets/images/fotheringhay_castle_1798126653368.jpg" alt="Одинокий огонёк в высокой башне замка Фотерингей накануне рассвета" referrerpolicy="no-referrer" />
+          </div>
+          <figcaption class="plate-caption">Последняя ночь в замке Фотерингей накануне 8 февраля 1587 года.</figcaption>
+        </figure>
+
+        <section class="scene-block" id="scene-1">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 1. Ночь перед казнью</h2>
+              <p class="scene-cast">Анна Кеннеди, Мельвиль</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-1" data-bookmark-url="act-5.html#scene-1" data-bookmark-act="Действие V" data-bookmark-scene="Явление 1. Ночь перед казнью"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="drop-cap">
+              Замок Фотерингей не спит. Сквозь толстые стены всю ночь доносится глухой стук молотков: в нижнем зале сколачивают чёрный эшафот. Старый домоправитель Мельвиль допущен попрощаться с госпожой и с удивлением узнаёт от Кеннеди, что Мария провела последние часы в поразительном спокойствии, составляя завещание и молясь.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-2">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 2. Встреча со старым слугой</h2>
+              <p class="scene-cast">Мельвиль, лекарь Бергоэн, служительницы</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-2" data-bookmark-url="act-5.html#scene-2" data-bookmark-act="Действие V" data-bookmark-scene="Явление 2. Встреча со старым слугой"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Бергоэн и служанки собираются в зале, едва сдерживая слёзы. Известие, что их допустили лишь на прощание, кажется им горше собственного горя.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-3">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 3. Приближение утра</h2>
+              <p class="scene-cast">Маргарита Кэрл, Анна Кеннеди, Мельвиль</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-3" data-bookmark-url="act-5.html#scene-3" data-bookmark-act="Действие V" data-bookmark-scene="Явление 3. Приближение утра"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Камеристка Маргарита Кэрл рыдает, вспоминая, что её муж-секретарь под давлением суда дал показания против госпожи. Приближённые с ужасом встречают серый рассвет.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-4">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 4. Чаша прощания</h2>
+              <p class="scene-cast">Бергоэн, Кеннеди, Мельвиль</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-4" data-bookmark-url="act-5.html#scene-4" data-bookmark-act="Действие V" data-bookmark-scene="Явление 4. Чаша прощания"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Бергоэн приносит кубок вина, чтобы поддержать силы королевы перед трудным путём. Верные слуги ждут её выхода, словно не в зал смерти, а на торжественную церемонию.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-5">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 5. Требование последних почестей</h2>
+              <p class="scene-cast">Мельвиль, Амиас Полет</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-5" data-bookmark-url="act-5.html#scene-5" data-bookmark-act="Действие V" data-bookmark-scene="Явление 5. Требование последних почестей"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Полет подтверждает суровый отказ английского двора: Марии запрещено видеть католического священника перед смертью. Но в глазах Мельвиля загорается тихая решимость — он не оставит госпожу без духовного напутствия.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-6">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 6. Прощание Марии со свитой</h2>
+              <p class="scene-cast">Мария Стюарт, Кеннеди, Мельвиль, слуги</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-6" data-bookmark-url="act-5.html#scene-6" data-bookmark-act="Действие V" data-bookmark-scene="Явление 6. Прощание со свитой"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="stage-dir">Мария выходит в белом праздничном убранстве, со спокойным и просветлённым лицом. Она утешает плачущих, словно королева перед долгожданным освобождением.</p>
+            <blockquote class="verse-quote">
+              «Перед смертью уходит последняя тяжесть земной вражды:<br />
+              я прощаю тех, кто судил меня, и иду навстречу тишине».
+              <cite>Переложение прощальных слов Марии Стюарт</cite>
+            </blockquote>
+            <p>
+              Она раздаёт слугам скромные памятные вещи, благословляет всех и просит оставить её вдвоём с Мельвилем.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-7">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 7. Исповедь перед Мельвилем</h2>
+              <p class="scene-cast">Мария Стюарт, Мельвиль</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-7" data-bookmark-url="act-5.html#scene-7" data-bookmark-act="Действие V" data-bookmark-scene="Явление 7. Исповедь перед Мельвилем"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Едва двери закрываются, Мельвиль открывает свою тайну<button type="button" class="note-ref" data-note-num="1" data-note-target="fn-1">1</button>: зная о жестоком запрете Елизаветы, он сам принял посвящение в сан в Риме, чтобы принести узнице отпущение и последнее причастие.
+            </p>
+            <p>
+              Преклонив колени, Мария исповедует всю свою жизнь: земное тщеславие, прошлую вину в деле Дарнли, вспышку гнева в парке — но твёрдо свидетельствует перед Богом, что не помышляла об убийстве Елизаветы. Она встаёт с колен внутренне свободной и готовой к последнему шагу.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-8">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 8. Выход к Берли и Лейстеру</h2>
+              <p class="scene-cast">Мария, Берли, Лейстер, Полет, граф Кент</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-8" data-bookmark-url="act-5.html#scene-8" data-bookmark-act="Действие V" data-bookmark-scene="Явление 8. Выход к Берли и Лейстеру"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              В зал входят лорды, назначенные присутствовать при казни. Мария обращается к Берли с последней просьбой: безопасно отпустить её верных слуг во Францию и позволить Анне Кеннеди сопровождать её до последней ступени. Затем она протягивает руку Полету, благодаря старого стража за строгость без низости.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-9">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 9. Прощание с Лейстером</h2>
+              <p class="scene-cast">Мария Стюарт, граф Лейстер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-9" data-bookmark-url="act-5.html#scene-9" data-bookmark-act="Действие V" data-bookmark-scene="Явление 9. Прощание с Лейстером"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              По дороге к дверям Мария задерживается перед окаменевшим от ужаса Лейстером. Её слова лишены злорадства, но бьют точнее любого меча: она желает ему счастья рядом с королевой Англии, добавляя, что земная свобода, купленная изменой, не приносит покоя.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-10">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 10. Монолог Лейстера</h2>
+              <p class="scene-cast">Граф Лейстер (один)</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-10" data-bookmark-url="act-5.html#scene-10" data-bookmark-act="Действие V" data-bookmark-scene="Явление 10. Монолог Лейстера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Оставшись один в пустой зале, Лейстер не находит сил шагнуть вниз, но и бежать не может. Из-за глухой стены доносятся шаги, размеренный голос чтения, тихая молитва — и внезапно страшная тишина. Услышав глухой удар топора, граф теряет сознание и рушится на каменный пол.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-11">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 11. Ожидание в Вестминстере</h2>
+              <p class="scene-cast">Елизавета (одна)</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-11" data-bookmark-url="act-5.html#scene-11" data-bookmark-act="Действие V" data-bookmark-scene="Явление 11. Ожидание в Вестминстере"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="stage-dir">Перемена места: тихий кабинет в Вестминстерском дворце.</p>
+            <p>
+              Елизавета меряет зал быстрыми шагами. Томительное ожидание сводит её с ума: она пытается уверить себя, что теперь, когда страх исчезнет, Англия наконец вздохнёт свободно — но сердце сжимает предчувствие расплаты.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-12">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 12. Ложное спокойствие</h2>
+              <p class="scene-cast">Елизавета, паж</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-12" data-bookmark-url="act-5.html#scene-12" data-bookmark-act="Действие V" data-bookmark-scene="Явление 12. Ложное спокойствие"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Паж сообщает, что ни Берли, ни Лейстер ещё не вернулись из Фотерингея, а Лондон затих в напряжённом ожидании новостей.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-13">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 13. Сомнения Шрусбери</h2>
+              <p class="scene-cast">Елизавета, граф Шрусбери</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-13" data-bookmark-url="act-5.html#scene-13" data-bookmark-act="Действие V" data-bookmark-scene="Явление 13. Сомнения Шрусбери"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Вбегает взволнованный Шрусбери: секретарь Кэрл, чьи свидетельства легли в основу обвинения, в отчаянии сознался, что искажал факты под страхом пытки, и потребовал пересмотра дела. Елизавета немедленно подхватывает эту надежду — приказывает срочно скакать в Фотерингей и остановить приговор.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-14">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 14. Вызов Дэвисона</h2>
+              <p class="scene-cast">Елизавета, Вильям Дэвисон</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-14" data-bookmark-url="act-5.html#scene-14" data-bookmark-act="Действие V" data-bookmark-scene="Явление 14. Вызов Дэвисона"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Елизавета требует от Дэвисона вернуть подписанный приговор. Бледный секретарь лепечет, что Берли силой забрал бумагу накануне. Королева приходит в ярость, обвиняя честного слугу в дерзком превышении власти.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-15">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 15. Одиночество королевы</h2>
+              <p class="scene-cast">Елизавета, лорд Берли, граф Шрусбери, Дэвисон, граф Кент</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-5-scene-15" data-bookmark-url="act-5.html#scene-15" data-bookmark-act="Действие V" data-bookmark-scene="Явление 15. Одиночество королевы"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Входит Берли и негромко произносит, что смертный приговор исполнен и покой Англии спасён. Елизавета тут же разыгрывает праведный гнев: изгоняет Берли со двора и велит отправить Дэвисона в Тауэр<button type="button" class="note-ref" data-note-num="2" data-note-target="fn-2">2</button> для строгого суда.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Шрусбери.</span> Нет, государыня, вы сами направили руку тех, кого сегодня предаёте суду. Благороднейшая часть вашего сердца умерла в Фотерингее. Примите назад печати — служить вам я больше не могу.</p>
+              <p class="speech"><span class="speaker">Елизавета.</span> Позовите ко мне графа Лейстера!</p>
+              <p class="speech"><span class="speaker">Кент.</span> Милорд Лейстер только что покинул берег и отплыл во Францию.</p>
+            </div>
+            <p class="stage-dir">Все постепенно расходятся. Елизавета остаётся одна в опустевшем зале Вестминстера. Занавес медленно опускается.</p>
+          </div>
+        </section>
+
+        <aside class="act-footnotes" aria-label="Примечания к пятому действию">
+          <h2>Примечания к действию пятому</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="footnote-list__num">1</span><span class="footnote-list__body">Тайная исповедь перед Мельвилем — художественное изобретение Шиллера. Оно придаёт финалу величие духовного очищения и примирения.</span></li>
+            <li id="fn-2"><span class="footnote-list__num">2</span><span class="footnote-list__body">Реальный секретарь Вильям Дэвисон действительно провёл около полутора лет в Тауэре и был приговорён к тяжкому штрафу, хотя историки единодушно признают, что он лишь выполнил скрытую волю королевы.</span></li>
+          </ol>
+        </aside>
+
+        <nav class="pager" aria-label="Переход между действиями">
+          <a href="act-4.html" class="pager-link">
+            <span class="pager-link__dir">← Предыдущее</span>
+            <span class="pager-link__title">Действие четвёртое</span>
+          </a>
+          <a href="history-vs-drama.html" class="pager-link pager-link--next">
+            <span class="pager-link__dir">Далее →</span>
+            <span class="pager-link__title">История и замысел</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Действие пятое</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="chronology.html">Хронология</a>
+          <a href="search.html">Поиск</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

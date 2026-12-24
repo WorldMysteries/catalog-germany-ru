@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Закладки и заметки — Мария Стюарт</title>
+    <meta name="description" content="Сохранённые места, личные читательские заметки и ход чтения пяти действий трагедии «Мария Стюарт»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="bookmarks">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link" aria-current="page">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <main class="page-main">
+      <div class="container">
+        <header class="page-header">
+          <div class="meta-line"><span>Личный кабинет читателя</span><span class="meta-sep">·</span><span>Хранится в этом браузере</span></div>
+          <h1 class="page-title">Закладки и заметки</h1>
+          <p class="page-subtitle">Здесь отражается ход чтения по всем пяти действиям, а также сохранённые явления с вашими пометками на полях.</p>
+        </header>
+
+        <section style="margin-bottom:44px;">
+          <h2 class="section-heading" style="margin-bottom:18px;">Ход чтения</h2>
+          <div id="progress-overview" class="progress-grid"></div>
+        </section>
+
+        <section>
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:20px;">
+            <h2 class="section-heading" style="margin:0;">Сохранённые сцены</h2>
+            <div style="display:flex;gap:10px;">
+              <button type="button" class="btn btn--sm" id="export-bookmarks-btn">Сохранить заметки файлом</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="clear-bookmarks-btn">Очистить список</button>
+            </div>
+          </div>
+          <div id="bookmarks-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Закладки и заметки</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="act-1.html">Действие I</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="search.html">Поиск</a>
+          <a href="about.html">Об издании</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

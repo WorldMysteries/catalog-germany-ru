@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Действие четвёртое — Мария Стюарт</title>
+    <meta name="description" content="Действие четвёртое трагедии Фридриха Шиллера «Мария Стюарт»: Вестминстерский дворец, явления I–XII." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+        var f = localStorage.getItem("ms_font_family");
+        if (f) document.documentElement.setAttribute("data-font", f);
+        var fs = localStorage.getItem("ms_font_size");
+        if (fs) document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="act" data-act-id="act-4" data-act-title="Действие четвёртое" data-act-url="act-4.html">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link" aria-current="page">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+      <div class="reader-toolbar__inner">
+        <div class="reader-toolbar__group">
+          <button type="button" class="tool-btn toc-mobile-trigger" data-toggle-toc aria-expanded="false">Оглавление</button>
+          <span class="reader-toolbar__label">Шрифт</span>
+          <button type="button" class="tool-btn" data-font-step="-1" aria-label="Уменьшить шрифт">A−</button>
+          <span class="font-size-readout" data-font-size-readout>18px</span>
+          <button type="button" class="tool-btn" data-font-step="1" aria-label="Увеличить шрифт">A+</button>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Гарнитура">
+            <button type="button" class="tool-btn" data-set-font="serif">Lora</button>
+            <button type="button" class="tool-btn" data-set-font="ptserif">PT Serif</button>
+            <button type="button" class="tool-btn" data-set-font="sans">Без засечек</button>
+          </div>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Ширина колонки">
+            <button type="button" class="tool-btn" data-set-width="narrow">Узко</button>
+            <button type="button" class="tool-btn" data-set-width="normal">Обычно</button>
+            <button type="button" class="tool-btn" data-set-width="wide">Широко</button>
+          </div>
+        </div>
+        <div class="reader-toolbar__group">
+          <div class="segmented" role="group" aria-label="Тема чтения">
+            <button type="button" class="tool-btn" data-set-theme="paper">Бумага</button>
+            <button type="button" class="tool-btn" data-set-theme="sepia">Сепия</button>
+            <button type="button" class="tool-btn" data-set-theme="night">Ночь</button>
+          </div>
+          <button type="button" class="tool-btn" data-toggle-focus>Фокус</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reader-layout">
+      <aside class="reader-sidebar" aria-label="Оглавление">
+        <p class="toc-heading">Все действия</p>
+        <nav class="toc-acts">
+          <a href="act-1.html" class="toc-act-link"><span>I. Фотерингей</span><span class="tabular">8</span></a>
+          <a href="act-2.html" class="toc-act-link"><span>II. Вестминстер</span><span class="tabular">9</span></a>
+          <a href="act-3.html" class="toc-act-link"><span>III. Парк</span><span class="tabular">8</span></a>
+          <a href="act-4.html" class="toc-act-link is-current"><span>IV. Вестминстер</span><span class="tabular">12</span></a>
+          <a href="act-5.html" class="toc-act-link"><span>V. Финал</span><span class="tabular">15</span></a>
+        </nav>
+        <p class="toc-heading">Явления действия IV</p>
+        <nav class="toc-scenes">
+          <a href="#scene-1" class="toc-scene-link">1. Вопрос о вине Франции</a>
+          <a href="#scene-2" class="toc-scene-link">2. Разрыв с посольством</a>
+          <a href="#scene-3" class="toc-scene-link">3. Обвинения против Лейстера</a>
+          <a href="#scene-4" class="toc-scene-link">4. Самоубийство Мортимера</a>
+          <a href="#scene-5" class="toc-scene-link">5. Угроза разоблачения</a>
+          <a href="#scene-6" class="toc-scene-link">6. Оправдание Лейстера</a>
+          <a href="#scene-7" class="toc-scene-link">7. Требование народа</a>
+          <a href="#scene-8" class="toc-scene-link">8. Совет о последней подписи</a>
+          <a href="#scene-9" class="toc-scene-link">9. Секретарь приносит приговор</a>
+          <a href="#scene-10" class="toc-scene-link">10. Монолог Елизаветы и подпись</a>
+          <a href="#scene-11" class="toc-scene-link">11. Передача пергамента Дэвисону</a>
+          <a href="#scene-12" class="toc-scene-link">12. Берли выхватывает приговор</a>
+        </nav>
+      </aside>
+
+      <article class="reader-article">
+        <header class="act-header">
+          <div class="meta-line"><span>Фридрих Шиллер</span><span class="meta-sep">·</span><span>Мария Стюарт</span><span class="meta-sep">·</span><span>12 явлений</span></div>
+          <h1 class="act-title">Действие четвёртое</h1>
+          <p class="act-setting">Вестминстерский дворец. Передняя и кабинет королевы Елизаветы.</p>
+        </header>
+
+        <figure class="act-figure">
+          <div class="act-figure__frame">
+            <img src="src/assets/images/westminster_hall_1798126651358.jpg" alt="Стол в Вестминстерском дворце с развёрнутым приговором, пером и сургучной печатью" referrerpolicy="no-referrer" />
+          </div>
+          <figcaption class="plate-caption">В стенах Вестминстера подписывается смертный приговор Марии Стюарт.</figcaption>
+        </figure>
+
+        <section class="scene-block" id="scene-1">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 1. Вопрос о вине Франции</h2>
+              <p class="scene-cast">Обепин, граф Кент, граф Лейстер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-1" data-bookmark-url="act-4.html#scene-1" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 1. Вопрос о вине Франции"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="drop-cap">
+              После неудавшегося покушения дворец кипит подозрениями. Французский посланник Обепин напрасно доказывает непричастность своего двора к фанатику: граф Кент убеждён, что нити заговора ведут через Ла-Манш.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-2">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 2. Разрыв с посольством</h2>
+              <p class="scene-cast">Обепин, Кент, лорд Берли, Лейстер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-2" data-bookmark-url="act-4.html#scene-2" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 2. Разрыв с посольством"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Является Берли и от имени королевы объявляет: брачные переговоры с Францией разорваны, а сам Обепин утратил неприкосновенность посла и обязан немедленно покинуть Англию.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-3">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 3. Обвинения против Лейстера</h2>
+              <p class="scene-cast">Лорд Берли, граф Лейстер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-3" data-bookmark-url="act-4.html#scene-3" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 3. Обвинения против Лейстера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Оставшись с фаворитом наедине, Берли наносит прямой удар: в бумагах, изъятых у Марии Стюарт, обнаружено письмо, обращённое лично к графу Лейстеру. Казначей торжествует, предвкушая падение давнего соперника.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-4">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 4. Самоубийство Мортимера</h2>
+              <p class="scene-cast">Лейстер, Мортимер, офицер гвардии и стража</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-4" data-bookmark-url="act-4.html#scene-4" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 4. Самоубийство Мортимера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Приходит Мортимер, чтобы предупредить Лейстера об опасности. Но фаворит уже решил спасать только себя: он внезапно зовёт дворцовую стражу и объявляет Мортимера государственным изменником.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Мортимер.</span> Негодяй! Так ты платишь за её доверие? Не надейся увидеть меня в застенке: я унесу её имя чистым!</p>
+            </div>
+            <p class="stage-dir">Выхватив кинжал, Мортимер вонзает его себе в грудь и падает к ногам потрясённого Лейстера.</p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-5">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 5. Угроза разоблачения</h2>
+              <p class="scene-cast">Елизавета, лорд Берли</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-5" data-bookmark-url="act-4.html#scene-5" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 5. Угроза разоблачения"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Берли докладывает королеве о перехваченном письме и настаивает на немедленном аресте Лейстера. Елизавета поражена изменой любимца, но боль в ней смешивается с холодной яростью.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-6">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 6. Оправдание Лейстера</h2>
+              <p class="scene-cast">Елизавета, Лейстер, Берли</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-6" data-bookmark-url="act-4.html#scene-6" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 6. Оправдание Лейстера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              С дерзкой находчивостью Лейстер обращает собственное преступление в заслугу: он уверяет Елизавету, что намеренно втёрся в доверие к заговорщикам и поймал Мортимера, чтобы раскрыть всю сеть измены. В доказательство преданности он сам требует скорой казни Марии.
+            </p>
+            <p>
+              Елизавета делает вид, что верит ему, но назначает страшную проверку: именно Лейстер и Берли должны вместе отправиться в Фотерингей и проследить за исполнением приговора.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-7">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 7. Требование народа</h2>
+              <p class="scene-cast">Елизавета, граф Кент</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-7" data-bookmark-url="act-4.html#scene-7" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 7. Требование народа"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              С улицы доносится нарастающий гул. Кент сообщает, что тысячи горожан осаждают ворота Вестминстера, требуя немедленной расправы над шотландской королевой, пока жив страх новых заговоров.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-8">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 8. Совет о последней подписи</h2>
+              <p class="scene-cast">Елизавета, лорд Берли, граф Шрусбери</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-8" data-bookmark-url="act-4.html#scene-8" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 8. Совет о последней подписи"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Последняя попытка Шрусбери удержать королеву от непоправимого. Берли требует подчиниться голосу народа и парламента; старый граф напоминает о быстротечности общественного гнева.
+            </p>
+            <blockquote class="verse-quote">
+              «Сегодня судья выносит приговор,<br />
+              но завтра сам судья предстанет перед неумолимой памятью веков».
+              <cite>Переложение слов графа Шрусбери</cite>
+            </blockquote>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-9">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 9. Секретарь приносит приговор</h2>
+              <p class="scene-cast">Елизавета, Вильям Дэвисон</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-9" data-bookmark-url="act-4.html#scene-9" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 9. Секретарь приносит приговор"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Государственный секретарь Дэвисон кладёт на дубовый стол пергамент с готовым текстом приговора. Его руки дрожат; он умоляет королеву дать ясный приказ — отложить бумагу или скрепить её печатью. Елизавета отсылает его на мгновение, чтобы остаться одной.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-10">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 10. Монолог Елизаветы и подпись</h2>
+              <p class="scene-cast">Елизавета (одна)</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-10" data-bookmark-url="act-4.html#scene-10" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 10. Монолог Елизаветы и подпись"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Наедине с собой королева сбрасывает маску непогрешимой правительницы. В горьком монологе она признаётся в зависимости от молвы, в давней боли за происхождение матери, в невыносимой обиде после встречи в парке.
+            </p>
+            <blockquote class="verse-quote">
+              «Что стоит корона, если владычица обязана прислушиваться<br />
+              к шуму улицы и ловить одобрение в глазах льстецов?»
+              <cite>Монолог Елизаветы перед подписанием приговора</cite>
+            </blockquote>
+            <p class="stage-dir">Быстрым, судорожным движением она хватает перо и ставит свою подпись под смертным приговором.</p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-11">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 11. Передача пергамента Дэвисону</h2>
+              <p class="scene-cast">Елизавета, Вильям Дэвисон</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-11" data-bookmark-url="act-4.html#scene-11" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 11. Передача пергамента Дэвисону"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Вручив подписанный лист Дэвисону, Елизавета сознательно избегает прямого распоряжения<button type="button" class="note-ref" data-note-num="1" data-note-target="fn-1">1</button>. На отчаянные вопросы секретаря — «велено ли немедленно отправить бумагу?» — она отвечает туманно: «Исполняй свой долг, сэр, я умываю руки».
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-12">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 12. Берли выхватывает приговор</h2>
+              <p class="scene-cast">Вильям Дэвисон, лорд Берли</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-4-scene-12" data-bookmark-url="act-4.html#scene-12" data-bookmark-act="Действие IV" data-bookmark-scene="Явление 12. Берли выхватывает приговор"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Не успевает Дэвисон опомниться, как появляется Берли. Увидев подпись королевы, казначей не слушает робких сомнений секретаря, решительным движением выхватывает пергамент из его рук и стремительно уходит в ночь, чтобы приговор стал необратимым.
+            </p>
+          </div>
+        </section>
+
+        <aside class="act-footnotes" aria-label="Примечания к четвёртому действию">
+          <h2>Примечания к действию четвёртому</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="footnote-list__num">1</span><span class="footnote-list__body">Этот эпизод почти точно следует историческим свидетельствам: 1 февраля 1587 года Елизавета подписала приговор и передала его Дэвисону без ясной инструкции, заранее готовя возможность снять с себя личную ответственность.</span></li>
+          </ol>
+        </aside>
+
+        <nav class="pager" aria-label="Переход между действиями">
+          <a href="act-3.html" class="pager-link">
+            <span class="pager-link__dir">← Предыдущее</span>
+            <span class="pager-link__title">Действие третье</span>
+          </a>
+          <a href="act-5.html" class="pager-link pager-link--next">
+            <span class="pager-link__dir">Далее →</span>
+            <span class="pager-link__title">Действие пятое</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Действие четвёртое</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="notes.html">Примечания</a>
+          <a href="search.html">Поиск</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

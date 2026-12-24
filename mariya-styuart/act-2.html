@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Действие второе — Мария Стюарт</title>
+    <meta name="description" content="Действие второе трагедии Фридриха Шиллера «Мария Стюарт»: Вестминстерский дворец, явления I–IX." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+        var f = localStorage.getItem("ms_font_family");
+        if (f) document.documentElement.setAttribute("data-font", f);
+        var fs = localStorage.getItem("ms_font_size");
+        if (fs) document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="act" data-act-id="act-2" data-act-title="Действие второе" data-act-url="act-2.html">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link" aria-current="page">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+      <div class="reader-toolbar__inner">
+        <div class="reader-toolbar__group">
+          <button type="button" class="tool-btn toc-mobile-trigger" data-toggle-toc aria-expanded="false">Оглавление</button>
+          <span class="reader-toolbar__label">Шрифт</span>
+          <button type="button" class="tool-btn" data-font-step="-1" aria-label="Уменьшить шрифт">A−</button>
+          <span class="font-size-readout" data-font-size-readout>18px</span>
+          <button type="button" class="tool-btn" data-font-step="1" aria-label="Увеличить шрифт">A+</button>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Гарнитура">
+            <button type="button" class="tool-btn" data-set-font="serif">Lora</button>
+            <button type="button" class="tool-btn" data-set-font="ptserif">PT Serif</button>
+            <button type="button" class="tool-btn" data-set-font="sans">Без засечек</button>
+          </div>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Ширина колонки">
+            <button type="button" class="tool-btn" data-set-width="narrow">Узко</button>
+            <button type="button" class="tool-btn" data-set-width="normal">Обычно</button>
+            <button type="button" class="tool-btn" data-set-width="wide">Широко</button>
+          </div>
+        </div>
+        <div class="reader-toolbar__group">
+          <div class="segmented" role="group" aria-label="Тема чтения">
+            <button type="button" class="tool-btn" data-set-theme="paper">Бумага</button>
+            <button type="button" class="tool-btn" data-set-theme="sepia">Сепия</button>
+            <button type="button" class="tool-btn" data-set-theme="night">Ночь</button>
+          </div>
+          <button type="button" class="tool-btn" data-toggle-focus>Фокус</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reader-layout">
+      <aside class="reader-sidebar" aria-label="Оглавление">
+        <p class="toc-heading">Все действия</p>
+        <nav class="toc-acts">
+          <a href="act-1.html" class="toc-act-link"><span>I. Фотерингей</span><span class="tabular">8</span></a>
+          <a href="act-2.html" class="toc-act-link is-current"><span>II. Вестминстер</span><span class="tabular">9</span></a>
+          <a href="act-3.html" class="toc-act-link"><span>III. Парк</span><span class="tabular">8</span></a>
+          <a href="act-4.html" class="toc-act-link"><span>IV. Вестминстер</span><span class="tabular">12</span></a>
+          <a href="act-5.html" class="toc-act-link"><span>V. Финал</span><span class="tabular">15</span></a>
+        </nav>
+        <p class="toc-heading">Явления действия II</p>
+        <nav class="toc-scenes">
+          <a href="#scene-1" class="toc-scene-link">1. Сватовство Франции</a>
+          <a href="#scene-2" class="toc-scene-link">2. Аудиенция послов</a>
+          <a href="#scene-3" class="toc-scene-link">3. Спор советников о казни</a>
+          <a href="#scene-4" class="toc-scene-link">4. Письмо узницы</a>
+          <a href="#scene-5" class="toc-scene-link">5. Двусмысленное поручение</a>
+          <a href="#scene-6" class="toc-scene-link">6. Разгадка Мортимера</a>
+          <a href="#scene-7" class="toc-scene-link">7. Тревоги Лейстера</a>
+          <a href="#scene-8" class="toc-scene-link">8. Союз двух противников</a>
+          <a href="#scene-9" class="toc-scene-link">9. План встречи в Фотерингее</a>
+        </nav>
+      </aside>
+
+      <article class="reader-article">
+        <header class="act-header">
+          <div class="meta-line"><span>Фридрих Шиллер</span><span class="meta-sep">·</span><span>Мария Стюарт</span><span class="meta-sep">·</span><span>9 явлений</span></div>
+          <h1 class="act-title">Действие второе</h1>
+          <p class="act-setting">Лондон. Вестминстерский дворец. Зал королевского совета и приёмов.</p>
+        </header>
+
+        <figure class="act-figure">
+          <div class="act-figure__frame">
+            <img src="src/assets/images/westminster_hall_1798126651358.jpg" alt="Дубовый зал совета в Вестминстерском дворце: косые лучи света из высоких окон падают на свитки и сургучную печать" referrerpolicy="no-referrer" />
+          </div>
+          <figcaption class="plate-caption">Зал совета в Вестминстерском дворце, где решается судьба шотландской королевы.</figcaption>
+        </figure>
+
+        <section class="scene-block" id="scene-1">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 1. Сватовство Франции</h2>
+              <p class="scene-cast">Граф Кент, графы Обепин и Бельевр</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-1" data-bookmark-url="act-2.html#scene-1" data-bookmark-act="Действие II" data-bookmark-scene="Явление 1. Сватовство Франции"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="drop-cap">
+              После сумрака Фотерингея перед читателем открывается парадный блеск Лондона. Двор празднует рыцарские турниры в честь прибытия французского посольства, сватающего за королеву Елизавету герцога Анжуйского<button type="button" class="note-ref" data-note-num="1" data-note-target="fn-1">1</button>.
+            </p>
+            <p>
+              Граф Кент в беседе с послами Обепином и Бельевром сдержанно подчёркивает, что Англия ценит союз с Францией, однако никогда не поступится своей верой и независимостью престола.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-2">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 2. Аудиенция французских послов</h2>
+              <p class="scene-cast">Елизавета, Бельевр, Обепин, Лейстер, Берли, Шрусбери</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-2" data-bookmark-url="act-2.html#scene-2" data-bookmark-act="Действие II" data-bookmark-scene="Явление 2. Аудиенция послов"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="stage-dir">Елизавета входит в сопровождении совета. Она держится величественно и осторожно.</p>
+            <p>
+              Королева принимает символическое обручальное кольцо от имени герцога Анжуйского, но тонко даёт понять, что не спешит связывать себя браком: народ Англии желает видеть её свободной от чужой воли. Когда же Бельевр мягко просит о милосердии к Марии Стюарт, лицо Елизаветы холодеет: она велит не вмешиваться в суверенное правосудие Англии.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-3">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 3. Спор советников о казни</h2>
+              <p class="scene-cast">Елизавета, Лейстер, Берли, Шрусбери</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-3" data-bookmark-url="act-2.html#scene-3" data-bookmark-act="Действие II" data-bookmark-scene="Явление 3. Спор советников о казни"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Послы уходят, и начинается решающее столкновение двух политических правд. Берли без колебаний требует немедленной казни; старый граф Шрусбери защищает человечность и честь короны.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Берли.</span> Государство не измеряется жалостью: одна оставленная искра зажжёт весь остров новой междоусобицей. Пока дышит Мария Стюарт, трон Елизаветы стоит над пороховым погребом.</p>
+              <p class="speech"><span class="speaker">Шрусбери.</span> Страх — плохой советчик, государыня. Сын убитой королевы вырастет с жаждой мести, Европа содрогнётся от казни помазанницы, а ваше собственное имя навсегда потемнеет.</p>
+              <p class="speech"><span class="speaker">Лейстер.</span> Казнь опасна поспешностью. Пусть Мария живёт под стражей, лишённая наследственных прав: мёртвая мученица опаснее живой пленницы.</p>
+            </div>
+            <p>
+              Елизавета выслушивает всех, не открывая подлинного решения. Ей нужна не только безопасность государства, но и безупречная видимость милосердия перед миром.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-4">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 4. Письмо узницы и голос Мортимера</h2>
+              <p class="scene-cast">Елизавета, Лейстер, Берли, Шрусбери, Полет, Мортимер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-4" data-bookmark-url="act-2.html#scene-4" data-bookmark-act="Действие II" data-bookmark-scene="Явление 4. Письмо узницы"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Полет прибывает из Фотерингея и подаёт королеве письмо Марии. Елизавета читает просьбу о личной встрече, и в глазах её на миг мелькает смятение: Шрусбери замечает в ней живую жалость и умоляет проявить великодушие.
+            </p>
+            <p>
+              Берли тут же остужает этот порыв, называя письмо новой уловкой. Елизавета отпускает советников, но кивает молодому Мортимеру, прося его остаться с ней наедине.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-5">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 5. Двусмысленное поручение</h2>
+              <p class="scene-cast">Елизавета, Мортимер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-5" data-bookmark-url="act-2.html#scene-5" data-bookmark-act="Действие II" data-bookmark-scene="Явление 5. Двусмысленное поручение"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              С редким психологическим мастерством Шиллер раскрывает двойную игру Елизаветы. Она не произносит слова «убийство», но вздыхает о тяжкой ноше власти, о страхе перед заговорами и о том, как благодарна была бы верному другу, который «тихо уберёт с пути» бессонницу королевы<button type="button" class="note-ref" data-note-num="2" data-note-target="fn-2">2</button>.
+            </p>
+            <p>
+              Мортимер с совершенным притворством склоняет голову и клянётся исполнить всё, что принесёт мир душе государыни. Елизавета уверена, что нашла послушное орудие.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-6">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 6. Разгадка Мортимера</h2>
+              <p class="scene-cast">Мортимер, Амиас Полет</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-6" data-bookmark-url="act-2.html#scene-6" data-bookmark-act="Действие II" data-bookmark-scene="Явление 6. Разгадка Мортимера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Полет застаёт племянника задумчивым после беседы с королевой и сухо предостерегает его: милости государей скоротечны, а цена за них порой оказывается потерей чести. Мортимер лишь загадочно улыбается — он уже знает, как обмануть обманщицу.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-7">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 7. Тревоги и расчёт Лейстера</h2>
+              <p class="scene-cast">Граф Лейстер, Амиас Полет, Мортимер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-7" data-bookmark-url="act-2.html#scene-7" data-bookmark-act="Действие II" data-bookmark-scene="Явление 7. Тревоги Лейстера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Появляется граф Лейстер, встревоженный тем, что Мортимер так долго задержался у королевы. Едва Полет отходит в сторону, оба понимают, что каждый из них носит при себе тайну, способную погубить другого.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-8">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 8. Союз двух противников</h2>
+              <p class="scene-cast">Мортимер, граф Лейстер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-8" data-bookmark-url="act-2.html#scene-8" data-bookmark-act="Действие II" data-bookmark-scene="Явление 8. Союз двух противников"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Мортимер вручает Лейстеру письмо и портрет Марии Стюарт. Фаворит Елизаветы теряет придворную холодность: он признаётся, что устал от капризного деспотизма английской королевы и мечтает видеть на престоле Марию — и себя рядом с ней.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Мортимер.</span> Тогда решайтесь! Двенадцать мечей ждут только вашего слова, чтобы выломать ворота Фотерингея.</p>
+              <p class="speech"><span class="speaker">Лейстер.</span> Безумец! Открытый бунт погубит и её, и меня. Нет — Елизавета должна сама поехать в Фотерингей и увидеть соперницу. Искусство двора сильнее меча.</p>
+            </div>
+            <p>
+              Различие двух характеров раскрывается полностью: фанатичная отвага сталкивается с осторожным тщеславием.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-9">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 9. План встречи в Фотерингее</h2>
+              <p class="scene-cast">Елизавета, граф Лейстер, Берли, Шрусбери</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-2-scene-9" data-bookmark-url="act-2.html#scene-9" data-bookmark-act="Действие II" data-bookmark-scene="Явление 9. План встречи в Фотерингее"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Лейстер искусно играет на самой уязвимой струне Елизаветы — её женском самолюбии. Он уверяет королеву, что молва о красоте Марии преувеличена, и что достаточно одной случайной встречи во время охоты, чтобы величие английской владычицы окончательно затмило поверженную узницу.
+            </p>
+            <p>
+              Несмотря на тревожные возражения Шрусбери, Елизавета принимает роковой план. Королевский поезд направляется к парку Фотерингея.
+            </p>
+          </div>
+        </section>
+
+        <aside class="act-footnotes" aria-label="Примечания ко второму действию">
+          <h2>Примечания ко второму действию</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="footnote-list__num">1</span><span class="footnote-list__body">Исторически переговоры о браке Елизаветы с Франсуа, герцогом Анжуйским, завершились раньше 1587 года (сам герцог умер в 1584 г.). Шиллер возвращает этот эпизод, чтобы подчеркнуть дипломатическую изоляцию двора.</span></li>
+            <li id="fn-2"><span class="footnote-list__num">2</span><span class="footnote-list__body">В действительности Елизавета направляла сэру Амиасу Полету завуалированное письмо с похожим намёком, на что Полет ответил твёрдым отказом, сохранившимся в архивах.</span></li>
+          </ol>
+        </aside>
+
+        <nav class="pager" aria-label="Переход между действиями">
+          <a href="act-1.html" class="pager-link">
+            <span class="pager-link__dir">← Предыдущее</span>
+            <span class="pager-link__title">Действие первое</span>
+          </a>
+          <a href="act-3.html" class="pager-link pager-link--next">
+            <span class="pager-link__dir">Далее →</span>
+            <span class="pager-link__title">Действие третье</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Действие второе</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="notes.html">Примечания</a>
+          <a href="search.html">Поиск</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

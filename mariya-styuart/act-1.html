@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Действие первое — Мария Стюарт</title>
+    <meta name="description" content="Действие первое трагедии Фридриха Шиллера «Мария Стюарт»: замок в Фотерингее, явления I–VIII." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+        var f = localStorage.getItem("ms_font_family");
+        if (f) document.documentElement.setAttribute("data-font", f);
+        var fs = localStorage.getItem("ms_font_size");
+        if (fs) document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="act" data-act-id="act-1" data-act-title="Действие первое" data-act-url="act-1.html">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link" aria-current="page">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <div class="reader-toolbar" role="region" aria-label="Настройки чтения">
+      <div class="reader-toolbar__inner">
+        <div class="reader-toolbar__group">
+          <button type="button" class="tool-btn toc-mobile-trigger" data-toggle-toc aria-expanded="false">Оглавление</button>
+          <span class="reader-toolbar__label">Шрифт</span>
+          <button type="button" class="tool-btn" data-font-step="-1" aria-label="Уменьшить шрифт">A−</button>
+          <span class="font-size-readout" data-font-size-readout>18px</span>
+          <button type="button" class="tool-btn" data-font-step="1" aria-label="Увеличить шрифт">A+</button>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Гарнитура">
+            <button type="button" class="tool-btn" data-set-font="serif">Lora</button>
+            <button type="button" class="tool-btn" data-set-font="ptserif">PT Serif</button>
+            <button type="button" class="tool-btn" data-set-font="sans">Без засечек</button>
+          </div>
+          <span class="tool-divider reader-toolbar__secondary"></span>
+          <div class="segmented reader-toolbar__secondary" role="group" aria-label="Ширина колонки">
+            <button type="button" class="tool-btn" data-set-width="narrow">Узко</button>
+            <button type="button" class="tool-btn" data-set-width="normal">Обычно</button>
+            <button type="button" class="tool-btn" data-set-width="wide">Широко</button>
+          </div>
+        </div>
+        <div class="reader-toolbar__group">
+          <div class="segmented" role="group" aria-label="Тема чтения">
+            <button type="button" class="tool-btn" data-set-theme="paper">Бумага</button>
+            <button type="button" class="tool-btn" data-set-theme="sepia">Сепия</button>
+            <button type="button" class="tool-btn" data-set-theme="night">Ночь</button>
+          </div>
+          <button type="button" class="tool-btn" data-toggle-focus>Фокус</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reader-layout">
+      <aside class="reader-sidebar" aria-label="Оглавление">
+        <p class="toc-heading">Все действия</p>
+        <nav class="toc-acts">
+          <a href="act-1.html" class="toc-act-link is-current"><span>I. Фотерингей</span><span class="tabular">8</span></a>
+          <a href="act-2.html" class="toc-act-link"><span>II. Вестминстер</span><span class="tabular">9</span></a>
+          <a href="act-3.html" class="toc-act-link"><span>III. Парк</span><span class="tabular">8</span></a>
+          <a href="act-4.html" class="toc-act-link"><span>IV. Вестминстер</span><span class="tabular">12</span></a>
+          <a href="act-5.html" class="toc-act-link"><span>V. Финал</span><span class="tabular">15</span></a>
+        </nav>
+        <p class="toc-heading">Явления действия I</p>
+        <nav class="toc-scenes">
+          <a href="#scene-1" class="toc-scene-link">1. Обыск в покоях узницы</a>
+          <a href="#scene-2" class="toc-scene-link">2. Вход королевы Марии</a>
+          <a href="#scene-3" class="toc-scene-link">3. Мортимер при дворе узницы</a>
+          <a href="#scene-4" class="toc-scene-link">4. Признание в прошлой вине</a>
+          <a href="#scene-5" class="toc-scene-link">5. Известие от Мортимера</a>
+          <a href="#scene-6" class="toc-scene-link">6. Тайное письмо Лейстеру</a>
+          <a href="#scene-7" class="toc-scene-link">7. Лорд Берли объявляет приговор</a>
+          <a href="#scene-8" class="toc-scene-link">8. Государственная необходимость</a>
+        </nav>
+      </aside>
+
+      <article class="reader-article">
+        <header class="act-header">
+          <div class="meta-line"><span>Фридрих Шиллер</span><span class="meta-sep">·</span><span>Мария Стюарт</span><span class="meta-sep">·</span><span>8 явлений</span></div>
+          <h1 class="act-title">Действие первое</h1>
+          <p class="act-setting">Замок в Фотерингее. Комната в апартаментах шотландской королевы.</p>
+        </header>
+
+        <figure class="act-figure">
+          <div class="act-figure__frame act-figure__frame--crop-frame">
+            <img src="src/assets/images/fotheringhay_castle_1798126653368.jpg" alt="Каменный замок Фотерингей над туманной рекой в сумерках, с одиноким огоньком в башенном окне" referrerpolicy="no-referrer" />
+          </div>
+          <figcaption class="plate-caption">Замок Фотерингей на закате. Здесь Мария Стюарт провела последние месяцы жизни.</figcaption>
+        </figure>
+
+        <div class="edition-note">
+          Полное сценическое изложение всех явлений действия с сохранением расстановки характеров, хода споров и ключевых реплик оригинала 1800 года. Цифры в тексте открывают исторические примечания.
+        </div>
+
+        <section class="scene-block" id="scene-1">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 1. Обыск в покоях узницы</h2>
+              <p class="scene-cast">Анна Кеннеди, Амиас Полет, Дреджен Друри</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-1" data-bookmark-url="act-1.html#scene-1" data-bookmark-act="Действие I" data-bookmark-scene="Явление 1. Обыск в покоях узницы"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="drop-cap">
+              Утро в замке Фотерингей<button type="button" class="note-ref" data-note-num="1" data-note-target="fn-1">1</button> начинается с резкого стука железа: главный страж Марии Стюарт сэр Амиас Полет и его помощник Друри взламывают шкатулку в покоях королевы. Старая кормилица Анна Кеннеди тщетно встаёт между ними и вещами своей госпожи.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Кеннеди.</span> Какое право вы имеете ломать последний замок, за которым королева хранит письма и память о родных? Это насилие, недостойное английского рыцаря!</p>
+              <p class="speech"><span class="speaker">Полет.</span> Мой долг — не давать мятежу гнездиться в этих стенах. Посмотрите, что прячут под бархатом: тайные списки, французские депеши, диадемы, с помощью которых покупают измены!</p>
+              <p class="speech"><span class="speaker">Кеннеди.</span> Если у неё отняли свободу и трон, оставьте хотя бы право дышать и молиться. Вся её вина в том, что она доверилась слову вашей королевы.</p>
+            </div>
+            <p class="stage-dir">Полет забирает бумаги и шкатулку. Друри уносит их из комнаты.</p>
+            <p>
+              Кеннеди с горькой тревогой предупреждает, что Мария скоро выйдет из спальни, а её гордость не вынесет нового унижения. Полет остаётся непреклонен: пока за морем готовятся заговоры во имя шотландской королевы, в Фотерингее не будет ни жалости, ни послаблений.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-2">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 2. Вход королевы Марии</h2>
+              <p class="scene-cast">Мария Стюарт, Анна Кеннеди, Амиас Полет</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-2" data-bookmark-url="act-1.html#scene-2" data-bookmark-act="Действие I" data-bookmark-scene="Явление 2. Вход королевы Марии"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="stage-dir">Входит Мария в скромном тёмном платье, держа в руках крест и покрывало; на лице её — след долгих страданий, но осанка царственна.</p>
+            <p>
+              Увидев вскрытую шкатулку, Мария подавляет первую вспышку гнева. Она напоминает Полету о своём сане, однако просит лишь о самом малом: вернуть ей церковные принадлежности и позволить написать письмо Елизавете.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Мария.</span> Я устала спорить с решётками, сэр Амиас. Отберите драгоценности — они больше не нужны узнице. Но прошу об одном: доставьте сестре моей Елизавете мою просьбу о личной встрече.</p>
+              <p class="speech"><span class="speaker">Полет.</span> Приговор лордов уже рассмотрен в Лондоне, миледи. Я передам письмо, но не смейте ждать от него милости, если сердце ваше не отречётся от притязаний на корону Англии.</p>
+            </div>
+            <p>
+              Прежде чем выйти, Мария просит простить ей прежние резкости, но твёрдо напоминает, что её судят за веру и чужие замыслы, а не за дела, доказанные перед равными ей судьями.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-3">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 3. Мортимер при дворе узницы</h2>
+              <p class="scene-cast">Мария Стюарт, Анна Кеннеди, Мортимер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-3" data-bookmark-url="act-1.html#scene-3" data-bookmark-act="Действие I" data-bookmark-scene="Явление 3. Мортимер при дворе узницы"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Возвращается Полет, а с ним его молодой племянник Мортимер, недавно приехавший из долгого странствия по Франции и Италии. Наружно юноша держится подчеркнуто сухо, отворачивается от взгляда пленницы и почти не отвечает на её мягкое приветствие.
+            </p>
+            <p>
+              Мария с болью замечает, что даже молодость при этом дворе учится жестокости и ненависти. Едва Мортимер выходит вслед за дядей, королева в отчаянии опускается в кресло: надеяться в стенах Фотерингея, кажется, больше не на кого.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-4">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 4. Признание в прошлой вине</h2>
+              <p class="scene-cast">Мария Стюарт, Анна Кеннеди</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-4" data-bookmark-url="act-1.html#scene-4" data-bookmark-act="Действие I" data-bookmark-scene="Явление 4. Признание в прошлой вине"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Оставшись вдвоём с Кеннеди, Мария вдруг вспоминает, какой нынче день: годовщина ночного взрыва в Кирк-о’Филде<button type="button" class="note-ref" data-note-num="2" data-note-target="fn-2">2</button>, когда погиб её второй муж, лорд Генри Дарнли. Тень прошлого встаёт перед ней страшнее любых стражников.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Мария.</span> Не утешай меня, Анна! Я не знала рук убийц, но я позволила ненависти и страсти ослепить себя. Кровь Дарнли снова зовёт отмщение с неба, и ныне я плачу за грехи юности своей жизнью.</p>
+              <p class="speech"><span class="speaker">Кеннеди.</span> Вы были обмануты дерзким Ботвеллом и окружены изменой. Столько лет слез, заточения и молитвы давно смыли тот давний мрак!</p>
+            </div>
+            <p>
+              Шиллер сразу ставит Марию выше простой невинной жертвы: она признаёт человеческую вину перед совестью, но отрицает право английского суда казнить её по политическому обвинению.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-5">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 5. Известие от Мортимера</h2>
+              <p class="scene-cast">Мария Стюарт, Анна Кеннеди, Мортимер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-5" data-bookmark-url="act-1.html#scene-5" data-bookmark-act="Действие I" data-bookmark-scene="Явление 5. Известие от Мортимера"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="stage-dir">Мортимер возвращается один, убеждается, что двери заперты, и бросается к ногам Марии.</p>
+            <p>
+              Холодный страж мгновенно сбрасывает маску. Юноша рассказывает, как в Риме отрёкся от сурового пуританства своего дома, как был потрясён торжеством католической красоты, а затем в Реймсе, у дяди Марии кардинала Лотарингского<button type="button" class="note-ref" data-note-num="3" data-note-target="fn-3">3</button>, увидел её портрет и услышал историю её страданий.
+            </p>
+            <blockquote class="verse-quote">
+              «Твой облик был для меня светом среди мрака.<br />
+              Я поклялся вырвать узницу из каменного плена —<br />
+              двенадцать верных рыцарей уже связали себя клятвой».
+              <cite>Переложение речи Мортимера</cite>
+            </blockquote>
+            <p>
+              Он сообщает Марии страшную тайну: парламент и суд уже утвердили смертный приговор, и остаётся лишь подпись Елизаветы. Времени нет — спасение возможно только смелым ночным ударом.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-6">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 6. Тайное письмо Лейстеру</h2>
+              <p class="scene-cast">Мария Стюарт, Анна Кеннеди, Мортимер</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-6" data-bookmark-url="act-1.html#scene-6" data-bookmark-act="Действие I" data-bookmark-scene="Явление 6. Тайное письмо Лейстеру"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Мария пугается безумной решимости юноши и просит его не проливать невинную кровь. Вместо заговора она указывает ему на человека, который, по её вере, один способен спасти её законным путём при дворе Елизаветы, — на графа Лейстера.
+            </p>
+            <p>
+              Она передаёт Мортимеру своё запечатанное письмо и миниатюрный портрет для Лейстера. Мортимер с горьким удивлением подчиняется: ему тяжело слышать, что спасительницей королевы должна стать рука придворного любимца, но он обещает исполнить поручение.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-7">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 7. Лорд Берли объявляет приговор</h2>
+              <p class="scene-cast">Мария Стюарт, лорд Берли, Амиас Полет, Анна Кеннеди</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-7" data-bookmark-url="act-1.html#scene-7" data-bookmark-act="Действие I" data-bookmark-scene="Явление 7. Лорд Берли объявляет приговор"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p class="stage-dir">Входит великий лорд-казначей Уильям Сесиль, барон Берли, в строгом государственном облачении с пергаментом в руках.</p>
+            <p>
+              Берли зачитывает решение суда сорока двух пэров<button type="button" class="note-ref" data-note-num="4" data-note-target="fn-4">4</button>: опираясь на Акт о безопасности 1584 года и перехваченные письма, комиссия признаёт Марию виновной в заговоре и приговаривает к смерти.
+            </p>
+            <div class="dialogue">
+              <p class="speech"><span class="speaker">Мария.</span> Где свидетели, которых вы обязаны были поставить лицом к лицу со мной? Почему мои письма переписывали без моей печати? Вы назвали судом политическую расправу: моя кровь в вашей власти, милорд, но суд над венчанной королевой вправе вершить лишь равный ей.</p>
+              <p class="speech"><span class="speaker">Берли.</span> Не личная злоба, а спасение Англии и её веры диктуют это решение. Пока вы дышите, мятеж не утихнет.</p>
+            </div>
+            <p>
+              Спор двух сильных умов завершается без уступок. Мария провожает казначея словами, что справедливость не умирает от страха перед топором.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene-block" id="scene-8">
+          <div class="scene-head">
+            <div>
+              <h2 class="scene-heading">Явление 8. Государственная необходимость</h2>
+              <p class="scene-cast">Лорд Берли, Амиас Полет</p>
+            </div>
+            <button type="button" class="bookmark-btn" data-bookmark-key="act-1-scene-8" data-bookmark-url="act-1.html#scene-8" data-bookmark-act="Действие I" data-bookmark-scene="Явление 8. Государственная необходимость"><span class="bookmark-label">В закладки</span></button>
+          </div>
+          <div class="scene-prose">
+            <p>
+              Выйдя из покоев узницы, Берли задерживается наедине с Полетом. Казначей знает, что Елизавета боится громкого скандала перед Европой, и осторожно намекает старому стражу: не легче ли было бы, если бы болезнь или тайная рука избавили Англию от опасной пленницы прежде, чем королеве придётся брать перо?
+            </p>
+            <blockquote class="verse-quote">
+              «Охранять узницу велела мне королева;<br />
+              стать тайным палачом не прикажет мне никто под солнцем».
+              <cite>Амиас Полет — ответ казначею</cite>
+            </blockquote>
+            <p>
+              Полет с суровым достоинством отвергает бесчестный замысел, и Берли удаляется с холодным пониманием: Елизавете всё же придётся самой взять на себя ответственность за смертный приговор.
+            </p>
+          </div>
+        </section>
+
+        <aside class="act-footnotes" aria-label="Примечания к первому действию">
+          <h2>Примечания к действию первому</h2>
+          <ol class="footnote-list">
+            <li id="fn-1"><span class="footnote-list__num">1</span><span class="footnote-list__body">Замок Фотерингей в графстве Нортгемптоншир — последняя темница Марии Стюарт (с осени 1586 года по февраль 1587 года).</span></li>
+            <li id="fn-2"><span class="footnote-list__num">2</span><span class="footnote-list__body">Взрыв в доме Кирк-о’Филд близ Эдинбурга произошёл в ночь на 10 февраля 1567 года. Гибель лорда Дарнли стала главной моральной тенью в биографии королевы.</span></li>
+            <li id="fn-3"><span class="footnote-list__num">3</span><span class="footnote-list__body">Кардинал Шарль Лотарингский (дом Гизов) был родным дядей Марии со стороны матери и одним из вождей католической партии во Франции.</span></li>
+            <li id="fn-4"><span class="footnote-list__num">4</span><span class="footnote-list__body">Судебная комиссия из знатнейших пэров Англии судила Марию на основании Акта о безопасности 1584 года, вводившего ответственность даже за заговоры, предпринятые другими лицами в её пользу.</span></li>
+          </ol>
+        </aside>
+
+        <nav class="pager" aria-label="Переход между действиями">
+          <a href="index.html" class="pager-link">
+            <span class="pager-link__dir">← Назад</span>
+            <span class="pager-link__title">Содержание издания</span>
+          </a>
+          <a href="act-2.html" class="pager-link pager-link--next">
+            <span class="pager-link__dir">Далее →</span>
+            <span class="pager-link__title">Действие второе</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Действие первое</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="notes.html">Примечания</a>
+          <a href="search.html">Поиск</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

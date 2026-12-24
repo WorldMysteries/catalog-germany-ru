@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мария Стюарт — Фридрих Шиллер</title>
+    <meta name="description" content="Интерактивное литературно-архивное издание трагедии Фридриха Шиллера «Мария Стюарт»: пять действий, пятьдесят два явления, действующие лица, хронология эпохи, исторический комментарий, поиск и личные закладки читателя." />
+    <meta property="og:title" content="Мария Стюарт — Фридрих Шиллер" />
+    <meta property="og:description" content="Полное читательское издание трагедии в пяти действиях с примечаниями, справочником персонажей, хронологией и поиском." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+        var f = localStorage.getItem("ms_font_family");
+        if (f) document.documentElement.setAttribute("data-font", f);
+        var fs = localStorage.getItem("ms_font_size");
+        if (fs) document.documentElement.style.setProperty("--reader-font-size", fs + "px");
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="index">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#contents" class="site-nav__link" aria-current="page">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <main>
+      <div class="container">
+        <section class="hero-grid">
+          <div class="hero-copy">
+            <div>
+              <div class="meta-line">
+                <span>Литературно-архивное издание</span>
+                <span class="meta-sep">·</span>
+                <span>Трагедия в пяти действиях</span>
+                <span class="meta-sep">·</span>
+                <span class="tabular">1800</span>
+              </div>
+              <h1 class="hero-title">Мария Стюарт</h1>
+              <p class="hero-author">Фридрих Шиллер</p>
+              <p class="hero-summary">
+                За три дня до казни в английском замке Фотерингей сталкиваются две королевы — пленница Мария Стюарт и правящая Елизавета Тюдор. За стенами Вестминстера и в тишине парка сплетаются государственная необходимость, тайные клятвы, придворное коварство и последний выбор человеческой совести.
+              </p>
+            </div>
+            <div>
+              <div class="hero-actions">
+                <a href="act-1.html" class="btn btn--primary">Начать чтение</a>
+                <a href="characters.html" class="btn">Действующие лица</a>
+                <a href="history-vs-drama.html" class="btn btn--ghost">История и замысел</a>
+              </div>
+              <div style="margin-top:20px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                <span style="font-size:0.78rem;color:var(--text-muted);">Оформление:</span>
+                <div class="segmented" role="group" aria-label="Тема чтения">
+                  <button type="button" class="tool-btn" data-set-theme="paper">Бумага</button>
+                  <button type="button" class="tool-btn" data-set-theme="sepia">Сепия</button>
+                  <button type="button" class="tool-btn" data-set-theme="night">Ночь</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-plate">
+            <div class="hero-plate__frame">
+              <img src="src/assets/images/hero_maria_stuart_1798126651156.jpg" alt="Покой узницы в замке Фотерингей: высокое стрельчатое окно, стол с запечатанным письмом, чётками и чёрной бархатной шалью" referrerpolicy="no-referrer" />
+            </div>
+            <figcaption class="plate-caption">Ил. 1. Покой узницы в замке Фотерингей. Свободная живописная реконструкция к первому действию трагедии.</figcaption>
+          </figure>
+        </section>
+
+        <dl class="dossier-strip">
+          <div class="dossier-item">
+            <dt>Время действия</dt>
+            <dd>Февраль 1587</dd>
+          </div>
+          <div class="dossier-item">
+            <dt>Состав трагедии</dt>
+            <dd>5 действий · 52 явления</dd>
+          </div>
+          <div class="dossier-item">
+            <dt>Первая постановка</dt>
+            <dd>Веймар, 14 июня 1800</dd>
+          </div>
+          <div class="dossier-item">
+            <dt>Оригинальный размер</dt>
+            <dd>Пятистопный белый ямб</dd>
+          </div>
+        </dl>
+
+        <aside class="resume-banner" id="resume-banner" aria-label="Продолжить чтение">
+          <div>
+            <div class="resume-banner__label" id="resume-meta">Вы остановились</div>
+            <p class="resume-banner__title" id="resume-title">Действие первое</p>
+          </div>
+          <a href="act-1.html" class="btn btn--primary" id="resume-link">Продолжить чтение</a>
+        </aside>
+
+        <section class="section-block" id="contents">
+          <h2 class="section-heading">Содержание трагедии</h2>
+          <p class="section-lead">Каждое действие открывается отдельной страницей с оглавлением по явлениям, настройкой шрифта и темы, всплывающими историческими примечаниями и сохранением закладок.</p>
+
+          <div class="acts-list">
+            <a class="act-row" href="act-1.html">
+              <span class="act-row__num">I</span>
+              <div>
+                <h3 class="act-row__title">Действие первое</h3>
+                <div class="act-row__setting">Замок в Фотерингее</div>
+              </div>
+              <p class="act-row__summary">Обыск покоев узницы, приезд тайного сторонника Мортимера, раскаяние в прошлой вине и объявление смертного приговора лордом Берли.</p>
+              <div class="act-row__meta">8 явлений<span data-act-progress="act-1"></span></div>
+            </a>
+
+            <a class="act-row" href="act-2.html">
+              <span class="act-row__num">II</span>
+              <div>
+                <h3 class="act-row__title">Действие второе</h3>
+                <div class="act-row__setting">Вестминстерский дворец</div>
+              </div>
+              <p class="act-row__summary">Французское свадебное посольство, спор Берли и Шрусбери о судьбе Марии, тайное поручение Мортимеру и хитроумный замысел графа Лейстера.</p>
+              <div class="act-row__meta">9 явлений<span data-act-progress="act-2"></span></div>
+            </a>
+
+            <a class="act-row" href="act-3.html">
+              <span class="act-row__num">III</span>
+              <div>
+                <h3 class="act-row__title">Действие третье</h3>
+                <div class="act-row__setting">Парк в Фотерингее</div>
+              </div>
+              <p class="act-row__summary">Глоток вольного воздуха, роковое свидание двух королев, отчаянная вспышка Мортимера и весть о покушении на Елизавету.</p>
+              <div class="act-row__meta">8 явлений<span data-act-progress="act-3"></span></div>
+            </a>
+
+            <a class="act-row" href="act-4.html">
+              <span class="act-row__num">IV</span>
+              <div>
+                <h3 class="act-row__title">Действие четвёртое</h3>
+                <div class="act-row__setting">Вестминстерский дворец</div>
+              </div>
+              <p class="act-row__summary">Разрыв с Францией, разоблачение переписки, гибель Мортимера, подпись Елизаветы под смертным приговором и колебания секретаря Дэвисона.</p>
+              <div class="act-row__meta">12 явлений<span data-act-progress="act-4"></span></div>
+            </a>
+
+            <a class="act-row" href="act-5.html">
+              <span class="act-row__num">V</span>
+              <div>
+                <h3 class="act-row__title">Действие пятое</h3>
+                <div class="act-row__setting">Замок в Фотерингее и Вестминстер</div>
+              </div>
+              <p class="act-row__summary">Прощание Марии со слугами, тайная исповедь перед Мельвилем, путь на эшафот, отставка Шрусбери и полное одиночество Елизаветы.</p>
+              <div class="act-row__meta">15 явлений<span data-act-progress="act-5"></span></div>
+            </a>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-heading">Справочные разделы издания</h2>
+          <p class="section-lead">Материалы для углублённого чтения и ориентирования в историческом контексте эпохи Тюдоров и Стюартов.</p>
+
+          <div class="companion-grid">
+            <a class="companion-card" href="characters.html">
+              <span class="companion-card__kicker">19 персонажей · фильтр по лагерям</span>
+              <h3 class="companion-card__title">Действующие лица</h3>
+              <p class="companion-card__desc">Подробные портреты героев, исторические прототипы, расстановка сил и прямые переходы к ключевым сценам.</p>
+            </a>
+
+            <a class="companion-card" href="chronology.html">
+              <span class="companion-card__kicker">1542–1800 · временная шкала</span>
+              <h3 class="companion-card__title">Хронология эпохи</h3>
+              <p class="companion-card__desc">От рождения Марии в Линлитгоу и девятнадцатилетнего плена до создания и веймарской премьеры трагедии.</p>
+            </a>
+
+            <a class="companion-card" href="history-vs-drama.html">
+              <span class="companion-card__kicker">Разбор · факты и вымысел</span>
+              <h3 class="companion-card__title">История и замысел</h3>
+              <p class="companion-card__desc">Почему встреча королев никогда не происходила в реальности, зачем Шиллер выдумал Мортимера и как изменился возраст героинь.</p>
+            </a>
+
+            <a class="companion-card" href="notes.html">
+              <span class="companion-card__kicker">Словарь · события, места, право</span>
+              <h3 class="companion-card__title">Примечания и глоссарий</h3>
+              <p class="companion-card__desc">Пояснения к заговору Бабингтона, делу Дарнли, английскому парламенту, Акту о безопасности и стихотворному размеру.</p>
+            </a>
+
+            <a class="companion-card" href="quotes.html">
+              <span class="companion-card__kicker">Антология · по героям и темам</span>
+              <h3 class="companion-card__title">Избранные реплики</h3>
+              <p class="companion-card__desc">Знаковые монологи и драматические формулы пьесы с копированием в буфер и возвратом к месту в действии.</p>
+            </a>
+
+            <a class="companion-card" href="about.html">
+              <span class="companion-card__kicker">Введение · история текста</span>
+              <h3 class="companion-card__title">О трагедии и издании</h3>
+              <p class="companion-card__desc">Как Фридрих Шиллер работал над «Марией Стюарт» в Веймаре, принцип данного драматического изложения и советы по чтению.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Справочно-читательское издание в пяти действиях</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="act-1.html">Действие I</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="history-vs-drama.html">История и замысел</a>
+          <a href="search.html">Поиск</a>
+          <a href="bookmarks.html">Закладки</a>
+          <a href="about.html">Об издании</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Примечания и словарь — Мария Стюарт</title>
+    <meta name="description" content="Исторический комментарий, словарь имён, мест, законов и понятий эпохи Тюдоров к трагедии Фридриха Шиллера «Мария Стюарт»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="notes">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link" aria-current="page">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <button type="button" class="btn btn--primary" data-open-search>Поиск</button>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <main class="page-main">
+      <div class="container">
+        <header class="page-header">
+          <div class="meta-line"><span>Словарь издания</span><span class="meta-sep">·</span><span>12 статей</span></div>
+          <h1 class="page-title">Примечания и словарь</h1>
+          <p class="page-subtitle">Пояснения к историческим событиям, местам заключения, юридическим актам и драматургическим терминам, встречающимся при чтении пьесы.</p>
+        </header>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Фильтр по разделу словаря">
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">Все статьи</button>
+            <button type="button" class="filter-tab" data-filter="events" aria-pressed="false">События</button>
+            <button type="button" class="filter-tab" data-filter="places" aria-pressed="false">Места</button>
+            <button type="button" class="filter-tab" data-filter="law" aria-pressed="false">Право и политика</button>
+            <button type="button" class="filter-tab" data-filter="poetics" aria-pressed="false">Поэтика</button>
+          </div>
+          <input type="search" id="notes-search" class="input-field" placeholder="Поиск по словарю…" aria-label="Поиск по словарю" />
+        </div>
+
+        <dl class="glossary-list">
+          <div class="glossary-item" id="fotheringhay" data-cat="places">
+            <dt>Фотерингей (Fotheringhay Castle)</dt>
+            <div class="meta-line"><span>Места</span></div>
+            <dd>Средневековый королевский замок в графстве Нортгемптоншир на берегу реки Нин. С осени 1586 года стал последним местом заточения Марии Стюарт; здесь же заседал суд пэров и 8 февраля 1587 года состоялась казнь.</dd>
+          </div>
+
+          <div class="glossary-item" id="westminster" data-cat="places">
+            <dt>Вестминстерский дворец</dt>
+            <div class="meta-line"><span>Места</span></div>
+            <dd>Историческая резиденция английских королей и место заседаний парламента на берегу Темзы. В трагедии символизирует холодную государственную власть, противостоящую тесноте фотерингейского узилища.</dd>
+          </div>
+
+          <div class="glossary-item" id="tower" data-cat="places">
+            <dt>Тауэр (Tower of London)</dt>
+            <div class="meta-line"><span>Места</span></div>
+            <dd>Древняя лондонская крепость, служившая государственной тюрьмой для опальных вельмож и политических узников. Сюда в последнем явлении Елизавета приказывает отправить секретаря Дэвисона.</dd>
+          </div>
+
+          <div class="glossary-item" id="babington" data-cat="events">
+            <dt>Заговор Бабингтона (1586)</dt>
+            <div class="meta-line"><span>События</span></div>
+            <dd>Тайный союз молодых английских католиков во главе с Энтони Бабингтоном, замысливших освободить Марию и свергнуть Елизавету. Переписка передавалась в пивных бочках и была расшифрована людьми Фрэнсиса Уолсингема.</dd>
+          </div>
+
+          <div class="glossary-item" id="kirk" data-cat="events">
+            <dt>Кирк-о’Филд и гибель Дарнли (1567)</dt>
+            <div class="meta-line"><span>События</span></div>
+            <dd>Ночью 10 февраля 1567 года в Эдинбурге взлетел на воздух загородный дом, где выздоравливал муж Марии Стюарт лорд Генри Дарнли. Его тело нашли в саду задушенным. Это преступление, так и не раскрытое до конца, предопределило падение королевы.</dd>
+          </div>
+
+          <div class="glossary-item" id="act-safety" data-cat="law">
+            <dt>Акт о безопасности (1584)</dt>
+            <div class="meta-line"><span>Право и политика</span></div>
+            <dd>Закон английского парламента, принятый для защиты Елизаветы. Он лишал прав на престол и обрекал на казнь любого, от чьего имени совершается покушение на королеву, — даже без доказанного личного приказа претендента.</dd>
+          </div>
+
+          <div class="glossary-item" id="peers" data-cat="law">
+            <dt>Суд сорока двух пэров</dt>
+            <div class="meta-line"><span>Право и политика</span></div>
+            <dd>Чрезвычайная комиссия из знатнейших лордов, судей и тайных советников Англии. Мария отрицала её полномочия: будучи иностранной помазанной королевой, она не могла считаться подданной английской короны.</dd>
+          </div>
+
+          <div class="glossary-item" id="guise" data-cat="events">
+            <dt>Дом Гизов и кардинал Лотарингский</dt>
+            <div class="meta-line"><span>События</span></div>
+            <dd>Могущественный французский род, к которому принадлежала мать Марии — Мария де Гиз. Дядя королевы, кардинал Лотарингский, покровительствовал католической партии во Франции и вдохновлял надежды сторонников Стюарт.</dd>
+          </div>
+
+          <div class="glossary-item" id="anjou" data-cat="law">
+            <dt>Герцог Анжуйский</dt>
+            <div class="meta-line"><span>Право и политика</span></div>
+            <dd>Брат французского короля, с которым Елизавета годами вела дипломатические брачные переговоры, лавируя между Францией и Испанией. В пьесе эта линия используется для показа двойной политики английского двора.</dd>
+          </div>
+
+          <div class="glossary-item" id="iamb" data-cat="poetics">
+            <dt>Пятистопный белый ямб</dt>
+            <div class="meta-line"><span>Поэтика</span></div>
+            <dd>Классический нерифмованный размер немецкой и английской трагедии («blank verse»). В «Марии Стюарт» Шиллер временами меняет его на лирические рифмованные строфы — например, в монологе Марии в парке Фотерингея.</dd>
+          </div>
+
+          <div class="glossary-item" id="analytic" data-cat="poetics">
+            <dt>Аналитическая композиция</dt>
+            <div class="meta-line"><span>Поэтика</span></div>
+            <dd>Драматургический приём, при котором решающее событие (приговор) уже состоялось до начала первого акта. На сцене раскрываются лишь последствия прошлого и последние нравственные решения героев.</dd>
+          </div>
+
+          <div class="glossary-item" id="puritan" data-cat="law">
+            <dt>Пуритане и католики</dt>
+            <div class="meta-line"><span>Право и политика</span></div>
+            <dd>Два полюса религиозного противостояния Европы XVI века. Строгий пуританин Полет олицетворяет аскетический протестантский долг, тогда как Мария и Мортимер связаны с обрядами и красотой католического мира.</dd>
+          </div>
+        </dl>
+
+        <div id="filter-empty" class="empty-state" style="display:none;margin-top:24px;">
+          <h2>Статья не найдена</h2>
+          <p>Попробуйте изменить поисковое слово или выбрать другой раздел.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Примечания и словарь</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="chronology.html">Хронология</a>
+          <a href="search.html">Поиск</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>

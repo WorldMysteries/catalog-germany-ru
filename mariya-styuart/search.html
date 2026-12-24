@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Поиск по изданию — Мария Стюарт</title>
+    <meta name="description" content="Мгновенный поиск по всем пяти действиям, явлениям, персонажам, хронологии и примечаниям трагедии Фридриха Шиллера «Мария Стюарт»." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("ms_theme");
+        if (t === "sepia" || t === "night" || t === "paper") document.documentElement.setAttribute("data-theme", t);
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="search">
+    <div class="reading-progress" aria-hidden="true"><div class="reading-progress__fill" id="reading-progress-fill"></div></div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-brand">Мария Стюарт</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="index.html#contents" class="site-nav__link">Содержание</a>
+          <a href="characters.html" class="site-nav__link">Персонажи</a>
+          <a href="chronology.html" class="site-nav__link">Хронология</a>
+          <a href="notes.html" class="site-nav__link">Примечания</a>
+          <a href="bookmarks.html" class="site-nav__link">Закладки</a>
+        </nav>
+        <div class="site-header__actions">
+          <a href="search.html" class="btn btn--primary">Поиск</a>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Открыть меню">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html#contents">Содержание</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="chronology.html">Хронология</a>
+      <a href="history-vs-drama.html">История и замысел</a>
+      <a href="notes.html">Примечания</a>
+      <a href="quotes.html">Избранные реплики</a>
+      <a href="bookmarks.html">Закладки</a>
+      <a href="about.html">Об издании</a>
+    </div>
+
+    <main class="page-main">
+      <div class="container container--narrow">
+        <header class="page-header">
+          <div class="meta-line"><span>Сквозной указатель</span><span class="meta-sep">·</span><span>Клавиша «/» для быстрого фокуса</span></div>
+          <h1 class="page-title">Поиск по изданию</h1>
+          <p class="page-subtitle">Ищите имена, сцены, исторические реалии, места действия и мотивы по всем пяти действиям и справочным разделам.</p>
+        </header>
+
+        <form class="search-box" id="page-search-form">
+          <input type="search" id="page-search-input" class="input-field" placeholder="Например: Мортимер, Фотерингей, исповедь, приговор, Дэвисон…" autocomplete="off" aria-label="Строка поиска" />
+          <button type="submit" class="btn btn--primary">Найти</button>
+        </form>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Раздел поиска">
+            <button type="button" class="filter-tab is-active" data-search-section="all">Все разделы</button>
+            <button type="button" class="filter-tab" data-search-section="act-1">Действие I</button>
+            <button type="button" class="filter-tab" data-search-section="act-2">Действие II</button>
+            <button type="button" class="filter-tab" data-search-section="act-3">Действие III</button>
+            <button type="button" class="filter-tab" data-search-section="act-4">Действие IV</button>
+            <button type="button" class="filter-tab" data-search-section="act-5">Действие V</button>
+            <button type="button" class="filter-tab" data-search-section="characters">Персонажи</button>
+            <button type="button" class="filter-tab" data-search-section="notes">Примечания</button>
+            <button type="button" class="filter-tab" data-search-section="chronology">Хронология</button>
+          </div>
+        </div>
+
+        <p id="page-search-count" class="meta-line" style="margin:0 0 12px;"></p>
+        <div id="page-search-results" class="search-results"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <p class="site-footer__brand">Мария Стюарт</p>
+          <p class="site-footer__meta">Фридрих Шиллер · Сквозной поиск</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="index.html">Содержание</a>
+          <a href="act-1.html">Действие I</a>
+          <a href="characters.html">Персонажи</a>
+          <a href="notes.html">Примечания</a>
+          <a href="bookmarks.html">Закладки</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search-data.js"></script>
+    <script src="js/edition.js"></script>
+  </body>
+</html>
