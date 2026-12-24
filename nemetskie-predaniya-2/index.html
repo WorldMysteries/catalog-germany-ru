@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Собрание «Немецкие предания» Якоба и Вильгельма Гримм (1816–1818): местные и исторические предания Германии, словарь существ и мест, три темы оформления и закладки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Оглавление</a>
+        <a href="predislovie.html">Начать чтение</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <p class="hero__author">Якоб и Вильгельм Гримм · 1816–1818</p>
+            <h1 class="hero__title">Немецкие предания</h1>
+            <p class="hero__subtitle">Deutsche Sagen — избранное собрание для вдумчивого чтения</p>
+            <p class="hero__lead">
+              Многостраничное издание знаменитого двухтомника братьев Гримм: двенадцать ключевых местных и исторических преданий Германии — от кёльнских домовых, Лорелеи и Гамельнского крысолова до Тангейзера, Зигфрида и спящего в горе Кифхойзер императора Барбароссы — с предисловием собирателей, послесловием и словарём существ, героев и мест.
+            </p>
+            <blockquote class="hero__quote">
+              «Сказка более поэтична, предание — более исторично; сказка покоится в самой себе, в своём собственном расцвете и совершенстве, предание же не столь многокрасочно, зато имеет ту особенность, что привязано к чему-то известному и достоверному — к определённому месту или к имени, засвидетельствованному историей».
+              <cite>— Якоб и Вильгельм Гримм, из Предисловия к первому тому (Кассель, 1816)</cite>
+            </blockquote>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="predislovie.html">Начать с предисловия</a>
+              <a class="btn btn--secondary" href="domovye-keln.html">К первому преданию</a>
+              <a class="btn btn--secondary" href="slovar.html">Словарь существ и мест</a>
+            </div>
+          </div>
+
+          <figure class="hero__art">
+            <svg viewBox="0 0 420 300" role="img" aria-label="Рейнский утёс с замком, полумесяц над еловым лесом, река и летящие вороны">
+              <rect width="420" height="300" rx="6" fill="var(--bg-subtle)"/>
+              <!-- Ночное / сумеречное небо -->
+              <circle cx="84" cy="64" r="24" fill="var(--gold)" opacity="0.28"/>
+              <path d="M90 44a20 20 0 1 0 0 40a16 16 0 1 1 0 -40Z" fill="var(--gold)"/>
+              <!-- Вороны Кифхойзера -->
+              <g fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round">
+                <path d="M150 56 q9 -8 18 0 q9 -8 18 0"/>
+                <path d="M204 42 q7 -6 14 0 q7 -6 14 0"/>
+                <path d="M180 76 q6 -5 12 0 q6 -5 12 0"/>
+              </g>
+              <!-- Дальние горы -->
+              <path d="M0 176 L72 118 L148 158 L230 102 L322 152 L420 112 V210 H0Z" fill="var(--forest)" opacity="0.24"/>
+              <!-- Крутой рейнский утёс и замок -->
+              <path d="M225 220 L256 122 L338 112 L386 154 L420 220 Z" fill="var(--ink)" opacity="0.18"/>
+              <path d="M262 122 L286 98 L334 98 L352 126 L392 216 H232 Z" fill="var(--ink-soft)" opacity="0.52"/>
+              <!-- Силуэт замка с башнями -->
+              <g fill="var(--ink)">
+                <rect x="278" y="64" width="16" height="38"/>
+                <polygon points="274,64 286,44 298,64"/>
+                <rect x="294" y="76" width="26" height="26"/>
+                <rect x="318" y="54" width="18" height="48"/>
+                <polygon points="315,54 327,32 339,54"/>
+                <!-- Окна замка -->
+                <rect x="284" y="72" width="4" height="7" rx="2" fill="var(--gold)"/>
+                <rect x="325" y="66" width="4" height="8" rx="2" fill="var(--gold)"/>
+                <rect x="304" y="84" width="6" height="9" rx="3" fill="var(--bg-elevated)"/>
+              </g>
+              <!-- Еловый лес Гарца и Шварцвальда слева -->
+              <g fill="var(--forest)">
+                <polygon points="24,218 44,142 64,218"/>
+                <polygon points="52,218 76,126 100,218"/>
+                <polygon points="86,218 106,154 126,218"/>
+                <polygon points="116,218 134,166 152,218"/>
+                <polygon points="148,218 164,174 180,218"/>
+              </g>
+              <!-- Река Рейн и отражение луны -->
+              <path d="M0 214 C95 204 185 224 280 214 C340 208 385 212 420 218 V300 H0 Z" fill="var(--forest)" opacity="0.34"/>
+              <path d="M0 232 C110 222 210 248 310 234 C360 227 392 232 420 238" fill="none" stroke="var(--bg-elevated)" stroke-width="2" opacity="0.65"/>
+              <path d="M24 256 C120 244 218 268 332 252 C372 246 400 250 420 254" fill="none" stroke="var(--bg-elevated)" stroke-width="1.6" opacity="0.5"/>
+              <!-- Ладья на волнах -->
+              <path d="M126 248 Q154 260 184 248 L176 258 Q154 264 134 258 Z" fill="var(--accent)"/>
+              <line x1="155" y1="248" x2="155" y2="226" stroke="var(--ink)" stroke-width="1.8"/>
+              <path d="M155 227 Q172 235 155 245 Z" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.2"/>
+              <!-- Отражение луны на воде -->
+              <g stroke="var(--gold)" stroke-width="2" stroke-linecap="round" opacity="0.72">
+                <line x1="72" y1="242" x2="96" y2="242"/>
+                <line x1="66" y1="252" x2="100" y2="252"/>
+                <line x1="76" y1="262" x2="92" y2="262"/>
+              </g>
+              <!-- Рамка книжной гравюры -->
+              <rect x="8" y="8" width="404" height="284" rx="4" fill="none" stroke="var(--border-strong)" stroke-width="1.2"/>
+            </svg>
+            <figcaption class="hero__art-caption">Рейнские скалы, еловые чащи Гарца и вороны над замком</figcaption>
+          </figure>
+        </div>
+
+        <div class="continue-banner" id="continue-banner">
+          <div>
+            <div class="continue-banner__eyebrow">Продолжить чтение</div>
+            <p class="continue-banner__title" id="continue-title"></p>
+          </div>
+          <a class="btn btn--primary" id="continue-link" href="predislovie.html">Вернуться к странице →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="toc-section" id="toc" aria-label="Оглавление книги">
+      <div class="container">
+        <div class="toc-toolbar">
+          <div class="toc-progress-box">
+            <span id="index-progress-text">Прочитано: <strong>0 из 14</strong></span>
+            <div class="toc-progress-track" aria-hidden="true">
+              <div class="toc-progress-fill" id="index-progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="toc-filters" role="group" aria-label="Фильтр преданий">
+            <button type="button" class="filter-pill is-active" data-toc-filter="all">Все главы</button>
+            <button type="button" class="filter-pill" data-toc-filter="ort">Местные</button>
+            <button type="button" class="filter-pill" data-toc-filter="fluch">Проклятия</button>
+            <button type="button" class="filter-pill" data-toc-filter="hist">Исторические</button>
+            <button type="button" class="filter-pill" data-toc-filter="unread">Непрочитанные</button>
+          </div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="toc-search" placeholder="Поиск по названию, городу, сюжету…" aria-label="Поиск по оглавлению">
+          </div>
+        </div>
+
+        <!-- Вводная глава -->
+        <section class="toc-group">
+          <div class="toc-group__heading">
+            <h2>Вводная глава</h2>
+            <span>Кассель · 1816</span>
+          </div>
+          <ol class="toc-list toc-list--single">
+            <li class="toc-card" data-cat="intro">
+              <a href="predislovie.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Вступление</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Предисловие братьев Гримм: сказка и предание</div>
+                <div class="toc-card__de">Vorrede · Über Märchen und Sage</div>
+                <p class="toc-card__desc">
+                  Почему сказка подобна перелётной птице, а предание — домашнему спутнику, который шагает рядом с путником мимо знакомых гор, рек и разрушенных башен. Вступительное слово Якоба и Вильгельма Гримм к первому изданию.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Кассель, 1816</span>
+                  <span>~ 4 мин чтения</span>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Том I: Местные предания -->
+        <section class="toc-group">
+          <div class="toc-group__heading">
+            <h2>Том I. Местные предания: духи, воды, горы и чудеса</h2>
+            <span>Ortssagen · 6 преданий</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-card" data-cat="ort">
+              <a href="domovye-keln.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание I · № 72</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Кёльнские домовые</div>
+                <div class="toc-card__de">Die Heinzelmännchen zu Köln</div>
+                <p class="toc-card__desc">
+                  В прежние времена ремесленникам Кёльна жилось привольно: пока город спал, крошечные добрые духи дошивали платья, пекли хлеб и плотничали — пока любопытная жена портного не рассыпала горох на ступенях.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Кёльн · Рейнланд</span>
+                  <span>~ 5 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="ort">
+              <a href="loreley.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание II · Рейнский цикл</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Дева на скале Лорелей</div>
+                <div class="toc-card__de">Die Jungfrau auf dem Loreleyfelsen</div>
+                <p class="toc-card__desc">
+                  Над самым узким и коварным поворотом Среднего Рейна в сумерках появляется дева с золотым гребнем. Её голос удваивается эхом скалы, и кормчий забывает о подводных рифах.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Санкт-Гоарсхаузен · Рейн</span>
+                  <span>~ 5 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="ort">
+              <a href="belye-devy.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание III · № 10 / 222</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Белая дама и сокровища горы</div>
+                <div class="toc-card__de">Die weiße Frau und der Bergschatz</div>
+                <p class="toc-card__desc">
+                  В полдень среди старых замковых стен пастух встречает молчаливую даму в белых одеждах со связкой ключей. Она открывает ему подземную кладовую и просит об одном — не забыть самое главное.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Тюрингия и Швабия</span>
+                  <span>~ 5 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="ort">
+              <a href="koldunya-brocken.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание IV · Гарцский цикл</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Вальпургиева ночь на Брокене</div>
+                <div class="toc-card__de">Die Walpurgisnacht auf dem Blocksberg</div>
+                <p class="toc-card__desc">
+                  Накануне первого мая туманы над вершиной Гарца вспыхивают красными кострами. Молодой батрак подсматривает за хозяйкой, натирающей метлу мазью, и произносит заветное заклинание с одной роковой ошибкой.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Гора Брокен · Гарц</span>
+                  <span>~ 6 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="ort">
+              <a href="hleb-v-kamen.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание V · № 240</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Хлеб, обратившийся в камень</div>
+                <div class="toc-card__de">Das zu Stein gewordene Brot</div>
+                <p class="toc-card__desc">
+                  В год великой нужды богатая сестра клянётся, что в её доме нет ни крошки хлеба — «пусть караваи обратятся в камень, коли я лгу». Едва голодная вдова уходит со двора, нож скрежещет о серый гранит.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Вестфалия и Рейнланд</span>
+                  <span>~ 4 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="ort">
+              <a href="diky-ohotnik.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание VI · № 172 / 313</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Дикая охота и Хакельберг</div>
+                <div class="toc-card__de">Das wütende Heer und Hackelberg</div>
+                <p class="toc-card__desc">
+                  Обер-егермейстер Ганс фон Хакельберг не знал пощады ни к зверям, ни к воскресным колоколам. С тех пор в бурные зимние ночи над кронами Гарца несётся его рог и лай невидимой своры.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Нижняя Саксония · Гарц</span>
+                  <span>~ 6 мин чтения</span>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Проклятия, обеты и возмездие -->
+        <section class="toc-group">
+          <div class="toc-group__heading">
+            <h2>Проклятия, обеты и возмездие</h2>
+            <span>Знаменитые сюжеты · 3 предания</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-card" data-cat="fluch">
+              <a href="krysolov.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание VII · № 245</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Гамельнский крысолов</div>
+                <div class="toc-card__de">Die Kinder zu Hameln</div>
+                <p class="toc-card__desc">
+                  В 1284 году в Гамельне появился чужеземец в пёстром кафтане и избавил город от полчищ крыс. Когда отцы города отказали ему в обещанной плате, он вернулся в день святых Иоанна и Павла с иной мелодией.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Гамельн · река Везер</span>
+                  <span>~ 6 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="fluch">
+              <a href="myshinaya-bashnya.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание VIII · № 242</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Мышиная башня на Рейне</div>
+                <div class="toc-card__de">Der Mäuseturm bei Bingen</div>
+                <p class="toc-card__desc">
+                  Архиепископ Гаттон, сравнивший вопли голодающих с писком амбарных мышей, укрылся от возмездия в каменной башне на рейнском островке — но ни волны, ни затворы не остановили серого войска.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Бинген · Рейн</span>
+                  <span>~ 5 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="fluch">
+              <a href="tannhauser.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание IX · № 171</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Тангейзер и гора Венеры</div>
+                <div class="toc-card__de">Der Tannhäuser und der Venusberg</div>
+                <p class="toc-card__desc">
+                  Рыцарь-певец Тангейзер провёл год в подземном чертоге госпожи Венеры и пешком пошёл в Рим просить прощения. Суровый папа Урбан указал на сухой посох — и через три дня случилось чудо.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Хёрзельберг · Тюрингия</span>
+                  <span>~ 6 мин чтения</span>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Том II: Исторические предания -->
+        <section class="toc-group">
+          <div class="toc-group__heading">
+            <h2>Том II. Исторические предания: герои, рыцари и императоры</h2>
+            <span>Geschichtliche Sagen · 3 предания</span>
+          </div>
+          <ol class="toc-list">
+            <li class="toc-card" data-cat="hist">
+              <a href="siegfried-drakon.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание X · Героический цикл</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Зигфрид и дракон на Драхенфельсе</div>
+                <div class="toc-card__de">Siegfried und der Drache am Drachenfels</div>
+                <p class="toc-card__desc">
+                  Неукротимый юный Зигфрид выковывает меч в лесной кузнице, поражает крылатого змея у рейнского утёса и обретает роговую неуязвимость — забыв лишь о единственном липовом листе меж лопаток.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Драхенфельс · Семигорье</span>
+                  <span>~ 6 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="hist">
+              <a href="lohengrin.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание XI · № 542</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Лоэнгрин, рыцарь с лебедем</div>
+                <div class="toc-card__de">Lohengrin zu Brabant</div>
+                <p class="toc-card__desc">
+                  Когда оклеветанной княжне Эльзе Брабантской грозит гибель, по волнам приплывает неизвестный рыцарь в ладье, влекомой белым лебедем. Он дарует ей победу и счастье с одним условием: не спрашивать, кто он.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Антверпен и Нижний Рейн</span>
+                  <span>~ 6 мин чтения</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="toc-card" data-cat="hist">
+              <a href="barbarossa.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Предание XII · № 23</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Фридрих Барбаросса в горе Кифхойзер</div>
+                <div class="toc-card__de">Friedrich Rotbart auf dem Kyffhäuser</div>
+                <p class="toc-card__desc">
+                  Под сводами тюрингской горы дремлет за каменным столом император Фридрих Рыжебородый. Каждые сто лет он посылает карлика взглянуть, всё ли кружат над вершиной чёрные вороны.
+                </p>
+                <div class="toc-card__foot">
+                  <span>Гора Кифхойзер · Тюрингия</span>
+                  <span>~ 5 мин чтения</span>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Послесловие -->
+        <section class="toc-group">
+          <div class="toc-group__heading">
+            <h2>Послесловие</h2>
+            <span>История текста и наследие</span>
+          </div>
+          <ol class="toc-list toc-list--single">
+            <li class="toc-card" data-cat="outro">
+              <a href="posleslovie.html">
+                <div class="toc-card__top">
+                  <span class="toc-card__num">Послесловие</span>
+                  <span class="toc-card__status">
+                    <span class="status-dot status-dot--bm">Закладка</span>
+                    <span class="status-dot status-dot--read">Прочитано</span>
+                  </span>
+                </div>
+                <div class="toc-card__title">Судьба «Немецких преданий»: от Касселя до мировой культуры</div>
+                <div class="toc-card__de">Nachwort · Zur Geschichte der Deutschen Sagen</div>
+                <p class="toc-card__desc">
+                  Как братья Гримм собирали устные рассказы и старинные хроники наряду со знаменитыми сказками, почему «Предания» полтора века оставались в тени «Сказок» и как они вдохновили Генриха Гейне, Рихарда Вагнера и мировую литературу.
+                </p>
+                <div class="toc-card__foot">
+                  <span>1816–1818 и позднейшие издания</span>
+                  <span>~ 5 мин чтения</span>
+                </div>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <div class="toc-empty" id="toc-empty">
+          По вашему запросу преданий не найдено. Попробуйте изменить фильтр или очистить строку поиска.
+        </div>
+
+        <p class="toc-note">
+          В оригинальном двухтомнике Якоба и Вильгельма Гримм (Берлин, 1816 и 1818) собрано 585 преданий. Настоящее издание объединяет двенадцать самых значимых сюжетов обеих частей в литературном изложении с примечаниями собирателей, словарём и навигацией между страницами. Настройки темы, шрифта, прогресс чтения и закладки сохраняются в вашем браузере.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="domovye-keln.html">Первое предание</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">
+        «Немецкие предания» (<em>Deutsche Sagen</em>) — Якоб и Вильгельм Гримм, 1816–1818. Многостраничное издание для спокойного чтения: три темы оформления, настройка кегля и интерлиньяжа, лента прогресса и закладки работают автономно в вашем браузере.
+      </p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

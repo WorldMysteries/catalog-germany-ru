@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Предисловие: сказка и предание — Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Знаменитое предисловие Якоба и Вильгельма Гримм 1816 года о различии между сказкой и преданием, природе народной памяти и верности родной земле.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html" aria-current="page">Предисловие</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main class="reading-shell">
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="index.html">Оглавление</a>
+      <span aria-hidden="true">/</span>
+      <span>Вводная глава</span>
+    </nav>
+
+    <article>
+      <header class="chapter-header">
+        <div class="chapter-meta">
+          <span>Вступление</span>
+          <span>Кассель · 1816</span>
+        </div>
+        <h1 class="chapter-title">Предисловие братьев Гримм: сказка и предание</h1>
+        <p class="chapter-original">Vorrede · Über Märchen und Sage</p>
+
+        <figure class="chapter-vignette">
+          <svg viewBox="0 0 260 110" role="img" aria-label="Раскрытая хроника, гусиное перо и дубовая ветвь">
+            <rect width="260" height="110" rx="4" fill="var(--bg-subtle)"/>
+            <path d="M44 82 C75 74 105 74 130 84 C155 74 185 74 216 82 V30 C185 22 155 24 130 35 C105 24 75 22 44 30 Z" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.6"/>
+            <line x1="130" y1="35" x2="130" y2="84" stroke="var(--ink)" stroke-width="1.4"/>
+            <g stroke="var(--ink-muted)" stroke-width="1.2" stroke-linecap="round">
+              <line x1="58" y1="42" x2="116" y2="42"/>
+              <line x1="58" y1="52" x2="114" y2="52"/>
+              <line x1="58" y1="62" x2="108" y2="62"/>
+              <line x1="144" y1="42" x2="200" y2="42"/>
+              <line x1="144" y1="52" x2="196" y2="52"/>
+              <line x1="144" y1="62" x2="184" y2="62"/>
+            </g>
+            <path d="M188 74 L224 16 C210 22 198 34 192 50 C188 60 187 68 188 74 Z" fill="var(--accent)" opacity="0.88"/>
+            <line x1="184" y1="80" x2="224" y2="16" stroke="var(--ink)" stroke-width="1.4"/>
+          </svg>
+        </figure>
+
+        <p class="chapter-epigraph">
+          «Человеку дана с рождения тихая спутница — добрая весть старины, которая идёт подле него через леса, долины и столетия».
+        </p>
+      </header>
+
+      <div class="chapter-body">
+        <p>Когда в 1816 году Якоб и Вильгельм Гримм выпустили в Берлине первый том «Немецких преданий», читающая публика уже знала их по «Детским и семейным сказкам». Однако сами собиратели считали работу над преданиями делом не менее высоким, а для понимания истории народа — ещё более сокровенным. Во вступительном слове, написанном в Касселе, они впервые провели тонкую и точную границу между двумя родственными стихиями устного слова.</p>
+
+        <p>Сказка, рассуждают братья, более поэтична, свободна и легка на подъём. Её действие совершается «в некотором царстве, за тридевять земель», без точного года и без привычной карты. Она подобна перелётной птице, которая прилетает откуда угодно и способна свить гнездо в любой стране. Её образы сияют яркими красками, в ней звери говорят человеческим голосом, бедняк становится королём, а добро и зло разделены с ясной простотой.</p>
+
+        <p>Совсем иначе устроено предание. Оно сдержаннее в красках, суровее по тону и всегда привязано к чему-то осязаемому и достоверному: к названию горы, к излучине реки, к полуразрушенной башне на острове, к старой надписи на ратуше или к имени императора, чья гробница известна хронистам. Если сказка уносит слушателя прочь от обыденного мира, то предание, напротив, вступает прямо в его дом, садится у очага и указывает рукой за окно: «Вот за тем утёсом, вот на той площади это и произошло».</p>
+
+        <blockquote>
+          <p>«Как путнику, возвращающемуся в родной край, отрадно видеть знакомый поворот дороги, старый дуб у межи и шпиль приходской церкви, так и народ хранит в преданиях живую память о своей земле, связывая чудесное с повседневным».</p>
+        </blockquote>
+
+        <p>Именно эта близость к родному порогу рождает особую серьёзность предания. В сказке мы с самого начала знаем, что перед нами вымысел — и с радостью принимаем его законы. Предание же рассказывает о том, во что поколения людей действительно верили или чего втайне страшились. В нём нет лёгкого обещания счастливой развязки: нарушенный обет влечёт за собой возмездие, неуместное любопытство навсегда прогоняет добрых домашних духов, а жестокосердие оборачивается проклятием, память о котором переживает века.</p>
+
+        <p>Собирая материал, братья Гримм черпали из двух великих источников. Первым была живая народная речь — рассказы крестьян, пастухов, ремесленников, рудокопов Гарца, рейнских лодочников и старух в гессенских деревнях. Вторым стали забытые средневековые хроники, городские анналы, дорожные записки XVI–XVII веков и старинные летучие листки. Якоб и Вильгельм стремились не приукрашивать эти свидетельства модной литературной риторикой, а сохранить их сдержанную, немногословную силу, в которой слышится подлинное дыхание старины.</p>
+
+        <div class="chapter-divider" aria-hidden="true">✦ ✦ ✦</div>
+
+        <p>Всё собрание братья разделили на две большие части. Первый том объединил <em>местные предания</em> (Ortssagen): истории о горных духах, водяных, домовых, белых девах, заколдованных кладах, ведьминых вершинах, проклятых скалах и чудесах справедливости. Второй том был посвящён <em>историческим преданиям</em> (Geschichtliche Sagen) — от древних племён и эпических героев вроде Зигфрида до рыцаря-лебедя Лоэнгрина и императора Фридриха Барбароссы, дремлющего в глубине тюрингской горы.</p>
+
+        <p>Через два столетия эти рассказы читаются не как пыльный архив, а как карта духовного воображения Германии. Стоит перевернуть страницу — и за шумом Рейна, за туманом над Гарцем и за старинными стенами Гамельна вновь зазвучат голоса, сохранённые братьями Гримм.</p>
+      </div>
+
+      <aside class="chapter-note">
+        <h2 class="chapter-note__title">Примечание к изданию</h2>
+        <p>Предисловие к первому тому <em>Deutsche Sagen</em> было подписано братьями Гримм в Касселе в мае 1816 года. Знаменитая формула «Das Märchen ist poetischer, die Sage historischer» («Сказка более поэтична, предание — более исторично») стала краеугольным камнем всей европейской фольклористики.</p>
+        <p>В нашем собрании текст вступления изложен в свободной литературной форме с сохранением ключевых мыслей и метафор братьев Гримм.</p>
+      </aside>
+
+      <div class="chapter-tags">
+        <span class="chapter-tags__label">В словаре:</span>
+        <a class="tag-link" href="slovar.html#rhein">Рейн</a>
+        <a class="tag-link" href="slovar.html#harz">Горы Гарц</a>
+        <a class="tag-link" href="slovar.html#kyffhauser">Кифхойзер</a>
+        <a class="tag-link" href="o-knige.html">О собрании Гримм</a>
+      </div>
+
+      <div class="chapter-actions">
+        <div class="chapter-actions__group">
+          <button type="button" class="action-chip" id="btn-page-read">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Отметить прочитанным</span>
+          </button>
+          <button type="button" class="action-chip" id="btn-page-bm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>В закладки</span>
+          </button>
+        </div>
+        <span class="kbd-hint">Клавиши ← и → листают главы · B — закладка</span>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-link pager-link--prev" href="index.html">
+          <span class="pager-link__dir">← Назад</span>
+          <span class="pager-link__title">Оглавление собрания</span>
+        </a>
+        <a class="pager-link pager-link--next" href="domovye-keln.html">
+          <span class="pager-link__dir">Следующее предание →</span>
+          <span class="pager-link__title">Кёльнские домовые</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">Братья Гримм — «Немецкие предания» (1816–1818). Настройки чтения и закладки сохраняются в вашем браузере.</p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

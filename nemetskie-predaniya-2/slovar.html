@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Словарь существ, героев и мест — Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Словарь духов, героев, исторических лиц, священных гор, рек и старинных городов из собрания «Немецкие предания» братьев Гримм.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="slovar.html" aria-current="page">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <h1>Словарь существ, героев и мест</h1>
+        <p>
+          Путеводитель по миру «Немецких преданий» Якоба и Вильгельма Гримм: домашние и горные духи, эпические воины, легендарные правители, а также подлинные реки, скалы и города Германии, к которым привязаны предания.
+        </p>
+      </div>
+    </section>
+
+    <section class="glossary-section">
+      <div class="container">
+        <div class="toc-toolbar">
+          <div class="toc-filters" role="group" aria-label="Фильтр словаря">
+            <button type="button" class="filter-pill is-active" data-gloss-filter="all">Все статьи (20)</button>
+            <button type="button" class="filter-pill" data-gloss-filter="spirits">Духи и существа</button>
+            <button type="button" class="filter-pill" data-gloss-filter="heroes">Герои и правители</button>
+            <button type="button" class="filter-pill" data-gloss-filter="places">Горы, реки и города</button>
+          </div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="gloss-search" placeholder="Поиск по словарю…" aria-label="Поиск по словарю">
+          </div>
+        </div>
+
+        <!-- Группа 1: Духи и существа -->
+        <section class="glossary-group" data-group-cat="spirits">
+          <h2>Духи и мифические существа</h2>
+          <div class="glossary-grid">
+            <article class="glossary-card" id="heinzelmannchen">
+              <div class="glossary-card__head">
+                <h3>Хайнцельменхен</h3>
+                <span class="glossary-card__sub">Heinzelmännchen</span>
+              </div>
+              <p>Крошечные добрые домашние духи, хранители ремесленников Кёльна. Ночью они безвозмездно завершали работу плотников, пекарей, портных и виноделов, но не терпели, когда за ними подсматривали. После проделки любопытной жены портного навсегда покинули город.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="domovye-keln.html">Читать: Кёльнские домовые</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="loreley">
+              <div class="glossary-card__head">
+                <h3>Лорелей</h3>
+                <span class="glossary-card__sub">Loreley / Lurlei</span>
+              </div>
+              <p>Таинственная речная дева с золотыми волосами, появляющаяся в сумерках на одноимённом утёсе Среднего Рейна. Её чарующее пение, многократно отражённое скалой, отвлекает корабельщиков и влечёт суда в подводные водовороты.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="loreley.html">Читать: Дева на скале Лорелей</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="weisse-frau">
+              <div class="glossary-card__head">
+                <h3>Белая дама</h3>
+                <span class="glossary-card__sub">Die weiße Frau</span>
+              </div>
+              <p>Призрачная хранительница замковых руин и подземных кладов в длинных белых одеждах со связкой ключей. Является в полдень или на Иванов день, открывая гору счастливцу с голубым цветком-ключом в надежде на освобождение от векового заклятия.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="belye-devy.html">Читать: Белая дама и сокровища горы</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="hackelberg">
+              <div class="glossary-card__head">
+                <h3>Дикая охота, Хакельберг и Верный Экхарт</h3>
+                <span class="glossary-card__sub">Wütendes Heer · Hackelberg · Treuer Eckart</span>
+              </div>
+              <p>Призрачное ночное воинство, проносящееся по небу в зимние бури Двенадцати ночей. В Гарце его возглавляет проклятый охотник Ганс фон Хакельберг, а в Тюрингии перед шествием и у входа в гору Венеры стоит седой хранитель Верный Экхарт, предупреждающий путников об опасности.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="diky-ohotnik.html">Читать: Дикая охота</a>
+                <a class="tag-link" href="tannhauser.html">Читать: Тангейзер</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="krysolov">
+              <div class="glossary-card__head">
+                <h3>Гамельнский крысолов</h3>
+                <span class="glossary-card__sub">Der Rattenfänger von Hameln</span>
+              </div>
+              <p>Загадочный чужеземец в пёстром кафтане (или красной охотничьей шапке), избавивший Гамельн от крыс звуками дудочки, а затем, обманутый скупым городским советом, увлёкший за собой в гору Коппенберг 130 детей 26 июня 1284 года.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="krysolov.html">Читать: Гамельнский крысолов</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Группа 2: Герои, рыцари и правители -->
+        <section class="glossary-group" data-group-cat="heroes">
+          <h2>Герои, рыцари и правители</h2>
+          <div class="glossary-grid">
+            <article class="glossary-card" id="barbarossa">
+              <div class="glossary-card__head">
+                <h3>Фридрих I Барбаросса</h3>
+                <span class="glossary-card__sub">Friedrich Rotbart (1122–1190)</span>
+              </div>
+              <p>Император Священной Римской империи из династии Штауфенов. В народном предании он не погиб в Третьем крестовом походе, а спит с дружиной под горой Кифхойзер за каменным столом, ожидая часа, когда вороны покинут вершину и наступит эпоха мира.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="barbarossa.html">Читать: Барбаросса в горе Кифхойзер</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="siegfried">
+              <div class="glossary-card__head">
+                <h3>Зигфрид</h3>
+                <span class="glossary-card__sub">Siegfried / Der hörnerne Siegfried</span>
+              </div>
+              <p>Величайший герой германского эпоса, сын короля Нидерландов Зигмунда. Убив дракона у рейнской скалы Драхенфельс и омывшись в его крови, стал неуязвим — за исключением одного места меж лопаток, куда упал липовый лист.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="siegfried-drakon.html">Читать: Зигфрид и дракон</a>
+                <a class="tag-link" href="loreley.html">Упоминание: Лорелей</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="lohengrin">
+              <div class="glossary-card__head">
+                <h3>Лоэнгрин</h3>
+                <span class="glossary-card__sub">Lohengrin, der Schwanenritter</span>
+              </div>
+              <p>Сын короля Парцифаля и рыцарь Святого Грааля. Приплыл в Брабант в ладье, запряжённой белым лебедем, чтобы защитить оклеветанную герцогиню Эльзу. Был вынужден навсегда покинуть её, когда Эльза нарушила запрет и спросила о его имени и роде.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="lohengrin.html">Читать: Лоэнгрин, рыцарь с лебедем</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="tannhauser">
+              <div class="glossary-card__head">
+                <h3>Тангейзер</h3>
+                <span class="glossary-card__sub">Tannhäuser</span>
+              </div>
+              <p>Рыцарь и миннезингер XIII века, ставший героем предания о пленении в подземной горе Венеры. После сурового отказа папы Урбана в прощении вернулся в гору, не узнав, что папский сухой посох расцвёл на третий день в знак небесного милосердия.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="tannhauser.html">Читать: Тангейзер и гора Венеры</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="hatto">
+              <div class="glossary-card__head">
+                <h3>Архиепископ Гаттон</h3>
+                <span class="glossary-card__sub">Erzbischof Hatto von Mainz</span>
+              </div>
+              <p>Властный майнцский архиепископ, чей образ в народной памяти стал символом безжалостной скупости. По преданию, за сожжение голодных бедняков в амбаре его настигли полчища мышей, переплывших Рейн ради возмездия.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="myshinaya-bashnya.html">Читать: Мышиная башня на Рейне</a>
+                <a class="tag-link" href="hleb-v-kamen.html">Родственный сюжет: Окаменелый хлеб</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Группа 3: Горы, реки и города -->
+        <section class="glossary-group" data-group-cat="places">
+          <h2>Горы, реки и города Германии</h2>
+          <div class="glossary-grid">
+            <article class="glossary-card" id="rhein">
+              <div class="glossary-card__head">
+                <h3>Рейн</h3>
+                <span class="glossary-card__sub">Der Rhein</span>
+              </div>
+              <p>Главная река немецких преданий. От швейцарских истоков до голландской дельты его берега, замки и скалы — Драхенфельс, Лорелей, Бинген и Кёльн — образуют живую летопись германского фольклора и эпоса.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="loreley.html">Лорелей</a>
+                <a class="tag-link" href="myshinaya-bashnya.html">Мышиная башня</a>
+                <a class="tag-link" href="siegfried-drakon.html">Драхенфельс</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="harz">
+              <div class="glossary-card__head">
+                <h3>Горы Гарц</h3>
+                <span class="glossary-card__sub">Der Harz</span>
+              </div>
+              <p>Древний лесистый горный массив на севере центральной Германии, богатый рудниками, туманными ущельями и легендами о горных духах, ведьмах Брокена, подземных кладах и Дикой охоте.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="koldunya-brocken.html">Брокен</a>
+                <a class="tag-link" href="diky-ohotnik.html">Дикая охота</a>
+                <a class="tag-link" href="belye-devy.html">Белая дама</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="brocken">
+              <div class="glossary-card__head">
+                <h3>Брокен (Блоксберг)</h3>
+                <span class="glossary-card__sub">Brocken / Blocksberg</span>
+              </div>
+              <p>Высочайшая вершина Гарца (1141 м), славящаяся внезапными туманами и оптическими призраками. В немецком фольклоре — главное место слета ведьм в Вальпургиеву ночь накануне 1 мая.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="koldunya-brocken.html">Читать: Вальпургиева ночь на Брокене</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="kyffhauser">
+              <div class="glossary-card__head">
+                <h3>Гора Кифхойзер</h3>
+                <span class="glossary-card__sub">Kyffhäuser</span>
+              </div>
+              <p>Лесистый кряж на границе Тюрингии и Саксонии-Анхальт с руинами императорского замка. По преданию, в её недрах за каменным столом спит император Фридрих Барбаросса.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="barbarossa.html">Читать: Фридрих Барбаросса</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="horselberg">
+              <div class="glossary-card__head">
+                <h3>Хёрзельберг (Гора Венеры)</h3>
+                <span class="glossary-card__sub">Hörselberg / Venusberg</span>
+              </div>
+              <p>Длинный известняковый хребет близ Эйзенаха в Тюрингии. Народная молва помещала внутри него подземное царство госпожи Венеры и связывала шум ветра в его расщелинах с голосами духов.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="tannhauser.html">Читать: Тангейзер и гора Венеры</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="drachenfels">
+              <div class="glossary-card__head">
+                <h3>Драхенфельс</h3>
+                <span class="glossary-card__sub">Drachenfels (Семигорье)</span>
+              </div>
+              <p>«Драконова скала» над правым берегом Рейна близ Бонна, увенчанная руинами замка XII века. Место знаменитого поединка юного Зигфрида с крылатым драконом.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="siegfried-drakon.html">Читать: Зигфрид и дракон</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="hameln">
+              <div class="glossary-card__head">
+                <h3>Гамельн и гора Коппенберг</h3>
+                <span class="glossary-card__sub">Hameln · Koppenberg</span>
+              </div>
+              <p>Старинный нижнесаксонский город на реке Везер, прославленный преданием 1284 года о Крысолове. В центре города по сей день существует «Улица без барабанов» (Bungelosenstraße).</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="krysolov.html">Читать: Гамельнский крысолов</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="bingen">
+              <div class="glossary-card__head">
+                <h3>Бинген и Мышиная башня</h3>
+                <span class="glossary-card__sub">Bingen · Mäuseturm</span>
+              </div>
+              <p>Город у впадения реки Наэ в Рейн и небольшой скалистый остров напротив него, где высится средневековая башня, связанная в легенде с гибелью архиепископа Гаттона.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="myshinaya-bashnya.html">Читать: Мышиная башня на Рейне</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="koln">
+              <div class="glossary-card__head">
+                <h3>Кёльн</h3>
+                <span class="glossary-card__sub">Köln am Rhein</span>
+              </div>
+              <p>Один из древнейших рейнских городов Германии, знаменитый своими цехами ремесленников, собором и преданием о неутомимых ночных домовых-хайнцельменхен.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="domovye-keln.html">Читать: Кёльнские домовые</a>
+              </div>
+            </article>
+
+            <article class="glossary-card" id="brabant">
+              <div class="glossary-card__head">
+                <h3>Брабант и Антверпен</h3>
+                <span class="glossary-card__sub">Brabant · Antwerpen</span>
+              </div>
+              <p>Историческое герцогство в Нижних Землях на западной границе средневековой Империи. К причалам Антверпена, согласно преданию, приплыла ладья с белым лебедем, привезшая Лоэнгрина на защиту герцогини Эльзы.</p>
+              <div class="glossary-card__links">
+                <a class="tag-link" href="lohengrin.html">Читать: Лоэнгрин, рыцарь с лебедем</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <div class="toc-empty" id="gloss-empty">
+          По вашему запросу статей в словаре не найдено.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">Братья Гримм — «Немецкие предания» (1816–1818). Настройки чтения и закладки сохраняются в вашем браузере.</p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

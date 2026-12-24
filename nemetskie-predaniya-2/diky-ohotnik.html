@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дикая охота и Хакельберг — Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Немецкое предание из собрания братьев Гримм о Дикой охоте (Wütendes Heer) и вечном ночном всаднике Гансе фон Хакельберге в горах Гарца.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main class="reading-shell">
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="index.html">Оглавление</a>
+      <span aria-hidden="true">/</span>
+      <span>Том I · Местные предания</span>
+    </nav>
+
+    <article>
+      <header class="chapter-header">
+        <div class="chapter-meta">
+          <span>Предание VI · № 172 / 313</span>
+          <span>Нижняя Саксония · Гарц</span>
+        </div>
+        <h1 class="chapter-title">Дикая охота и Хакельберг</h1>
+        <p class="chapter-original">Das wütende Heer und Hackelberg</p>
+
+        <figure class="chapter-vignette">
+          <svg viewBox="0 0 260 110" role="img" aria-label="Охотничий рог в ночных облаках над верхушками сосен и сова">
+            <rect width="260" height="110" rx="4" fill="var(--bg-subtle)"/>
+            <!-- Порывы ветра -->
+            <path d="M22 32 C64 24 96 42 140 30 C175 20 205 26 238 22" fill="none" stroke="var(--ink-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+            <path d="M18 52 C58 46 88 60 132 50" fill="none" stroke="var(--ink-muted)" stroke-width="1.2"/>
+            <!-- Охотничий рог -->
+            <path d="M90 54 C90 30 124 22 144 38 C160 50 162 62 184 52 L192 66 C164 78 142 70 124 58 C110 48 98 58 90 54 Z" fill="var(--gold)" opacity="0.72" stroke="var(--ink)" stroke-width="1.6"/>
+            <!-- Верхушки ночного леса -->
+            <g fill="var(--forest)">
+              <polygon points="16,102 32,70 48,102"/>
+              <polygon points="46,102 64,62 82,102"/>
+              <polygon points="82,102 98,74 114,102"/>
+              <polygon points="154,102 172,66 190,102"/>
+              <polygon points="190,102 210,58 230,102"/>
+              <polygon points="222,102 238,74 254,102"/>
+            </g>
+          </svg>
+        </figure>
+
+        <p class="chapter-epigraph">
+          «Когда в Двенадцать ночей буря ломает ели, а в вышине слышен лай псов и трубный зов — падай ниц у обочины и не передразнивай ночного охотника».
+        </p>
+      </header>
+
+      <div class="chapter-body">
+        <p>В старых книгах и в рассказах жителей Гарца, Тюрингии и Гессена редко о чём говорят с таким суеверным благоговением, как о Дикой охоте — «неистовом воинстве» (<em>das wütende Heer</em>), что проносится по небу в длинные зимние бури между Рождеством и Богоявлением. Впереди этой воздушной погони всегда слышен протяжный крик совы, которую крестьяне зовут Тутосель; следом за нею с шумом урагана летят призрачные всадники, гончие псы с горящими глазами и сам предводитель охоты в тёмном плаще.</p>
+
+        <p>В нижнесаксонских землях и горах Гарца этим вечным всадником называют обер-егермейстера Ганса фон Хакельберга, некогда служившего при дворе брауншвейгского герцога. При жизни не было для Хакельберга иной радости на земле, кроме травли зверя. Ни святое воскресенье, ни пасхальный благовест, ни мольбы крестьян, чьи посевы вытаптывала его свора, не могли удержать его дома. В самый разгар литургии он с гиканьем и трубным звуком проносился мимо сельских церквей, срывая службы.</p>
+
+        <p>Однажды приснился Хакельбергу вещий, тяжёлый сон: будто сражается он в глухом ущелье с огромным чёрным вепрем, и зверь наносит ему смертельную рану. Несколько месяцев спустя, охотясь в лесу близ Гарцбурга, егермейстер действительно настиг чудовищного кабана, словно сошедшего из его ночного видения. Бой был яростным и долгим. Хакельберг одолел зверя и с торжествующим смехом пнул его ногой, воскликнув: «Вот тебе и мой сон! Не суждено тебе свести меня в могилу!»</p>
+
+        <p>Но, ударив мёртвого вепря, он не заметил, что острый изогнутый клык прорвал его сапог и глубоко оцарапал ступню. Хакельберг посмеялся над царапиной, однако к вечеру нога распухла и почернела. Лихорадка свалила гордого охотника в постель. На смертном одре, когда священник напомнил ему о вечном покое в небесном царстве, Хакельберг с угрюмой страстью ответил:</p>
+
+        <blockquote>
+          <p>«Мне не нужно вашего неба, если там нет лесов и гончих! Дайте мне только охотиться до самого Страшного суда — и ничего больше я не попрошу!»</p>
+        </blockquote>
+
+        <p>Свершилось по его слову. С той самой ночи нет Хакельбергу покоя в могиле. Едва над горами Соллинг и Гарцем сгущаются свинцовые зимние тучи и в трубах завывает ветер, просыпается его незримая свора. Старики советуют путнику, застигнутому Дикой охотой на лесной дороге: сойди с середины колеи, прижмись к самой земле лицом вниз и молчи, покуда вихрь не пронесётся над верхушками сосен. Тогда охота не причинит тебе вреда.</p>
+
+        <p>Но горе тому дерзкому смельчаку, кто вздумает окликнуть ночного всадника или передразнить его клич «Ху-ху!». Рассказывают, что один пьяный батрак, возвращаясь ночью из корчмы, услыхал над головой лай гончих и весело крикнул в темноту: «Эй, Хакельберг, поделитесь добычей!» — «Раз просишь, получи свою долю!» — прогремело с неба, и к ногам наглеца шлёпнулась тяжёлая конская нога, которую он не мог сдвинуть с места до самого утра, пока не дал обет никогда больше не искушать ночную силу.</p>
+
+        <div class="chapter-divider" aria-hidden="true">✦ ✦ ✦</div>
+
+        <p>В других же краях Германии — в Тюрингии и Гессене — перед неистовым воинством шагает седой старец с белым посохом по имени Верный Экхарт. Он стучит в окна запоздалым прохожим и мягким голосом велит уйти с дороги, чтобы грозная рать миновала их без беды. Так в народном предании ужас древней бури уравновешивается тихим милосердием хранителя.</p>
+      </div>
+
+      <aside class="chapter-note">
+        <h2 class="chapter-note__title">Примечание собирателей</h2>
+        <p>Предания о «Неистовом воинстве» и «Дикой охоте» (<em>Deutsche Sagen</em>, т. I, № 172 «Дикая охота», № 313 «Хакельберг» и др.) братья Гримм считали прямым отголоском древнегерманского мифа о Вотане (Одине), пролетающем по зимнему небу во главе дружины павших воинов. Само название <em>wütendes Heer</em> родственно имени бога Вотана (от др.-в.-нем. <em>wuot</em> — неистовое вдохновение, буря).</p>
+        <p>В образе Хакельберга (его имя, вероятно, значит «носящий плащ» — одно из прозвищ Вотана) древний миф сплелся с реальной фигурой брауншвейгского обер-егермейстера XVI века Ганса фон Хакельберга, чьё надгробие и поныне показывают в Гарце.</p>
+      </aside>
+
+      <div class="chapter-tags">
+        <span class="chapter-tags__label">В словаре:</span>
+        <a class="tag-link" href="slovar.html#hackelberg">Дикая охота и Хакельберг</a>
+        <a class="tag-link" href="slovar.html#harz">Горы Гарц</a>
+        <a class="tag-link" href="slovar.html#brocken">Брокен</a>
+      </div>
+
+      <div class="chapter-actions">
+        <div class="chapter-actions__group">
+          <button type="button" class="action-chip" id="btn-page-read">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Отметить прочитанным</span>
+          </button>
+          <button type="button" class="action-chip" id="btn-page-bm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>В закладки</span>
+          </button>
+        </div>
+        <span class="kbd-hint">Клавиши ← и → листают главы · B — закладка</span>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-link pager-link--prev" href="hleb-v-kamen.html">
+          <span class="pager-link__dir">← Предыдущее предание</span>
+          <span class="pager-link__title">Хлеб, обратившийся в камень</span>
+        </a>
+        <a class="pager-link pager-link--next" href="krysolov.html">
+          <span class="pager-link__dir">Следующее предание →</span>
+          <span class="pager-link__title">Гамельнский крысолов</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">Братья Гримм — «Немецкие предания» (1816–1818). Настройки чтения и закладки сохраняются в вашем браузере.</p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

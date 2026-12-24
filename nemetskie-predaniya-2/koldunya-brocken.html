@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вальпургиева ночь на Брокене — Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Гарцское предание о Вальпургиевой ночи на горе Брокен (Блоксберг), колдовской мази и батраке, перепутавшем слова заклинания.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main class="reading-shell">
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="index.html">Оглавление</a>
+      <span aria-hidden="true">/</span>
+      <span>Том I · Местные предания</span>
+    </nav>
+
+    <article>
+      <header class="chapter-header">
+        <div class="chapter-meta">
+          <span>Предание IV · Гарцский цикл</span>
+          <span>Гора Брокен · Гарц</span>
+        </div>
+        <h1 class="chapter-title">Вальпургиева ночь на Брокене</h1>
+        <p class="chapter-original">Die Walpurgisnacht auf dem Blocksberg</p>
+
+        <figure class="chapter-vignette">
+          <svg viewBox="0 0 260 110" role="img" aria-label="Полная луна над вершиной Брокена, ели Гарца и ночной костёр">
+            <rect width="260" height="110" rx="4" fill="var(--bg-subtle)"/>
+            <!-- Полная луна -->
+            <circle cx="192" cy="34" r="18" fill="var(--gold)" opacity="0.45"/>
+            <circle cx="192" cy="34" r="13" fill="var(--gold)" opacity="0.72"/>
+            <!-- Вершина Брокена -->
+            <path d="M12 96 L86 42 L130 34 L176 46 L248 96 Z" fill="var(--ink-soft)" opacity="0.3"/>
+            <!-- Костёр на вершине -->
+            <path d="M122 36 Q130 14 138 36 Q134 26 130 30 Q126 26 122 36 Z" fill="var(--accent)"/>
+            <!-- Ели на склонах -->
+            <g fill="var(--forest)">
+              <polygon points="34,96 46,62 58,96"/>
+              <polygon points="58,96 72,54 86,96"/>
+              <polygon points="178,96 192,58 206,96"/>
+              <polygon points="204,96 218,66 232,96"/>
+            </g>
+            <!-- Летящие искры и ночная тень -->
+            <g fill="var(--accent)">
+              <circle cx="118" cy="24" r="1.8"/>
+              <circle cx="143" cy="20" r="1.5"/>
+              <circle cx="131" cy="14" r="1.6"/>
+            </g>
+          </svg>
+        </figure>
+
+        <p class="chapter-epigraph">
+          «Поверх всех ветвей, ни обо что не задевая! — но стоит сбиться на одно слово, и ночь обернётся жестокой потехой».
+        </p>
+      </header>
+
+      <div class="chapter-body">
+        <p>Выше всех гор северной Германии подымается хмурая вершина Брокена, которую народ издревле зовёт Блоксбергом. Даже в ясные майские дни её каменистую голову часто окутывают белые туманы, а ветер шумит в вековых елях так, словно сотни невидимых голосов перекликаются в ущельях. Жители окрестных деревень Гарца с особым трепетом встречали последний вечер апреля — канун дня святой Вальпургии. Тогда на дверях хлевов и изб чертили мелом три креста, прятали во дворах мётлы и кочерги и старались не выходить за порог после захода солнца.</p>
+
+        <p>Поверяли, что в эту ночь со всех концов земли на плоскую вершину Брокена слетаются ведьмы и колдуньи, чтобы разложить великие костры, варить травы в медных котлах и кружиться в бешеной пляске вокруг древнего камня, прозванного Ведьминым алтарём. Чтобы подняться в воздух, они натирают деревянную утварь особой зелёной мазью и вылетают прямо через печную трубу.</p>
+
+        <p>Служил однажды у богатой вдовы в предгорьях Гарца смышлёный, но слишком смелый батрак по имени Клаус. Давно уже замечал он за хозяйкой странности: молоко у неё никогда не скисало, скотина не болела, а в канун первого мая вдова запиралась на кухне и никого к очагу не пускала. Решил Клаус выведать её тайну. Вечером тридцатого апреля он притворился, что ушёл спать на сеновал, а сам тихонько прокрался в чулан и прильнул глазом к широкой щели в кухонной двери.</p>
+
+        <p>Едва в деревне погасли огни, хозяйка и её дочь достали из-под печного камня маленький глиняный горшочек с пахучей мазью. Старшая смазала черенок берёзовой метлы, уселась на него, как на коня, и внятно произнесла:</p>
+
+        <blockquote>
+          <p>«Вверх и прочь — ни обо что не задевая!»</p>
+        </blockquote>
+
+        <p>Не успел Клаус ахнуть, как вихрь подхватил хозяйку и унёс её прямо в чёрное устье трубы. То же самое проделала и дочь, оседлав длинную хлебную лопату, — и кухня опустела. Только горшочек с мазью хозяйка в спешке забыла спрятать обратно под камень.</p>
+
+        <p>Сердце у батрака забилось от удали и любопытства. «Чем я хуже? — усмехнулся он. — Погляжу хоть разок на брокеновский пир да вернусь до петухов!» Он выскочил на кухню, схватил старые вилы, щедро натёр их остатками мази, уселся верхом — но впопыхах перепутал одно-единственное слово заклинания и звонко крикнул:</p>
+
+        <p>— Вверх и прочь — обо всё задевая!</p>
+
+        <p>Тотчас страшная сила рванула его вверх. Вместо того чтобы проскользнуть по центру трубы, вилы ударились о сажный выступ, пробили черепицу, зацепили флюгер на крыше, протащили беднягу сквозь колючую живую изгородь, сквозь верхушки садовых груш и острые еловые лапы горного леса! Исцарапанный, в разодранной рубахе и в саже с головы до пят, Клаус с гулом вылетел наконец на продуваемую ветрами вершину Брокена.</p>
+
+        <p>То, что он увидел там, заставило его забыть о синяках. В багровом свете костров, среди клубов тумана и пронзительного свиста ветра, кружился шумный хоровод; над огнём бурлили котлы, кто-то играл на диковинных скрипках, а у каменной гряды сидели гости со всех сторон света. Хозяйка сразу узнала своего батрака и, гневно сверкнув глазами, велела ему молчать, если жизнь дорога, а сама подсунула ему серебряный кубок, чтобы он не выдал себя чужакам.</p>
+
+        <div class="chapter-divider" aria-hidden="true">✦ ✦ ✦</div>
+
+        <p>Едва на востоке пробилась первая бледная полоска рассвета и где-то далеко в долине пропел первый петух, огни погасли в единое мгновение, хохот рассеялся, как дым, и Клаус очнулся в одиночестве на холодном гранитном валуне среди мокрого вереска. Ни серебряного кубка, ни вил подле него не было — в руке он сжимал старое лошадиное копыто. Домой он брёл пешком весь день, едва переставляя ноги. С той ночи Клаус больше никогда не заглядывал в чужие щёлки, а в канун Вальпургиевой ночи первым рисовал три креста на дверях конюшни.</p>
+      </div>
+
+      <aside class="chapter-note">
+        <h2 class="chapter-note__title">Примечание собирателей</h2>
+        <p>Предания о полёте на Брокен и о батраке, перепутавшем формулу <em>«oben hinaus und nirgends an!»</em> («вверх и ни обо что не задевая!») с роковой <em>«oben hinaus und überall an!»</em> («обо всё задевая!»), широко бытовали в Гарце и Тюрингии и неоднократно приводились собирателями XIX века в кругу братьев Гримм (ср. труды Преториуса XVII века, которыми активно пользовались Гримм при составлении <em>Deutsche Sagen</em>).</p>
+        <p>Название горы Блоксберг и предания Вальпургиевой ночи навсегда вошли в мировую литературу благодаря трагедии Гёте «Фауст».</p>
+      </aside>
+
+      <div class="chapter-tags">
+        <span class="chapter-tags__label">В словаре:</span>
+        <a class="tag-link" href="slovar.html#brocken">Брокен (Блоксберг)</a>
+        <a class="tag-link" href="slovar.html#harz">Горы Гарц</a>
+        <a class="tag-link" href="slovar.html#hackelberg">Дикая охота</a>
+      </div>
+
+      <div class="chapter-actions">
+        <div class="chapter-actions__group">
+          <button type="button" class="action-chip" id="btn-page-read">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Отметить прочитанным</span>
+          </button>
+          <button type="button" class="action-chip" id="btn-page-bm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>В закладки</span>
+          </button>
+        </div>
+        <span class="kbd-hint">Клавиши ← и → листают главы · B — закладка</span>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-link pager-link--prev" href="belye-devy.html">
+          <span class="pager-link__dir">← Предыдущее предание</span>
+          <span class="pager-link__title">Белая дама и сокровища горы</span>
+        </a>
+        <a class="pager-link pager-link--next" href="hleb-v-kamen.html">
+          <span class="pager-link__dir">Следующее предание →</span>
+          <span class="pager-link__title">Хлеб, обратившийся в камень</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">Братья Гримм — «Немецкие предания» (1816–1818). Настройки чтения и закладки сохраняются в вашем браузере.</p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

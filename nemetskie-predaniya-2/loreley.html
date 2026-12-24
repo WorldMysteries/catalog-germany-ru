@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дева на скале Лорелей — Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Рейнское предание о таинственной деве на утёсе Лорелей у Санкт-Гоарсхаузена, её золотом гребне, дивном пении и гибели корабельщиков.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main class="reading-shell">
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="index.html">Оглавление</a>
+      <span aria-hidden="true">/</span>
+      <span>Том I · Местные предания</span>
+    </nav>
+
+    <article>
+      <header class="chapter-header">
+        <div class="chapter-meta">
+          <span>Предание II · Рейнский цикл</span>
+          <span>Санкт-Гоарсхаузен · Рейн</span>
+        </div>
+        <h1 class="chapter-title">Дева на скале Лорелей</h1>
+        <p class="chapter-original">Die Jungfrau auf dem Loreleyfelsen</p>
+
+        <figure class="chapter-vignette">
+          <svg viewBox="0 0 260 110" role="img" aria-label="Высокая скала над излучиной Рейна, золотой гребень и лодка в водовороте">
+            <rect width="260" height="110" rx="4" fill="var(--bg-subtle)"/>
+            <!-- Закатное солнце -->
+            <circle cx="64" cy="36" r="16" fill="var(--gold)" opacity="0.45"/>
+            <!-- Высокий утёс справа -->
+            <path d="M132 82 L162 24 L218 20 L260 54 V84 H132 Z" fill="var(--ink-soft)" opacity="0.5"/>
+            <path d="M150 82 L176 28 L216 24 L244 82 Z" fill="var(--ink)" opacity="0.32"/>
+            <!-- Золотые волны волос / гребень на вершине -->
+            <path d="M180 22 C188 14 202 14 208 22" fill="none" stroke="var(--gold)" stroke-width="2.5"/>
+            <path d="M186 22 V30 M193 21 V31 M200 22 V30" stroke="var(--gold)" stroke-width="1.6"/>
+            <!-- Волны Рейна и лодка -->
+            <path d="M0 80 Q44 72 88 80 T176 80 T260 80 V110 H0 Z" fill="var(--forest)" opacity="0.38"/>
+            <path d="M18 92 Q54 84 90 92 T162 92 T240 92" fill="none" stroke="var(--bg-elevated)" stroke-width="1.8"/>
+            <path d="M52 78 Q74 88 96 76 L90 84 Q74 90 58 84 Z" fill="var(--accent)"/>
+          </svg>
+        </figure>
+
+        <p class="chapter-epigraph">
+          «Там, где Рейн сжимается между крутыми сланцевыми стенами, эхо повторяет каждый крик семь раз — а в вечерний час отзывается нежным, гибельным пением».
+        </p>
+      </header>
+
+      <div class="chapter-body">
+        <p>Между Обервезелем и Санкт-Гоарсхаузеном могучий Рейн внезапно сужается и делает крутой поворот у подножия отвесной скалы, вздымающейся на добрую сотню с лишним метров над тёмной водой. Испокон веков лодочники и плотогоны крестились, подходя к этому месту: под самой поверхностью здесь скрываются острые сланцевые пороги, а течение закручивает коварные водовороты, втягивающие гружёные барки на камни. Имя этой скале — Лорелей, «шепчущий утёс», ибо её отвесная стена с удивительной силой отражает голоса и шум воды.</p>
+
+        <p>Рыбаки и старики по обеим сторонам реки с давних пор рассказывали, что в тихие сумеречные вечера, когда над виноградниками стелется прохладный речной туман, а вершины гор ещё горят последним багрянцем заката, на самом уступе скалы является таинственная дева. Одета она в светлое, будто сотканное из лунного сияния платье, а длинные золотистые волосы её спускаются до самой земли. Сидя над пропастью, она неторопливо расчёсывает их золотым гребнем и заводит протяжную, несказанную песню.</p>
+
+        <p>Ни одна земная арфа, ни один голос в курфюршеских замках не мог сравниться с этим напевом. Тот, кто однажды слышал его с палубы судна, тотчас забывал о течении, о парусах и о подводных рифах. Весло выпадало из ослабевших рук, взгляд невольно приковывался к сияющей вершине — и река делала своё дело: бурный поток подхватывал неуправляемую лодку, бросал её на сланцевые зубья, и волны смыкались над кормчим.</p>
+
+        <p>Молва о дивной красавице с Лорелеи дошла и до сына могущественного пфальцграфа, молодого рыцаря, не знавшего страха ни в бою, ни на охоте. Друзья и старые корабельщики отговаривали его, напоминая о пропавших рыбаках, но юноша лишь смеялся: ему захотелось своими глазами увидеть речную волшебницу и услышать её напев.</p>
+
+        <p>В тихий летний вечер, когда небо окрасилось медью, он сел в лёгкую лодку с одним старым гребцом и велел править прямо к подножию утёса. Едва они миновали поворот, как из-за тёмных выступов полилась мелодия — то нежная, как вздох ветра в тростнике, то зовущая, как колокольный звон в тумане. На самом краю скалы, словно в золотом облаке, показалась дева.</p>
+
+        <blockquote>
+          <p>«Греби ближе! — воскликнул юный граф, не отрывая очей от вершины. — Ближе к скале! Я должен дотянуться до уступа!»</p>
+        </blockquote>
+
+        <p>Напрасно старый лодочник, побелев от ужаса, наваливался на весло, пытаясь отвести нос судна от ревущей воронки. Ослеплённый очарованием, рыцарь сам шагнул к борту, протянул руки вверх — и в то же мгновение стремительный водоворот закружил лодку. Удар о подводный камень расколол её надвое. Старый гребец чудом выплыл на отмель, а молодого графа поглотила пучина.</p>
+
+        <p>Когда страшная весть достигла замка пфальцграфа, отец поклялся отомстить за гибель единственного сына. Он послал отряд вооружённых всадников окружить скалу с суши, чтобы схватить чародейку и предать её суду. В сумерках воины поднялись по узкой тропе на самую вершину Лорелеи и увидели деву: она стояла на краю обрыва, спокойная и недоступная, и смотрела на тёмную ленту Рейна.</p>
+
+        <p>Начальник стражи велел ей сдаться, но дева лишь подняла ожерелье из речного жемчуга, бросила его в глубину и пропела тихий призыв. Тотчас с реки поднялся невиданный вал, две белопенные волны, словно кони из морской пены, взметнулись к самому утёсу, подхватили деву и унесли её в зелёную глубину Рейна. Воины остались стоять на пустом камне.</p>
+
+        <div class="chapter-divider" aria-hidden="true">✦ ✦ ✦</div>
+
+        <p>С тех пор, говорят рейнские старожилы, дева больше не показывается вблизи, но в тихие закатные часы, когда ветер стихает над долиной, скала Лорелей по-прежнему хранит её голос. И доныне кормчие, проходя узкий поворот у Санкт-Гоарсхаузена, крепче сжимают штурвал и стараются не поднимать глаз к высокой вершине.</p>
+      </div>
+
+      <aside class="chapter-note">
+        <h2 class="chapter-note__title">Примечание собирателей</h2>
+        <p>Образ скалы Лорелей уходит корнями в древние рейнские поверья о речных духах (никсах и ундинах) и о кладе Нибелунгов, который, по преданию, был затоплен именно в глубинах у этой скалы. В начале XIX века, в ту самую пору, когда братья Гримм собирали «Немецкие предания», предание обрело огромную славу благодаря балладе Клеменса Брентано (1801), а затем бессмертному стихотворению Генриха Гейне (1824).</p>
+        <p>Сами Гримм отмечали в своих исследованиях по немецкой мифологии связь рейнских «девушек на скалах» с древнегерманскими водными и горными духами-вещуньями.</p>
+      </aside>
+
+      <div class="chapter-tags">
+        <span class="chapter-tags__label">В словаре:</span>
+        <a class="tag-link" href="slovar.html#loreley">Лорелей</a>
+        <a class="tag-link" href="slovar.html#rhein">Рейн</a>
+        <a class="tag-link" href="slovar.html#siegfried">Зигфрид и Нибелунги</a>
+      </div>
+
+      <div class="chapter-actions">
+        <div class="chapter-actions__group">
+          <button type="button" class="action-chip" id="btn-page-read">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Отметить прочитанным</span>
+          </button>
+          <button type="button" class="action-chip" id="btn-page-bm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>В закладки</span>
+          </button>
+        </div>
+        <span class="kbd-hint">Клавиши ← и → листают главы · B — закладка</span>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-link pager-link--prev" href="domovye-keln.html">
+          <span class="pager-link__dir">← Предыдущее предание</span>
+          <span class="pager-link__title">Кёльнские домовые</span>
+        </a>
+        <a class="pager-link pager-link--next" href="belye-devy.html">
+          <span class="pager-link__dir">Следующее предание →</span>
+          <span class="pager-link__title">Белая дама и сокровища горы</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">Братья Гримм — «Немецкие предания» (1816–1818). Настройки чтения и закладки сохраняются в вашем браузере.</p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

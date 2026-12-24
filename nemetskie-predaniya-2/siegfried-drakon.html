@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зигфрид и дракон на Драхенфельсе — Немецкие предания — Братья Гримм</title>
+  <meta name="description" content="Героическое рейнское предание о юном Зигфриде, лесной кузнице, бое с крылатым драконом у скалы Драхенфельс и роковом липовом листе.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("grimm_sagen_v1_theme");
+        if (t && t !== "paper") document.documentElement.setAttribute("data-theme", t);
+        var s = localStorage.getItem("grimm_sagen_v1_size");
+        if (s) document.documentElement.style.setProperty("--reading-size", s + "px");
+        if (localStorage.getItem("grimm_sagen_v1_font") === "sans") document.documentElement.setAttribute("data-font", "sans");
+        if (localStorage.getItem("grimm_sagen_v1_spacing") === "wide") document.documentElement.setAttribute("data-spacing", "wide");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">
+        <svg class="site-brand__crest" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3L27 8V16.5C27 22.8 22.2 27.6 16 29.5C9.8 27.6 5 22.8 5 16.5V8L16 3Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 8.5V23.5M11 14C13 13 14.7 13 16 14.5C17.3 13 19 13 21 14M10.5 19.5H21.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span>Немецкие предания</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Предисловие</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+      </nav>
+      <div class="reader-tools" id="reader-tools"></div>
+    </div>
+  </header>
+
+  <main class="reading-shell">
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="index.html">Оглавление</a>
+      <span aria-hidden="true">/</span>
+      <span>Том II · Исторические предания</span>
+    </nav>
+
+    <article>
+      <header class="chapter-header">
+        <div class="chapter-meta">
+          <span>Предание X · Героический цикл</span>
+          <span>Драхенфельс · Семигорье · Рейн</span>
+        </div>
+        <h1 class="chapter-title">Зигфрид и дракон на Драхенфельсе</h1>
+        <p class="chapter-original">Siegfried und der Drache am Drachenfels</p>
+
+        <figure class="chapter-vignette">
+          <svg viewBox="0 0 260 110" role="img" aria-label="Меч Бальмунг перед зубчатой скалой Драхенфельс и падающий липовый лист">
+            <rect width="260" height="110" rx="4" fill="var(--bg-subtle)"/>
+            <!-- Скала Драхенфельс -->
+            <path d="M18 96 L74 36 L112 50 L158 24 L214 58 L244 96 Z" fill="var(--ink-soft)" opacity="0.22"/>
+            <!-- Меч в центре -->
+            <g stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="130,14 135,28 134,74 126,74 125,28" fill="var(--bg-elevated)"/>
+              <line x1="130" y1="22" x2="130" y2="70" stroke="var(--ink-muted)" stroke-width="1.2"/>
+              <rect x="108" y="74" width="44" height="5" rx="2.5" fill="var(--gold)"/>
+              <rect x="127" y="79" width="6" height="14" fill="var(--accent)"/>
+              <circle cx="130" cy="95" r="4.5" fill="var(--gold)"/>
+            </g>
+            <!-- Липовый лист -->
+            <path d="M182 32 C194 26 204 38 194 48 C186 55 178 48 182 32 Z" fill="var(--forest)"/>
+            <line x1="184" y1="45" x2="174" y2="54" stroke="var(--forest)" stroke-width="1.5"/>
+          </svg>
+        </figure>
+
+        <p class="chapter-epigraph">
+          «Стал юный герой неуязвим, словно кованный из рога — кроме единого места между лопатками, куда с ветки слетел зелёный липовый лист».
+        </p>
+      </header>
+
+      <div class="chapter-body">
+        <p>Там, где Рейн вырывается из узкого скалистого коридора на просторы нижнерейнской равнины, над рекой возвышается крутая семиглавая гряда Семигорья, а выше всех над водою нависает угрюмая гора Драхенфельс — «Драконова скала». С древнейших времён жители здешних берегов связывали её тёмные пещеры с первым великим подвигом Зигфрида, сына нидерландского короля Зигмунда.</p>
+
+        <p>Ещё в отрочестве Зигфрид обладал такой неукротимой силой и буйным нравом, что ни один наставник при отцовском дворе не мог с ним совладать. Покинув замок в Ксантене в поисках приключений, юноша забрёл в глухие рейнские леса и нанялся в подмастерья к хитрому кузнецу по имени Миме. Однако радость кузнеца скоро сменилась тревогой: первым же ударом молота новый ученик расплющил железный брусок в тонкую пластину и вбил тяжёлую наковальню глубоко в землю.</p>
+
+        <p>Поняв, что не сдобровать ему рядом с таким силачом, коварный кузнец решил извести его чужими руками. «Ступай-ка к старой липе у Драконовой скалы, — сказал он Зигфриду, — наруби там угля для горна». Миме прекрасно знал, что в пещере над тем ущельем гнездится чудовищный крылатый дракон, который изрыгает пламя и пожирает всякого, кто осмелится приблизиться к его логову.</p>
+
+        <p>Не ведая страха, Зигфрид взял выкованный им самим широкий меч и отправился в тёмное ущелье. Едва он развёл костёр под раскидистой липой, как земля содрогнулась, чёрная тень закрыла небо, и из расселины Драхенфельса с оглушительным рёвом выполз исполинский змей, покрытый непробиваемой чешуёй. Пылающее дыхание опалило ветви деревьев, но юноша не отступил ни на шаг.</p>
+
+        <p>Завязался яростный поединок, от которого катились камни в воды Рейна. Зигфрид уклонялся от сокрушительных ударов хвоста и пламени, выжидая миг, когда чудовище приподнимет грудь. Улучив секунду, герой бросился вперёд и обеими руками вонзил свой закалённый клинок прямо в незащищённое сердце дракона. Исполин рухнул замертво, а из его раны хлынула горячая, дымящаяся кровь.</p>
+
+        <blockquote>
+          <p>«Тот, кто омоется в крови поверженного змея, обретёт кожу твёрже рога и стали — ни меч, ни копьё не возьмут его в бою!» — так пела лесная птица, чью речь Зигфрид внезапно стал понимать, едва капля крови коснулась его губ.</p>
+        </blockquote>
+
+        <p>Сбросив одежду, победитель омылся в горячей драконьей крови, и в тот же миг всё его тело покрылось незримой, непробиваемой роговой бронёй. Но покуда Зигфрид стоял под старой липой, лёгкий рейнский ветерок тронул её крону — и один-единственный широкий липовый лист бесшумно спланировал вниз, прилипнув прямо между лопатками юноши. Туда чудесная кровь не попала, и единственное место на теле могучего героя осталось уязвимым, как у обычного смертного.</p>
+
+        <div class="chapter-divider" aria-hidden="true">✦ ✦ ✦</div>
+
+        <p>С этой победой началась громкая слава «Рогового Зигфрида» — обладателя несметного клада Нибелунгов, покорителя Брюнхильды и супруга прекрасной Кримхильды в Вормсе. Но память о том липовом листе стала и семенем его будущей гибели: спустя годы коварный Хаген выведал тайну у доверчивой Кримхильды и поразил непобедимого героя копьём в спину у лесного родника. А виноградники на склонах Драхенфельса до сих пор дают тёмно-рубиновое вино, которое в народе зовут «Драконьей кровью».</p>
+      </div>
+
+      <aside class="chapter-note">
+        <h2 class="chapter-note__title">Примечание собирателей</h2>
+        <p>Предание о юности Зигфрида и бое с драконом входит в ядро древнегерманского героического эпоса («Песнь о Нибелунгах», «Песнь о Роговом Зигфриде», «Сага о Тидреке»). Якоб и Вильгельм Гримм посвятили преданиям о Зигфриде, Вормсе и Нибелунгах ряд глав второго тома <em>Deutsche Sagen</em> и специальное исследование Вильгельма Гримма «Немецкие героические сказания» (<em>Die deutsche Heldensage</em>, 1829).</p>
+        <p>Упомянутый в финале знаменитый рейнский сорт вина «Драхенблут» (<em>Drachenblut</em> — «Кровь дракона») действительно столетиями производится на склонах горы Драхенфельс близ Кёнигсвинтера.</p>
+      </aside>
+
+      <div class="chapter-tags">
+        <span class="chapter-tags__label">В словаре:</span>
+        <a class="tag-link" href="slovar.html#siegfried">Зигфрид</a>
+        <a class="tag-link" href="slovar.html#drachenfels">Гора Драхенфельс</a>
+        <a class="tag-link" href="slovar.html#rhein">Рейн</a>
+      </div>
+
+      <div class="chapter-actions">
+        <div class="chapter-actions__group">
+          <button type="button" class="action-chip" id="btn-page-read">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Отметить прочитанным</span>
+          </button>
+          <button type="button" class="action-chip" id="btn-page-bm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span>В закладки</span>
+          </button>
+        </div>
+        <span class="kbd-hint">Клавиши ← и → листают главы · B — закладка</span>
+      </div>
+
+      <nav class="chapter-pager" aria-label="Переход между главами">
+        <a class="pager-link pager-link--prev" href="tannhauser.html">
+          <span class="pager-link__dir">← Предыдущее предание</span>
+          <span class="pager-link__title">Тангейзер и гора Венеры</span>
+        </a>
+        <a class="pager-link pager-link--next" href="lohengrin.html">
+          <span class="pager-link__dir">Следующее предание →</span>
+          <span class="pager-link__title">Лоэнгрин, рыцарь с лебедем</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="slovar.html">Словарь существ и мест</a>
+        <a href="o-knige.html">О собрании</a>
+        <a href="posleslovie.html">Послесловие</a>
+      </div>
+      <p style="margin:0;">Братья Гримм — «Немецкие предания» (1816–1818). Настройки чтения и закладки сохраняются в вашем браузере.</p>
+    </div>
+  </footer>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>
