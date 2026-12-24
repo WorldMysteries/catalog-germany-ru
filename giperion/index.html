@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гиперион, или Отшельник в Греции — Фридрих Гёльдерлин</title>
+<meta name="description" content="Роман Фридриха Гёльдерлина «Гиперион, или Отшельник в Греции». Удобное чтение онлайн: перевод, оригинал, оглавление, тёмная тема.">
+<meta name="theme-color" content="#f7f3ea">
+<script>(function(){try{var s=JSON.parse(localStorage.getItem('hyp:settings')||'{}');var d=document.documentElement;d.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.style.setProperty('--fs',(s.size||20)+'px');d.style.setProperty('--lh',s.lh||1.7);d.style.setProperty('--measure',(s.width||680)+'px');d.dataset.font=s.font||'serif';}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{
+  --fs:20px; --lh:1.7; --measure:680px;
+  --bg:#f8f4ea; --paper:#fdfaf3; --text:#25211b; --muted:#7a7164; --line:#e4dccb;
+  --accent:#2b5a7e; --accent-2:#a2502e; --accent-soft:#e3edf3; --bar:rgba(248,244,234,.92);
+  --shadow:0 10px 40px rgba(60,45,20,.12);
+  --serif:"Literata","PT Serif",Georgia,"Times New Roman",serif;
+  --display:"Cormorant Garamond","Literata",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+[data-theme="sepia"]{--bg:#f1e5c8;--paper:#f6ecd2;--text:#3b2f1d;--muted:#85745a;--line:#dccba3;--accent:#7b4a1f;--accent-2:#8f3b1c;--accent-soft:#ead9b0;--bar:rgba(241,229,200,.93)}
+[data-theme="dark"]{--bg:#14171b;--paper:#191d22;--text:#d8d3c8;--muted:#8d887d;--line:#2a2f36;--accent:#8fb8d6;--accent-2:#d9a07d;--accent-soft:#222a33;--bar:rgba(20,23,27,.93);--shadow:0 10px 40px rgba(0,0,0,.5)}
+[data-font="sans"]{--serif:var(--sans)}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--serif);font-size:17px;line-height:1.6;transition:background .25s,color .25s}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent-2)}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--accent-soft)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---- верхняя панель ---- */
+.bar{position:sticky;top:0;z-index:30;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:transform .3s}
+.bar.hide{transform:translateY(-100%)}
+.bar-in{max-width:1080px;margin:0 auto;height:56px;padding:0 14px;display:flex;align-items:center;gap:10px;font-family:var(--sans)}
+.icon-btn{width:40px;height:40px;border:0;background:transparent;border-radius:10px;display:grid;place-items:center;color:var(--text)}
+.icon-btn:hover{background:var(--accent-soft)}
+.brand{display:flex;flex-direction:column;line-height:1.1;text-decoration:none;color:var(--text)}
+.brand span{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.02em}
+.brand small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.bar-title{flex:1;text-align:center;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 8px}
+.bar-tools{display:flex;gap:4px}
+.progress{height:3px;background:transparent}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .1s}
+
+/* ---- оглавление-шторка ---- */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(400px,90vw);background:var(--paper);z-index:50;transform:translateX(-102%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:var(--shadow);font-family:var(--sans)}
+.drawer.on{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:12px 14px 12px 20px;border-bottom:1px solid var(--line);font-size:16px}
+.drawer-body{flex:1;overflow:auto;padding:6px 8px 20px;overscroll-behavior:contain}
+.drawer-body h4{margin:18px 12px 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.drawer-body h4 small{display:block;font-size:10px;margin-bottom:2px;color:var(--accent-2)}
+.drawer-body a{display:flex;gap:10px;align-items:baseline;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--text);font-size:14.5px}
+.drawer-body a:hover{background:var(--accent-soft)}
+.drawer-body a.cur{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.drawer-body a .n{min-width:64px;color:var(--muted);font-size:12.5px}
+.drawer-body a .l{margin-left:auto;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.drawer-body a.done .n::after{content:" ✓";color:var(--accent)}
+.drawer-foot{border-top:1px solid var(--line);padding:12px 20px;font-size:12.5px;color:var(--muted)}
+
+/* ---- панель настроек ---- */
+.panel{position:fixed;top:62px;right:12px;z-index:45;width:min(360px,calc(100vw - 24px));background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px 16px;font-family:var(--sans);font-size:14px}
+.panel[hidden]{display:none}
+.panel .row{display:flex;flex-direction:column;gap:7px;padding:10px 0;border-bottom:1px solid var(--line)}
+.panel .row:last-child{border:0}
+.panel .row>span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.seg button{flex:1;border:0;background:transparent;padding:8px 10px;font-size:13px;border-right:1px solid var(--line)}
+.seg button:last-child{border:0}
+.seg button.on{background:var(--accent);color:#fff}
+[data-theme="dark"] .seg button.on{color:#0c1318}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{flex:1;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px}
+.stepper output{min-width:48px;text-align:center}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:60;background:var(--text);color:var(--bg);padding:11px 16px;border-radius:12px;font:14px/1.4 var(--sans);box-shadow:var(--shadow);display:flex;gap:14px;align-items:center;max-width:calc(100vw - 24px)}
+.toast[hidden]{display:none}
+.toast button{border:0;background:transparent;color:inherit;text-decoration:underline;padding:0;font-size:inherit}
+
+/* ---- страница чтения ---- */
+.reader{max-width:calc(var(--measure) + 48px);margin:0 auto;padding:56px 24px 40px}
+.ch-head{text-align:center;margin-bottom:34px}
+.eyebrow{margin:0 0 10px;font:600 11.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent-2)}
+.ch-head h1,.page-head h1{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(40px,7vw,58px);line-height:1.05;letter-spacing:.005em}
+.sub{margin:10px 0 0;font-family:var(--display);font-style:italic;font-size:clamp(20px,3.4vw,26px);color:var(--muted)}
+.meta{margin-top:20px;display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;font:13px var(--sans);color:var(--muted)}
+.chip{border:1px solid var(--line);border-radius:99px;padding:4px 11px;font-size:12px}
+.seg.lang button{padding:5px 14px;font-size:12.5px}
+.book-opener{text-align:center;font:600 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 34px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.prose{font-size:var(--fs);line-height:var(--lh);hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.prose p{margin:0 0 .85em;text-align:left}
+.text>p.first::first-letter{font-family:var(--display);font-weight:700;float:left;font-size:3.5em;line-height:.82;padding:.06em .1em 0 0;color:var(--accent-2)}
+.text.de{font-feature-settings:"liga","onum"}
+.prose em{font-style:italic}
+.prose .verse{margin:1.2em 0 1.4em 1.4em;font-style:italic;color:var(--text)}
+.prose .epigraph,.epigraph{text-align:center;font-family:var(--display);font-style:italic;font-size:1.15em;color:var(--muted);margin:0 0 1.6em}
+.epigraph.greek{font-style:normal;font-size:1.05em;margin-bottom:2.2em}
+.epigraph small{display:block;margin-top:4px;font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.prose p.sep{text-align:center;color:var(--muted);margin:1.4em 0}
+.prose p.center{text-align:center}
+.prose p.right{text-align:right}
+.note{font:14.5px/1.55 var(--sans);background:var(--accent-soft);border-left:3px solid var(--accent);padding:14px 16px;border-radius:0 10px 10px 0;margin:0 0 30px;color:var(--text)}
+.end-mark{margin:34px auto 28px;max-width:200px;color:var(--muted);opacity:.7}
+.meander{display:block;width:100%;height:14px;color:currentColor}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.pager a{display:flex;flex-direction:column;gap:5px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--paper);text-decoration:none;color:var(--text);font-size:15px;line-height:1.3;transition:border-color .2s,transform .2s}
+.pager a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.pager small{font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2)}
+.pager .next{text-align:right}
+
+/* ---- внутренние страницы ---- */
+.page{max-width:calc(var(--measure) + 48px);margin:0 auto;padding:56px 24px 40px}
+.page-head{text-align:center;margin-bottom:32px}
+.page .prose h2,.prose h2{font-family:var(--display);font-size:1.55em;font-weight:600;margin:1.7em 0 .5em;line-height:1.15}
+.prose ul{padding-left:1.2em;margin:0 0 1em}
+.prose li{margin-bottom:.4em}
+.prose dt{font-weight:600;margin-top:.8em}
+.prose dd{margin:0 0 0 0;color:var(--text)}
+.prose blockquote{margin:1.6em 0;padding:.2em 0 .2em 1.1em;border-left:3px solid var(--accent-2);font-family:var(--display);font-style:italic;font-size:1.25em}
+.prose cite{display:block;font:13px var(--sans);font-style:normal;color:var(--muted);margin-top:6px}
+.prose kbd{font:12px var(--sans);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;background:var(--paper)}
+.lead{font-size:1.1em;color:var(--text)}
+.page-head .lead{font-size:17px;text-align:left;color:var(--muted)}
+.stat{font:14px var(--sans);color:var(--muted);text-align:left}
+.back{margin-top:36px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 20px;border-radius:12px;text-decoration:none;font:500 15px var(--sans);border:1px solid var(--accent);transition:transform .15s,background .2s}
+[data-theme="dark"] .btn{color:#0c1318}
+.btn:hover{background:var(--accent-2);border-color:var(--accent-2);color:#fff;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.btn.big{padding:15px 28px;font-size:16.5px}
+
+.book{margin-bottom:10px}
+.vol{font-family:var(--display);font-size:32px;font-weight:600;margin:44px 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.book h3{font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);margin:22px 0 6px}
+.toc-list{list-style:none;margin:0;padding:0}
+.toc-list a{display:flex;gap:16px;align-items:flex-start;padding:13px 12px;border-radius:12px;text-decoration:none;color:var(--text)}
+.toc-list a:hover{background:var(--accent-soft)}
+.toc-list .n{min-width:52px;font-family:var(--display);font-size:24px;font-weight:600;color:var(--accent);line-height:1.1;text-align:right}
+.toc-list .t{flex:1;min-width:0}
+.toc-list b{display:block;font-weight:600;font-size:16px}
+.toc-list em{display:block;font-style:normal;font-size:14px;line-height:1.45;color:var(--muted);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.toc-list .s{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.badge{font:600 10px var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.badge.ru{color:var(--accent)}
+.badge.de{color:var(--muted)}
+.toc-list .read{display:none;color:var(--accent);font-style:normal;font-size:15px}
+.toc-list li.done .read{display:inline}
+.toc-list li.done b{opacity:.65}
+
+/* ---- главная ---- */
+.hero{position:relative;text-align:center;padding:84px 24px 70px;background:
+  radial-gradient(900px 380px at 50% -10%,var(--accent-soft),transparent 70%),
+  linear-gradient(var(--bg),var(--bg));border-bottom:1px solid var(--line);overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:-40px;width:560px;height:560px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(210,150,80,.22),transparent 65%);pointer-events:none}
+[data-theme="dark"] .hero::before{background:radial-gradient(circle,rgba(143,184,214,.14),transparent 65%)}
+.hero-in{position:relative;max-width:640px;margin:0 auto}
+.hero h1{margin:6px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(64px,15vw,128px);line-height:.95;letter-spacing:.02em}
+.hero-sub{margin:6px 0 24px;font-family:var(--display);font-style:italic;font-size:clamp(22px,4.4vw,32px);color:var(--muted)}
+.hero .meander{max-width:180px;margin:0 auto 24px;color:var(--accent-2);opacity:.8}
+.hero-quote{font-family:var(--display);font-size:22px;font-style:italic;margin:0 0 34px;color:var(--text)}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-note{margin:18px 0 0;font:14px var(--sans);color:var(--muted)}
+.wrap{max-width:920px;margin:0 auto;padding:44px 24px 0}
+.intro{max-width:700px;text-align:center}
+.intro .lead{font-size:19px;line-height:1.7}
+.sec{font-family:var(--display);font-size:34px;font-weight:600;text-align:center;margin:20px 0 26px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:26px}
+.card,.tile{display:block;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--paper);text-decoration:none;color:var(--text);transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover,.tile:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:var(--shadow)}
+.card small,.tile small{font:600 10.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2)}
+.card h3,.tile h3{margin:6px 0 6px;font-family:var(--display);font-size:28px;font-weight:600;line-height:1.1}
+.card p,.tile p{margin:0 0 14px;font:14px var(--sans);color:var(--muted)}
+.tile p{margin:0}
+.bar-mini{display:block;height:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar-mini i{display:block;height:100%;background:var(--accent)}
+.center{text-align:center}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding-bottom:20px}
+
+.foot{max-width:var(--measure);margin:30px auto 0;padding:30px 24px 50px;text-align:center;font:14px var(--sans)}
+.foot .meander{max-width:140px;margin:0 auto 18px;color:var(--muted);opacity:.6}
+.foot p{margin:4px 0}
+.foot .muted,.foot .muted a{color:var(--muted)}
+
+@media (max-width:640px){
+  .reader,.page{padding:34px 18px 30px}
+  .bar-title{display:none}
+  .brand{flex:1}
+  .pager{grid-template-columns:1fr}
+  .pager .next{text-align:left}
+  .toc-list a{gap:10px;padding:12px 6px}
+  .toc-list .n{min-width:40px;font-size:20px}
+  .prose{--fs:max(17px,calc(var(--fs)))}
+  .hero{padding:56px 18px 52px}
+}
+@media print{.bar,.drawer,.panel,.pager,.foot,.toast,.scrim{display:none!important}body{background:#fff;color:#000}}
+</style>
+
+</head>
+<body data-slug="home" data-page="home">
+
+<header class="bar" id="bar">
+  <div class="bar-in">
+    <button class="icon-btn" id="btn-toc" aria-label="Оглавление" title="Оглавление (T)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <a class="brand" href="index.html"><span>Гиперион</span><small>Ф. Гёльдерлин</small></a>
+    <div class="bar-title" id="bar-title"></div>
+    <div class="bar-tools">
+      <button class="icon-btn" id="btn-settings" aria-label="Настройки чтения" title="Настройки чтения"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18 8 6l5 12M5 14h6"/><path d="M15 18l3.2-8L21 18M16 15.5h4.4"/></svg></button>
+    </div>
+  </div>
+  <div class="progress" id="progress"><i></i></div>
+</header>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="toc" aria-label="Оглавление" aria-hidden="true">
+  <div class="drawer-head"><strong>Оглавление</strong><button class="icon-btn" id="toc-close" aria-label="Закрыть">✕</button></div>
+  <div class="drawer-body" id="toc-body"></div>
+  <div class="drawer-foot"><a href="index.html">На главную</a> · <a href="contents.html">Полное оглавление</a> · <a href="about-novel.html">О романе</a> · <a href="about-author.html">Об авторе</a></div>
+</aside>
+<div class="panel" id="settings" hidden>
+  <div class="row"><span>Тема</span>
+    <div class="seg" data-key="theme">
+      <button data-v="light" aria-label="Светлая">Светлая</button><button data-v="sepia">Сепия</button><button data-v="dark">Тёмная</button>
+    </div></div>
+  <div class="row"><span>Размер текста</span>
+    <div class="stepper"><button data-act="size-" aria-label="Меньше">А−</button><output id="o-size"></output><button data-act="size+" aria-label="Больше">А+</button></div></div>
+  <div class="row"><span>Шрифт</span>
+    <div class="seg" data-key="font"><button data-v="serif">С засечками</button><button data-v="sans">Без засечек</button></div></div>
+  <div class="row"><span>Межстрочный интервал</span>
+    <div class="seg" data-key="lh"><button data-v="1.5">Плотный</button><button data-v="1.7">Обычный</button><button data-v="1.95">Свободный</button></div></div>
+  <div class="row"><span>Ширина колонки</span>
+    <div class="seg" data-key="width"><button data-v="560">Узкая</button><button data-v="680">Средняя</button><button data-v="820">Широкая</button></div></div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<main>
+  <section class="hero">
+    <div class="hero-in">
+      <p class="eyebrow">Фридрих Гёльдерлин · 1797–1799</p>
+      <h1>Гиперион</h1>
+      <p class="hero-sub">или Отшельник в Греции</p>
+      <svg class="meander" viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="mp" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 15V1h14v10H6V5h4v2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 15h16" fill="none" stroke="currentColor" stroke-width="1.5"/></pattern></defs><rect width="240" height="16" fill="url(#mp)"/></svg>
+      <p class="hero-quote">Не знать меры в великом, но вмещаться в малом — божественно.</p>
+      <div class="cta">
+        <a class="btn big" id="btn-continue" href="letter-01.html" data-default="letter-01.html">Начать чтение</a>
+        <a class="btn ghost big" href="predislovie.html">Предисловие</a>
+      </div>
+      <p class="hero-note" id="resume-note" hidden></p>
+    </div>
+  </section>
+
+  <section class="wrap intro">
+    <p class="lead">Роман в письмах о молодом греке, который после крушения надежд на освобождение родины пишет другу-немцу о дружбе, любви, природе и о том, что значит жить в мире, где всё разорвано на части. «Поэма в прозе» — так называли «Гипериона» и современники, и потомки.</p>
+  </section>
+
+  <section class="wrap">
+    <h2 class="sec">Структура романа</h2>
+    <div class="cards"><a class="card" href="letter-01.html"><small>Том первый</small><h3>Книга первая</h3><p>12 писем · на русском: 12</p><span class="bar-mini"><i style="width:100%"></i></span></a><a class="card" href="letter-13.html"><small>Том первый</small><h3>Книга вторая</h3><p>20 писем · на русском: 20</p><span class="bar-mini"><i style="width:100%"></i></span></a><a class="card" href="letter-33.html"><small>Том второй</small><h3>Книга первая</h3><p>22 писем · пока в оригинале</p><span class="bar-mini"><i style="width:0%"></i></span></a><a class="card" href="letter-55.html"><small>Том второй</small><h3>Книга вторая</h3><p>12 писем · пока в оригинале</p><span class="bar-mini"><i style="width:0%"></i></span></a></div>
+    <p class="center"><a class="btn ghost" href="contents.html">Полное оглавление</a></p>
+  </section>
+
+  <section class="wrap two">
+    <a class="tile" href="about-novel.html"><small>Читателю</small><h3>О романе</h3><p>Сюжет, герои, главные идеи.</p></a>
+    <a class="tile" href="about-author.html"><small>Об авторе</small><h3>Фридрих Гёльдерлин</h3><p>Жизнь, Диотима, тюбингенская башня.</p></a>
+    <a class="tile" href="about-edition.html"><small>Издание</small><h3>Текст и перевод</h3><p>Откуда текст, как читать на сайте.</p></a>
+  </section>
+</main>
+
+<footer class="foot">
+  <svg class="meander" viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="mp" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 15V1h14v10H6V5h4v2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 15h16" fill="none" stroke="currentColor" stroke-width="1.5"/></pattern></defs><rect width="240" height="16" fill="url(#mp)"/></svg>
+  <p><a href="index.html">Гиперион, или Отшельник в Греции</a> · Фридрих Гёльдерлин</p>
+  <p class="muted"><a href="contents.html">Оглавление</a> · <a href="about-novel.html">О романе</a> · <a href="about-author.html">Об авторе</a> · <a href="about-edition.html">Об этом издании</a></p>
+</footer>
+<script src="assets/toc.js"></script>
+<script src="assets/reader.js"></script>
+</body></html>
