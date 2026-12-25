@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Георг Бюхнер — Смерть Дантона (1835)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Основные переменные для тем оформления */
+    :root {
+      --bg-color: #FAF8F5;
+      --bg-surface: #F2EFE9;
+      --text-color: #1F1F1F;
+      --text-muted: #5A554E;
+      --border-color: #DFD9CE;
+      --accent-color: #7A2E2E; /* Благородный сургучно-бордовый */
+      --accent-hover: #5E2121;
+      --highlight-bg: rgba(122, 46, 46, 0.08);
+      --reader-font-size: 19px;
+      --reader-line-height: 1.72;
+    }
+
+    body[data-theme="sepia"] {
+      --bg-color: #F4ECD8;
+      --bg-surface: #EBE1C8;
+      --text-color: #3A3022;
+      --text-muted: #6E5E48;
+      --border-color: #D5C7A8;
+      --accent-color: #6B3A26;
+      --accent-hover: #4F291A;
+      --highlight-bg: rgba(107, 58, 38, 0.1);
+    }
+
+    body[data-theme="night"] {
+      --bg-color: #161616;
+      --bg-surface: #202020;
+      --text-color: #DCD6CE;
+      --text-muted: #938E86;
+      --border-color: #303030;
+      --accent-color: #C97A7A;
+      --accent-hover: #DF9595;
+      --highlight-bg: rgba(201, 122, 122, 0.15);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      transition: background-color 0.35s ease, color 0.35s ease;
+      overflow-x: hidden;
+    }
+
+    .font-serif-literary {
+      font-family: "Georgia", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    }
+
+    /* Типографика пьесы */
+    .reader-content {
+      font-family: "Georgia", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      font-size: var(--reader-font-size);
+      line-height: var(--reader-line-height);
+      max-width: 68ch;
+      margin: 0 auto;
+    }
+
+    .speaker-name {
+      font-variant: small-caps;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--accent-color);
+      font-size: 0.92em;
+    }
+
+    .stage-direction {
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 0.92em;
+    }
+
+    .dialogue-block {
+      margin-bottom: 1.25em;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    /* Интерактивные сноски */
+    .term-note {
+      border-bottom: 1px dashed var(--accent-color);
+      cursor: pointer;
+      color: inherit;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      padding: 0 1px;
+    }
+
+    .term-note:hover {
+      background-color: var(--highlight-bg);
+    }
+
+    body.hide-notes .term-note {
+      border-bottom: none;
+      cursor: text;
+      pointer-events: none;
+    }
+
+    /* Анимация переключения страниц */
+    .page-view {
+      display: none;
+      animation: fadeInPage 0.4s ease forwards;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeInPage {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Прогресс-бар чтения */
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background-color: var(--accent-color);
+      width: 0%;
+      z-index: 60;
+      transition: width 0.1s linear;
+    }
+
+    /* Выдвижное оглавление */
+    .drawer-overlay {
+      background-color: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(2px);
+      transition: opacity 0.3s ease;
+    }
+
+    .drawer-panel {
+      background-color: var(--bg-color);
+      border-right: 1px solid var(--border-color);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Всплывающее окно сноски */
+    .footnote-popover {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+    }
+
+    .border-theme {
+      border-color: var(--border-color);
+    }
+
+    .bg-surface {
+      background-color: var(--bg-surface);
+    }
+
+    .text-muted {
+      color: var(--text-muted);
+    }
+
+    .text-accent {
+      color: var(--accent-color);
+    }
+
+    .btn-subtle {
+      border: 1px solid var(--border-color);
+      background-color: transparent;
+      color: var(--text-color);
+      transition: all 0.2s ease;
+    }
+
+    .btn-subtle:hover {
+      background-color: var(--bg-surface);
+      border-color: var(--accent-color);
+    }
+
+    .btn-subtle.active-opt {
+      background-color: var(--accent-color);
+      color: #FFFFFF;
+      border-color: var(--accent-color);
+    }
+
+    /* Стилизация полосы прокрутки */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-color);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--border-color);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--text-muted);
+    }
+  </style>
+</head>
+<body data-theme="light" class="min-h-screen flex flex-col">
+
+  <!-- Индикатор прогресса чтения -->
+  <div id="reading-progress"></div>
+
+  <!-- Верхняя панель навигации -->
+  <header class="sticky top-0 z-40 border-b border-theme backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg-color) 92%, transparent);">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
+      
+      <!-- Левая часть: Оглавление и название -->
+      <div class="flex items-center gap-3 min-w-0">
+        <button id="open-drawer-btn" class="p-2 rounded-lg btn-subtle flex items-center gap-2 text-xs sm:text-sm" aria-label="Открыть оглавление">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h10"/>
+          </svg>
+          <span class="hidden sm:inline">Оглавление</span>
+        </button>
+        <div class="truncate cursor-pointer" onclick="navigateTo('home')">
+          <span class="font-serif-literary text-sm sm:text-base font-semibold tracking-wide">Смерть Дантона</span>
+          <span class="hidden md:inline text-xs text-muted ml-2">Георг Бюхнер · 1835</span>
+        </div>
+      </div>
+
+      <!-- Правая часть: Закладка, настройки чтения -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button id="bookmark-btn" class="p-2 rounded-lg btn-subtle text-xs sm:text-sm flex items-center gap-1.5" title="Добавить закладку на текущей странице">
+          <svg id="bookmark-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+          </svg>
+          <span class="hidden md:inline" id="bookmark-label">Закладка</span>
+        </button>
+
+        <button id="toggle-notes-btn" class="p-2 rounded-lg btn-subtle text-xs sm:text-sm flex items-center gap-1.5" title="Показать/скрыть исторические сноски">
+          <span class="font-serif-literary italic font-bold px-0.5">i</span>
+          <span class="hidden md:inline">Сноски</span>
+        </button>
+
+        <button id="settings-toggle-btn" class="p-2 rounded-lg btn-subtle text-xs sm:text-sm flex items-center gap-1" title="Настройки чтения">
+          <span class="font-serif-literary font-semibold">Aa</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Выпадающая панель настроек чтения -->
+    <div id="settings-panel" class="hidden border-t border-theme bg-surface">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm">
+        <!-- Тема -->
+        <div class="flex items-center gap-2">
+          <span class="text-muted mr-1">Бумага:</span>
+          <button onclick="setTheme('light')" data-theme-btn="light" class="px-3 py-1.5 rounded-lg btn-subtle active-opt">Светлая</button>
+          <button onclick="setTheme('sepia')" data-theme-btn="sepia" class="px-3 py-1.5 rounded-lg btn-subtle">Сепия</button>
+          <button onclick="setTheme('night')" data-theme-btn="night" class="px-3 py-1.5 rounded-lg btn-subtle">Ночь</button>
+        </div>
+
+        <!-- Размер шрифта -->
+        <div class="flex items-center gap-2">
+          <span class="text-muted mr-1">Шрифт:</span>
+          <button onclick="changeFontSize(-1)" class="px-3 py-1.5 rounded-lg btn-subtle font-serif-literary">A−</button>
+          <span id="font-size-display" class="w-10 text-center font-medium">19</span>
+          <button onclick="changeFontSize(1)" class="px-3 py-1.5 rounded-lg btn-subtle font-serif-literary">A+</button>
+        </div>
+
+        <!-- Интерлиньяж -->
+        <div class="flex items-center gap-2">
+          <span class="text-muted mr-1">Интервал:</span>
+          <button onclick="setLineHeight(1.5)" data-lh-btn="1.5" class="px-2.5 py-1.5 rounded-lg btn-subtle">Узкий</button>
+          <button onclick="setLineHeight(1.72)" data-lh-btn="1.72" class="px-2.5 py-1.5 rounded-lg btn-subtle active-opt">Средний</button>
+          <button onclick="setLineHeight(1.98)" data-lh-btn="1.98" class="px-2.5 py-1.5 rounded-lg btn-subtle">Широкий</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Выдвижное боковое оглавление -->
+  <div id="drawer-overlay" class="fixed inset-0 z-50 drawer-overlay hidden opacity-0"></div>
+  <aside id="drawer-panel" class="fixed top-0 left-0 bottom-0 w-80 max-w-[85vw] z-50 drawer-panel transform -translate-x-full flex flex-col">
+    <div class="p-5 border-b border-theme flex items-center justify-between">
+      <div>
+        <div class="text-xs uppercase tracking-widest text-muted">Литературный архив</div>
+        <h2 class="font-serif-literary text-lg font-semibold mt-0.5">Оглавление</h2>
+      </div>
+      <button id="close-drawer-btn" class="p-2 rounded-lg btn-subtle" aria-label="Закрыть оглавление">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-5 space-y-6">
+      <nav class="space-y-1">
+        <a href="#home" data-nav="home" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm font-medium">Титульный лист и содержание</a>
+        <a href="#cast" data-nav="cast" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm font-medium">Действующие лица и контекст</a>
+        <div class="pt-3 pb-1 px-3 text-[11px] uppercase tracking-widest text-muted">Текст драмы</div>
+        <a href="#act1" data-nav="act1" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm">Акт I. <span class="text-muted">Игорный дом · Пале-Рояль · Якобинцы</span></a>
+        <a href="#act2" data-nav="act2" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm">Акт II. <span class="text-muted">Комната Дантона · Конвент</span></a>
+        <a href="#act3" data-nav="act3" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm">Акт III. <span class="text-muted">Тюрьма Люксембург · Трибунал</span></a>
+        <a href="#act4" data-nav="act4" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm">Акт IV. <span class="text-muted">Консьержери · Площадь Революции</span></a>
+        <div class="pt-3 pb-1 px-3 text-[11px] uppercase tracking-widest text-muted">Справочный аппарат</div>
+        <a href="#notes" data-nav="notes" class="block px-3 py-2 rounded-lg hover:bg-surface transition text-sm">Комментарии и заметки переводчика</a>
+      </nav>
+
+      <!-- Закладки -->
+      <div class="pt-4 border-t border-theme">
+        <div class="text-xs uppercase tracking-widest text-muted mb-3 flex items-center justify-between">
+          <span>Мои закладки</span>
+          <span id="bookmarks-count" class="text-[11px] px-1.5 py-0.5 rounded bg-surface">0</span>
+        </div>
+        <div id="bookmarks-list" class="space-y-2 text-xs text-muted">
+          <p class="italic">Закладок пока нет. Нажмите на значок флажка вверху страницы, чтобы сохранить место чтения.</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Основной контент -->
+  <main class="flex-1 w-full px-5 sm:px-8 py-10 sm:py-16">
+
+    <!-- СТРАНИЦА 1: ГЛАВНАЯ / ОГЛАВЛЕНИЕ -->
+    <section id="page-home" class="page-view active">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-12 mb-12">
+          <div class="text-xs uppercase tracking-[0.25em] text-muted mb-4">Драматическое издание · 1835</div>
+          <p class="text-lg sm:text-xl text-muted font-serif-literary mb-2">Георг Бюхнер</p>
+          <h1 class="text-4xl sm:text-5xl font-serif-literary font-normal tracking-tight mb-6">Смерть Дантона</h1>
+          <p class="italic text-muted text-base max-w-md mx-auto">Драма в четырех действиях о последних днях великих трибунов Великой французской революции</p>
+          <div class="mt-8 flex flex-wrap justify-center gap-3">
+            <button onclick="navigateTo('act1')" class="px-6 py-2.5 rounded-lg text-sm font-medium text-white transition" style="background-color: var(--accent-color);">Начать чтение</button>
+            <button id="resume-reading-btn" class="hidden px-6 py-2.5 rounded-lg text-sm font-medium btn-subtle">Продолжить чтение</button>
+          </div>
+        </div>
+
+        <div class="mb-12">
+          <h2 class="text-xs uppercase tracking-[0.2em] text-muted mb-6 text-center">Содержание</h2>
+          <div class="divide-y divide-[var(--border-color)] border-t border-b border-theme">
+            <div onclick="navigateTo('cast')" class="py-4 flex justify-between items-baseline cursor-pointer hover:opacity-75 transition">
+              <span class="font-serif-literary text-lg">Действующие лица и исторический контекст</span>
+              <span class="text-xs text-muted uppercase tracking-wider">Введение</span>
+            </div>
+            <div onclick="navigateTo('act1')" class="py-4 flex justify-between items-baseline cursor-pointer hover:opacity-75 transition">
+              <div>
+                <div class="font-serif-literary text-lg">Акт первый</div>
+                <div class="text-xs text-muted mt-0.5">Игорный дом · Улица · Пале-Рояль · Якобинский клуб</div>
+              </div>
+              <span class="text-xs text-muted uppercase tracking-wider">I</span>
+            </div>
+            <div onclick="navigateTo('act2')" class="py-4 flex justify-between items-baseline cursor-pointer hover:opacity-75 transition">
+              <div>
+                <div class="font-serif-literary text-lg">Акт второй</div>
+                <div class="text-xs text-muted mt-0.5">Комната Дантона · Поле · Национальный конвент</div>
+              </div>
+              <span class="text-xs text-muted uppercase tracking-wider">II</span>
+            </div>
+            <div onclick="navigateTo('act3')" class="py-4 flex justify-between items-baseline cursor-pointer hover:opacity-75 transition">
+              <div>
+                <div class="font-serif-literary text-lg">Акт третий</div>
+                <div class="text-xs text-muted mt-0.5">Тюрьма Люксембург · Революционный трибунал</div>
+              </div>
+              <span class="text-xs text-muted uppercase tracking-wider">III</span>
+            </div>
+            <div onclick="navigateTo('act4')" class="py-4 flex justify-between items-baseline cursor-pointer hover:opacity-75 transition">
+              <div>
+                <div class="font-serif-literary text-lg">Акт четвертый</div>
+                <div class="text-xs text-muted mt-0.5">Консьержери · Площадь Революции</div>
+              </div>
+              <span class="text-xs text-muted uppercase tracking-wider">IV</span>
+            </div>
+            <div onclick="navigateTo('notes')" class="py-4 flex justify-between items-baseline cursor-pointer hover:opacity-75 transition">
+              <span class="font-serif-literary text-lg">Комментарии и заметки переводчика</span>
+              <span class="text-xs text-muted uppercase tracking-wider">Примечания</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-sm text-muted text-center italic">
+          Примечание: в тексте подчеркнуты исторические имена и термины. Нажмите на них, чтобы открыть краткую архивную справку.
+        </p>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 2: ДЕЙСТВУЮЩИЕ ЛИЦА И КОНТЕКСТ -->
+    <section id="page-cast" class="page-view">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-8 mb-10">
+          <div class="text-xs uppercase tracking-[0.2em] text-muted mb-2">Введение</div>
+          <h1 class="text-3xl sm:text-4xl font-serif-literary font-normal">Действующие лица и исторический контекст</h1>
+        </div>
+
+        <h2 class="text-xl font-serif-literary font-semibold mb-4 text-accent">Действующие лица</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-base mb-12">
+          <div><span class="speaker-name">Жорж Дантон</span> — депутат Конвента.</div>
+          <div><span class="speaker-name">Лежандр</span> — депутат, друг Дантона.</div>
+          <div><span class="speaker-name">Камилл Демулен</span> — депутат, журналист.</div>
+          <div><span class="speaker-name">Эро де Сешель</span> — депутат.</div>
+          <div><span class="speaker-name">Лакруа</span> — депутат.</div>
+          <div><span class="speaker-name">Филиппо</span> — депутат.</div>
+          <div><span class="speaker-name">Фабр д’Эглантин</span> — поэт, депутат.</div>
+          <div><span class="speaker-name">Максимилиан Робеспьер</span> — член Комитета общественного спасения.</div>
+          <div><span class="speaker-name">Сен-Жюст</span> — член Комитета общественного спасения.</div>
+          <div><span class="speaker-name">Баррер</span> — член Комитета.</div>
+          <div><span class="speaker-name">Колло д’Эрбуа</span> — член Комитета.</div>
+          <div><span class="speaker-name">Бийо-Варенн</span> — член Комитета.</div>
+          <div><span class="speaker-name">Жюли</span> — жена Дантона.</div>
+          <div><span class="speaker-name">Люсиль</span> — жена Камилла Демулена.</div>
+          <div><span class="speaker-name">Марион</span> — куртизанка.</div>
+          <div><span class="speaker-name">Фукье-Тенвиль</span> — общественный обвинитель.</div>
+          <div class="sm:col-span-2 text-muted italic mt-2">Мужчины и женщины из народа, солдаты, палачи, заключенные, дамы.</div>
+        </div>
+
+        <h2 class="text-xl font-serif-literary font-semibold mb-4 text-accent">Историческая справка</h2>
+        <div class="dialogue-block">
+          Действие пьесы разворачивается в Париже в марте — апреле 1794 года (месяц жерминаль II года Республики). Франция переживает апогей революционного террора. Внутри правящей партии якобинцев назрел глубокий раскол: группа умеренных («снисходительных») во главе с <span class="term-note" data-term="danton">Дантоном</span> и <span class="term-note" data-term="desmoulins">Камиллом Демуленом</span> требует прекратить казни и учредить «Комитет милосердия».
+        </div>
+        <div class="dialogue-block">
+          Против них выступает <span class="term-note" data-term="cps">Комитет общественного спасения</span> во главе с неподкупным <span class="term-note" data-term="robespierre">Робеспьером</span> и фанатичным <span class="term-note" data-term="saintjust">Сен-Жюстом</span>, убежденными, что террор — единственный способ спасти Республику от внешних врагов и внутренней порчи.
+        </div>
+        <div class="dialogue-block">
+          Двадцатиоднолетний Георг Бюхнер написал «Смерть Дантона» всего за пять недель зимой 1835 года в отцовском доме в Дармштадте, находясь под угрозой ареста за свою революционную деятельность. Пьеса во многом опирается на подлинные протоколы Революционного трибунала и мемуары очевидцев.
+        </div>
+
+        <!-- Навигация внизу -->
+        <div class="mt-16 pt-8 border-t border-theme flex justify-between items-center gap-4">
+          <button onclick="navigateTo('home')" class="px-4 py-2 rounded-lg btn-subtle text-sm">← К содержанию</button>
+          <button onclick="navigateTo('act1')" class="px-4 py-2 rounded-lg btn-subtle text-sm">Акт I →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 3: АКТ I -->
+    <section id="page-act1" class="page-view">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-8 mb-10">
+          <div class="text-xs uppercase tracking-[0.2em] text-muted mb-2">Жерминаль II года Республики</div>
+          <h1 class="text-3xl sm:text-4xl font-serif-literary font-normal">Акт первый</h1>
+        </div>
+
+        <!-- Сцена 1 -->
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Игорный дом</h2>
+        <p class="stage-direction text-center mb-6">
+          Эро де Сешель и несколько дам за игорным столом. <span class="term-note" data-term="danton">Дантон</span> и Жюли сидят несколько в стороне: Дантон на скамеечке у ног Жюли.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Посмотри на эту прелестную даму: как ловко она сдает карты! Да, она знает толк в этом деле; говорят, она всегда держит перед своим мужем черву, а перед другими — бубну. Вы могли бы свести меня с ума.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Жюли.</span> Ты веришь в меня, Дантон?
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Почем я знаю? Мы мало знаем друг друга. Мы — толстокожие существа, мы протягиваем друг другу руки, но это пустой труд: мы только трем друг о друга грубую кожу — мы очень одиноки.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Жюли.</span> Ты знаешь меня, Дантон.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Да, то, что называют «знать». У тебя темные глаза, вьющиеся волосы, нежная кожа, и ты говоришь мне: «Дорогой Жорж». Но <span class="stage-direction">(он указывает ей на лоб и глаза)</span> вот здесь, здесь — что скрывается за этим? Полно, у нас грубые чувства. Знать друг друга? Для этого надо было бы разбить черепную коробку и вытаскивать мысли из мозговых волокон.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дама</span> <span class="stage-direction">(к Эро).</span> Что вы делаете с вашими пальцами?
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Эро де Сешель.</span> Ничего.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дама.</span> Не кладите большой палец так, это нестерпимо!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Эро.</span> Посмотрите, у этой вещи своя физиономия.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Нет, Жюли, я люблю тебя, как могилу.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Жюли</span> <span class="stage-direction">(отворачиваясь).</span> О!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Нет, послушай! Люди говорят, что в могиле покой, и могила и покой — одно и то же. Если это так, то в твоих объятиях я уже лежу под землей. Сладкая могила, твои губы — погребальный звон, твой голос — моя похоронная песнь, твоя грудь — мой могильный холм, а твое сердце — мой гроб.
+        </div>
+
+        <hr class="border-theme my-10">
+
+        <!-- Сцена 2 -->
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Якобинский клуб</h2>
+        <p class="stage-direction text-center mb-6">
+          Собрание <span class="term-note" data-term="jacobins">якобинцев</span>. Шум, восклицания. На трибуне — <span class="term-note" data-term="robespierre">Робеспьер</span>.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Робеспьер.</span> Мы не позволим им обмануть нас. Всякий, кто дрожит в этот миг, виновен; ибо невиновность никогда не страшится публичной бдительности. Революция еще не кончена. Оружием республики является террор, а силой республики — добродетель. Добродетель, потому что без нее террор губителен; террор, потому что без него добродетель бессильна.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Голос из зала.</span> К <span class="term-note" data-term="guillotine">гильотине</span> изменников!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Робеспьер.</span> Порок — это клеймо аристократии. В республике он есть не только моральное, но и политическое преступление; порочный человек — политический враг свободы, тем более опасный, чем большие услуги он якобы ей оказал. Слышите вы меня? Граждане, мы должны очистить республику от скверны!
+        </div>
+        <p class="stage-direction text-center my-6">
+          (Бурные аплодисменты. Многие поднимают шляпы и кричат: «Да здравствует Республика! Да здравствует Робеспьер!»)
+        </p>
+
+        <!-- Навигация внизу -->
+        <div class="mt-16 pt-8 border-t border-theme flex justify-between items-center gap-4">
+          <button onclick="navigateTo('cast')" class="px-4 py-2 rounded-lg btn-subtle text-sm">← Действующие лица</button>
+          <button onclick="navigateTo('act2')" class="px-4 py-2 rounded-lg btn-subtle text-sm">Акт II →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 4: АКТ II -->
+    <section id="page-act2" class="page-view">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-8 mb-10">
+          <div class="text-xs uppercase tracking-[0.2em] text-muted mb-2">Сомнения и роковой шаг</div>
+          <h1 class="text-3xl sm:text-4xl font-serif-literary font-normal">Акт второй</h1>
+        </div>
+
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Комната Дантона</h2>
+        <p class="stage-direction text-center mb-6">
+          <span class="term-note" data-term="danton">Дантон</span>, Лакруа, Филиппо, Пари. Позже <span class="term-note" data-term="desmoulins">Камилл Демулен</span>.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Это очень скучно — все время надевать рубашку, потом штаны, залезать вечером в постель и вылезать утром, и все время ставить одну ногу впереди другой; нет никакой надежды, что это когда-нибудь изменится. Это ужасно грустно, и что миллионы делали это и миллионы будут это делать, и что мы, к тому же, состоим из двух половин, которые делают одно и то же, так что все происходит вдвойне — это очень грустно.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Камилл.</span> Ты говоришь совсем по-детски.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Умирающие часто становятся ребячливы.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Лакруа.</span> Ты погубишь себя своей ленью, Дантон, и нас всех вместе с собой. <span class="term-note" data-term="cps">Комитеты</span> точат ножи.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Они не посмеют!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Пари.</span> Они уже замышляют твой арест. Беги, Дантон! Пока еще не поздно, уезжай в Арси!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Разве можно унести отечество на подошвах сапог? И наконец — если дело дойдет до крайности: они не посмеют. Мое имя — бастион для республики. Им не свалить меня без того, чтобы не обрушить на себя свод всего Конвента.
+        </div>
+
+        <hr class="border-theme my-10">
+
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Национальный конвент</h2>
+        <p class="stage-direction text-center mb-6">
+          <span class="term-note" data-term="saintjust">Сен-Жюст</span> на трибуне. Мертвая тишина в зале.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Сен-Жюст.</span> Похоже, что в этом собрании есть люди, которых пугает энергия народа. Они считают, что мы пролили слишком много крови. Граждане! Природа в своих физических законах спокойно и неумолимо идет своим путем; то, что ей мешает, она сметает. Когда она создает извержение вулкана или землетрясение, разве она спрашивает о тех, кто окажется погребенным под пеплом?
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Сен-Жюст.</span> Шаг за шагом человечество должно идти к своей цели. Что ж удивительного, если дух времени вырывается вперед через потоки крови? Моисея водил его дух через Красное море и пустыню, пока старое, испорченное поколение не вымерло, прежде чем он основал новое государство. Законодатели! У нас нет ни Красного моря, ни пустыни — но у нас есть война и <span class="term-note" data-term="guillotine">гильотина</span>!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Сен-Жюст.</span> Революция подобна дочерям Пелия: она расчленяет человечество, чтобы омолодить его. Человечество выйдет из кровавого котла, как земля из волн потопа, с первозданными силами, как будто оно только что сотворено.
+        </div>
+
+        <!-- Навигация внизу -->
+        <div class="mt-16 pt-8 border-t border-theme flex justify-between items-center gap-4">
+          <button onclick="navigateTo('act1')" class="px-4 py-2 rounded-lg btn-subtle text-sm">← Акт I</button>
+          <button onclick="navigateTo('act3')" class="px-4 py-2 rounded-lg btn-subtle text-sm">Акт III →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 5: АКТ III -->
+    <section id="page-act3" class="page-view">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-8 mb-10">
+          <div class="text-xs uppercase tracking-[0.2em] text-muted mb-2">Арест и суд</div>
+          <h1 class="text-3xl sm:text-4xl font-serif-literary font-normal">Акт третий</h1>
+        </div>
+
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Тюрьма Люксембург</h2>
+        <p class="stage-direction text-center mb-6">
+          Коридор. <span class="term-note" data-term="danton">Дантон</span>, <span class="term-note" data-term="desmoulins">Камилл</span>, Филиппо, Лакруа, Эро де Сешель под стражей.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Филиппо.</span> Есть ли бог, который так равнодушно смотрит на муки своих детей?
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Если бы я мог найти слово, которое вырвало бы меня из этого оцепенения! Но все — одно и то же. Мы — марионетки, дергаемые за нитки неведомыми силами; сами мы — ничто, ничто! — мечи, которыми сражаются духи, — только рук не видно, как в сказках.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Камилл.</span> Дантон, что же будет с Люсиль? Она сойдет с ума!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Успокойся, мой мальчик. Мы умрем спокойно, это ведь не так трудно. Гораздо труднее жить, чем умирать.
+        </div>
+
+        <hr class="border-theme my-10">
+
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Революционный трибунал</h2>
+        <p class="stage-direction text-center mb-6">
+          Зал заседаний переполнен. <span class="term-note" data-term="fouquier">Фукье-Тенвиль</span>, председатель Герман, присяжные и подсудимые.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Председатель.</span> Гражданин Дантон, назовите свое имя, возраст и место жительства.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Мое имя — Дантон, оно достаточно известно в революции. Мне тридцать пять лет. Моим жилищем скоро будет ничто; мое имя будет жить в пантеоне истории!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Фукье-Тенвиль.</span> Вы обвиняетесь в заговоре с целью восстановления монархии и подкупа в пользу иностранных держав!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон</span> <span class="stage-direction">(вставая во весь рост; его голос гремит на весь зал).</span> Подлые! Мой голос, который так часто звучал на защиту народа, с трудом ли перекроет ваши клеветнические измышления? Вы требуете доказательств? Подойдите, трусливые убийцы! Я швырну вам в лицо ваши собственные головы! Это Робеспьер, <span class="term-note" data-term="saintjust">Сен-Жюст</span> и палачи из <span class="term-note" data-term="cps">Комитета</span> должны стоять здесь на скамье подсудимых!
+        </div>
+        <p class="stage-direction text-center my-6">
+          (Сильное волнение в публике. Председатель яростно звонит в колокольчик.)
+        </p>
+        <div class="dialogue-block">
+          <span class="speaker-name">Председатель.</span> Дантон, разве вы не слышите колокольчика?
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Голос человека, защищающего свою честь и жизнь, должен заглушить твой колокольчик! Народ меня услышит — и если у него есть уши, он вышвырнет вас на мостовую!
+        </div>
+
+        <!-- Навигация внизу -->
+        <div class="mt-16 pt-8 border-t border-theme flex justify-between items-center gap-4">
+          <button onclick="navigateTo('act2')" class="px-4 py-2 rounded-lg btn-subtle text-sm">← Акт II</button>
+          <button onclick="navigateTo('act4')" class="px-4 py-2 rounded-lg btn-subtle text-sm">Акт IV →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 6: АКТ IV -->
+    <section id="page-act4" class="page-view">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-8 mb-10">
+          <div class="text-xs uppercase tracking-[0.2em] text-muted mb-2">Финал</div>
+          <h1 class="text-3xl sm:text-4xl font-serif-literary font-normal">Акт четвертый</h1>
+        </div>
+
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Консьержери</h2>
+        <p class="stage-direction text-center mb-6">
+          Ночь перед казнью. <span class="term-note" data-term="danton">Дантон</span>, Эро, <span class="term-note" data-term="desmoulins">Камилл</span>, Фабр д’Эглантин.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Камилл.</span> Ты видишь, Дантон, мир — это хаос. Ничто — вот бог мира, который должен еще родиться.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Мы — бедные музыканты, а наши тела — инструменты. Неужели жалкие звуки, которые скребут из нас, только для того и существуют, чтобы, замирая все выше и выше, окончательно затеряться в немом небе?
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Эро.</span> По крайней мере, мы знаем, чего хотим; мы сделали революцию, а теперь революция пожирает нас.
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон.</span> Скоро рассветет. Пора.
+        </div>
+
+        <hr class="border-theme my-10">
+
+        <h2 class="text-center font-serif-literary text-lg italic text-muted mb-6">Площадь Революции</h2>
+        <p class="stage-direction text-center mb-6">
+          Повозки останавливаются у эшафота. Возвышается <span class="term-note" data-term="guillotine">гильотина</span>. Толпа шумит. Осужденные поднимаются на помост.
+        </p>
+
+        <div class="dialogue-block">
+          <span class="speaker-name">Эро</span> <span class="stage-direction">(хочет обнять Дантона).</span> Прощай, Жорж!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Палач</span> <span class="stage-direction">(отталкивает его).</span> Назад! Нельзя!
+        </div>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон</span> <span class="stage-direction">(спокойно улыбаясь).</span> Оставь его, дурак! Ты ведь не сможешь помешать нашим головам поцеловаться в корзине.
+        </div>
+        <p class="stage-direction text-center my-6">
+          (Эро казнят. Дантон последним подходит к плахе.)
+        </p>
+        <div class="dialogue-block">
+          <span class="speaker-name">Дантон</span> <span class="stage-direction">(палачу).</span> Покажешь мою голову народу; она этого стоит!
+        </div>
+
+        <div class="my-12 p-6 border-t border-b border-theme text-center">
+          <p class="stage-direction mb-3">
+            После казни. На опустевшей площади появляется Люсиль Демулен и садится на ступени гильотины.
+          </p>
+          <div class="dialogue-block text-center">
+            <span class="speaker-name">Люсиль</span> <span class="stage-direction">(тихо).</span> Да здравствует король!
+          </div>
+          <div class="dialogue-block text-center">
+            <span class="speaker-name">Гражданин.</span> Именем республики!
+          </div>
+          <p class="stage-direction">
+            (Ее окружает патруль и уводит.)
+          </p>
+        </div>
+
+        <div class="text-center text-xs uppercase tracking-[0.3em] text-muted mt-12">
+          Занавес
+        </div>
+
+        <!-- Навигация внизу -->
+        <div class="mt-16 pt-8 border-t border-theme flex justify-between items-center gap-4">
+          <button onclick="navigateTo('act3')" class="px-4 py-2 rounded-lg btn-subtle text-sm">← Акт III</button>
+          <button onclick="navigateTo('notes')" class="px-4 py-2 rounded-lg btn-subtle text-sm">Комментарии →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТРАНИЦА 7: КОММЕНТАРИИ И ЗАМЕТКИ ПЕРЕВОДЧИКА -->
+    <section id="page-notes" class="page-view">
+      <div class="reader-content">
+        <div class="text-center border-b border-theme pb-8 mb-10">
+          <div class="text-xs uppercase tracking-[0.2em] text-muted mb-2">Справочный аппарат</div>
+          <h1 class="text-3xl sm:text-4xl font-serif-literary font-normal">Комментарии и исторические примечания</h1>
+        </div>
+
+        <div id="notes-index-list" class="space-y-6">
+          <!-- Заполняется автоматически из словаря сносок -->
+        </div>
+
+        <div class="mt-12 p-6 rounded-lg bg-surface border border-theme text-sm text-muted leading-relaxed">
+          <h3 class="font-serif-literary text-base font-semibold text-[var(--text-color)] mb-2">О тексте и издании</h3>
+          Настоящее издание подготовлено для спокойного, вдумчивого чтения классической немецкой драматургии. В тексте сохранены характерная фрагментарность, резкие контрасты высокого и низкого слога, а также историческая документальность реплик, заложенные Георгом Бюхнером в 1835 году.
+        </div>
+
+        <!-- Навигация внизу -->
+        <div class="mt-16 pt-8 border-t border-theme flex justify-between items-center gap-4">
+          <button onclick="navigateTo('act4')" class="px-4 py-2 rounded-lg btn-subtle text-sm">← Акт IV</button>
+          <button onclick="navigateTo('home')" class="px-4 py-2 rounded-lg btn-subtle text-sm">На главную</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer class="border-t border-theme py-6 text-center text-xs text-muted">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <span>Литературный архив · Классическая драматургия</span>
+      <span>Георг Бюхнер, «Смерть Дантона» (1835)</span>
+    </div>
+  </footer>
+
+  <!-- Всплывающее окно сноски -->
+  <div id="footnote-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-4" style="background-color: rgba(0,0,0,0.28);">
+    <div class="footnote-popover w-full max-w-md rounded-xl p-5 sm:p-6 relative animate-fade-in">
+      <button id="close-footnote-btn" class="absolute top-3 right-3 p-1.5 rounded-lg text-muted hover:text-[var(--text-color)] transition" aria-label="Закрыть справку">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <div class="text-[11px] uppercase tracking-widest text-accent mb-1">Историческая справка</div>
+      <h3 id="footnote-title" class="font-serif-literary text-xl font-semibold mb-2"></h3>
+      <p id="footnote-body" class="text-sm leading-relaxed text-[var(--text-color)]"></p>
+    </div>
+  </div>
+
+  <!-- Ненавязчивое уведомление -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-lg text-xs font-medium text-white opacity-0 pointer-events-none transition-opacity duration-300" style="background-color: var(--accent-color);"></div>
+
+  <script>
+    // Словарь исторических сносок
+    const HISTORICAL_NOTES = {
+      danton: {
+        title: "Жорж Жак Дантон (1759–1794)",
+        text: "Один из самых ярких ораторов и вождей Великой французской революции, министр юстиции и первый председатель Комитета общественного спасения. К весне 1794 года возглавил движение «снисходительных», выступавших за прекращение массового террора. Казнен 5 апреля 1794 года."
+      },
+      robespierre: {
+        title: "Максимилиан Робеспьер (1758–1794)",
+        text: "Лидер якобинцев и главный идеолог революционного террора, прозванный современниками «Неподкупным». Видел в терроре необходимый инструмент защиты республики и установления «царства добродетели». Сам был свергнут и гильотинирован спустя несколько месяцев после Дантона — 9 термидора (28 июля 1794 года)."
+      },
+      saintjust: {
+        title: "Луи Антуан де Сен-Жюст (1767–1794)",
+        text: "Ближайший сподвижник Робеспьера, «архангел террора». Известен своей фанатичной преданностью революции и холодным, афористичным стилем речей. Именно Сен-Жюст составил обвинительный доклад против дантонистов в Конвенте."
+      },
+      desmoulins: {
+        title: "Камилл Демулен (1760–1794)",
+        text: "Журналист, блестящий публицист и друг юности Робеспьера. В июле 1789 года призвал парижан к взятию Бастилии. В газете «Старый кордельер» он высмеивал крайности террора и призывал к милосердию, за что и был арестован вместе с Дантоном."
+      },
+      cps: {
+        title: "Комитет общественного спасения",
+        text: "Чрезвычайный орган исполнительной власти, созданный Национальным конвентом в апреле 1793 года. В период якобинской диктатуры Комитет сосредоточил в своих руках всю полноту военной, политической и судебной власти в стране."
+      },
+      jacobins: {
+        title: "Якобинский клуб",
+        text: "Влиятельнейший политический клуб времен революции, получивший название по месту своих собраний в бывшем монастыре святого Якова в Париже. Выражал интересы наиболее радикального крыла революционеров."
+      },
+      guillotine: {
+        title: "Гильотина",
+        text: "Орудие казни, введенное во Франции в 1792 году по предложению врача Жозефа Гильотена как более «гуманный и уравнительный» способ казни, не зависящий от сословного положения осужденного."
+      },
+      fouquier: {
+        title: "Антуан Кентен Фукье-Тенвиль (1746–1795)",
+        text: "Общественный обвинитель Революционного трибунала в Париже. Отличался безжалостным формализмом и неукоснительным исполнением требований Комитета общественного спасения."
+      }
+    };
+
+    const PAGE_TITLES = {
+      home: "Титульный лист",
+      cast: "Действующие лица и контекст",
+      act1: "Акт I",
+      act2: "Акт II",
+      act3: "Акт III",
+      act4: "Акт IV",
+      notes: "Комментарии и примечания"
+    };
+
+    const STORAGE_KEY = "danton_reader_state_v1";
+    let state = {
+      page: "home",
+      theme: "light",
+      fontSize: 19,
+      lineHeight: 1.72,
+      showNotes: true,
+      bookmarks: [],
+      scrollPositions: {}
+    };
+
+    // Загрузка сохраненного состояния
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          state = Object.assign(state, JSON.parse(saved));
+        }
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    // Уведомление
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.style.opacity = "1";
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { el.style.opacity = "0"; }, 2200);
+    }
+
+    // Навигация между страницами
+    function navigateTo(pageId, restoreScroll = false) {
+      if (!PAGE_TITLES[pageId]) pageId = "home";
+
+      // Сохраняем текущую позицию прокрутки
+      if (state.page && document.getElementById("page-" + state.page)) {
+        state.scrollPositions[state.page] = window.scrollY;
+      }
+
+      document.querySelectorAll(".page-view").forEach(el => el.classList.remove("active"));
+      const target = document.getElementById("page-" + pageId);
+      if (target) target.classList.add("active");
+
+      state.page = pageId;
+      window.location.hash = pageId;
+      saveState();
+
+      // Подсветка активного пункта в оглавлении
+      document.querySelectorAll("[data-nav]").forEach(link => {
+        if (link.dataset.nav === pageId) {
+          link.style.color = "var(--accent-color)";
+          link.style.fontWeight = "600";
+        } else {
+          link.style.color = "";
+          link.style.fontWeight = "";
+        }
+      });
+
+      closeDrawer();
+      updateBookmarkButton();
+
+      // Прокрутка
+      setTimeout(() => {
+        if (restoreScroll && state.scrollPositions[pageId]) {
+          window.scrollTo({ top: state.scrollPositions[pageId], behavior: "auto" });
+        } else {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+        updateProgress();
+      }, 20);
+    }
+
+    // Тема оформления
+    function setTheme(themeName) {
+      state.theme = themeName;
+      document.body.setAttribute("data-theme", themeName);
+      document.querySelectorAll("[data-theme-btn]").forEach(btn => {
+        btn.classList.toggle("active-opt", btn.dataset.themeBtn === themeName);
+      });
+      saveState();
+    }
+
+    // Размер шрифта
+    function changeFontSize(delta) {
+      const next = Math.min(28, Math.max(14, state.fontSize + delta));
+      state.fontSize = next;
+      document.documentElement.style.setProperty("--reader-font-size", next + "px");
+      document.getElementById("font-size-display").textContent = next;
+      saveState();
+    }
+
+    // Межстрочный интервал
+    function setLineHeight(val) {
+      state.lineHeight = val;
+      document.documentElement.style.setProperty("--reader-line-height", val);
+      document.querySelectorAll("[data-lh-btn]").forEach(btn => {
+        btn.classList.toggle("active-opt", parseFloat(btn.dataset.lhBtn) === val);
+      });
+      saveState();
+    }
+
+    // Переключатель сносок
+    function applyNotesVisibility() {
+      document.body.classList.toggle("hide-notes", !state.showNotes);
+      document.getElementById("toggle-notes-btn").classList.toggle("active-opt", state.showNotes);
+    }
+
+    // Прогресс-бар чтения
+    function updateProgress() {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      document.getElementById("reading-progress").style.width = pct + "%";
+    }
+
+    // Закладки
+    function isCurrentPageBookmarked() {
+      return state.bookmarks.some(b => b.page === state.page);
+    }
+
+    function updateBookmarkButton() {
+      const icon = document.getElementById("bookmark-icon");
+      const label = document.getElementById("bookmark-label");
+      const active = isCurrentPageBookmarked();
+      icon.setAttribute("fill", active ? "currentColor" : "none");
+      label.textContent = active ? "В закладках" : "Закладка";
+    }
+
+    function renderBookmarks() {
+      const list = document.getElementById("bookmarks-list");
+      const count = document.getElementById("bookmarks-count");
+      count.textContent = state.bookmarks.length;
+
+      if (state.bookmarks.length === 0) {
+        list.innerHTML = '<p class="italic">Закладок пока нет. Нажмите на значок флажка вверху страницы, чтобы сохранить место чтения.</p>';
+        return;
+      }
+
+      list.innerHTML = state.bookmarks.map((b, idx) => `
+        <div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-surface border border-theme">
+          <button onclick="navigateTo('${b.page}', true)" class="text-left hover:text-[var(--accent-color)] transition truncate flex-1 font-medium text-[var(--text-color)]">
+            ${PAGE_TITLES[b.page] || b.page}
+          </button>
+          <button onclick="removeBookmark(${idx})" class="text-muted hover:text-[var(--accent-color)] p-1" title="Удалить закладку">×</button>
+        </div>
+      `).join("");
+    }
+
+    function toggleBookmark() {
+      const idx = state.bookmarks.findIndex(b => b.page === state.page);
+      if (idx >= 0) {
+        state.bookmarks.splice(idx, 1);
+        showToast("Закладка удалена");
+      } else {
+        state.scrollPositions[state.page] = window.scrollY;
+        state.bookmarks.push({ page: state.page, savedAt: Date.now() });
+        showToast("Добавлено в закладки: " + (PAGE_TITLES[state.page] || ""));
+      }
+      saveState();
+      updateBookmarkButton();
+      renderBookmarks();
+    }
+
+    function removeBookmark(index) {
+      state.bookmarks.splice(index, 1);
+      saveState();
+      updateBookmarkButton();
+      renderBookmarks();
+    }
+
+    // Боковое меню
+    const drawerOverlay = document.getElementById("drawer-overlay");
+    const drawerPanel = document.getElementById("drawer-panel");
+
+    function openDrawer() {
+      drawerOverlay.classList.remove("hidden");
+      requestAnimationFrame(() => {
+        drawerOverlay.classList.remove("opacity-0");
+        drawerPanel.classList.remove("-translate-x-full");
+      });
+    }
+
+    function closeDrawer() {
+      drawerOverlay.classList.add("opacity-0");
+      drawerPanel.classList.add("-translate-x-full");
+      setTimeout(() => drawerOverlay.classList.add("hidden"), 280);
+    }
+
+    // Показ исторической сноски
+    const footnoteModal = document.getElementById("footnote-modal");
+    function openFootnote(termKey) {
+      if (!state.showNotes) return;
+      const item = HISTORICAL_NOTES[termKey];
+      if (!item) return;
+      document.getElementById("footnote-title").textContent = item.title;
+      document.getElementById("footnote-body").textContent = item.text;
+      footnoteModal.classList.remove("hidden");
+      footnoteModal.classList.add("flex");
+    }
+
+    function closeFootnote() {
+      footnoteModal.classList.add("hidden");
+      footnoteModal.classList.remove("flex");
+    }
+
+    // Заполнение страницы всех комментариев
+    function renderAllNotes() {
+      const container = document.getElementById("notes-index-list");
+      container.innerHTML = Object.values(HISTORICAL_NOTES).map(item => `
+        <article class="pb-6 border-b border-theme">
+          <h3 class="font-serif-literary text-lg font-semibold text-accent mb-1.5">${item.title}</h3>
+          <p class="text-base leading-relaxed">${item.text}</p>
+        </article>
+      `).join("");
+    }
+
+    // Инициализация
+    document.addEventListener("DOMContentLoaded", () => {
+      loadState();
+      setTheme(state.theme);
+      document.documentElement.style.setProperty("--reader-font-size", state.fontSize + "px");
+      document.getElementById("font-size-display").textContent = state.fontSize;
+      setLineHeight(state.lineHeight);
+      applyNotesVisibility();
+      renderBookmarks();
+      renderAllNotes();
+
+      // Кнопка «Продолжить чтение» на главной
+      if (state.page && state.page !== "home") {
+        const resumeBtn = document.getElementById("resume-reading-btn");
+        resumeBtn.classList.remove("hidden");
+        resumeBtn.textContent = "Продолжить: " + (PAGE_TITLES[state.page] || "");
+        resumeBtn.onclick = () => navigateTo(state.page, true);
+      }
+
+      // Начальный маршрут
+      const hashPage = window.location.hash.replace("#", "");
+      if (hashPage && PAGE_TITLES[hashPage]) {
+        navigateTo(hashPage, true);
+      } else {
+        navigateTo("home", false);
+      }
+
+      // Слушатели событий
+      document.getElementById("open-drawer-btn").addEventListener("click", openDrawer);
+      document.getElementById("close-drawer-btn").addEventListener("click", closeDrawer);
+      drawerOverlay.addEventListener("click", closeDrawer);
+
+      document.getElementById("settings-toggle-btn").addEventListener("click", () => {
+        document.getElementById("settings-panel").classList.toggle("hidden");
+      });
+
+      document.getElementById("bookmark-btn").addEventListener("click", toggleBookmark);
+
+      document.getElementById("toggle-notes-btn").addEventListener("click", () => {
+        state.showNotes = !state.showNotes;
+        applyNotesVisibility();
+        saveState();
+        showToast(state.showNotes ? "Исторические сноски включены" : "Исторические сноски скрыты");
+      });
+
+      document.querySelectorAll("[data-nav]").forEach(link => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          navigateTo(link.dataset.nav);
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        const termEl = e.target.closest(".term-note");
+        if (termEl) {
+          e.preventDefault();
+          openFootnote(termEl.dataset.term);
+        }
+      });
+
+      document.getElementById("close-footnote-btn").addEventListener("click", closeFootnote);
+      footnoteModal.addEventListener("click", (e) => {
+        if (e.target === footnoteModal) closeFootnote();
+      });
+
+      // Отслеживание прокрутки
+      let scrollSaveTimer = null;
+      window.addEventListener("scroll", () => {
+        updateProgress();
+        clearTimeout(scrollSaveTimer);
+        scrollSaveTimer = setTimeout(() => {
+          state.scrollPositions[state.page] = window.scrollY;
+          saveState();
+        }, 250);
+      });
+
+      window.addEventListener("hashchange", () => {
+        const p = window.location.hash.replace("#", "");
+        if (p && PAGE_TITLES[p] && p !== state.page) {
+          navigateTo(p, true);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
