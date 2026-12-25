@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Эликсиры сатаны — Э. Т. А. Гофман</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">Эликсиры сатаны</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" class="is-active">Оглавление</a>
+        <a href="predislovie.html" class="">Читать с начала</a>
+        <a href="geroi-i-mesta.html" class="">Герои и места</a>
+        <a href="o-romane.html" class="">О романе</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="control-btn" data-set-theme="paper" title="Светлая бумага">Бумага</button>
+          <button type="button" class="control-btn" data-set-theme="sepia" title="Тёплая сепия">Сепия</button>
+          <button type="button" class="control-btn" data-set-theme="night" title="Ночной режим">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="control-btn" data-font-dec title="Уменьшить шрифт">А−</button>
+          <button type="button" class="control-btn" data-font-inc title="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero__author">Эрнст Теодор Амадей Гофман</div>
+        <h1 class="hero__title">Эликсиры сатаны</h1>
+        <p class="hero__subtitle">Посмертные записки брата Медарда, капуцина. Удобное издание для чтения с разделением по главам, ключевыми сценами, справочником героев и мест, лентой прогресса, закладками и тремя темами оформления.</p>
+        <blockquote class="hero__epigraph">
+          «Загляни поглубже в свою душу, Медард!.. Отрекись от обольщения, помрачающего твой рассудок...»
+          <cite>из текста романа · Берлин, 1815–1816</cite>
+        </blockquote>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="predislovie.html">Читать с начала</a>
+          <a class="btn" href="#toc">К оглавлению</a>
+          <a class="btn" href="geroi-i-mesta.html">Герои и места</a>
+          <a class="btn" href="o-romane.html">О романе</a>
+        </div>
+      </section>
+
+      <section class="book-progress" aria-label="Прогресс чтения">
+        <div class="book-progress__label">Прогресс чтения: <strong id="book-progress-text">0 из 9 страниц (0%)</strong></div>
+        <div class="book-progress__track" aria-hidden="true">
+          <div class="book-progress__fill" id="book-progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="bookmarks-panel" aria-labelledby="bookmarks-heading">
+        <h2 id="bookmarks-heading">Ваши закладки</h2>
+        <div id="bookmarks-container"></div>
+      </section>
+
+      <section id="toc">
+        <div class="toc-header">
+          <h2>Оглавление (9 страниц чтения)</h2>
+          <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+            <button type="button" class="filter-tab is-active" data-filter="all">Всё</button>
+            <button type="button" class="filter-tab" data-filter="part1">Часть первая</button>
+            <button type="button" class="filter-tab" data-filter="part2">Часть вторая</button>
+            <button type="button" class="filter-tab" data-filter="after">Послесловие</button>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="part1">
+          <h3>Часть первая — от монастыря до двора герцога</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="predislovie.html" data-chapter-id="predislovie">
+            <div class="toc-card__meta">
+              <span>Вступление</span>
+              <span class="toc-card__badge" data-default-label="Предисловие">Предисловие</span>
+            </div>
+            <h4 class="toc-card__title">Предисловие издателя</h4>
+            <p class="toc-card__desc">Как рукопись брата Медарда была найдена в монастырском архиве капуцинов в Б*** — и почему издатель решил обнародовать эту страшную исповедь.</p>
+            <div class="toc-card__foot">Время чтения: ~3 мин</div>
+          </a>
+
+          <a class="toc-card" href="chast-1-glava-1.html" data-chapter-id="ch1-1">
+            <div class="toc-card__meta">
+              <span>Часть первая · Глава I</span>
+              <span class="toc-card__badge" data-default-label="Глава I">Глава I</span>
+            </div>
+            <h4 class="toc-card__title">Годы детства и жизнь в монастыре</h4>
+            <p class="toc-card__desc">Рождение Франциска в миг смерти отца, покровительство княгини-аббатисы, вступление в орден капуцинов — и первый глоток запретного эликсира святого Антония.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+
+          <a class="toc-card" href="chast-1-glava-2.html" data-chapter-id="ch1-2">
+            <div class="toc-card__meta">
+              <span>Часть первая · Глава II</span>
+              <span class="toc-card__badge" data-default-label="Глава II">Глава II</span>
+            </div>
+            <h4 class="toc-card__title">Вступление в мир</h4>
+            <p class="toc-card__desc">Таинственная незнакомка в исповедальне, сходство с образом святой Розалии, отъезд в Рим и роковая встреча в горах с графом Викторином.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+
+          <a class="toc-card" href="chast-1-glava-3.html" data-chapter-id="ch1-3">
+            <div class="toc-card__meta">
+              <span>Часть первая · Глава III</span>
+              <span class="toc-card__badge" data-default-label="Глава III">Глава III</span>
+            </div>
+            <h4 class="toc-card__title">Приключения в пути</h4>
+            <p class="toc-card__desc">Замок барона фон Ф***, коварная Евфимия, меланхоличный Гермоген, юная Аврелия, убийство в ночи и бегство сквозь лес под маской светского человека.</p>
+            <div class="toc-card__foot">Время чтения: ~8 мин</div>
+          </a>
+
+          <a class="toc-card" href="chast-1-glava-4.html" data-chapter-id="ch1-4">
+            <div class="toc-card__meta">
+              <span>Часть первая · Глава IV</span>
+              <span class="toc-card__badge" data-default-label="Глава IV">Глава IV</span>
+            </div>
+            <h4 class="toc-card__title">Жизнь при дворе герцога</h4>
+            <p class="toc-card__desc">Встреча с чудаковатым парикмахером Белькампо, служба при дворе герцога, появление Аврелии и страшная развязка обручения.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="part2">
+          <h3>Часть вторая — покаяние, пергамент и возвращение</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="chast-2-glava-1.html" data-chapter-id="ch2-1">
+            <div class="toc-card__meta">
+              <span>Часть вторая · Глава I</span>
+              <span class="toc-card__badge" data-default-label="Глава I">Глава I</span>
+            </div>
+            <h4 class="toc-card__title">Крутой поворот</h4>
+            <p class="toc-card__desc">Темница, освобождение, загадка двух двойников, бегство в Италию и странная встреча в доме старого лесничего.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+
+          <a class="toc-card" href="chast-2-glava-2.html" data-chapter-id="ch2-2">
+            <div class="toc-card__meta">
+              <span>Часть вторая · Глава II</span>
+              <span class="toc-card__badge" data-default-label="Глава II">Глава II</span>
+            </div>
+            <h4 class="toc-card__title">Покаяние и «Пергамент старого художника»</h4>
+            <p class="toc-card__desc">Исповедь в римском монастыре, суровая епитимья, таинственная рукопись о проклятии предка Франческо — и разгадка тайны всего рода.</p>
+            <div class="toc-card__foot">Время чтения: ~9 мин</div>
+          </a>
+
+          <a class="toc-card" href="chast-2-glava-3.html" data-chapter-id="ch2-3">
+            <div class="toc-card__meta">
+              <span>Часть вторая · Глава III</span>
+              <span class="toc-card__badge" data-default-label="Глава III">Глава III</span>
+            </div>
+            <h4 class="toc-card__title">Возвращение в монастырь</h4>
+            <p class="toc-card__desc">Путь домой, последнее свидание с Аврелией в день её пострига, нападение безумного двойника, прощение и тихая кончина брата Медарда.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="after">
+          <h3>Послесловие и судьба текста</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="posleslovie.html" data-chapter-id="posleslovie">
+            <div class="toc-card__meta">
+              <span>Приложение</span>
+              <span class="toc-card__badge" data-default-label="Послесловие">Послесловие</span>
+            </div>
+            <h4 class="toc-card__title">Послесловие и судьба книги</h4>
+            <p class="toc-card__desc">Короткая запись отца Спиридиона о последних днях Медарда, место романа в творчестве Гофмана и влияние на мировую литературу.</p>
+            <div class="toc-card__foot">Время чтения: ~5 мин</div>
+          </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p><strong>«Эликсиры сатаны»</strong> — Эрнст Теодор Амадей Гофман (1815–1816). Электронное издание-путеводитель для неспешного чтения: главы, ключевые сцены, действующие лица, темы оформления, закладки и лента прогресса.</p>
+      <p>Темы оформления, размер шрифта, прочитанные главы и закладки сохраняются в вашем браузере и работают автономно без подключения к сети.</p>
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="predislovie.html">Начало чтения</a>
+        <a href="geroi-i-mesta.html">Герои и места</a>
+        <a href="o-romane.html">О романе</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
