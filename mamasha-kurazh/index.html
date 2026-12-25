@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мамаша Кураж и её дети — Бертольт Брехт</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">Мамаша Кураж и её дети</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" class="is-active">Оглавление</a>
+        <a href="kartina-01.html" class="">Читать с начала</a>
+        <a href="geroi-i-mesta.html" class="">Герои и места</a>
+        <a href="o-pese.html" class="">О пьесе</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="control-btn" data-set-theme="paper" title="Светлая бумага">Бумага</button>
+          <button type="button" class="control-btn" data-set-theme="sepia" title="Тёплая сепия">Сепия</button>
+          <button type="button" class="control-btn" data-set-theme="night" title="Ночной режим">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="control-btn" data-font-dec title="Уменьшить шрифт">А−</button>
+          <button type="button" class="control-btn" data-font-inc title="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero__author">Бертольт Брехт</div>
+        <h1 class="hero__title">Мамаша Кураж и её дети</h1>
+        <p class="hero__subtitle">Хроника из времён Тридцатилетней войны (1624–1636): двенадцать картин, ключевые сцены, справочник героев и мест, послесловие, лента прогресса, закладки и три темы оформления.</p>
+        <blockquote class="hero__epigraph">
+          «Надо опять налаживать торговлю!»
+          <cite>финальная реплика пьесы · Бертольт Брехт, 1939</cite>
+        </blockquote>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="kartina-01.html">Читать с начала</a>
+          <a class="btn" href="#toc">К оглавлению</a>
+          <a class="btn" href="geroi-i-mesta.html">Герои и места</a>
+          <a class="btn" href="o-pese.html">О пьесе</a>
+        </div>
+      </section>
+
+      <section class="book-progress" aria-label="Прогресс чтения">
+        <div class="book-progress__label">Прогресс чтения: <strong id="book-progress-text">0 из 13 страниц (0%)</strong></div>
+        <div class="book-progress__track" aria-hidden="true">
+          <div class="book-progress__fill" id="book-progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="bookmarks-panel" aria-labelledby="bookmarks-heading">
+        <h2 id="bookmarks-heading">Ваши закладки</h2>
+        <div id="bookmarks-container"></div>
+      </section>
+
+      <section id="toc">
+        <div class="toc-header">
+          <h2>Оглавление (13 страниц чтения)</h2>
+          <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+            <button type="button" class="filter-tab is-active" data-filter="all">Всё</button>
+            <button type="button" class="filter-tab" data-filter="p1">1624–1629</button>
+            <button type="button" class="filter-tab" data-filter="p2">1631–1632</button>
+            <button type="button" class="filter-tab" data-filter="p3">1634–1636</button>
+            <button type="button" class="filter-tab" data-filter="after">Послесловие</button>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="p1">
+          <h3>Картины 1–4 · Даларна, Польша и гибель Швейцеркаса (1624–1629)</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="kartina-01.html" data-chapter-id="k01">
+            <div class="toc-card__meta">
+              <span>Картина 1 · Весна 1624 года</span>
+              <span class="toc-card__badge" data-default-label="Картина 1">Картина 1</span>
+            </div>
+            <h4 class="toc-card__title">Даларна: потеря старшего сына</h4>
+            <p class="toc-card__desc">Шведский набор войск для похода на Польшу. Фельдфебель отвлекает мамашу Кураж сделкой, а вербовщик уводит её старшего сына Эйлифа.</p>
+            <div class="toc-card__foot">Время чтения: ~6 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-02.html" data-chapter-id="k02">
+            <div class="toc-card__meta">
+              <span>Картина 2 · 1625–1626 годы</span>
+              <span class="toc-card__badge" data-default-label="Картина 2">Картина 2</span>
+            </div>
+            <h4 class="toc-card__title">Польша: каплун для полководца и встреча с Эйлифом</h4>
+            <p class="toc-card__desc">Кураж торгуется с поваром шведского командующего за каплуна, пока внутри палатки чествуют её сына Эйлифа за жестокий набег на крестьян.</p>
+            <div class="toc-card__foot">Время чтения: ~6 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-03.html" data-chapter-id="k03">
+            <div class="toc-card__meta">
+              <span>Картина 3 · 1629 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 3">Картина 3</span>
+            </div>
+            <h4 class="toc-card__title">Гибель Швейцеркаса</h4>
+            <p class="toc-card__desc">Внезапное наступление католиков. Швейцеркас пытается спасти полковую кассу, мать слишком долго торгуется за выкуп — и сына расстреливают.</p>
+            <div class="toc-card__foot">Время чтения: ~8 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-04.html" data-chapter-id="k04">
+            <div class="toc-card__meta">
+              <span>Картина 4 · Около 1629 года</span>
+              <span class="toc-card__badge" data-default-label="Картина 4">Картина 4</span>
+            </div>
+            <h4 class="toc-card__title">Песня о Великой капитуляции</h4>
+            <p class="toc-card__desc">Кураж приходит жаловаться на несправедливость властей, но, научив молодого солдата смирению, сама отказывается от жалобы.</p>
+            <div class="toc-card__foot">Время чтения: ~5 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="p2">
+          <h3>Картины 5–8 · Магдебург, Ингольштадт и короткий мир (1631–1632)</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="kartina-05.html" data-chapter-id="k05">
+            <div class="toc-card__meta">
+              <span>Картина 5 · 1631 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 5">Картина 5</span>
+            </div>
+            <h4 class="toc-card__title">Магдебург: четыре офицерские рубахи</h4>
+            <p class="toc-card__desc">После разгрома Магдебурга Кураж отказывается отдать рубахи на бинты раненым крестьянам. Катрин впервые идёт против матери.</p>
+            <div class="toc-card__foot">Время чтения: ~5 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-06.html" data-chapter-id="k06">
+            <div class="toc-card__meta">
+              <span>Картина 6 · 1632 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 6">Картина 6</span>
+            </div>
+            <h4 class="toc-card__title">Ингольштадт: похороны Тилли</h4>
+            <p class="toc-card__desc">Поминки по полководцу Тилли, спор о конце войны и жестокое нападение мародёров, навсегда изуродовавшее лицо Катрин.</p>
+            <div class="toc-card__foot">Время чтения: ~6 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-07.html" data-chapter-id="k07">
+            <div class="toc-card__meta">
+              <span>Картина 7 · 1632 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 7">Картина 7</span>
+            </div>
+            <h4 class="toc-card__title">Вершина торгового успеха</h4>
+            <p class="toc-card__desc">Короткая сцена-перелом: богатый фургон, ожерелье из серебряных талеров и гимн войне, которая «кормит своих лучше, чем мир».</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-08.html" data-chapter-id="k08">
+            <div class="toc-card__meta">
+              <span>Картина 8 · 1632 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 8">Картина 8</span>
+            </div>
+            <h4 class="toc-card__title">Короткий мир и гибель Эйлифа</h4>
+            <p class="toc-card__desc">После гибели короля Густава-Адольфа объявляют мир — и Кураж боится разорения. Старшего сына Эйлифа казнят за те же поступки, за которые на войне награждали.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="p3">
+          <h3>Картины 9–12 · Сосновые горы, подвиг Катрин и финал (1634–1636)</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="kartina-09.html" data-chapter-id="k09">
+            <div class="toc-card__meta">
+              <span>Картина 9 · Осень 1634 года</span>
+              <span class="toc-card__badge" data-default-label="Картина 9">Картина 9</span>
+            </div>
+            <h4 class="toc-card__title">Сосновые горы: Песня о Соломоне</h4>
+            <p class="toc-card__desc">Голод и разруха. Повар и Кураж поют «Песню о Соломоне». Повар зовёт уйти в Утрехт, но требует бросить Катрин — и мать отказывается.</p>
+            <div class="toc-card__foot">Время чтения: ~7 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-10.html" data-chapter-id="k10">
+            <div class="toc-card__meta">
+              <span>Картина 10 · 1635 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 10">Картина 10</span>
+            </div>
+            <h4 class="toc-card__title">Дорога у крестьянского дома</h4>
+            <p class="toc-card__desc">Короткая тихая передышка: Кураж и Катрин тащат фургон мимо крестьянской избы, откуда доносится песня о домашнем покое.</p>
+            <div class="toc-card__foot">Время чтения: ~3 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-11.html" data-chapter-id="k11">
+            <div class="toc-card__meta">
+              <span>Картина 11 · Январь 1636 года</span>
+              <span class="toc-card__badge" data-default-label="Картина 11">Картина 11</span>
+            </div>
+            <h4 class="toc-card__title">Галле: подвиг и гибель Катрин</h4>
+            <p class="toc-card__desc">Императорские войска подкрадываются к спящему городу Галле. Немая Катрин забирается на крышу и бьёт в барабан, спасая детей ценой жизни.</p>
+            <div class="toc-card__foot">Время чтения: ~8 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-12.html" data-chapter-id="k12">
+            <div class="toc-card__meta">
+              <span>Картина 12 · Утро после боя</span>
+              <span class="toc-card__badge" data-default-label="Картина 12">Картина 12</span>
+            </div>
+            <h4 class="toc-card__title">Одинокий фургон</h4>
+            <p class="toc-card__desc">Кураж поёт дочери прощальную колыбельную, платит крестьянам за похороны — и одна впрягается в фургон, чтобы догнать полк.</p>
+            <div class="toc-card__foot">Время чтения: ~6 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="after">
+          <h3>Послесловие и судьба пьесы</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="posleslovie.html" data-chapter-id="after">
+            <div class="toc-card__meta">
+              <span>Послесловие</span>
+              <span class="toc-card__badge" data-default-label="Послесловие">Послесловие</span>
+            </div>
+            <h4 class="toc-card__title">Послесловие и судьба пьесы</h4>
+            <p class="toc-card__desc">Как создавалась «Мамаша Кураж» накануне Второй мировой войны, премьера в Цюрихе и легендарная постановка «Берлинер ансамбль».</p>
+            <div class="toc-card__foot">Время чтения: ~5 мин</div>
+          </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p><strong>«Мамаша Кураж и её дети»</strong> — Бертольт Брехт (1939). Хроника из времён Тридцатилетней войны: двенадцать картин, ключевые сцены, справочник героев и мест, темы оформления, закладки и лента прогресса.</p>
+      <p>Темы оформления, размер шрифта, прочитанные страницы и закладки сохраняются в вашем браузере и работают автономно без подключения к сети.</p>
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="kartina-01.html">Начало чтения</a>
+        <a href="geroi-i-mesta.html">Герои и места</a>
+        <a href="o-pese.html">О пьесе</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
