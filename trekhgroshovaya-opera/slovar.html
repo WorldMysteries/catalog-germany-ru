@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Словарь, примечания и поиск — Трёхгрошовая опера</title>
+    <meta name="description" content="Словарь понятий эпического театра, исторические реалии пьесы и быстрый поиск по всем разделам издания." />
+    <script>
+      (function () {
+        try {
+          document.documentElement.setAttribute("data-theme", localStorage.getItem("tgo_theme") || "paper");
+          document.documentElement.setAttribute("data-font", localStorage.getItem("tgo_font") || "serif");
+          document.documentElement.setAttribute("data-leading", localStorage.getItem("tgo_leading") || "normal");
+          document.documentElement.setAttribute("data-width", localStorage.getItem("tgo_width") || "normal");
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/catalog.js" defer></script>
+    <script src="assets/reader.js" defer></script>
+  </head>
+  <body>
+    <div id="reading-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-wordmark">Трёхгрошовая опера</a>
+        <nav class="primary-nav" aria-label="Основная навигация">
+          <a href="index.html">Главная</a>
+          <a href="prolog.html">Сцены</a>
+          <a href="zongi.html">Зонги</a>
+          <a href="personazhi.html">Персонажи</a>
+          <a href="istoriya.html">История</a>
+        </nav>
+        <button type="button" class="header-action" data-open-drawer>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="18" y2="18"/></svg>
+          Оглавление
+        </button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container">
+        <header class="catalog-header">
+          <p class="chapter-kicker">Раздел Г · Справочник читателя</p>
+          <h1 class="chapter-title">Словарь и поиск по изданию</h1>
+          <p class="catalog-lead">
+            Найдите нужную сцену по имени персонажа, названию зонга или месту действия, а ниже — пояснения театральных терминов и лондонских реалий, встречающихся в пьесе.
+          </p>
+        </header>
+
+        <section class="section-block" style="padding-top:36px">
+          <div class="section-head">
+            <h2 class="section-title">Быстрый поиск по главам</h2>
+            <div class="search-input-wrap">
+              <label for="edition-search" class="sr-only">Поиск по главам и темам</label>
+              <input
+                type="search"
+                id="edition-search"
+                class="search-input"
+                placeholder="Например: Пичем, танго, Олд-Бейли, Соломон…"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+          <div id="edition-search-results" class="search-results-list" aria-live="polite">
+            <p class="search-empty">Начните вводить слово — появятся подходящие сцены и справочные разделы.</p>
+          </div>
+        </section>
+
+        <section class="section-block" style="padding-top:40px">
+          <div class="section-head">
+            <h2 class="section-title">Словарь понятий и реалий</h2>
+            <div class="search-input-wrap">
+              <label for="glossary-filter" class="sr-only">Фильтр терминов словаря</label>
+              <input
+                type="search"
+                id="glossary-filter"
+                class="search-input"
+                placeholder="Отобрать статью словаря…"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <div class="entry-list">
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Театр</div>
+              <div>
+                <h3 class="entry-title">Зонг</h3>
+                <p class="entry-sub">Song · музыкальная вставка-комментарий</p>
+              </div>
+              <div class="entry-body">
+                <p>Не просто ария, а самостоятельный публицистический номер, прерывающий действие. В «Трёхгрошовой опере» зонги позволяют героям выйти из образа и высказать трезвое суждение о происходящем прямо в зал.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Театр</div>
+              <div>
+                <h3 class="entry-title">Эффект очуждения</h3>
+                <p class="entry-sub">Verfremdungseffekt</p>
+              </div>
+              <div class="entry-body">
+                <p>Художественный приём Бертольта Брехта, мешающий зрителю полностью «забыть о театре». Титры над сценой, открытый оркестр, ровный белый свет и обращение актёров в зал заставляют смотреть на привычные поступки со стороны и задумываться о причинах.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Жанр</div>
+              <div>
+                <h3 class="entry-title">Моритата</h3>
+                <p class="entry-sub">Moritat · ярмарочная баллада</p>
+              </div>
+              <div class="entry-body">
+                <p>Немецкая уличная песня о страшных преступлениях и несчастных случаях, которую пели на ярмарках под шарманку, показывая раскрашенные картинки на полотне. Именно в этой форме написан пролог о Мэкки-Ноже.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Лондон</div>
+              <div>
+                <h3 class="entry-title">Сохо</h3>
+                <p class="entry-sub">Soho · район Вест-Энда</p>
+              </div>
+              <div class="entry-body">
+                <p>Исторический лондонский квартал театров, мелких лавок, трактиров и ночных улиц. В пьесе Брехта это условное, почти мифологическое пространство, где сходятся бедняки, разбойники и светские гуляки.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Лондон</div>
+              <div>
+                <h3 class="entry-title">Олд-Бейли</h3>
+                <p class="entry-sub">Old Bailey · уголовный суд и тюрьма</p>
+              </div>
+              <div class="entry-body">
+                <p>Знаменитый Центральный уголовный суд Лондона, стоящий на месте древней тюрьмы Ньюгейт. У Брехта Олд-Бейли становится символом суда, который строго карает бедняков, но легко уступает влиянию и деньгам.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Лондон</div>
+              <div>
+                <h3 class="entry-title">Тёрнбридж</h3>
+                <p class="entry-sub">Turnbridge</p>
+              </div>
+              <div class="entry-body">
+                <p>Условное название лондонского квартала ночных заведений, где Мэкки по четвергам навещает Дженни и попадает в расставленную ловушку.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Приём</div>
+              <div>
+                <h3 class="entry-title">Deus ex machina</h3>
+                <p class="entry-sub">«Бог из машины»</p>
+              </div>
+              <div class="entry-body">
+                <p>Античный сценический приём, когда неразрешимый конфликт внезапно снимается появлением всемогущей силы. В финале III акта его роль комически играет верховой гонец королевы, спасающий Мэкхита от петли.</p>
+              </div>
+            </article>
+
+            <article class="entry-row" data-glossary-row>
+              <div class="entry-index">Реалия</div>
+              <div>
+                <h3 class="entry-title">Трёхгрошовый</h3>
+                <p class="entry-sub">Dreigroschen · монета мелкого достоинства</p>
+              </div>
+              <div class="entry-body">
+                <p>Обиходное обозначение чего-то предельно дешёвого, доступного бедняку. По остроумному замыслу автора, «Трёхгрошовая опера» соединяет пышный замысел большой сцены с грубой простотой уличного развлечения.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Трёхгрошовая опера</p>
+          <p class="footer-note">Литературно-сценическое издание по пьесе Бертольта Брехта (1928).</p>
+        </div>
+        <nav class="footer-links" aria-label="Ссылки в подвале">
+          <a href="index.html">Главная</a>
+          <a href="prolog.html">Пролог</a>
+          <a href="zongi.html">Зонги</a>
+          <a href="personazhi.html">Персонажи</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
