@@ -1,0 +1,10 @@
+export function mountArchive(container: HTMLElement): () => void;
+export function renderShell(page: string, base: string): string;
+export function renderHome(base?: string): string;
+export function renderReader(act: number, base?: string, scene?: number): string;
+export function renderSceneReader(act: number, scene: number, base?: string): string;
+export function renderAbout(base?: string): string;
+export function renderCharacters(base?: string): string;
+export function renderBookmarks(base?: string): string;
+export function renderDialogs(base?: string): string;
+export function applyPreferences(): void;
