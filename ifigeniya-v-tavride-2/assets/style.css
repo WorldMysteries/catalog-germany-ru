@@ -1,0 +1,98 @@
+:root {
+  --bg: #f7f3ea;
+  --paper: #fffdf8;
+  --ink: #2a2520;
+  --muted: #7a6f63;
+  --accent: #8a3b2e;
+  --line: #e6dccb;
+  --fs: 19px;
+}
+[data-theme="dark"] {
+  --bg: #1b1915;
+  --paper: #23211c;
+  --ink: #e9e2d4;
+  --muted: #9c927f;
+  --accent: #e0907f;
+  --line: #3a362e;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Noto Serif", "Times New Roman", serif;
+  font-size: var(--fs);
+  line-height: 1.8;
+}
+#progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0;
+  background: var(--accent); z-index: 10; transition: width .1s;
+}
+header.site {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  position: sticky; top: 0; z-index: 5;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header.site .wrap {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap;
+}
+header.site a.brand { color: var(--ink); text-decoration: none; font-weight: bold; }
+nav.menu a {
+  color: var(--muted); text-decoration: none; margin-left: 14px; font-size: 15px;
+  font-family: system-ui, sans-serif;
+}
+nav.menu a:hover, nav.menu a.active { color: var(--accent); }
+.tools { display: flex; gap: 6px; font-family: system-ui, sans-serif; }
+.tools button {
+  background: none; border: 1px solid var(--line); color: var(--ink);
+  border-radius: 6px; padding: 3px 9px; cursor: pointer; font-size: 14px;
+}
+.hero { text-align: center; padding: 64px 0 32px; }
+.hero .kicker { color: var(--muted); letter-spacing: .15em; text-transform: uppercase; font-size: 13px; font-family: system-ui, sans-serif; }
+.hero h1 { font-size: 2.6em; margin: 12px 0 6px; line-height: 1.2; }
+.hero .sub { color: var(--muted); font-style: italic; }
+article.paper {
+  background: var(--paper);
+  margin: 32px auto 48px;
+  padding: 48px 56px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: 0 1px 12px rgba(0,0,0,.04);
+}
+@media (max-width: 640px) { article.paper { padding: 28px 22px; margin: 16px 10px 32px; } }
+article h1 { font-size: 2em; margin: 0 0 4px; line-height: 1.25; }
+article .act-meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: 14px; margin-bottom: 28px; }
+article h2 { font-size: 1.35em; margin: 40px 0 12px; color: var(--accent); }
+article p { margin: 0 0 1.1em; text-align: justify; hyphens: auto; }
+article .verse { font-style: italic; margin: 1.2em 0; padding-left: 22px; border-left: 3px solid var(--line); color: var(--ink); }
+article .stage { color: var(--muted); font-style: italic; text-align: center; margin: 1.4em 0; }
+article .speaker { font-weight: bold; font-variant: small-caps; letter-spacing: .03em; }
+.pager {
+  display: flex; justify-content: space-between; gap: 12px; margin: 0 auto 60px;
+  max-width: 720px; padding: 0 20px; font-family: system-ui, sans-serif;
+}
+.pager a {
+  flex: 1; border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  text-decoration: none; padding: 14px 16px; border-radius: 6px; font-size: 15px;
+}
+.pager a:hover { border-color: var(--accent); color: var(--accent); }
+.pager a.next { text-align: right; }
+.pager small { display: block; color: var(--muted); font-size: 12px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 48px; }
+.card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 6px;
+  padding: 20px; text-decoration: none; color: var(--ink); display: block;
+}
+.card:hover { border-color: var(--accent); }
+.card .num { color: var(--accent); font-family: system-ui, sans-serif; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
+.card h3 { margin: 6px 0 8px; font-size: 1.15em; }
+.card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.5; }
+.char { border-bottom: 1px solid var(--line); padding: 18px 0; }
+.char:last-child { border-bottom: none; }
+.char h3 { margin: 0 0 4px; }
+.char .role { color: var(--muted); font-style: italic; font-size: 15px; margin-bottom: 6px; }
+footer.site { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 0 40px; font-family: system-ui, sans-serif; }
+footer.site a { color: var(--muted); }
