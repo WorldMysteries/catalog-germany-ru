@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жизнь Галилея — Бертольт Брехт</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html">Жизнь Галилея</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" class="is-active">Оглавление</a>
+        <a href="kartina-01.html" class="">Читать с начала</a>
+        <a href="geroi-i-mesta.html" class="">Герои и места</a>
+        <a href="o-pese.html" class="">О пьесе</a>
+      </nav>
+      <div class="reader-controls" aria-label="Настройки чтения">
+        <div class="control-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="control-btn" data-set-theme="paper" title="Светлая бумага">Бумага</button>
+          <button type="button" class="control-btn" data-set-theme="sepia" title="Тёплая сепия">Сепия</button>
+          <button type="button" class="control-btn" data-set-theme="night" title="Ночной режим">Ночь</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Размер шрифта">
+          <button type="button" class="control-btn" data-font-dec title="Уменьшить шрифт">А−</button>
+          <button type="button" class="control-btn" data-font-inc title="Увеличить шрифт">А+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero__author">Бертольт Брехт</div>
+        <h1 class="hero__title">Жизнь Галилея</h1>
+        <p class="hero__subtitle">Путеводитель по пятнадцати картинам драмы о научных открытиях, суде инквизиции и ответственности учёного перед обществом. Удобное чтение с темами оформления, настройкой шрифта, закладками и лентой прогресса.</p>
+        <blockquote class="hero__epigraph">
+          Редакционный обзор сюжета: от первых наблюдений в Падуе (1609) до тайной рукописи в Арчетри и пограничной заставы (1637).
+          <cite>издание-путеводитель · по берлинской редакции пьесы</cite>
+        </blockquote>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="kartina-01.html">Читать с начала</a>
+          <a class="btn" href="#toc">К оглавлению</a>
+          <a class="btn" href="geroi-i-mesta.html">Герои и места</a>
+          <a class="btn" href="o-pese.html">О пьесе</a>
+        </div>
+      </section>
+
+      <section class="book-progress" aria-label="Прогресс чтения">
+        <div class="book-progress__label">Прогресс чтения: <strong id="book-progress-text">0 из 16 страниц (0%)</strong></div>
+        <div class="book-progress__track" aria-hidden="true">
+          <div class="book-progress__fill" id="book-progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="bookmarks-panel" aria-labelledby="bookmarks-heading">
+        <h2 id="bookmarks-heading">Ваши закладки</h2>
+        <div id="bookmarks-container"></div>
+      </section>
+
+      <section id="toc">
+        <div class="toc-header">
+          <h2>Оглавление (16 страниц чтения)</h2>
+          <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+            <button type="button" class="filter-tab is-active" data-filter="all">Всё</button>
+            <button type="button" class="filter-tab" data-filter="p1">Падуя и Венеция</button>
+            <button type="button" class="filter-tab" data-filter="p2">Флоренция и Рим</button>
+            <button type="button" class="filter-tab" data-filter="p3">Суд и Арчетри</button>
+            <button type="button" class="filter-tab" data-filter="after">Послесловие</button>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="p1">
+          <h3>Картины 1–3 · Падуя и Венеция (1609–1610)</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="kartina-01.html" data-chapter-id="g01">
+            <div class="toc-card__meta">
+              <span>Картина 1 · 1609 год, Падуя</span>
+              <span class="toc-card__badge" data-default-label="Картина 1">Картина 1</span>
+            </div>
+            <h4 class="toc-card__title">На пороге нового времени</h4>
+            <p class="toc-card__desc">Скромная квартира учёного в Падуе, спор о вращении Земли с мальчиком Андреа и нужда в деньгах на исследования.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-02.html" data-chapter-id="g02">
+            <div class="toc-card__meta">
+              <span>Картина 2 · 1609 год, Венеция</span>
+              <span class="toc-card__badge" data-default-label="Картина 2">Картина 2</span>
+            </div>
+            <h4 class="toc-card__title">Труба для Республики</h4>
+            <p class="toc-card__desc">Галилей передаёт усовершенствованную подзорную трубу венецианским властям, чтобы получить прибавку к жалованью.</p>
+            <div class="toc-card__foot">Время чтения: ~3 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-03.html" data-chapter-id="g03">
+            <div class="toc-card__meta">
+              <span>Картина 3 · Январь 1610 года, Падуя</span>
+              <span class="toc-card__badge" data-default-label="Картина 3">Картина 3</span>
+            </div>
+            <h4 class="toc-card__title">Ночное небо и уход во Флоренцию</h4>
+            <p class="toc-card__desc">Наблюдение гор на Луне и спутников Юпитера. Галилей решает покинуть свободную, но бедную Венецию ради щедрого двора Медичи.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="p2">
+          <h3>Картины 4–8 · Флоренция и первый Рим (1610–1616)</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="kartina-04.html" data-chapter-id="g04">
+            <div class="toc-card__meta">
+              <span>Картина 4 · 1610 год, Флоренция</span>
+              <span class="toc-card__badge" data-default-label="Картина 4">Картина 4</span>
+            </div>
+            <h4 class="toc-card__title">Спор у двора Медичи</h4>
+            <p class="toc-card__desc">Придворные философы и математики отказываются даже посмотреть в телескоп и предпочитают спорить с опорой на Аристотеля.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-05.html" data-chapter-id="g05">
+            <div class="toc-card__meta">
+              <span>Картина 5 · Чума во Флоренции</span>
+              <span class="toc-card__badge" data-default-label="Картина 5">Картина 5</span>
+            </div>
+            <h4 class="toc-card__title">Наука во время морового поветрия</h4>
+            <p class="toc-card__desc">Город охвачен эпидемией, многие бегут, но Галилей остаётся среди записей и продолжает работу, несмотря на страх и лишения.</p>
+            <div class="toc-card__foot">Время чтения: ~3 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-06.html" data-chapter-id="g06">
+            <div class="toc-card__meta">
+              <span>Картина 6 · 1616 год, Рим</span>
+              <span class="toc-card__badge" data-default-label="Картина 6">Картина 6</span>
+            </div>
+            <h4 class="toc-card__title">Коллегиум Романум</h4>
+            <p class="toc-card__desc">Церковный астроном Клавиус подтверждает наблюдения Галилея, но страх перед переменами среди иерархов лишь нарастает.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-07.html" data-chapter-id="g07">
+            <div class="toc-card__meta">
+              <span>Картина 7 · 5 марта 1616 года, Рим</span>
+              <span class="toc-card__badge" data-default-label="Картина 7">Картина 7</span>
+            </div>
+            <h4 class="toc-card__title">Бал у кардинала Беллармина</h4>
+            <p class="toc-card__desc">Изысканная беседа в масках: инквизиция вносит учение Коперника в индекс запрещённых книг и требует от Галилея молчания.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-08.html" data-chapter-id="g08">
+            <div class="toc-card__meta">
+              <span>Картина 8 · 1616 год, Рим</span>
+              <span class="toc-card__badge" data-default-label="Картина 8">Картина 8</span>
+            </div>
+            <h4 class="toc-card__title">Разговор с маленьким монахом</h4>
+            <p class="toc-card__desc">Глубокий философский спор: нужна ли простым людям суровая правда, или им легче жить с привычным утешением?</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="p3">
+          <h3>Картины 9–15 · Пятна на Солнце, суд, Арчетри и граница (1624–1637)</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="kartina-09.html" data-chapter-id="g09">
+            <div class="toc-card__meta">
+              <span>Картина 9 · Восемь лет спустя</span>
+              <span class="toc-card__badge" data-default-label="Картина 9">Картина 9</span>
+            </div>
+            <h4 class="toc-card__title">Пятна на Солнце</h4>
+            <p class="toc-card__desc">Восемь лет вынужденного молчания. Известие о том, что новым Папой стал математик Барберини, побуждает Галилея вернуться к астрономии.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-10.html" data-chapter-id="g10">
+            <div class="toc-card__meta">
+              <span>Картина 10 · 1632 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 10">Картина 10</span>
+            </div>
+            <h4 class="toc-card__title">Карнавал и народная слава</h4>
+            <p class="toc-card__desc">Уличные певцы превращают учение Галилея в весёлую насмешку над старым порядком. Идеи вышли из кабинета на площадь.</p>
+            <div class="toc-card__foot">Время чтения: ~3 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-11.html" data-chapter-id="g11">
+            <div class="toc-card__meta">
+              <span>Картина 11 · 1633 год, Флоренция</span>
+              <span class="toc-card__badge" data-default-label="Картина 11">Картина 11</span>
+            </div>
+            <h4 class="toc-card__title">Перед отъездом в Рим</h4>
+            <p class="toc-card__desc">Богатый литейщик Ванни предлагает Галилею бежать в свободную Венецию, но учёный медлит — и попадает в руки инквизиции.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-12.html" data-chapter-id="g12">
+            <div class="toc-card__meta">
+              <span>Картина 12 · 1633 год, Рим</span>
+              <span class="toc-card__badge" data-default-label="Картина 12">Картина 12</span>
+            </div>
+            <h4 class="toc-card__title">Папа Урбан VIII</h4>
+            <p class="toc-card__desc">Кардинал-инквизитор убеждает нового Папу в необходимости судить учёного. Пока на Папу надевают облачения, он постепенно уступает.</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-13.html" data-chapter-id="g13">
+            <div class="toc-card__meta">
+              <span>Картина 13 · 22 июня 1633 года, Рим</span>
+              <span class="toc-card__badge" data-default-label="Картина 13">Картина 13</span>
+            </div>
+            <h4 class="toc-card__title">Отречение</h4>
+            <p class="toc-card__desc">Ученики напряжённо ждут колокола: выстоит ли учитель? Но в пять часов раздаётся сообщение о том, что Галилей отрёкся.</p>
+            <div class="toc-card__foot">Время чтения: ~5 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-14.html" data-chapter-id="g14">
+            <div class="toc-card__meta">
+              <span>Картина 14 · 1633–1642 годы, Арчетри</span>
+              <span class="toc-card__badge" data-default-label="Картина 14">Картина 14</span>
+            </div>
+            <h4 class="toc-card__title">Узник и тайная рукопись</h4>
+            <p class="toc-card__desc">Слепой и одинокий под надзором инквизиции, Галилей передаёт повзрослевшему Андреа тайную копию «Бесед» — но судит себя безжалостно.</p>
+            <div class="toc-card__foot">Время чтения: ~5 мин</div>
+          </a>
+
+          <a class="toc-card" href="kartina-15.html" data-chapter-id="g15">
+            <div class="toc-card__meta">
+              <span>Картина 15 · 1637 год</span>
+              <span class="toc-card__badge" data-default-label="Картина 15">Картина 15</span>
+            </div>
+            <h4 class="toc-card__title">Граница Италии</h4>
+            <p class="toc-card__desc">Андреа пересекает пограничный пост с тайным списком книги Галилея. Истина всё же уходит в мир.</p>
+            <div class="toc-card__foot">Время чтения: ~3 мин</div>
+          </a>
+          </div>
+        </div>
+
+        <div class="toc-section" data-section-group="after">
+          <h3>Послесловие и редакции пьесы</h3>
+          <div class="toc-grid">
+            
+          <a class="toc-card" href="posleslovie.html" data-chapter-id="after">
+            <div class="toc-card__meta">
+              <span>Послесловие</span>
+              <span class="toc-card__badge" data-default-label="Послесловие">Послесловие</span>
+            </div>
+            <h4 class="toc-card__title">Три редакции пьесы и судьба образа</h4>
+            <p class="toc-card__desc">Как Брехт менял трактовку Галилея от датской версии 1938–1939 годов до американской (1947) и берлинской (1955–1956).</p>
+            <div class="toc-card__foot">Время чтения: ~4 мин</div>
+          </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p><strong>«Жизнь Галилея»</strong> — путеводитель по пьесе Бертольта Брехта: пятнадцать картин в авторском пересказе, справочник героев и мест, послесловие, темы оформления, закладки и лента прогресса.</p>
+      <p>Настройки чтения, прочитанные страницы и закладки сохраняются в вашем браузере и работают автономно без подключения к сети.</p>
+      <div class="site-footer__nav">
+        <a href="index.html">Оглавление</a>
+        <a href="kartina-01.html">Начало чтения</a>
+        <a href="geroi-i-mesta.html">Герои и места</a>
+        <a href="o-pese.html">О пьесе</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
