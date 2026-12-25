@@ -1,0 +1,2286 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гимны к ночи — Новалис</title>
+  <style>
+/* Гимны к ночи — оформление издания для спокойного чтения */
+
+:root {
+  --bg: #f6f2ea;
+  --surface: #fdfbf7;
+  --surface-alt: #ede7db;
+  --text: #241f1a;
+  --text-muted: #665d52;
+  --accent: #3d4f73;
+  --accent-soft: rgba(61, 79, 115, 0.10);
+  --accent-text: #ffffff;
+  --border: #dfd7c8;
+  --shadow: 0 2px 14px rgba(36, 31, 26, 0.05);
+  --font-serif: "Georgia", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --reader-size: 19px;
+  --measure: 68ch;
+  --radius: 10px;
+}
+
+[data-theme="sepia"] {
+  --bg: #efe3cc;
+  --surface: #f5ebd7;
+  --surface-alt: #e4d4b7;
+  --text: #332619;
+  --text-muted: #6b5741;
+  --accent: #7a4b2a;
+  --accent-soft: rgba(122, 75, 42, 0.12);
+  --accent-text: #fff9f0;
+  --border: #d7c3a1;
+  --shadow: 0 2px 14px rgba(51, 38, 25, 0.07);
+}
+
+[data-theme="night"] {
+  --bg: #12151c;
+  --surface: #181c26;
+  --surface-alt: #212736;
+  --text: #e6e1d6;
+  --text-muted: #9aa2b2;
+  --accent: #c9ae7a;
+  --accent-soft: rgba(201, 174, 122, 0.14);
+  --accent-text: #14171f;
+  --border: #2a3142;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+a:hover {
+  opacity: 0.82;
+}
+
+/* Progress ribbon */
+.progress-ribbon {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: transparent;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.progress-ribbon-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  transition: width 0.15s linear;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.brand span {
+  color: var(--accent);
+  font-weight: 400;
+  margin-right: 6px;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  padding: 6px 10px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.site-nav a.active {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.reader-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.control-group {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.control-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.control-btn + .control-btn {
+  border-left: 1px solid var(--border);
+}
+
+.control-btn:hover {
+  color: var(--text);
+  background: var(--surface-alt);
+}
+
+.control-btn.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 36px 20px 64px;
+  flex: 1;
+}
+
+.container--reading {
+  max-width: 780px;
+}
+
+/* Hero (Index) */
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 40px 36px 34px;
+  box-shadow: var(--shadow);
+  margin-bottom: 28px;
+}
+
+.hero-eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.15;
+  margin: 0 0 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.hero-desc {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--text-muted);
+  max-width: 62ch;
+  margin: 0 0 22px;
+  line-height: 1.65;
+}
+
+.hero-quote {
+  margin: 0 0 26px;
+  padding: 16px 20px;
+  border-left: 3px solid var(--accent);
+  background: var(--bg);
+  border-radius: 0 8px 8px 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.04rem;
+  color: var(--text);
+}
+
+.hero-quote cite {
+  display: block;
+  margin-top: 8px;
+  font-style: normal;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+  opacity: 1;
+}
+
+.btn--primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.btn--primary:hover {
+  opacity: 0.92;
+}
+
+.btn--small {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+}
+
+/* Bookmarks Panel */
+.bookmarks-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow);
+}
+
+.bookmarks-section[hidden] {
+  display: none;
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  margin: 0 0 14px;
+  color: var(--text);
+}
+
+.section-heading--sub {
+  font-size: 1.12rem;
+  margin: 26px 0 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.bookmark-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.bookmark-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.bookmark-item a {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.bookmark-item a:hover {
+  color: var(--accent);
+}
+
+.bookmark-remove {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 6px;
+  padding: 3px 9px;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.bookmark-remove:hover {
+  color: var(--text);
+  background: var(--surface-alt);
+}
+
+/* TOC & Filters */
+.toc-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.filter-tabs {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  padding: 6px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-tab:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.filter-tab.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.toc-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  color: var(--text);
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.toc-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  opacity: 1;
+}
+
+.toc-card[hidden] {
+  display: none;
+}
+
+.toc-num {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.toc-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.toc-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 5px;
+  color: var(--text);
+}
+
+.toc-summary {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+  line-height: 1.55;
+}
+
+.toc-meta {
+  display: inline-block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.toc-note {
+  margin-top: 22px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Reading Page */
+.reading-paper {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 40px clamp(20px, 5vw, 56px);
+  box-shadow: var(--shadow);
+}
+
+.reading-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.chapter-meta {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.bookmark-toggle {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.83rem;
+  font-weight: 600;
+  padding: 6px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+
+.bookmark-toggle:hover {
+  border-color: var(--accent);
+}
+
+.bookmark-toggle.saved {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.chapter-header {
+  margin-bottom: 30px;
+}
+
+.chapter-label {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+.chapter-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  line-height: 1.2;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.chapter-subtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Verse & Prose */
+.verse-body,
+.prose-body {
+  font-family: var(--font-serif);
+  font-size: var(--reader-size);
+  line-height: 1.78;
+  color: var(--text);
+  max-width: var(--measure);
+}
+
+.verse-stanza {
+  margin: 0 0 1.65em;
+  white-space: pre-wrap;
+}
+
+.verse-stanza:last-child {
+  margin-bottom: 0;
+}
+
+.verse-separator {
+  text-align: center;
+  color: var(--accent);
+  letter-spacing: 0.5em;
+  font-size: 0.9rem;
+  margin: 1.4em 0;
+  user-select: none;
+}
+
+.prose-body p {
+  margin: 0 0 1.2em;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.editorial-note {
+  color: var(--text-muted);
+  font-size: 0.88em;
+  font-style: italic;
+}
+
+/* Details / Variant */
+.variant-box {
+  margin-top: 30px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  padding: 12px 16px;
+}
+
+.variant-box summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  user-select: none;
+}
+
+.variant-box .verse-stanza {
+  margin-top: 14px;
+  font-family: var(--font-serif);
+  font-size: calc(var(--reader-size) * 0.94);
+  line-height: 1.7;
+  color: var(--text);
+}
+
+/* Commentary Box */
+.notes-box {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.notes-title {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.notes-list {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+.notes-list li {
+  margin-bottom: 8px;
+}
+
+.motif-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.motif-chip {
+  font-size: 0.8rem;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Chapter Navigation */
+.chapter-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  margin-top: 26px;
+  align-items: stretch;
+}
+
+.chapter-nav-link {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.chapter-nav-link:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  opacity: 1;
+}
+
+.chapter-nav-link--next {
+  text-align: right;
+}
+
+.chapter-nav-link--center {
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.chapter-nav-dir {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 3px;
+  font-weight: 600;
+}
+
+.chapter-nav-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+/* Reference cards (obrazy.html) */
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.glossary-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.glossary-card-tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.glossary-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.glossary-card p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Facts table (o-proizvedenii.html) */
+.facts-list {
+  display: grid;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  margin: 22px 0 28px;
+}
+
+.fact-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 16px;
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.94rem;
+}
+
+.fact-row:last-child {
+  border-bottom: 0;
+}
+
+.fact-key {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.fact-val {
+  color: var(--text);
+}
+
+/* Search input on glossary */
+.search-input {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  margin-top: 8px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* Keyboard hint */
+.kbd-hint {
+  margin-top: 14px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Toast notification */
+.toast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: var(--text);
+  color: var(--bg);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 1200;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 24px 20px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.footer-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footer-nav a {
+  color: var(--text-muted);
+}
+
+.footer-nav a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .header-inner {
+    padding: 10px 14px;
+  }
+  .hero {
+    padding: 26px 20px;
+  }
+  .reading-paper {
+    padding: 26px 18px;
+  }
+  .chapter-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chapter-nav-link--center {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+  .fact-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .verse-body,
+  .prose-body {
+    text-align: left;
+  }
+}
+
+  </style>
+</head>
+<body>
+<div class="progress-ribbon" aria-hidden="true"><div class="progress-ribbon-fill" id="progress-fill"></div></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#index" data-route="index"><span>✦</span>Гимны к ночи</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#index" data-route="index" class="active">Оглавление</a>
+      <a href="#gimn-1" data-route="gimn-1">Читать с начала</a>
+      <a href="#obrazy" data-route="obrazy">Образы и мотивы</a>
+      <a href="#o-proizvedenii" data-route="o-proizvedenii">О произведении</a>
+    </nav>
+    <div class="reader-controls" aria-label="Настройки чтения">
+      <div class="control-group" role="group" aria-label="Тема оформления">
+        <button type="button" class="control-btn" data-set-theme="paper">Бумага</button>
+        <button type="button" class="control-btn" data-set-theme="sepia">Сепия</button>
+        <button type="button" class="control-btn" data-set-theme="night">Ночь</button>
+      </div>
+      <div class="control-group" role="group" aria-label="Размер шрифта">
+        <button type="button" class="control-btn" id="font-dec" aria-label="Уменьшить шрифт">А−</button>
+        <button type="button" class="control-btn" id="font-inc" aria-label="Увеличить шрифт">А+</button>
+      </div>
+    </div>
+  </div>
+</header>
+<section class="spa-view" data-view="index">
+<main class="container">
+  <section class="hero">
+    <p class="hero-eyebrow">Новалис · Фридрих фон Гарденберг</p>
+    <h1 class="hero-title">Гимны к ночи</h1>
+    <p class="hero-desc">Полный цикл шести гимнов 1800 года в классическом поэтическом переводе Вячеслава Иванова — от прославления видимого Света до «Тоски по смерти» — с послесловием, словарём образов и мотивов, закладками и тремя темами для спокойного чтения.</p>
+    <blockquote class="hero-quote">
+      Тебе хвала, владычица вселенной, иных миров вещунья, Ночь-пестунья, Блаженств любви Богиня, мне вернула Возлюбленная, нежная, тебя…
+      <cite>Гимн I · Перевод Вячеслава Иванова</cite>
+    </blockquote>
+    <div class="hero-actions">
+      <a class="btn btn--primary" href="#gimn-1" data-route="gimn-1">Читать с начала</a>
+      <a class="btn" id="continue-reading-btn" href="#gimn-1" data-route="gimn-1" hidden>Продолжить чтение</a>
+      <a class="btn" href="#toc">К оглавлению</a>
+      <a class="btn" href="#obrazy" data-route="obrazy">Образы и мотивы</a>
+      <a class="btn" href="#o-proizvedenii" data-route="o-proizvedenii">О произведении</a>
+    </div>
+  </section>
+
+  <section class="bookmarks-section" id="bookmarks-section" hidden>
+    <h2 class="section-heading">Ваши закладки</h2>
+    <ul class="bookmark-list" id="bookmarks-list"></ul>
+  </section>
+
+  <section id="toc">
+    <div class="toc-header">
+      <h2 class="section-heading" style="margin:0;">Оглавление (7 страниц чтения)</h2>
+      <div class="filter-tabs" role="tablist" aria-label="Фильтр разделов">
+        <button type="button" class="filter-tab active" data-filter="all">Всё</button>
+        <button type="button" class="filter-tab" data-filter="hymn">Гимны</button>
+        <button type="button" class="filter-tab" data-filter="afterword">Послесловие</button>
+      </div>
+    </div>
+
+    <ol class="toc-list">
+    <li class="toc-item" data-category="hymn">
+      <a class="toc-card" href="#gimn-1" data-route="gimn-1">
+        <span class="toc-num">I</span>
+        <div class="toc-body">
+          <div class="toc-title">Гимн I. Свет и священная Ночь</div>
+          <p class="toc-summary">Торжественный зачин во славу Света и крутой поворот взора к тайне Ночи: образ матери, связка маков и пробуждение внутренних очей.</p>
+          <span class="toc-meta">гимн</span>
+        </div>
+      </a>
+    </li>
+    <li class="toc-item" data-category="hymn">
+      <a class="toc-card" href="#gimn-2" data-route="gimn-2">
+        <span class="toc-num">II</span>
+        <div class="toc-body">
+          <div class="toc-title">Гимн II. Возвращение утра и священный сон</div>
+          <p class="toc-summary">Вопрос о неизбежном возвращении дня и хвала священному Сну — вестнику бессмертных тайн, которого не постигают лишь глупцы.</p>
+          <span class="toc-meta">гимн</span>
+        </div>
+      </a>
+    </li>
+    <li class="toc-item" data-category="hymn">
+      <a class="toc-card" href="#gimn-3" data-route="gimn-3">
+        <span class="toc-num">III</span>
+        <div class="toc-body">
+          <div class="toc-title">Гимн III. У кургана: откровение и вечная любовь</div>
+          <p class="toc-summary">Личная и духовная сердцевина всего цикла: видение у могильного кургана, где исчезают оковы света и сияет просветлённый лик возлюбленной.</p>
+          <span class="toc-meta">гимн</span>
+        </div>
+      </a>
+    </li>
+    <li class="toc-item" data-category="hymn">
+      <a class="toc-card" href="#gimn-4" data-route="gimn-4">
+        <span class="toc-num">IV</span>
+        <div class="toc-body">
+          <div class="toc-title">Гимн IV. На рубеже миров: клятва верности Ночи</div>
+          <p class="toc-summary">Поэт стоит на «мирозданья меже» между днём и ночью, обещая Свету служение рук и разума, но отдавая сердце Ночи и Любви.</p>
+          <span class="toc-meta">гимн</span>
+        </div>
+      </a>
+    </li>
+    <li class="toc-item" data-category="hymn">
+      <a class="toc-card" href="#gimn-5" data-route="gimn-5">
+        <span class="toc-num">V</span>
+        <div class="toc-body">
+          <div class="toc-title">Гимн V. Античный мир, пришествие Христа и воскресение</div>
+          <p class="toc-summary">Историософская фреска цикла: от железного Рока и античных богов через охлаждение природы к рождению Христа, победе над Смертью и пасхальному гимну.</p>
+          <span class="toc-meta">гимн</span>
+        </div>
+      </a>
+    </li>
+    <li class="toc-item" data-category="hymn">
+      <a class="toc-card" href="#gimn-6" data-route="gimn-6">
+        <span class="toc-num">VI</span>
+        <div class="toc-body">
+          <div class="toc-title">Гимн VI. Тоска по смерти</div>
+          <p class="toc-summary">Заключительная песнь цикла: тихая, прозрачная элегия-молитва о возвращении «в Дом отчий» — к возлюбленной, прошлому и Спасителю.</p>
+          <span class="toc-meta">гимн</span>
+        </div>
+      </a>
+    </li>
+    <li class="toc-item" data-category="afterword">
+      <a class="toc-card" href="#posleslovie" data-route="posleslovie">
+        <span class="toc-num">§</span>
+        <div class="toc-body">
+          <div class="toc-title">Послесловие. Судьба цикла и перевод Вячеслава Иванова</div>
+          <p class="toc-summary">От первой публикации в журнале «Атеней» в 1800 году до «Лиры Новалиса» Вячеслава Иванова: почему этот короткий цикл изменил европейский романтизм.</p>
+          <span class="toc-meta">послесловие</span>
+        </div>
+      </a>
+    </li>
+    </ol>
+
+    <p class="toc-note">Перевод Вячеслава Иванова (книга «Лира Новалиса») находится в общественном достоянии и воспроизводится по изданию: Вяч. И. Иванов. Собрание сочинений в 4 томах, том IV (Брюссель, 1987). Темы оформления, размер шрифта и закладки работают автономно в вашем браузере.</p>
+  </section>
+</main>
+</section>
+<section class="spa-view" data-view="obrazy" hidden>
+<main class="container">
+  <section class="reading-paper">
+    <header class="chapter-header">
+      <p class="chapter-label">Справочный раздел</p>
+      <h1 class="chapter-title">Образы и мотивы цикла</h1>
+      <p class="chapter-subtitle">Ключевые символы, проходящие через все шесть гимнов Новалиса</p>
+      <input type="search" class="search-input" id="glossary-search" placeholder="Найти образ или мотив…" aria-label="Поиск по образам и мотивам">
+    </header>
+
+    <div class="glossary-grid">
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимны I, II, IV</div>
+      <h3>Свет</h3>
+      <p>В начале цикла Свет — радостное, творящее начало видимого мира: оно оживляет камень, растение, зверя и человека. Но Свет ограничен пространством, временем и счётом; в четвёртом гимне он признан сыном Ночи, а его держава — преходящей.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Все гимны</div>
+      <h3>Ночь</h3>
+      <p>Не просто темнота, а глубокое, материнское и сокровенное пространство бытия. Она не знает границ, открывает в человеке внутреннее зрение, хранит память об умерших и в конце концов становится «солнцем полуночным».</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимны I, II, III</div>
+      <h3>Сон священный</h3>
+      <p>В гимнах Сон назван «ключарем обители блаженных» и «тайны бессмертных вестником молчаливым». Он приоткрывает завесу между повседневностью и миром любви, древних сказаний и вечности.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимны I, II</div>
+      <h3>Связка маков</h3>
+      <p>Античный и романтический атрибут Ночи и Сна: тихое утешение, волшебный бальзам, который снимает дневную тяжесть и окрыляет отяжелевший дух.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимн I</div>
+      <h3>Лик матери</h3>
+      <p>Внезапное явление в темноте первого гимна: строгий, кроткий и святой облик, соединяющий личную память, нежность детства и образ всемирной Ночи-пестуньи.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимны III, VI</div>
+      <h3>Курган и возлюбленная</h3>
+      <p>Сцена у могильного кургана в третьем гимне связана с утратой Софии фон Кюн. Прах становится прозрачным облаком, через которое поэт вновь встречает просветлённый образ любимой и обретает веру в небесную Ночь.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимн V</div>
+      <h3>Рок и античные боги</h3>
+      <p>В пятом гимне античность описана как «весна богов» — прекрасный праздник природы, омрачённый лишь тенью неумолимого Рока и страхом смерти. После ухода богов природа застывает под властью «чисел и мер».</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимны IV, V, VI</div>
+      <h3>Крест и Воскресение</h3>
+      <p>Рождение и воскресение Христа осмыслены Новалисом как великий рубеж всемирной истории: Смерть теряет жало и превращается в врата вечной жизни и «брачную ночь» души.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимн V</div>
+      <h3>Мария</h3>
+      <p>Заступница и небесная утешительница в лирической части пятого гимна — образ милосердия, к которому стремятся утомлённые зноем земных дней души.</p>
+    </article>
+    <article class="glossary-card">
+      <div class="glossary-card-tag">Гимны IV, VI</div>
+      <h3>Тоска по смерти</h3>
+      <p>Ключевое понятие немецкого романтизма (Sehnsucht nach dem Tode): не бегство от мира из отчаяния, а светлое, трепетное ожидание воссоединения с любимыми и возвращения «в Дом отчий».</p>
+    </article>
+    </div>
+  </section>
+</main>
+</section>
+<section class="spa-view" data-view="o-proizvedenii" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <header class="chapter-header">
+      <p class="chapter-label">Сведения о книге</p>
+      <h1 class="chapter-title">О произведении</h1>
+      <p class="chapter-subtitle">История создания, строй цикла и русский перевод</p>
+    </header>
+
+    <div class="facts-list">
+      <div class="fact-row">
+        <div class="fact-key">Автор</div>
+        <div class="fact-val">Новалис (Фридрих фон Гарденберг, 1772–1801)</div>
+      </div>
+      <div class="fact-row">
+        <div class="fact-key">Оригинальное название</div>
+        <div class="fact-val">Hymnen an die Nacht</div>
+      </div>
+      <div class="fact-row">
+        <div class="fact-key">Время создания</div>
+        <div class="fact-val">1797–1800 годы</div>
+      </div>
+      <div class="fact-row">
+        <div class="fact-key">Первая публикация</div>
+        <div class="fact-val">Август 1800 года, журнал «Атеней» (Athenäum)</div>
+      </div>
+      <div class="fact-row">
+        <div class="fact-key">Композиция</div>
+        <div class="fact-val">6 гимнов (от прославления Света к «Тоске по смерти»)</div>
+      </div>
+      <div class="fact-row">
+        <div class="fact-key">Перевод</div>
+        <div class="fact-val">Вячеслав Иванович Иванов (1866–1949), из книги «Лира Новалиса»</div>
+      </div>
+    </div>
+
+    <div class="prose-body">
+      <p>«Гимны к ночи» выросли из глубокого личного потрясения поэта — кончины Софии фон Кюн в марте 1797 года. Однако скорбь не осталась замкнутой в частном горе: она преобразилась в цельное поэтическое миросозерцание, где ночь, сон и любовь оказываются подлинным началом жизни.</p>
+      <p>Шесть гимнов образуют стройную дугу: первый и второй открывают тайну Ночи и священного Сна; третий становится точкой откровения у кургана; четвёртый утверждает верность Ночи на границе двух миров; пятый развёртывает картину всемирной истории от античного Рока к Воскресению; шестой завершает цикл тихой песнью-прощанием «Тоска по смерти».</p>
+      <p>В настоящем издании текст приводится в переводе русского поэта и мыслителя Вячеслава Ивановича Иванова (1866–1949) из книги «Лира Новалиса». Настройки темы (Бумага, Сепия, Ночь), размер шрифта и закладки сохраняются локально в браузере.</p>
+    </div>
+
+    <div class="hero-actions" style="margin-top:26px;">
+      <a class="btn btn--primary" href="#gimn-1" data-route="gimn-1">Читать с начала</a>
+      <a class="btn" href="#obrazy" data-route="obrazy">Образы и мотивы</a>
+      <a class="btn" href="#index" data-route="index">К оглавлению</a>
+    </div>
+  </article>
+</main>
+</section>
+<section class="spa-view" data-view="posleslovie" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Послесловие издания · Стр. 7 из 7</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="posleslovie"
+        data-page-title="Послесловие. Судьба цикла и перевод Вячеслава Иванова"
+        data-page-url="posleslovie.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Послесловие</p>
+      <h1 class="chapter-title">Судьба цикла и перевод Вячеслава Иванова</h1>
+    </header>
+
+    <div class="prose-body">
+      <p>«Гимны к ночи» (нем. Hymnen an die Nacht) — вершинное лирико-философское произведение немецкого раннего романтизма. Они были задуманы после смерти Софии фон Кюн в марте 1797 года и впервые опубликованы в августе 1800 года в журнале братьев Шлегелей «Атеней» (Athenäum) — менее чем за год до смерти самого поэта.</p>
+      <p>В авторской рукописи первые гимны записаны свободными стихами, а в журнальной публикации 1800 года значительная их часть переложена ритмизованной прозой, переходящей в рифмованный стих в четвёртом, пятом и шестом гимнах. Такое чередование слова и напева придаёт циклу ощущение постепенного восхождения — от дневного рассуждения к чистой музыке.</p>
+      <p>В России «Гимны к ночи» стали особенно близки поэтам Серебряного века. Перевод Вячеслава Иванова, вошедший в книгу «Лира Новалиса», воссоздаёт весь цикл в высоком стихотворном строе — с бережной передачей символических перекличек между Светом, Ночью, Сном, Любовью и Воскресением. Именно в этом классическом переводе цикл представлен на страницах настоящего издания.</p>
+      <p>Текст подготовлен по академической публикации: Вяч. И. Иванов. Собрание сочинений в 4 томах. Том 4. Брюссель, 1987 (С. 183–196).</p>
+    </div>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#gimn-6" data-route="gimn-6">
+      <span class="chapter-nav-dir">← Предыдущая</span>
+      <span class="chapter-nav-title">Гимн VI</span>
+    </a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#obrazy" data-route="obrazy">
+      <span class="chapter-nav-dir">Далее →</span>
+      <span class="chapter-nav-title">Образы и мотивы</span>
+    </a>
+  </nav>
+</main>
+</section>
+<section class="spa-view" data-view="gimn-1" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Гимн 1 из 6 · Лира Новалиса</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="gimn-1"
+        data-page-title="Гимн I. Свет и священная Ночь"
+        data-page-url="gimn-1.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Новалис · Гимны к ночи</p>
+      <h1 class="chapter-title">Гимн I</h1>
+      <p class="chapter-subtitle">Свет и священная Ночь</p>
+    </header>
+
+    <div class="verse-body">
+<div class="verse-stanza">О, кто живой и чувством одаренный,
+Превыше всех чудес, в пространстве зримых,
+Не возлюбил всерадостного света,
+Его в лучах и красках волнованья,
+С его сверканьем волн, цветистых радуг,
+И вестью дня, что будит нас повсюду
+Разлившимся присутствием Его?
+Живого тайная душа, Он дышит,
+Творящий Свет, в громаде неустанных
+Созвездий ночи и круженьем стройным
+Кружится с ними по лазури полной.
+Его вдыхает камень самоцветный,
+Отвека опочивший, и растений
+Сосущая и чувственная жизнь,
+И пылкий зверь — дикарь многообразный,
+Но всех жадней — земли прекрасный гость
+С глубоким взором, с поступью крылатой
+И нежным складом сладкозвучных уст.
+Царь естества земного, вызывает
+Все силы Свет к несчетным превращеньям,
+В бесчисленных союзах сопрягает,
+И разрешает связь и облекает
+Земную плоть в красу небесных риз.
+Нисходит Свет, становится явленным
+Все велелепие вселенских царств.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Прочь отвращаю взор — к твоей святыне,
+Неизреченных тайн царица, Ночь!
+Далече мир; в глубокую могилу
+Поник; и место, где был зрим, — пустыня;
+И веет скорбь, души колебля струны;
+Хотел бы я росой истаять долу,
+Смеситься с пеплом. Даль воспоминаний,
+Желанья юности и детства сны,
+Всей долгой жизни краткие веселья
+И лживые надежды в рясах серых
+С вечерней мглой встают; угасло солнце!
+В иных просторах свет шатер воздушный
+Раскинул пышно... И вернется ль к детям?
+С доверием невинным дети ждут.
+Но что внезапно вещею отрадой,
+Как тайная волна — плеснула в сердце
+И мягкий воздух грусти поглотила?
+Ночь темная, ты радуешься нам?
+Что ты несешь под складками одежд,
+Незримо укрепляющая душу?
+Бальзам с перстов твоих, волшебный, каплет
+Ты связку маков держишь, сочных маков:
+И дух отяжелелый окрылен,
+И смутное проснулось в нем движенье.
+Испуганный и радостный, я вижу
+Молитвенно склоненный строгий лик
+Святой и кроткий, и под сенью черной
+Густых кудрей — моей родимой юность...
+Лик матери!... Как день был детский беден!
+Как убыль света мнится благодатной!</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Итак, о свет, чтоб не прельстила Ночь
+Служителей твоих, ты, сеял в бездне
+Костры миров, вещающих заочно
+Твою державу всем и твой возврат?
+Божественней сверканья этих звезд
+Раскрылись в нас бесчисленные очи
+Твоим дыханьем, Ночь! И дали видят
+Бледнейших солнц меж тех горящих воинств.
+Не нужен свет, чтоб ясновидеть душу,
+Что мир, превысший звезд, живит любовью
+И негой несказанной наполняет.
+Тебе хвала, владычица вселенной,
+Иных миров вещунья, Ночь-пестунья,
+Блаженств любви Богиня, мне вернула
+Возлюбленная, нежная, тебя;
+Мне солнцем ты полуночным сияешь,
+Я ныне бодрствую: я твой и свой;
+Ты жизнью ночь творишь и в ней меня
+Впервые человеком. Эту плоть
+Сожги огнем духовным, что б воздушней
+Тебя проник — с тобой смешался я,
+И брачной ночью станет ночь на век.</div>
+    </div>
+
+    <details class="variant-box">
+      <summary>Вариант 3-й строфы (строки 24 и далее)</summary>
+      <div class="verse-stanza">Бледнейших солнц средь тех горячих воинств.
+И в свете не нуждаются те очи,
+Дабы проникнуть в глубины любви,
+Что мир, превысший этих звезд живит
+И негой несказанной исполняет.</div>
+    </details>
+    <section class="notes-box" aria-label="Комментарий и образы">
+      <h2 class="notes-title">Комментарий к гимну</h2>
+      <ul class="notes-list">
+      <li>Первый гимн построен на резком контрасте двух миров: видимого царства Света и незримого святилища Ночи. В первой строфе Свет предстает душой природы, камня, растений, зверя и человека («земли прекрасный гость»).</li>
+      <li>Со второй строфы интонация сменяется: взгляд обращается внутрь, к «царице неизреченных тайн». Образ связки маков и волшебного бальзама соединяет мотивы сна, утешения и пророческого видения.</li>
+      <li>В финале Ночь сама становится «солнцем полуночным» — символом высшего духовного пробуждения и неразрывного союза любви.</li>
+      </ul>
+      <div class="motif-chips">
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Свет</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Ночь</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Связка маков</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Лик матери</a>
+      </div>
+    </section>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#index" data-route="index"><span class="chapter-nav-dir">← На главную</span><span class="chapter-nav-title">Оглавление</span></a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#gimn-2" data-route="gimn-2"><span class="chapter-nav-dir">Следующая →</span><span class="chapter-nav-title">Гимн II</span></a>
+  </nav>
+  <p class="kbd-hint">Клавиши: ← / → — переход между страницами · B — закладка · + / − — размер шрифта</p>
+</main>
+</section>
+<section class="spa-view" data-view="gimn-2" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Гимн 2 из 6 · Лира Новалиса</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="gimn-2"
+        data-page-title="Гимн II. Возвращение утра и священный сон"
+        data-page-url="gimn-2.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Новалис · Гимны к ночи</p>
+      <h1 class="chapter-title">Гимн II</h1>
+      <p class="chapter-subtitle">Возвращение утра и священный сон</p>
+    </header>
+
+    <div class="verse-body">
+<div class="verse-stanza">Вечно ль будет, в миг свой обычайный,
+День светать? Земного власть вечна ль?
+И должна ль под суетой случайной
+Никнуть Ночи вещая печаль?
+И любовный пламень жертвы тайной
+Угасать, едва зардела даль?
+Света срок, и круг его — размерен;
+Весь простор вселенной ночи верен.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Вечно длится сон. О, сон священный!
+Тайне Ночи обреченных чаще
+В шуме Дня приосеняй наитьем!
+Лишь глупцы тебя не постигают:
+Знают тень твою, что милосердным
+Сумраком на землю ты наводишь.
+Чар твоих они не разгадали
+Ни в златистой влаге виноградной,
+Ни в миндальном древе маслянистом,
+Ни в глухом и темном соке маков.
+Не познали, что на персях девы
+Веешь ты и небом беспредельным
+Раскрываешь девственное лоно.
+Не познали, что старинной сагой
+Ты нас дивам учишь вековечным,
+Сон, ключарь обители блаженных,
+Тайн бессмертных вестник молчаливый!</div>
+    </div>
+
+    <details class="variant-box">
+      <summary>Ранний вариант перевода</summary>
+      <div class="verse-stanza">Вечно ль будет утро возвращаться?
+Власть земного вечно ли царить?
+Суете стирать напечатленья
+Ночи горней на лице земном?
+И любви лампада жертвы тайной
+Теплиться до горестной зари?
+Свет светил — отчисленное время;
+Ночи власть не ведает границ.
+
+Вечно длится сон. О сон священный!
+Ночи посвященных, в злобе дневной,
+Чаще осеняй своим наитьем!
+Лишь глупцы тебя не разгадали,
+Ведают тебя как тень, что сумрак
+Ночи полный на душу наводит
+Милостивым даром. Не познали
+Чар твоих ни в злате гроздей пьяных,
+Ни в миндальном маслянистом древе,
+Ни в глухом и темном яде маков.
+Не познали, Сон, что перси девы
+Овеваешь, и любови лоно
+Ты творишь блаженным небосводом.
+Что ты чары деешь в былях древних
+Очи нам на дива открывая,
+Что тебе даны ключи златые,
+Те ль ключи к обителям блаженным
+Тайн бессмертных вестник молчаливый?</div>
+    </details>
+    <section class="notes-box" aria-label="Комментарий и образы">
+      <h2 class="notes-title">Комментарий к гимну</h2>
+      <ul class="notes-list">
+      <li>Во втором гимне противопоставлены время и вечность: «Света срок, и круг его — размерен; / Весь простор вселенной ночи верен».</li>
+      <li>Сон понимается не как физиологический отдых, а как «ключарь обители блаженных», связующий повседневность с миром древних сказаний, поэзии и любви.</li>
+      </ul>
+      <div class="motif-chips">
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Свет</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Ночь</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Сон священный</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Связка маков</a>
+      </div>
+    </section>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#gimn-1" data-route="gimn-1"><span class="chapter-nav-dir">← Предыдущая</span><span class="chapter-nav-title">Гимн I</span></a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#gimn-3" data-route="gimn-3"><span class="chapter-nav-dir">Следующая →</span><span class="chapter-nav-title">Гимн III</span></a>
+  </nav>
+  <p class="kbd-hint">Клавиши: ← / → — переход между страницами · B — закладка · + / − — размер шрифта</p>
+</main>
+</section>
+<section class="spa-view" data-view="gimn-3" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Гимн 3 из 6 · Лира Новалиса</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="gimn-3"
+        data-page-title="Гимн III. У кургана: откровение и вечная любовь"
+        data-page-url="gimn-3.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Новалис · Гимны к ночи</p>
+      <h1 class="chapter-title">Гимн III</h1>
+      <p class="chapter-subtitle">У кургана: откровение и вечная любовь</p>
+    </header>
+
+    <div class="verse-body">
+<div class="verse-stanza">Однажды, как слезы лились из очей
+И в скорбь растворялась надежда,
+И я у кургана сухого стоял
+Где жизнь моя тлела в могиле,
+И был одинок, как никто никогда
+В глухой не сиротствовал доле,
+Без сил, несказанной тоскою гоним,
+Весь — смертная боль и унынье, —
+И помощи ждал, а ноги ни вперед
+Не мог ни назад передвинуть,
+И все ж удержать ускользавшую жизнь
+Хотел, а она иссякала:</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Былого блаженства с нагорных высот,
+Из далей былого лазурных,
+Как сумерки, облак дохнул... пелена
+Расторглась, — и свет мне родился.
+Сокрылась от взора вся пышность земли,
+И с ней мое горе бежало;
+И реки печали стеклись: из озер
+Стал мир непостижный и новый.
+Наитие Ночи сошло на меня
+И сна вдохновенного зренье.
+Долина всплыла; и над нею парил
+Мой дух возрожденный и вольный.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Стал тучкою праха курган, и сквозь прах
+Я образ увидел любимой.
+Небесным мерцаньем светились черты,
+И вечность почила во взоре.
+Любимые руки схватил я, и слез
+Слилися потоки живые
+Алмазным запястьем на милых руках,
+В веках неразрывным запястьем.
+К любимой прильнул я. Край неба текли,
+Минуя нас, дымы столетий,
+Как мглы грозовые. Я новую жизнь
+Слезами блаженными славил.
+То первый мой был и единственный сон;
+Но с той несказанной годины
+Я в небо ночное поверил навек
+И в милую — солнце ночное.</div>
+    </div>
+
+    <section class="notes-box" aria-label="Комментарий и образы">
+      <h2 class="notes-title">Комментарий к гимну</h2>
+      <ul class="notes-list">
+      <li>Биографической основой третьего гимна считают потрясение Новалиса после смерти его юной невесты Софии фон Кюн в марте 1797 года.</li>
+      <li>Переход от отчаяния к просветлению показан как мгновенный прорыв времени: «Край неба текли, / Минуя нас, дымы столетий». Могильный курган превращается в прозрачную «тучку праха».</li>
+      </ul>
+      <div class="motif-chips">
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Курган и возлюбленная</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Ночь</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Сон священный</a>
+      </div>
+    </section>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#gimn-2" data-route="gimn-2"><span class="chapter-nav-dir">← Предыдущая</span><span class="chapter-nav-title">Гимн II</span></a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#gimn-4" data-route="gimn-4"><span class="chapter-nav-dir">Следующая →</span><span class="chapter-nav-title">Гимн IV</span></a>
+  </nav>
+  <p class="kbd-hint">Клавиши: ← / → — переход между страницами · B — закладка · + / − — размер шрифта</p>
+</main>
+</section>
+<section class="spa-view" data-view="gimn-4" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Гимн 4 из 6 · Лира Новалиса</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="gimn-4"
+        data-page-title="Гимн IV. На рубеже миров: клятва верности Ночи"
+        data-page-url="gimn-4.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Новалис · Гимны к ночи</p>
+      <h1 class="chapter-title">Гимн IV</h1>
+      <p class="chapter-subtitle">На рубеже миров: клятва верности Ночи</p>
+    </header>
+
+    <div class="verse-body">
+<div class="verse-stanza">Ведаю ныне, когда и последнее утро настанет:
+Если свет перестанет гнать ночь и любовь; если вечным
+Будет души сновиденье, — навек неисчерпно — единым.
+Ах, я усталостью горней устал, и развязан истомой.
+Долог и томен паломника путь ко Гробу Святому,
+Тяжко бремя креста. Но таит кристальную влагу
+В недрах тот холм, где дробятся пучин мятежных прибои.
+Кто сей влаги испил, кто взошел на холм порубежный,
+На мирозданья межу, и с вершины Землю Завета
+Оком увидел прозревшим, обитель новую Ночи, —
+Тот не вернется назад в суету и движение мира,
+В страны, где свет обитает, в извечной зыблясь тревоге.
+Ставит он кущи свои на вершине — кущи покоя,
+В дали глядит с вожделеньем святым, воздыхает и любит.
+Час ли наступит желанный — до кладезя долу нисходит,
+Влагу живую черпает и пьет. Всплывает земное
+Облаком смутным; но бури высот, разметав, прогоняют
+Темную тучу; лишь то, что любовь освятила, коснувшись,
+Склонами тайных ущелий в блаженные долы струится,
+Легким туманом объемлет почивших милые души.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Еще, веселый Свет,
+К страде и злобе дней
+Ты будишь усталого,
+Бодрость и силы мне в жилы льешь;
+Но от мшистых камней
+Обветшалого
+Памятника — не отзовешь!
+Охочи
+Прилежные руки к труду;
+Где хватит мочи,
+Помочь пойду,
+Послушен твоим приказам.
+Будет мною воспет
+Пышный простор твой, Свет,
+И не устанет разум
+Связь изучать и строй,
+Мастер, твоего сооруженья,
+И тобой горящий свод;
+Числить движенье
+Твоих часов
+Их звездный ход
+Следить в поднебесье,
+Наблюдать равновесье
+Вселенских весов,
+Веселиться игрой
+Сил вековечных
+И познавать в бесконечных
+Сплетеньях времен,
+Пространств и числ
+Ее закон
+И тайный смысл.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Но верное сердце стремится вновь
+К той, чье имя Ночь,
+К той, чье имя Любовь,
+Матери темной дочь.
+Свет, она держит тебя в объятьях своих как сына
+Ей ты своей красотою обязан. —
+Я же возник до тебя, Ею спасен и связан —
+Я возник, и тебе настанет кончина.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Иду, и каждый
+Тропы кремень
+Сулит мне влажной
+Прохлады сень.
+Иду: не дальней
+Мне светит цель —
+Опочиванья
+Небесный хмель.
+Избыток кипучий
+Волнует мне кровь,
+Завидел я с кручи
+Нагорной — любовь.
+Мерцанье стерлось
+За тем холмом,
+И тень простерлась
+Ночным крылом.
+Жаднее, любимый,
+Ты жизнь мою пей.
+Живу, томима
+Под зноем дней.
+Дремлю я — люблю я
+И в смерти юней,
+И в смерти делю я
+Блаженство теней.
+Весь день побораю
+Разлуки глад,
+Всю ночь умираю
+От легких услад.</div>
+    </div>
+
+    <section class="notes-box" aria-label="Комментарий и образы">
+      <h2 class="notes-title">Комментарий к гимну</h2>
+      <ul class="notes-list">
+      <li>Четвёртый гимн соединяет торжественный гекзаметр, свободные лирические строки и певучие финальные катрены — смену голоса от паломника к самой Ночи.</li>
+      <li>Свет здесь не отвергнут как враг: он подчинён Ночи («она держит тебя в объятьях своих как сына»). Земной труд, наука и познание законов мира остаются важными, но не верховными.</li>
+      </ul>
+      <div class="motif-chips">
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Свет</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Ночь</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Крест и Воскресение</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Тоска по смерти</a>
+      </div>
+    </section>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#gimn-3" data-route="gimn-3"><span class="chapter-nav-dir">← Предыдущая</span><span class="chapter-nav-title">Гимн III</span></a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#gimn-5" data-route="gimn-5"><span class="chapter-nav-dir">Следующая →</span><span class="chapter-nav-title">Гимн V</span></a>
+  </nav>
+  <p class="kbd-hint">Клавиши: ← / → — переход между страницами · B — закладка · + / − — размер шрифта</p>
+</main>
+</section>
+<section class="spa-view" data-view="gimn-5" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Гимн 5 из 6 · Лира Новалиса</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="gimn-5"
+        data-page-title="Гимн V. Античный мир, пришествие Христа и воскресение"
+        data-page-url="gimn-5.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Новалис · Гимны к ночи</p>
+      <h1 class="chapter-title">Гимн V</h1>
+      <p class="chapter-subtitle">Античный мир, пришествие Христа и воскресение</p>
+    </header>
+
+    <div class="verse-body">
+<div class="verse-stanza">Глухонемой пастух, жезлом железным
+Пас древле Рок земные племена.
+Был робкий ум слепою пеленой
+Ополонен. Земля безмерной мнилась
+Обителью и родиной богов;
+Стоял от века прочный их престол
+За алыми нагорьями Востока,
+В священном лоне моря,
+Жило Солнце,
+Животворящий, все зажегший Свет.
+Нес древний исполин счастливый мир;
+А первенцы Земли в цепях лежали
+Под бременами гор, вредить бессильны
+Семье богов и смертной их родне.
+В зеленой мгле морской жена царила;
+Под сводами хрустальными пучин
+Таилася избыточная жизнь:
+Цветы, деревья, реки, звери людям
+Подобились. И сладостно вино
+Кипело в чаше, юностью простертой.
+Был гроздьем бог венчан, Богиня — мать
+Вставала из земли в златых колосьях,
+Любви священный хмель был дар иной,
+Прекраснейшей среди бессмертный ясен.
+Жизнь небожителей и земнородных
+Была беспечным праздником, и легкой
+Весной богов. Извивный, нежный пламень
+Святынею верховной чтили роды...</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Одна лишь мысль их радость омрачала,
+Единое ужасное виденье.
+Стучался призрак в пиршественный дом,
+И гасла вдруг веселая беседа.
+Не смел сосед за праздничным столом
+Поднять очей на бледный лик соседа.
+Немел пред гостем тайным божий гром,
+И каждый шаг врага была победа,
+Отчаянье окрест и лютый плач:
+И «Смерть» звался неведомый палач.
+Отшедшие казалися разлуке
+Обречены со всем, что мило нам, —
+С любовию, в тоске напрасной руки
+Простершей вслед отплывшим их челнам,
+Пронзенной жалом безнадежной муки.
+Скитаниям бессильным, бледным снам
+Родные мнились отданными тени:
+О камень Рок живых дробились пени.
+Но смелой грезы пламенный полет
+Красивым прекословьем хмару душит.
+Как вздох струны, легко душа вспорхнет,
+И кроткий отрок пламенник потушит;
+Угаснет память, алчный пыл уснет,
+И мира снов земное не нарушит.
+Нужда так пела. Мысль бежала прочь
+От знаменья Святынь, чье имя — Ночь.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Мир ветхий одряхлел, а сад заглох
+Былых веселий. Возмужав, простора
+Недетский жаждал дух. Исчезли боги
+Безжизненно во Гроб легла Природа,
+Железными оковами ее
+Связали числа и сковали меры.
+Души живой избыток в пыль и воздух
+Преобразили темные слова.
+И чарованье веры отлетело
+И с ним фантазия, богов подруга,
+Что все преображает и роднит.
+Дул стужий ветер северный на поле
+Оцепенелое, в эфир свевая
+Отчизну омертвелую чудес.
+И дали неба светлыми мирами
+Наполнились. В святилище иное
+И внутреннее — в душу человека,
+И тайный храм его — сокрылась ты,
+Душа вселенной, с силами твоими,
+В нем царствовать до нового рассвета.
+И стал не свет убежищем богов
+И знаменем небесным: в ризы Ночи
+Божественные власти облачились,
+И лоном откровений стала Ночь,
+Обителью и очагом святым,
+Опочивальней, где почили боги,
+До оных дней, как в обновленных ликах
+Царить грядут новосозданный мир.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Меж племени, презренного людьми,
+До времени созревшего, и братьев
+Счастливому младенчеству чужого,
+Невиданным открылся новый мир:
+Под нищим кровом, Девы Сын, объятий
+Таинственных неизреченный плод.
+Востока тайну виденье встречало
+Времен иных священное начало:
+К смиренным яслям шла звезда в ночи.
+Несли Царю волхвы ливан и злато
+И смирну — все, чем естество богато,
+Грядущих тайн пророки — толмачи.
+Небесное в уединенье сердце
+Горящей розы венчик раскрывало,
+К сиянию Отца обращено,
+У Матери задумчивой на сердце,
+Что девственное лоно волновало,
+Предчувствия высокого полна!
+Провидящие очи устремляя
+На дальний мир и мир обожествляя,
+Грядущее, предызбранное племя
+Младенец зрел за облаком страстей,
+И чистые сердца к Нему приникли,
+Семьей цветов у ног Его возникли,
+Приемля Духа огненное семя,
+Благую весть из благостных вестей.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">И с дальних берегов пришел певец,
+Под ясным небом эллинским рожденный,
+И отроку всю душу отдал он.
+Ты — оный юноша, чей лик печальный
+Мы зреть привыкли на камнях могильных.
+Он был нам дан как Твой прообраз дальний,
+Первиною даров Твоих обильных.
+В руке держал он светочь погребальный:
+Он ныне брачный светоч <span class="editorial-note">[… 2 слова нрзб. в рукописи]</span>
+Желанна смерть — святых блаженств начало.
+Ты — Смерть, и Ты ж у Смерти отнял жало.
+И радостный пошел он в Индостан,
+Певец любви, любовью сладкой пьяный,
+И тронул песнью тысячи сердец,
+И благовестия святое древо
+Распростирало тысячи ветвей.
+А ты, о жизнь бесценная, была
+За грех земли таинственною жертвой.
+Страданий несказанных милый рот
+Испил до дна темнеющий потир.
+Последний взор с креста на Мать склонил Он.
+Любови разрешающей десница
+Простерлась с высоты — и Он уснул.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">И темная завеса опустилась
+На бурю волн и трепетную землю.
+И Тайна распечатана была,
+И духи неба камень отвалили.
+Сидели ангелы над тихо спящим,
+Его видений нежные обличья,
+И в образе небесном Он восстал,
+И в новозданный рай взошел, и тело
+Сам положил в покинутый свой кров,
+И камень, что ничья не сдвинет мощь
+Всемощною рукой поверх надвинул.
+Доныне верные Твои лиют
+На гроб Твой радости и умиленья
+И благодарности святые слезы.
+И в ужасе блаженном зрят Твое
+Свое в Тебе — из гроба воскресенье.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Могильная плита
+Отвалена от входа.
+Воскресли мы. Свята
+Спасенная Природа.
+Твой солнечный потир
+Тем ярче, тем победней,
+Чем глубже, глуше мир
+На вечери последней.
+На свадьбу Смерть зовет;
+Огни лампад светлее;
+Нет убыли в елее,
+И дев собор встает.
+Когда б уж даль гласила,
+Что вышел в путь Жених,
+Иль ведали светила
+Созвучья слов земных!</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Тоску сердец, Мария,
+Бесчисленных внемли!
+Твои черты святые
+Нам снятся в снах земли.
+Дай мир нам исцеленья,
+Дай радость отдохнуть,
+Возьми в Свои селенья,
+Прижми к Себе на грудь!
+Не мало душ томилось
+Под зноем лютых дней
+И в Твой приют стремилось
+От горестных огней.
+Они в страстные чаши
+Нам каплют горний мед.
+Родные! В сени ваши
+Родная нас возьмет!</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Не плачь, любовь, у гроба,
+Но верь и будь верна:
+Удел твой Смерти злоба
+Похитить не сильна.
+Как ангел — вдохновитель
+С разлукой ночь мирит,
+В ней милый небожитель
+С душою говорит.
+Мужайся Дух! К нетленной
+Нам жизни жизнь порог,
+И сердца пламень тленный
+Грядущего залог.
+Свод звездный претворится
+В златистый сок вина,
+И нами загорится
+Ночная глубина.
+О, сладостный напиток!
+Где боль сердечных ран?
+Любви живой избыток
+Единый океан.
+О, вечность брачной ночи,
+Ночь — гимн, и ночь — чертог,
+И солнце видят очи
+И солнце ночи — Бог.</div>
+    </div>
+
+    <section class="notes-box" aria-label="Комментарий и образы">
+      <h2 class="notes-title">Комментарий к гимну</h2>
+      <ul class="notes-list">
+      <li>Самый масштабный гимн цикла переосмысляет мировую историю: безмятежный античный мир боится лишь Смерти; затем природа «легла во Гроб» под властью чисел и мер; и наконец в ночи рождается Христос, снимающий страх смерти.</li>
+      <li>В строке «Он ныне брачный светоч [… 2 слова нрзб. в рукописи]» сохранена текстологическая пометка из Брюссельского собрания сочинений Вячеслава Иванова (т. IV, 1987).</li>
+      </ul>
+      <div class="motif-chips">
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Рок и античные боги</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Крест и Воскресение</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Мария</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Ночь</a>
+      </div>
+    </section>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#gimn-4" data-route="gimn-4"><span class="chapter-nav-dir">← Предыдущая</span><span class="chapter-nav-title">Гимн IV</span></a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#gimn-6" data-route="gimn-6"><span class="chapter-nav-dir">Следующая →</span><span class="chapter-nav-title">Гимн VI</span></a>
+  </nav>
+  <p class="kbd-hint">Клавиши: ← / → — переход между страницами · B — закладка · + / − — размер шрифта</p>
+</main>
+</section>
+<section class="spa-view" data-view="gimn-6" hidden>
+<main class="container container--reading">
+  <article class="reading-paper">
+    <div class="reading-topbar">
+      <span class="chapter-meta">Гимн 6 из 6 · Лира Новалиса</span>
+      <button type="button" class="bookmark-toggle" class="bookmark-toggle" data-bm-toggle="1"
+        data-page-id="gimn-6"
+        data-page-title="Гимн VI. Тоска по смерти"
+        data-page-url="gimn-6.html">☆ В закладки</button>
+    </div>
+
+    <header class="chapter-header">
+      <p class="chapter-label">Новалис · Гимны к ночи</p>
+      <h1 class="chapter-title">Гимн VI</h1>
+      <p class="chapter-subtitle">Тоска по смерти</p>
+    </header>
+
+    <div class="verse-body">
+<div class="verse-stanza">Хочу сойти в могильный мрак,
+И грудь земли раскрыть я.
+Пусть ранит боль больней: то знак
+Веселого отплытья.
+Несет нас тесная ладья
+На брег иного бытия.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">О, Ночь навек, тебе хвала!
+Тебе, дрема глухая!
+Цвела любовь, и отцвела,
+Под солнцем иссыхая.
+Гостины стали нам тюрьмой:
+Пойдем к отцу, спешим домой!</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Что делать любящим сердцам
+Живым — на этом свете?
+Мир изменил своим отцам,
+Мы в мире Божьи дети.
+Не знаем чуждой новизны,
+Душой минувшему верны:</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Минувшему, когда костер
+Всех чувств пылал высоко
+И видел в небе чистый взор,
+Любви всезрящей Око,
+И души, в простоте живой,
+Хранили первообраз свой;</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Минувшему, когда племен
+Не иссякала сила
+И длань детей грозу знамен
+Крестовых возносила,
+И в жилах пылко мчалась кровь,
+Но сердце ведало любовь;</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Минувшему, когда сам Бог
+Стоит в телесном храме
+И юным роковой порог
+Переступает с нами,
+И с нами чашу пьет до дна
+И с нашей боль Его одна.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Минувшего глухая ночь,
+Тебе мой вздох напевный!
+К тебе летим, былое, прочь
+От жизни повседневной.
+К тебе, в отчизну держим путь —
+На лик воскресший твой взглянуть.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">Что с миром нас сдружить могло б?
+Любимые почили.
+Нас темный с ними держит гроб.
+Нас жить не научили
+Приманки новых тусклых дней:
+Мир пуст и в сердце нет огней.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">И сладким ужасом на нас
+Из темной веет дали:
+То глубь ответствует на глас
+Младенческой печали!
+То милых душ загробный вздох.
+Домчался к нам, позвал, заглох.</div>
+<div class="verse-separator" aria-hidden="true">* * *</div>
+<div class="verse-stanza">К невесте снидет в глуби недр,
+В сень смерти к Иисусу!
+Посул зари вечерней щедр:
+Последнему искусу,
+О скорбь любви, покорна будь!
+В Дом отчий, Ночь, — крылатый путь.</div>
+    </div>
+
+    <section class="notes-box" aria-label="Комментарий и образы">
+      <h2 class="notes-title">Комментарий к гимну</h2>
+      <ul class="notes-list">
+      <li>В оригинале шестой гимн имеет отдельное название «Sehnsucht nach dem Tode» («Тоска по смерти») и выдержан в строгой песенно-хоральной форме.</li>
+      <li>Финал замыкает круг всего цикла: начав с созерцания дневного света, лирический герой приходит к тихой уверенности, что Ночь — это «крылатый путь» в Дом отчий.</li>
+      </ul>
+      <div class="motif-chips">
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Тоска по смерти</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Ночь</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Курган и возлюбленная</a>
+      <a class="motif-chip" href="#obrazy" data-route="obrazy">Крест и Воскресение</a>
+      </div>
+    </section>
+  </article>
+
+  <nav class="chapter-nav" aria-label="Навигация по главам">
+    <a class="chapter-nav-link" data-nav-prev="1" href="#gimn-5" data-route="gimn-5"><span class="chapter-nav-dir">← Предыдущая</span><span class="chapter-nav-title">Гимн V</span></a>
+    <a class="chapter-nav-link chapter-nav-link--center" href="#index" data-route="index">Оглавление</a>
+    <a class="chapter-nav-link chapter-nav-link--next" data-nav-next="1" href="#posleslovie" data-route="posleslovie"><span class="chapter-nav-dir">Следующая →</span><span class="chapter-nav-title">Послесловие</span></a>
+  </nav>
+  <p class="kbd-hint">Клавиши: ← / → — переход между страницами · B — закладка · + / − — размер шрифта</p>
+</main>
+</section>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>«Гимны к ночи» (Hymnen an die Nacht) — Новалис (Фридрих фон Гарденберг), 1800. Перевод Вячеслава Иванова (1866–1949), из книги «Лира Новалиса».</div>
+    <div>Темы оформления, размер шрифта, последняя страница и закладки сохраняются в вашем браузере и работают без интернета.</div>
+    <nav class="footer-nav" aria-label="Навигация в подвале">
+      <a href="#index" data-route="index">Оглавление</a>
+      <a href="#gimn-1" data-route="gimn-1">Начало чтения</a>
+      <a href="#obrazy" data-route="obrazy">Образы и мотивы</a>
+      <a href="#o-proizvedenii" data-route="o-proizvedenii">О произведении</a>
+      <a href="#posleslovie" data-route="posleslovie">Послесловие</a>
+    </nav>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function () {
+  'use strict';
+  var STORAGE_THEME = 'novalis_theme';
+  var STORAGE_SIZE = 'novalis_font_size';
+  var STORAGE_BOOKMARKS = 'novalis_bookmarks';
+  var STORAGE_LAST = 'novalis_last_read';
+  var MIN_SIZE = 15, MAX_SIZE = 28, DEFAULT_SIZE = 19;
+  var currentRoute = 'index';
+
+  var TITLES = {
+    'index': 'Гимны к ночи — Новалис',
+    'gimn-1': 'Гимн I. Свет и священная Ночь',
+    'gimn-2': 'Гимн II. Возвращение утра и священный сон',
+    'gimn-3': 'Гимн III. У кургана: откровение и вечная любовь',
+    'gimn-4': 'Гимн IV. На рубеже миров: клятва верности Ночи',
+    'gimn-5': 'Гимн V. Античный мир, пришествие Христа и воскресение',
+    'gimn-6': 'Гимн VI. Тоска по смерти',
+    'posleslovie': 'Послесловие. Судьба цикла и перевод Вячеслава Иванова',
+    'obrazy': 'Образы и мотивы',
+    'o-proizvedenii': 'О произведении'
+  };
+
+  function safeGet(k, fb) { try { var v = localStorage.getItem(k); return v !== null ? v : fb; } catch (e) { return fb; } }
+  function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function getBookmarks() { try { var a = JSON.parse(safeGet(STORAGE_BOOKMARKS, '[]')); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function saveBookmarks(list) { safeSet(STORAGE_BOOKMARKS, JSON.stringify(list)); }
+  function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+  function showToast(msg) {
+    var el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function () { el.classList.remove('show'); }, 2200);
+  }
+
+  function applyTheme(theme) {
+    if (theme !== 'paper' && theme !== 'sepia' && theme !== 'night') theme = 'paper';
+    document.documentElement.setAttribute('data-theme', theme);
+    safeSet(STORAGE_THEME, theme);
+    var btns = document.querySelectorAll('[data-set-theme]');
+    for (var i = 0; i < btns.length; i++) btns[i].classList.toggle('active', btns[i].getAttribute('data-set-theme') === theme);
+  }
+
+  function applyFontSize(size) {
+    size = parseInt(size, 10);
+    if (isNaN(size)) size = DEFAULT_SIZE;
+    size = Math.max(MIN_SIZE, Math.min(MAX_SIZE, size));
+    document.documentElement.style.setProperty('--reader-size', size + 'px');
+    safeSet(STORAGE_SIZE, String(size));
+    return size;
+  }
+
+  function updateScrollProgress() {
+    var fill = document.getElementById('progress-fill');
+    if (!fill) return;
+    var st = window.pageYOffset || document.documentElement.scrollTop || 0;
+    var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    fill.style.width = (dh > 0 ? Math.min(100, Math.max(0, (st / dh) * 100)) : 0).toFixed(1) + '%';
+  }
+
+  function syncBookmarksUI() {
+    var list = getBookmarks();
+    var btns = document.querySelectorAll('[data-bm-toggle]');
+    for (var i = 0; i < btns.length; i++) {
+      var id = btns[i].getAttribute('data-page-id');
+      var saved = list.some(function (b) { return b.id === id; });
+      btns[i].classList.toggle('saved', saved);
+      btns[i].textContent = saved ? '★ В закладках' : '☆ В закладки';
+    }
+    var section = document.getElementById('bookmarks-section');
+    var listEl = document.getElementById('bookmarks-list');
+    if (!section || !listEl) return;
+    if (!list.length) { section.hidden = true; listEl.innerHTML = ''; return; }
+    section.hidden = false;
+    var html = '';
+    for (var j = 0; j < list.length; j++) {
+      var b = list[j];
+      html += '<li class="bookmark-item">'
+        + '<a href="#' + esc(b.id) + '" data-route="' + esc(b.id) + '">' + esc(b.title) + '</a>'
+        + '<button type="button" class="bookmark-remove" data-remove-bm="' + esc(b.id) + '">Убрать</button>'
+        + '</li>';
+    }
+    listEl.innerHTML = html;
+  }
+
+  function syncContinueBtn() {
+    var btn = document.getElementById('continue-reading-btn');
+    if (!btn) return;
+    try {
+      var raw = safeGet(STORAGE_LAST, '');
+      if (raw) {
+        var last = JSON.parse(raw);
+        if (last && last.id && TITLES[last.id]) {
+          btn.href = '#' + last.id;
+          btn.setAttribute('data-route', last.id);
+          btn.textContent = 'Продолжить: ' + last.title;
+          btn.hidden = false;
+        }
+      }
+    } catch (e) {}
+  }
+
+  function navigate(route) {
+    if (!TITLES[route]) route = 'index';
+    currentRoute = route;
+    var views = document.querySelectorAll('.spa-view');
+    for (var i = 0; i < views.length; i++) {
+      views[i].hidden = views[i].getAttribute('data-view') !== route;
+    }
+    var navLinks = document.querySelectorAll('.site-nav a');
+    for (var j = 0; j < navLinks.length; j++) {
+      var r = navLinks[j].getAttribute('data-route');
+      var isAct = (r === route) || (r === 'gimn-1' && /^gimn-/.test(route));
+      navLinks[j].classList.toggle('active', isAct);
+    }
+    if (/^(gimn-|posleslovie)/.test(route)) {
+      var shortTitle = TITLES[route].split('.')[0];
+      safeSet(STORAGE_LAST, JSON.stringify({ id: route, title: shortTitle }));
+    }
+    document.title = TITLES[route] + ' — Новалис';
+    syncBookmarksUI();
+    syncContinueBtn();
+    window.scrollTo(0, 0);
+    updateScrollProgress();
+  }
+
+  document.addEventListener('click', function (e) {
+    var routeEl = e.target.closest ? e.target.closest('[data-route]') : null;
+    if (routeEl) {
+      e.preventDefault();
+      navigate(routeEl.getAttribute('data-route'));
+      return;
+    }
+    var bmEl = e.target.closest ? e.target.closest('[data-bm-toggle]') : null;
+    if (bmEl) {
+      var id = bmEl.getAttribute('data-page-id');
+      var title = bmEl.getAttribute('data-page-title');
+      var list = getBookmarks();
+      var idx = list.findIndex(function (b) { return b.id === id; });
+      if (idx >= 0) { list.splice(idx, 1); saveBookmarks(list); showToast('Закладка убрана'); }
+      else { list.unshift({ id: id, title: title }); saveBookmarks(list); showToast('Страница добавлена в закладки'); }
+      syncBookmarksUI();
+      return;
+    }
+    var remEl = e.target.closest ? e.target.closest('[data-remove-bm]') : null;
+    if (remEl) {
+      var rid = remEl.getAttribute('data-remove-bm');
+      saveBookmarks(getBookmarks().filter(function (b) { return b.id !== rid; }));
+      syncBookmarksUI();
+      showToast('Закладка удалена');
+      return;
+    }
+    var themeEl = e.target.closest ? e.target.closest('[data-set-theme]') : null;
+    if (themeEl) {
+      applyTheme(themeEl.getAttribute('data-set-theme'));
+      return;
+    }
+    var tabEl = e.target.closest ? e.target.closest('[data-filter]') : null;
+    if (tabEl) {
+      var filter = tabEl.getAttribute('data-filter');
+      var tabs = document.querySelectorAll('[data-filter]');
+      var cards = document.querySelectorAll('[data-category]');
+      for (var i = 0; i < tabs.length; i++) tabs[i].classList.toggle('active', tabs[i] === tabEl);
+      for (var j = 0; j < cards.length; j++) cards[j].hidden = !(filter === 'all' || cards[j].getAttribute('data-category') === filter);
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    applyTheme(safeGet(STORAGE_THEME, 'paper'));
+    applyFontSize(safeGet(STORAGE_SIZE, DEFAULT_SIZE));
+
+    var dec = document.getElementById('font-dec');
+    var inc = document.getElementById('font-inc');
+    if (dec) dec.addEventListener('click', function () { showToast('Размер шрифта: ' + applyFontSize(parseInt(safeGet(STORAGE_SIZE, DEFAULT_SIZE), 10) - 1) + 'px'); });
+    if (inc) inc.addEventListener('click', function () { showToast('Размер шрифта: ' + applyFontSize(parseInt(safeGet(STORAGE_SIZE, DEFAULT_SIZE), 10) + 1) + 'px'); });
+
+    var gSearch = document.getElementById('glossary-search');
+    if (gSearch) {
+      gSearch.addEventListener('input', function () {
+        var q = this.value.trim().toLowerCase();
+        var cards = document.querySelectorAll('.glossary-card');
+        for (var i = 0; i < cards.length; i++) cards[i].style.display = !q || cards[i].textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var activeView = document.querySelector('.spa-view:not([hidden])');
+      if (!activeView) return;
+      if (e.key === 'ArrowLeft') {
+        var p = activeView.querySelector('[data-nav-prev]');
+        if (p) navigate(p.getAttribute('data-route'));
+      } else if (e.key === 'ArrowRight') {
+        var n = activeView.querySelector('[data-nav-next]');
+        if (n) navigate(n.getAttribute('data-route'));
+      } else if (e.key === '+' || e.key === '=') {
+        applyFontSize(parseInt(safeGet(STORAGE_SIZE, DEFAULT_SIZE), 10) + 1);
+      } else if (e.key === '-' || e.key === '_') {
+        applyFontSize(parseInt(safeGet(STORAGE_SIZE, DEFAULT_SIZE), 10) - 1);
+      } else if (e.key.toLowerCase() === 'b' || e.key.toLowerCase() === 'и') {
+        var b = activeView.querySelector('[data-bm-toggle]');
+        if (b) b.click();
+      }
+    });
+
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+    var initial = (window.location.hash || '').replace(/^#/, '');
+    navigate(TITLES[initial] ? initial : 'index');
+  });
+})();
+
+</script>
+</body>
+</html>
