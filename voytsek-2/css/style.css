@@ -1,0 +1,465 @@
+/* ===========================================================
+   Войцек — Георг Бюхнер
+   Читабельная литературная тема: бумага, sepia, бордовый акцент
+   =========================================================== */
+
+:root {
+  --paper: #f4efe4;
+  --paper-2: #efe8d8;
+  --ink: #2b2620;
+  --ink-soft: #5a5145;
+  --muted: #8a7f6c;
+  --line: #d9cfba;
+  --accent: #7c2d2d;       /* бордовый */
+  --accent-2: #b08544;     /* золото */
+  --night-bg: #1c1a17;
+  --night-ink: #e9e2d2;
+  --night-paper: #25211c;
+  --night-line: #3a342c;
+  --maxw: 1180px;
+  --readw: 720px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Lora", "PT Serif", Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Тонкая бумажная текстура фона */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(176,133,68,0.06), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(124,45,45,0.05), transparent 50%);
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+img { max-width: 100%; display: block; }
+
+/* ---------- Шапка / навигация ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(244,239,228,0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .bar {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.4px;
+  color: var(--ink);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.brand .sub {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-family: "PT Sans", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+}
+.nav a {
+  color: var(--ink-soft);
+  padding: 6px 11px;
+  border-radius: 6px;
+  transition: background .15s, color .15s;
+}
+.nav a:hover { background: var(--paper-2); text-decoration: none; }
+.nav a.active { color: var(--paper); background: var(--accent); }
+
+/* ---------- Общий контейнер ---------- */
+.wrap { position: relative; z-index: 1; }
+.container { max-width: var(--maxw); margin: 0 auto; padding: 0 22px; }
+.reader { max-width: var(--readw); margin: 0 auto; padding: 0 22px; }
+
+/* ---------- Hero (главная) ---------- */
+.hero {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 64px 22px 40px;
+  text-align: center;
+}
+.hero .kicker {
+  font-family: "PT Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: var(--accent-2);
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(48px, 9vw, 104px);
+  line-height: 0.98;
+  margin: 0 0 10px;
+  letter-spacing: 1px;
+}
+.hero h1 .accent { color: var(--accent); font-style: italic; }
+.hero .byline {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: clamp(20px, 3vw, 28px);
+  color: var(--ink-soft);
+  margin-bottom: 26px;
+}
+.hero .tag {
+  font-family: "PT Sans", sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.hero .rule {
+  width: 80px; height: 2px;
+  background: var(--accent);
+  margin: 30px auto 0;
+}
+
+/* ---------- Секции на главной ---------- */
+.intro {
+  max-width: 760px;
+  margin: 8px auto 0;
+  padding: 0 22px;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 19px;
+}
+.intro p { margin: 0 0 18px; }
+
+.cards {
+  max-width: var(--maxw);
+  margin: 48px auto 0;
+  padding: 0 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px 22px 20px;
+  display: block;
+  color: var(--ink);
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(43,38,32,0.10);
+  border-color: var(--accent-2);
+  text-decoration: none;
+}
+.card .num {
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  color: var(--accent-2);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  margin: 6px 0 8px;
+}
+.card p { margin: 0; color: var(--ink-soft); font-size: 16px; line-height: 1.6; }
+.card .arrow { margin-top: 12px; font-family:"PT Sans",sans-serif; font-size:13px; color: var(--accent); letter-spacing:1px; }
+
+/* ---------- Цитата ---------- */
+.pullquote {
+  max-width: 820px;
+  margin: 56px auto;
+  padding: 0 22px;
+  text-align: center;
+}
+.pullquote blockquote {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: clamp(22px, 3.4vw, 34px);
+  line-height: 1.35;
+  margin: 0;
+  color: var(--ink);
+}
+.pullquote blockquote::before { content: "«"; color: var(--accent); }
+.pullquote blockquote::after { content: "»"; color: var(--accent); }
+.pullquote cite {
+  display: block;
+  margin-top: 16px;
+  font-style: normal;
+  font-family: "PT Sans", sans-serif;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- Типографика читалки ---------- */
+.page-head {
+  max-width: var(--readw);
+  margin: 40px auto 0;
+  padding: 0 22px;
+}
+.page-head .kicker {
+  font-family: "PT Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: var(--accent-2);
+}
+.page-head h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: clamp(34px, 6vw, 56px);
+  line-height: 1.05;
+  margin: 10px 0 8px;
+}
+.page-head .lead {
+  color: var(--ink-soft);
+  font-style: italic;
+  font-size: 19px;
+}
+
+.content { padding-top: 8px; padding-bottom: 40px; }
+.content p { margin: 0 0 22px; }
+.content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  margin: 46px 0 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin: 30px 0 8px;
+  color: var(--accent);
+}
+.content ul, .content ol { margin: 0 0 22px; padding-left: 22px; }
+.content li { margin-bottom: 8px; }
+.content blockquote {
+  margin: 26px 0;
+  padding: 4px 0 4px 22px;
+  border-left: 3px solid var(--accent-2);
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.content .dropcap::first-letter {
+  font-family: "Playfair Display", serif;
+  float: left;
+  font-size: 76px;
+  line-height: 0.78;
+  padding: 6px 12px 0 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ---------- Персонажи ---------- */
+.people {
+  max-width: var(--maxw);
+  margin: 30px auto 0;
+  padding: 0 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+.person {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+.person .name {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin: 0 0 2px;
+}
+.person .role {
+  font-family: "PT Sans", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 10px;
+}
+.person p { margin: 0; font-size: 16px; color: var(--ink-soft); line-height: 1.65; }
+
+/* ---------- Сцены ---------- */
+.scene-index {
+  max-width: 900px;
+  margin: 26px auto 0;
+  padding: 0 22px;
+}
+.scene-list { list-style: none; margin: 0; padding: 0; }
+.scene-list li {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.scene-list .n {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  color: var(--accent);
+  min-width: 42px;
+}
+.scene-list .t { font-weight: 600; }
+.scene-list .d { color: var(--muted); font-size: 14px; }
+
+.scene {
+  max-width: var(--readw);
+  margin: 0 auto;
+  padding: 0 22px 40px;
+}
+.scene .sc-no {
+  font-family: "PT Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: var(--accent-2);
+}
+.scene h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  margin: 6px 0 4px;
+}
+.scene .loc {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+.scene p { margin: 0 0 16px; }
+.scene .quote {
+  border-left: 3px solid var(--accent);
+  padding-left: 18px;
+  margin: 22px 0;
+  font-style: italic;
+  color: var(--ink);
+}
+
+/* ---------- Таблицы / факты ---------- */
+.facts {
+  max-width: var(--readw);
+  margin: 0 auto;
+  padding: 0 22px;
+}
+.dl { display: grid; grid-template-columns: 200px 1fr; gap: 10px 18px; margin: 0 0 24px; }
+.dl dt { font-family: "PT Sans", sans-serif; font-weight: 700; color: var(--accent); font-size: 14px; letter-spacing: .5px; }
+.dl dd { margin: 0; color: var(--ink-soft); }
+
+/* ---------- Подвал ---------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  margin-top: 60px;
+  background: var(--paper-2);
+}
+.site-footer .inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 34px 22px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+.site-footer .brand { font-size: 18px; }
+.site-footer a { color: var(--ink-soft); }
+
+/* ---------- Панель чтения (сцены) ---------- */
+.read-tools {
+  position: sticky;
+  top: 60px;
+  z-index: 40;
+  max-width: var(--readw);
+  margin: 0 auto;
+  padding: 10px 22px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+}
+.read-tools button {
+  font-family: "PT Sans", sans-serif;
+  font-size: 13px;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.read-tools button:hover { border-color: var(--accent-2); }
+.progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--accent);
+  z-index: 60;
+}
+
+/* ---------- Тёмная тема ---------- */
+body.night {
+  background: var(--night-bg);
+  color: var(--night-ink);
+}
+body.night .site-header { background: rgba(28,26,23,0.92); border-color: var(--night-line); }
+body.night .brand, body.night .page-head h1, body.night .hero h1 { color: var(--night-ink); }
+body.night a { color: #d98a8a; }
+body.night .nav a { color: #b9ae9a; }
+body.night .nav a.active { color: var(--night-bg); }
+body.night .card, body.night .person, body.night .site-footer, body.night .read-tools button { background: var(--night-paper); border-color: var(--night-line); }
+body.night .card p, body.night .person p, body.night .intro, body.night .page-head .lead, body.night .content blockquote, body.night .scene .loc { color: #bcb19c; }
+body.night .content h2, body.night .scene, body.night .hero .byline { border-color: var(--night-line); }
+body.night .site-footer { border-color: var(--night-line); }
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .hero { padding-top: 40px; }
+  .dl { grid-template-columns: 1fr; gap: 2px 0; }
+  .dl dd { margin-bottom: 12px; }
+}

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Красная луна над прудом и камышами">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081014"/>
+      <stop offset="0.5" stop-color="#122220"/>
+      <stop offset="0.8" stop-color="#0d1719"/>
+      <stop offset="1" stop-color="#070c0e"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c2563a" stop-opacity="0.42"/>
+      <stop offset="0.48" stop-color="#8e2f22" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.37" cy="0.33" r="0.74">
+      <stop offset="0" stop-color="#e3a07e"/>
+      <stop offset="0.34" stop-color="#c25c43"/>
+      <stop offset="0.72" stop-color="#9b3523"/>
+      <stop offset="1" stop-color="#782317"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16231f"/>
+      <stop offset="0.45" stop-color="#0d1617"/>
+      <stop offset="1" stop-color="#060a0c"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9b91" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7c9b91" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#7c9b91" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="600" fill="url(#sky)"/>
+
+  <g fill="#eadfca" opacity="0.55">
+    <circle cx="38" cy="46" r="1.1"/><circle cx="86" cy="84" r="0.8"/>
+    <circle cx="142" cy="34" r="1.3"/><circle cx="196" cy="72" r="0.9"/>
+    <circle cx="232" cy="28" r="1"/><circle cx="72" cy="138" r="0.8"/>
+    <circle cx="118" cy="112" r="0.7"/><circle cx="168" cy="158" r="1.1"/>
+    <circle cx="42" cy="206" r="0.9"/><circle cx="212" cy="128" r="0.8"/>
+    <circle cx="256" cy="196" r="1"/><circle cx="438" cy="52" r="1.1"/>
+    <circle cx="462" cy="122" r="0.8"/><circle cx="410" cy="272" r="0.9"/>
+    <circle cx="452" cy="206" r="0.7"/><circle cx="16" cy="128" r="0.8"/>
+    <circle cx="280" cy="64" r="0.7"/><circle cx="368" cy="34" r="0.9"/>
+  </g>
+
+  <circle cx="332" cy="172" r="172" fill="url(#halo)"/>
+  <circle cx="332" cy="172" r="94" fill="url(#moon)"/>
+  <g fill="#5a1a12" opacity="0.2">
+    <circle cx="298" cy="142" r="17"/>
+    <circle cx="352" cy="206" r="23"/>
+    <circle cx="318" cy="212" r="9"/>
+    <circle cx="372" cy="150" r="11"/>
+    <circle cx="280" cy="188" r="7"/>
+    <circle cx="346" cy="128" r="6"/>
+  </g>
+  <circle cx="332" cy="172" r="94" fill="none" stroke="#e8a888" stroke-opacity="0.16" stroke-width="1"/>
+
+  <g fill="#0b1518" opacity="0.55">
+    <ellipse cx="318" cy="222" rx="182" ry="8"/>
+    <ellipse cx="362" cy="186" rx="150" ry="5" opacity="0.7"/>
+    <ellipse cx="250" cy="256" rx="120" ry="5" opacity="0.55"/>
+  </g>
+
+  <ellipse cx="170" cy="372" rx="230" ry="34" fill="url(#mist)"/>
+
+  <!-- дальний берег -->
+  <path d="M0 368 C58 362 112 372 170 367 C230 362 298 374 358 369 C406 365 448 371 480 367 L480 384 L0 384 Z" fill="#070d0f"/>
+  <g stroke="#061012" stroke-width="1" opacity="0.9">
+    <path d="M404 370 L403 348"/><path d="M410 370 L412 352"/><path d="M416 370 L415 343"/>
+    <path d="M422 371 L424 355"/><path d="M430 371 L429 349"/><path d="M14 370 L13 352"/><path d="M20 370 L22 347"/>
+    <path d="M27 371 L26 355"/>
+  </g>
+
+  <rect x="0" y="372" width="480" height="228" fill="url(#water)"/>
+
+  <!-- лунная дорожка -->
+  <g stroke="#d27b5e" stroke-linecap="round" fill="none">
+    <line x1="296" y1="386" x2="366" y2="386" stroke-width="2" opacity="0.5"/>
+    <line x1="282" y1="396" x2="382" y2="396" stroke-width="2" opacity="0.38"/>
+    <line x1="300" y1="410" x2="362" y2="410" stroke-width="2.4" opacity="0.42"/>
+    <line x1="272" y1="426" x2="388" y2="426" stroke-width="2" opacity="0.27"/>
+    <line x1="302" y1="446" x2="358" y2="446" stroke-width="2.6" opacity="0.33"/>
+    <line x1="260" y1="468" x2="398" y2="468" stroke-width="2" opacity="0.2"/>
+    <line x1="298" y1="494" x2="362" y2="494" stroke-width="2.6" opacity="0.22"/>
+    <line x1="244" y1="522" x2="414" y2="522" stroke-width="2" opacity="0.13"/>
+    <line x1="296" y1="552" x2="366" y2="552" stroke-width="2.4" opacity="0.12"/>
+  </g>
+
+  <!-- блики на воде -->
+  <g stroke="#a9c2b8" stroke-width="1" stroke-linecap="round" opacity="0.16">
+    <line x1="28" y1="452" x2="142" y2="452"/><line x1="64" y1="474" x2="196" y2="474"/>
+    <line x1="18" y1="500" x2="120" y2="500"/><line x1="88" y1="530" x2="210" y2="530"/>
+    <line x1="384" y1="452" x2="470" y2="452"/><line x1="360" y1="482" x2="452" y2="482"/>
+    <line x1="402" y1="508" x2="468" y2="508"/><line x1="196" y1="406" x2="262" y2="406"/>
+    <line x1="132" y1="424" x2="226" y2="426"/><line x1="420" y1="426" x2="476" y2="426"/>
+  </g>
+
+  <!-- камыши слева -->
+  <g fill="#04090a">
+    <path d="M0 600 C16 548 30 516 24 478 C34 514 30 552 38 600 Z"/>
+    <path d="M52 600 C58 548 84 506 58 430 C74 500 68 552 74 600 Z" opacity="0.95"/>
+    <path d="M88 600 C98 560 122 536 132 498 C124 544 112 570 110 600 Z" opacity="0.9"/>
+    <path d="M120 600 C136 566 152 552 166 532 C154 560 146 578 142 600 Z" opacity="0.8"/>
+  </g>
+  <g fill="none" stroke="#04090a" stroke-linecap="round">
+    <path d="M34 600 C40 538 30 500 52 430" stroke-width="3"/>
+    <path d="M58 600 C62 552 72 522 66 462" stroke-width="2.6"/>
+    <path d="M76 600 C82 548 96 512 104 454" stroke-width="2.2"/>
+    <path d="M98 600 C100 566 90 540 86 500" stroke-width="2"/>
+    <path d="M16 600 C20 560 14 536 22 506" stroke-width="2.4"/>
+    <path d="M116 600 C124 566 140 542 150 518" stroke-width="2"/>
+  </g>
+  <g fill="#04090a">
+    <ellipse cx="52" cy="440" rx="5.4" ry="20" transform="rotate(8 52 440)"/>
+    <ellipse cx="66" cy="472" rx="4.8" ry="17" transform="rotate(-4 66 472)"/>
+    <ellipse cx="22" cy="515" rx="4.4" ry="15"/>
+    <ellipse cx="106" cy="462" rx="4" ry="14" transform="rotate(11 106 462)"/>
+  </g>
+
+  <!-- камыши справа -->
+  <g fill="#04090a">
+    <path d="M456 600 C454 550 466 516 448 456 C462 512 466 552 468 600 Z"/>
+    <path d="M430 600 C428 560 416 532 424 480 C420 536 434 562 440 600 Z" opacity="0.92"/>
+    <path d="M476 600 C472 572 478 552 472 520 C484 552 482 576 480 600 Z" opacity="0.85"/>
+  </g>
+  <g fill="none" stroke="#04090a" stroke-linecap="round">
+    <path d="M458 600 C452 548 462 512 446 458" stroke-width="2.8"/>
+    <path d="M434 600 C430 556 420 528 426 476" stroke-width="2.4"/>
+    <path d="M472 600 C470 570 477 548 470 516" stroke-width="2"/>
+    <path d="M410 600 C414 572 420 556 416 534" stroke-width="1.8"/>
+  </g>
+  <g fill="#04090a">
+    <ellipse cx="446" cy="464" rx="4.8" ry="18" transform="rotate(-6 446 464)"/>
+    <ellipse cx="426" cy="486" rx="4.2" ry="15"/>
+    <ellipse cx="470" cy="522" rx="3.6" ry="13"/>
+  </g>
+
+  <!-- передний план -->
+  <path d="M0 600 V566 C40 556 72 579 112 566 C150 555 170 584 212 572 C256 559 296 586 336 570 C380 553 420 581 480 566 V600 Z" fill="#04090a"/>
+</svg>

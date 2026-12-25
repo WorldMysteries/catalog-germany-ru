@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="ru" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Войцек — Георг Бюхнер · издание-путеводитель по пьесе</title>
+<meta name="description" content="«Войцек» Георга Бюхнера: издание-путеводитель по пьесе. Двадцать шесть сцен чтения, лица и голоса, очерк о пьесе, послесловие, три темы оформления, закладки и прогресс.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('woyzeck:theme');if(t!=='paper'&&t!=='sepia'&&t!=='night'){t='paper';}document.documentElement.setAttribute('data-theme',t);var f=localStorage.getItem('woyzeck:fs');if(f==='0'||f==='1'||f==='2'||f==='3'){document.documentElement.setAttribute('data-fs',f);}}catch(e){}})();</script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/lora-400-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-garamond-500-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-home">
+<a class="skip-link" href="#content">К содержанию</a>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html" aria-label="Войцек — к оглавлению">
+      <span class="brand-author">Георг Бюхнер</span>
+      <span class="brand-title">Войцек</span>
+    </a>
+    <nav class="top-nav" aria-label="Разделы издания">
+      <a class="link-nav" href="index.html" aria-current="page">Оглавление</a>
+      <a class="link-nav" href="personazhi.html">Герои</a>
+      <a class="link-nav" href="o-piese.html">О пьесе</a>
+      <a class="link-nav" href="posleslovie.html">Послесловие</a>
+      <button type="button" class="menu-btn" data-drawer-open aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false">
+        <svg viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path d="M1 1h14M1 6h14M1 11h9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <span class="menu-btn-label">Сцены</span>
+      </button>
+    </nav>
+    <div class="tools">
+      <div class="seg seg-theme" role="group" aria-label="Тема оформления">
+        <button type="button" data-set-theme="paper" aria-pressed="true">Бумага</button>
+        <button type="button" data-set-theme="sepia" aria-pressed="false">Сепия</button>
+        <button type="button" data-set-theme="night" aria-pressed="false">Ночь</button>
+      </div>
+      <div class="seg seg-fs" role="group" aria-label="Размер шрифта">
+        <button type="button" id="fs-down" aria-label="Уменьшить размер шрифта">А−</button>
+        <button type="button" id="fs-up" aria-label="Увеличить размер шрифта">А+</button>
+      </div>
+      <button type="button" class="theme-cycle" data-theme-cycle aria-label="Сменить тему оформления"><span class="cycle-dot" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+<main class="home" id="content">
+  <div class="resume-wrap" id="resume-wrap" hidden><div class="resume" id="resume"></div></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Георг Бюхнер · 1836–1837</p>
+        <h1 id="hero-title">Войцек</h1>
+        <p class="hero-sub">Солдат, который слышал, как говорит земля</p>
+        <p class="hero-lead">Бритва, горох, красная луна над прудом. История солдата, которого все считают объектом, — и женщины, которую он любит и убивает. Фрагмент, ставший одной из главных пьес европейского театра.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="01-kapitan.html"><span>Читать с начала</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn-ghost" href="#chapters"><span>Оглавление</span></a>
+        </div>
+        <ul class="hero-facts">
+          <li>Драматический фрагмент</li>
+          <li>1836–1837</li>
+          <li>26 страниц чтения</li>
+          <li>≈ 52 мин</li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/hero.svg" width="480" height="600" alt="" loading="eager" decoding="async">
+        <figcaption>
+          <span class="art-kicker">Из сцены 21 · Лес у пруда</span>
+          <span class="art-quote">«Как красна луна!» — «Как окровавленное железо».</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="home-main">
+    <section class="intro-grid" aria-labelledby="intro-title">
+      <div class="intro-text">
+        <p class="kicker">Предисловие</p>
+        <h2 class="display-h2" id="intro-title">Маленький человек и большая бездна</h2>
+        <p class="lead">Франц Войцек — солдат без имени и без будущего, которому осталось не так много времени, как ему кажется. Он бреет капитана, рубит для него прутья, ест один горох по заданию врача и отдаёт почти всё жалованье Мари и их общему сыну. Вокруг него — гарнизонный город, где все друг друга знают, бедность объясняют ленью, а болезнь — распущенностью.</p>
+      <p>Пьеса начинается как бытовая драма, а заканчивается почти античной трагедией. Между этими двумя точками — поход на ярмарку, разговор о морали, учёные опыты, измена, три песни, сказка о сироте и красная луна над прудом. Ни один из этих эпизодов не получает окончательного объяснения: Бюхнер оставляет зрителю самому собрать из них целое.</p>
+      <p>Это издание — путеводитель по всем сценам. На каждой странице: краткий пересказ, ключевая реплика в переводе редакции, комментарий, действующие лица, мотивы и переклички с другими сценами. Рядом — словарь лиц и голосов, очерк о пьесе и послесловие о её рукописной судьбе.</p>
+      </div>
+      <aside class="intro-aside" aria-label="Карточка издания">
+        <p class="kicker">Карточка издания</p>
+        <dl class="facts">
+          <div><dt>Автор</dt><dd>Георг Бюхнер</dd></div>
+      <div><dt>Пьеса</dt><dd>«Войцек» (Woyzeck)</dd></div>
+      <div><dt>Даты</dt><dd>1836–1837</dd></div>
+      <div><dt>Впервые опубликована</dt><dd>1879, под редакцией К. Э. Францоса</dd></div>
+      <div><dt>Первая постановка</dt><dd>8 ноября 1913, Мюнхен</dd></div>
+      <div><dt>Наш свод</dt><dd>23 сцены и 3 приложения</dd></div>
+      <div><dt>Чтение</dt><dd>26 страниц, ≈ 52 мин</dd></div>
+        </dl>
+        <p class="facts-note">Это издание-путеводитель: пересказ, цитаты и разбор, а не полный перевод пьесы. Тексты Бюхнера и рукописи находятся в общественном достоянии; переводы реплик на этих страницах принадлежат редакции.</p>
+      </aside>
+    </section>
+
+    <section class="toc-section" id="chapters" aria-labelledby="toc-title">
+      <div class="section-head">
+        <h2 class="display-h2" id="toc-title">Оглавление</h2>
+        <div class="chips-filter" role="group" aria-label="Показать раздел">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="scenes" aria-pressed="false">Сцены · 23</button>
+          <button type="button" data-filter="appendix" aria-pressed="false">Приложения · 3</button>
+          <button type="button" data-filter="about" aria-pressed="false">О пьесе</button>
+        </div>
+      </div>
+      <div class="toc-group" data-group="scenes" id="scenes">
+  <div class="group-head">
+    <h3 class="group-title">Сцены</h3>
+    <span class="group-range">01 — 23</span>
+  </div>
+  <p class="group-note">Двадцать три сцены, которые составляют основной свод. Их можно читать подряд — переходы внизу каждой страницы помогут не сбиться.</p>
+  <ol class="toc-rows">
+<li><a class="toc-row" href="01-kapitan.html">
+  <span class="row-num">01</span>
+  <span class="row-body">
+    
+    <span class="row-title">Капитан. Бритьё</span>
+    <span class="row-sum">Капитан требует не спешить, рассуждает о вечности и морали, а Войцек отвечает единственным, что у него есть, — бедностью.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="02-svobodnoe-pole.html">
+  <span class="row-num">02</span>
+  <span class="row-body">
+    
+    <span class="row-title">Свободное поле. Голоса земли</span>
+    <span class="row-sum">За городом Войцек слышит то, чего не слышит Андрес: в поле под ним пустота, а в небе — пожар.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="03-gorod.html">
+  <span class="row-num">03</span>
+  <span class="row-body">
+    
+    <span class="row-title">Город. Марш и взгляд</span>
+    <span class="row-sum">Во время вечерней зари Мари ловит взгляд тамбурмажора, а Войцек приносит деньги и не решается рассказать, что с ним творится.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="04-yarmarka.html">
+  <span class="row-num">04</span>
+  <span class="row-body">
+    
+    <span class="row-title">Ярмарка. Двойной разум</span>
+    <span class="row-sum">Шарманщик заставляет плясать ребёнка, балаган показывает учёного коня, а тамбурмажор с унтер-офицером оценивают Мари, как оценивают товар.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="05-komnata-mari-serki.html">
+  <span class="row-num">05</span>
+  <span class="row-body">
+    
+    <span class="row-title">Комната Мари. Зеркало и серьги</span>
+    <span class="row-sum">Мари примеряет серьги, найденные у постели, а Войцек не верит, что она нашла две сразу, но отдаёт ей деньги и уходит.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="06-doktor.html">
+  <span class="row-num">06</span>
+  <span class="row-body">
+    
+    <span class="row-title">У доктора. Наука о моче и душе</span>
+    <span class="row-sum">Доктор платит Войцеку за гороховую диету и требует терпеть, а тот рассказывает ему о второй природе и голосах.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="07-komnata-mari-tamburmazhor.html">
+  <span class="row-num">07</span>
+  <span class="row-body">
+    
+    <span class="row-title">Комната Мари. Тамбурмажор</span>
+    <span class="row-sum">Тамбурмажор хвастается плюмажем и белыми перчатками, а Мари смеётся над ним, пугается и говорит: «Мне всё равно».</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="08-ulica-gospoda.html">
+  <span class="row-num">08</span>
+  <span class="row-body">
+    
+    <span class="row-title">Улица. Разговор двух господ</span>
+    <span class="row-sum">Капитан и доктор гоняются друг за другом по улице, пугают друг друга апоплексией, а потом вдвоём набрасываются на Войцека с намёками на тамбурмажора.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="09-komnata-mari-bezdna.html">
+  <span class="row-num">09</span>
+  <span class="row-body">
+    
+    <span class="row-title">Комната Мари. Бездна</span>
+    <span class="row-sum">Войцек приходит не с обвинением, а с ужасом: он видел тамбурмажора, но не может ничего доказать, а Мари защищается холодно.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="10-vahtstube.html">
+  <span class="row-num">10</span>
+  <span class="row-body">
+    
+    <span class="row-title">Караульное помещение. «Танцуют»</span>
+    <span class="row-sum">Андрес поёт песню, а Войцек не может усидеть: ему душно, его тянет туда, где танцует Мари.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="11-traktir-tanec.html">
+  <span class="row-num">11</span>
+  <span class="row-body">
+    
+    <span class="row-title">Трактир. «Всё вперёд»</span>
+    <span class="row-sum">Войцек смотрит из окна, как Мари танцует с тамбурмажором; пьяная проповедь и музыка сливаются с голосом в его голове.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="12-svobodnoe-pole-golosa.html">
+  <span class="row-num">12</span>
+  <span class="row-body">
+    
+    <span class="row-title">Свободное поле. «Режь»</span>
+    <span class="row-sum">Ночью поле и ветер начинают говорить громче людей: Войцек слышит приказ убить «волчицу» и уже не отличает свой голос от чужого.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="13-kazarma-noch.html">
+  <span class="row-num">13</span>
+  <span class="row-body">
+    
+    <span class="row-title">Казарма. Ночь без сна</span>
+    <span class="row-sum">Войцек не спит: закрывает глаза — и слышит скрипки и голос, твердящий «режь», а Андрес советует ему просто уснуть.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="14-dvor-doktora.html">
+  <span class="row-num">14</span>
+  <span class="row-body">
+    
+    <span class="row-title">Двор доктора. Кошка и горох</span>
+    <span class="row-sum">Доктор читает студентам лекцию о субъекте и объекте, швыряет с чердака кошку и демонстрирует Войцека как материал для опытов.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="15-kazarmenniy-dvor.html">
+  <span class="row-num">15</span>
+  <span class="row-body">
+    
+    <span class="row-title">Казарменный двор. Слова тамбурмажора</span>
+    <span class="row-sum">Андрес пересказывает, что тамбурмажор говорил о Мари; Войцек холодно спрашивает себя, не нож ли ему снился, и уходит.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="16-traktir-draka.html">
+  <span class="row-num">16</span>
+  <span class="row-body">
+    
+    <span class="row-title">Трактир. Драка</span>
+    <span class="row-sum">Пьяный тамбурмажор вызывает Войцека бороться и побеждает; Андрес видит кровь, а Войцек повторяет «одно за другим».</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="17-lavka-nozh.html">
+  <span class="row-num">17</span>
+  <span class="row-body">
+    
+    <span class="row-title">Лавка. Нож</span>
+    <span class="row-sum">Войцек не может купить пистолет, но покупает у торговца нож за два гроша; тот шутит, что продаёт смерть дёшево, но не даром.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="18-komnata-mari-bibliya.html">
+  <span class="row-num">18</span>
+  <span class="row-body">
+    
+    <span class="row-title">Комната Мари. Библия и нож в сердце</span>
+    <span class="row-sum">Мари читает о грешнице, которую Христос не осудил, и не может молиться; ребёнок кажется ей ножом в сердце, а рядом бормочет дурачок Карл.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="19-kazarma-andres.html">
+  <span class="row-num">19</span>
+  <span class="row-body">
+    
+    <span class="row-title">Казарма. Вещи и паспорт возраста</span>
+    <span class="row-sum">Войцек раздаёт Андресу вещи, крест, кольцо и бумагу с датой рождения; Андрес думает, что у друга лихорадка.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="20-ulica-skazka.html">
+  <span class="row-num">20</span>
+  <span class="row-body">
+    
+    <span class="row-title">Улица. Сказка бабушки</span>
+    <span class="row-sum">Дети просят бабушку рассказать сказку о сироте, который не находит ни луны, ни солнца, ни звёзд, а Войцек уводит Мари прочь.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="21-les-u-pruda.html">
+  <span class="row-num">21</span>
+  <span class="row-body">
+    
+    <span class="row-title">Лес у пруда. Убийство</span>
+    <span class="row-sum">Войцек уводит Мари к пруду, говорит о любви и холоде, а потом несколько раз бьёт её ножом и убегает.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="22-traktir-krov.html">
+  <span class="row-num">22</span>
+  <span class="row-body">
+    
+    <span class="row-title">Трактир. Кровь</span>
+    <span class="row-sum">После убийства Войцек танцует с Кете и снимает камзол; пятна крови он объясняет порезом, но люди уже кричат о крови, и он убегает.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="23-u-pruda.html">
+  <span class="row-num">23</span>
+  <span class="row-body">
+    
+    <span class="row-title">У пруда. Нож и голоса в воде</span>
+    <span class="row-sum">Войцек возвращается за ножом, находит Мари мёртвой, бросает оружие в воду и стирает кровь; прохожие слышат голос из пруда и в страхе уходят.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+  </ol>
+</div>
+      <div class="toc-group" data-group="appendix" id="appendix">
+  <div class="group-head">
+    <h3 class="group-title">Приложения</h3>
+    <span class="group-range">24 — 26</span>
+  </div>
+  <p class="group-note">Три фрагмента из ранних рукописей. В разных изданиях они завершают пьесу, открывают финал или опускаются; мы печатаем их после основного свода.</p>
+  <ol class="toc-rows">
+<li><a class="toc-row" href="24-ulica-deti.html">
+  <span class="row-num">24</span>
+  <span class="row-body">
+    <span class="row-tag">Приложение</span>
+    <span class="row-title">Улица. Дети бегут смотреть</span>
+    <span class="row-sum">Дети на улице узнают, что за городом нашли тело, и, предвкушая зрелище, бегут туда, пока её не унесли.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="25-sekcionnyy-zal.html">
+  <span class="row-num">25</span>
+  <span class="row-body">
+    <span class="row-tag">Приложение</span>
+    <span class="row-title">Секционная. «Хорошее убийство»</span>
+    <span class="row-sum">В секционном зале судейские и врач обсуждают труп; для них это «хорошее, настоящее, красивое убийство», каких давно не бывало.</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+<li><a class="toc-row" href="26-karl-i-rebenok.html">
+  <span class="row-num">26</span>
+  <span class="row-body">
+    <span class="row-tag">Приложение</span>
+    <span class="row-title">Карл, ребёнок и Войцек. «Упал в воду»</span>
+    <span class="row-sum">Карл повторяет «он упал в воду»; ребёнок Мари отворачивается от Войцека, а потом Карл уносит мальчика с его «лошадкой».</span>
+  </span>
+  <span class="row-time">2 мин</span>
+</a></li>
+  </ol>
+</div>
+      <div class="toc-group toc-about" data-group="about" id="about">
+        <div class="group-head">
+          <h3 class="group-title">Вокруг пьесы</h3>
+          <span class="group-range">Словарь · очерк · послесловие</span>
+        </div>
+        <div class="about-cards">
+<a class="about-card" href="personazhi.html">
+  <span class="card-top"><span class="card-num" aria-hidden="true">I</span><span class="card-kicker">Словарь</span></span>
+  <span class="card-title">Лица и голоса</span>
+  <span class="card-desc">Кто есть кто в «Войцеке»: солдаты и господа, Мари и её сын, Карл и Кете. Отдельно — места действия и звуки, которые в пьесе значат не меньше слов.</span>
+  <span class="card-more">Открыть словарь <span class="arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="about-card" href="o-piese.html">
+  <span class="card-top"><span class="card-num" aria-hidden="true">II</span><span class="card-kicker">Путеводитель</span></span>
+  <span class="card-title">О пьесе</span>
+  <span class="card-desc">Коротко о сюжете, карточка фактов, шесть сквозных мотивов и объяснение того, почему у «Войцека» нет одного канонического текста.</span>
+  <span class="card-more">Читать очерк <span class="arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="about-card" href="posleslovie.html">
+  <span class="card-top"><span class="card-num" aria-hidden="true">III</span><span class="card-kicker">Послесловие</span></span>
+  <span class="card-title">Судьба текста</span>
+  <span class="card-desc">Четыре рукописи, ошибка Францоса, спор о порядке сцен, премьера 1913 года, опера Берга и фильм Херцога с Клаусом Кински.</span>
+  <span class="card-more">К послесловию <span class="arrow" aria-hidden="true">→</span></span>
+</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bookmarks" id="bookmarks" aria-labelledby="bm-title" hidden>
+      <h2 class="group-title" id="bm-title">Ваши закладки</h2>
+      <p class="group-note">Страницы, отмеченные на этом устройстве. Процент показывает, докуда вы дочитали.</p>
+      <ul class="bm-list" id="bm-list"></ul>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="foot-inner">
+    <a class="foot-brand" href="index.html">Войцек</a>
+    <p>«Войцек» — Георг Бюхнер, 1836–1837. Издание-путеводитель: двадцать шесть страниц чтения — от бритья капитана до последнего «хоп!», — словарь лиц и голосов, очерк о пьесе и послесловие о судьбе текста.</p>
+    <p>Текст пьесы не сохранился в авторской редакции. Страницы издания содержат редакционный пересказ сцен и краткие переводы ключевых реплик, а не полный перевод пьесы. Немецкий оригинал и рукописи находятся в общественном достоянии. Темы оформления, размер шрифта, закладки и прогресс чтения сохраняются в вашем браузере и работают автономно.</p>
+    <nav class="foot-links" aria-label="Навигация по изданию">
+      <a href="index.html">Оглавление</a>
+      <a href="01-kapitan.html">Начать чтение</a>
+      <a href="personazhi.html">Лица и голоса</a>
+      <a href="o-piese.html">О пьесе</a>
+      <a href="posleslovie.html">Послесловие</a>
+    </nav>
+  </div>
+</footer>
+<div class="drawer-backdrop" data-drawer-close aria-hidden="true"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" tabindex="-1">
+  <div class="drawer-head">
+    <h2 class="drawer-title" id="drawer-title">Все сцены</h2>
+    <button type="button" class="drawer-close" data-drawer-close aria-label="Закрыть список сцен"><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 2l10 10M12 2L2 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="drawer-body">
+    <p class="drawer-group-title">Сцены · 01–23</p>
+    <ol class="drawer-list">
+          <li><a href="01-kapitan.html"><span class="dnum">01</span><span>Капитан. Бритьё</span></a></li>
+          <li><a href="02-svobodnoe-pole.html"><span class="dnum">02</span><span>Свободное поле. Голоса земли</span></a></li>
+          <li><a href="03-gorod.html"><span class="dnum">03</span><span>Город. Марш и взгляд</span></a></li>
+          <li><a href="04-yarmarka.html"><span class="dnum">04</span><span>Ярмарка. Двойной разум</span></a></li>
+          <li><a href="05-komnata-mari-serki.html"><span class="dnum">05</span><span>Комната Мари. Зеркало и серьги</span></a></li>
+          <li><a href="06-doktor.html"><span class="dnum">06</span><span>У доктора. Наука о моче и душе</span></a></li>
+          <li><a href="07-komnata-mari-tamburmazhor.html"><span class="dnum">07</span><span>Комната Мари. Тамбурмажор</span></a></li>
+          <li><a href="08-ulica-gospoda.html"><span class="dnum">08</span><span>Улица. Разговор двух господ</span></a></li>
+          <li><a href="09-komnata-mari-bezdna.html"><span class="dnum">09</span><span>Комната Мари. Бездна</span></a></li>
+          <li><a href="10-vahtstube.html"><span class="dnum">10</span><span>Караульное помещение. «Танцуют»</span></a></li>
+          <li><a href="11-traktir-tanec.html"><span class="dnum">11</span><span>Трактир. «Всё вперёд»</span></a></li>
+          <li><a href="12-svobodnoe-pole-golosa.html"><span class="dnum">12</span><span>Свободное поле. «Режь»</span></a></li>
+          <li><a href="13-kazarma-noch.html"><span class="dnum">13</span><span>Казарма. Ночь без сна</span></a></li>
+          <li><a href="14-dvor-doktora.html"><span class="dnum">14</span><span>Двор доктора. Кошка и горох</span></a></li>
+          <li><a href="15-kazarmenniy-dvor.html"><span class="dnum">15</span><span>Казарменный двор. Слова тамбурмажора</span></a></li>
+          <li><a href="16-traktir-draka.html"><span class="dnum">16</span><span>Трактир. Драка</span></a></li>
+          <li><a href="17-lavka-nozh.html"><span class="dnum">17</span><span>Лавка. Нож</span></a></li>
+          <li><a href="18-komnata-mari-bibliya.html"><span class="dnum">18</span><span>Комната Мари. Библия и нож в сердце</span></a></li>
+          <li><a href="19-kazarma-andres.html"><span class="dnum">19</span><span>Казарма. Вещи и паспорт возраста</span></a></li>
+          <li><a href="20-ulica-skazka.html"><span class="dnum">20</span><span>Улица. Сказка бабушки</span></a></li>
+          <li><a href="21-les-u-pruda.html"><span class="dnum">21</span><span>Лес у пруда. Убийство</span></a></li>
+          <li><a href="22-traktir-krov.html"><span class="dnum">22</span><span>Трактир. Кровь</span></a></li>
+          <li><a href="23-u-pruda.html"><span class="dnum">23</span><span>У пруда. Нож и голоса в воде</span></a></li>
+    </ol>
+    <p class="drawer-group-title">Приложения · 24–26</p>
+    <ol class="drawer-list">
+          <li><a href="24-ulica-deti.html"><span class="dnum">24</span><span>Улица. Дети бегут смотреть</span></a></li>
+          <li><a href="25-sekcionnyy-zal.html"><span class="dnum">25</span><span>Секционная. «Хорошее убийство»</span></a></li>
+          <li><a href="26-karl-i-rebenok.html"><span class="dnum">26</span><span>Карл, ребёнок и Войцек. «Упал в воду»</span></a></li>
+    </ol>
+    <p class="drawer-group-title">Вокруг пьесы</p>
+    <ul class="drawer-list toc-links">
+          <li><a href="index.html" aria-current="page">Оглавление</a></li>
+          <li><a href="personazhi.html">Лица и голоса</a></li>
+          <li><a href="o-piese.html">О пьесе</a></li>
+          <li><a href="posleslovie.html">Послесловие</a></li>
+    </ul>
+    <p class="drawer-note">Издание-путеводитель: пересказ сцен, ключевые реплики в переводе редакции и разбор. Темы, размер шрифта, закладки и прогресс сохраняются в браузере.</p>
+  </div>
+</aside>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
